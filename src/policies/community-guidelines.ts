@@ -169,6 +169,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
           "Do not buy, sell or trade accounts, Servers, invites or Wings.",
           "Do not use automation to fake members, reactions, views or activity.",
           "Do not create new accounts to get around a ban or block.",
+          "Do not claim custom invite links in bulk, or take well-known names, brands or other communities' names to hold, resell or mislead people.",
         ),
         ar: list(
           "لا ترسل رسائل جماعية غير مرغوب فيها، ولا طلبات صداقة أو دعوات بالجملة.",
@@ -176,6 +177,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
           "لا تشترِ الحسابات أو السيرفرات أو الدعوات أو «الأجنحة» ولا تبعها ولا تتاجر بها.",
           "لا تستخدم الأتمتة لتزييف الأعضاء أو التفاعلات أو المشاهدات أو النشاط.",
           "لا تنشئ حسابات جديدة للتحايل على حظر أو حجب.",
+          "لا تحجز روابط الدعوة المخصّصة بالجملة، ولا تأخذ أسماء مشهورة أو علامات تجارية أو أسماء مجتمعات أخرى لتحجزها أو تبيعها أو تضلّل بها الناس.",
         ),
         de: list(
           "Sende keine unerwünschten Massennachrichten, massenhaften Freundschaftsanfragen oder Masseneinladungen.",
@@ -183,16 +185,26 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
           "Kaufe, verkaufe oder tausche keine Konten, Server, Einladungen oder Flügel.",
           "Nutze keine Automatisierung, um Mitglieder, Reaktionen, Aufrufe oder Aktivität vorzutäuschen.",
           "Erstelle keine neuen Konten, um eine Sperre oder Blockierung zu umgehen.",
+          "Sichere dir keine eigenen Einladungslinks in großer Zahl und belege keine bekannten Namen, Marken oder Namen anderer Communitys, um sie zu horten, weiterzuverkaufen oder andere zu täuschen.",
         ),
+      },
+    ),
+    section(
+      "trading",
+      { en: "No selling tokens, credits or currencies", ar: "لا لبيع التوكنات أو الكريديت أو العملات", de: "Kein Handel mit Tokens, Credits oder Währungen" },
+      {
+        en: "Do not sell, buy or trade bot tokens, account tokens, \"credits\", boosts or any made-up currency, and do not run Servers or bots for it. Zrzur has no credits. Anyone who sells them or uses Zrzur to make money off the Service or its people this way is banned permanently, without a warning first.",
+        ar: "لا تبع أو تشترِ أو تتاجر بتوكنات البوتات أو الحسابات أو «الكريديت» أو البوستات أو أي عملة مخترعة، ولا تشغّل سيرفرات أو بوتات لذلك. لا يوجد في زرزور كريديت. ومن يبيعها أو يستغل زرزور أو الناس فيها للربح بهذه الطريقة يُحظر حظرًا دائمًا، دون إنذار مسبق.",
+        de: "Verkaufe, kaufe oder tausche keine Bot-Tokens, Konto-Tokens, „Credits“, Boosts oder erfundenen Währungen und betreibe dafür keine Server oder Bots. Zrzur hat keine Credits. Wer sie verkauft oder Zrzur oder die Menschen hier auf diese Weise ausnutzt, um Geld zu verdienen, wird ohne vorherige Verwarnung dauerhaft gesperrt.",
       },
     ),
     section(
       "impersonation",
       { en: "No impersonation", ar: "لا لانتحال الشخصية", de: "Kein Identitätsmissbrauch" },
       {
-        en: "Do not pretend to be another person, a brand, an organisation, a Server's staff, or Zrzur staff. Zrzur staff will never ask for your password or login codes. Parody and fan accounts are allowed only if they clearly say so.",
-        ar: "لا تنتحل صفة شخص آخر أو علامة تجارية أو جهة أو فريق إدارة سيرفر أو فريق زرزور. ولن يطلب منك فريق زرزور أبدًا كلمة مرورك أو رموز دخولك. ويُسمح بحسابات المحاكاة الساخرة والمعجبين فقط إذا أوضحت ذلك بجلاء.",
-        de: "Gib dich nicht als eine andere Person, eine Marke, eine Organisation, das Team eines Servers oder Mitarbeitende von Zrzur aus. Mitarbeitende von Zrzur werden dich niemals nach deinem Passwort oder deinen Anmeldecodes fragen. Parodie- und Fan-Konten sind nur erlaubt, wenn sie sich deutlich als solche kennzeichnen.",
+        en: "Do not pretend to be another person, a brand, an organisation, a Server's staff, or Zrzur staff. Zrzur staff will never ask for your password or login codes. Parody and fan accounts are allowed only if they clearly say so. Do not use the names of Zrzur, its official bots (such as Haris and Sanad), or well-known bots and services (such as ProBot) for your account, Server, bot or invite link.",
+        ar: "لا تنتحل صفة شخص آخر أو علامة تجارية أو جهة أو فريق إدارة سيرفر أو فريق زرزور. ولن يطلب منك فريق زرزور أبدًا كلمة مرورك أو رموز دخولك. ويُسمح بحسابات المحاكاة الساخرة والمعجبين فقط إذا أوضحت ذلك بجلاء. ولا تستخدم اسم زرزور أو أسماء بوتاتها الرسمية (مثل حارس وسند) أو أسماء البوتات والخدمات المشهورة (مثل ProBot) لحسابك أو سيرفرك أو بوتك أو رابط دعوتك.",
+        de: "Gib dich nicht als eine andere Person, eine Marke, eine Organisation, das Team eines Servers oder Mitarbeitende von Zrzur aus. Mitarbeitende von Zrzur werden dich niemals nach deinem Passwort oder deinen Anmeldecodes fragen. Parodie- und Fan-Konten sind nur erlaubt, wenn sie sich deutlich als solche kennzeichnen. Verwende für dein Konto, deinen Server, deinen Bot oder deinen Einladungslink nicht die Namen von Zrzur, seiner offiziellen Bots (etwa Haris und Sanad) oder bekannter Bots und Dienste (etwa ProBot).",
       },
     ),
     section(
@@ -217,9 +229,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       "platform",
       { en: "Keep Zrzur working", ar: "حافظ على سلامة زرزور", de: "Zrzur funktionsfähig halten" },
       {
-        en: "Do not spread malware, try to break into accounts or systems, abuse bugs, or overload the Service. If you find a security problem, report it privately to security@zrzur.com.",
-        ar: "لا تنشر البرمجيات الضارّة، ولا تحاول اختراق الحسابات أو الأنظمة، ولا تستغل الأخطاء البرمجية، ولا تُثقل الخدمة. وإذا وجدت مشكلة أمنية، فأبلغ عنها بسرية إلى security@zrzur.com.",
-        de: "Verbreite keine Schadsoftware, versuche nicht, in Konten oder Systeme einzudringen, nutze keine Fehler aus und überlaste den Dienst nicht. Wenn du ein Sicherheitsproblem findest, melde es vertraulich an security@zrzur.com.",
+        en: "Do not spread malware, try to break into accounts or systems, abuse bugs, or overload the Service. Any use of Zrzur to exploit the Service or its people leads to a permanent ban. If you find a security problem, report it privately to security@zrzur.com.",
+        ar: "لا تنشر البرمجيات الضارّة، ولا تحاول اختراق الحسابات أو الأنظمة، ولا تستغل الأخطاء البرمجية، ولا تُثقل الخدمة. وأي استخدام لزرزور لاستغلال الخدمة أو الناس فيها يؤدي إلى حظر دائم. وإذا وجدت مشكلة أمنية، فأبلغ عنها بسرية إلى security@zrzur.com.",
+        de: "Verbreite keine Schadsoftware, versuche nicht, in Konten oder Systeme einzudringen, nutze keine Fehler aus und überlaste den Dienst nicht. Wer Zrzur nutzt, um den Dienst oder die Menschen hier auszunutzen, wird dauerhaft gesperrt. Wenn du ein Sicherheitsproblem findest, melde es vertraulich an security@zrzur.com.",
       },
     ),
     section(
@@ -234,6 +246,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "a temporary suspension of the account or Server;",
             "a permanent ban.",
           ),
+          "Two warnings are the last chance: a third violation bans every account of the same person automatically and permanently, and new accounts made to get around it are banned too.",
           "Serious harm — such as child sexual abuse material, credible threats, terrorism or large-scale scams — can lead straight to a permanent ban and a report to the authorities. Every action comes with a statement of reasons, and you can appeal. See the Enforcement and Appeals policy for details.",
         ),
         ar: para(
@@ -244,6 +257,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "إيقاف مؤقت للحساب أو السيرفر؛",
             "حظر دائم.",
           ),
+          "التحذيران هما الفرصة الأخيرة: المخالفة الثالثة تحظر كل حسابات الشخص نفسه تلقائيًا وحظرًا دائمًا، وتُحظر أيضًا الحسابات الجديدة التي تُنشأ للتحايل على ذلك.",
           "الأذى الجسيم — مثل مواد الاعتداء الجنسي على الأطفال، أو التهديدات الجدية، أو الإرهاب، أو الاحتيال الواسع — قد يؤدي مباشرةً إلى حظر دائم وإبلاغ السلطات. ويرافق كل إجراء بيانٌ بالأسباب، ويحق لك الاعتراض. راجع سياسة الإنفاذ والاعتراض لمزيد من التفاصيل.",
         ),
         de: para(
@@ -254,6 +268,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "eine vorübergehende Sperrung des Kontos oder Servers;",
             "eine dauerhafte Sperre.",
           ),
+          "Zwei Verwarnungen sind die letzte Chance: Ein dritter Verstoß sperrt alle Konten derselben Person automatisch und dauerhaft, und neue Konten, die das umgehen sollen, werden ebenfalls gesperrt.",
           "Schwerer Schaden – etwa Darstellungen sexuellen Kindesmissbrauchs, ernsthafte Drohungen, Terrorismus oder Betrug in großem Umfang – kann unmittelbar zu einer dauerhaften Sperre und einer Meldung an die Behörden führen. Jede Maßnahme wird begründet, und du kannst Einspruch einlegen. Einzelheiten findest du in der Richtlinie zu Durchsetzung und Einspruch.",
         ),
       },
@@ -292,9 +307,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       "changes",
       { en: "Changes to these guidelines", ar: "التغييرات على هذه الإرشادات", de: "Änderungen dieser Richtlinien" },
       {
-        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
-        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
-        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+        en: "Change on 28 November 2026: the names of Zrzur, its bots and well-known bots may not be used; selling tokens or credits and hoarding invite links are banned; a third violation after two warnings bans all of a person's accounts automatically. Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+        ar: "تغيير بتاريخ ٢٨ نوفمبر ٢٠٢٦: يُمنع استخدام اسم زرزور وأسماء بوتاتها والبوتات المشهورة، ويُحظر بيع التوكنات أو الكريديت وحجز روابط الدعوة، والمخالفة الثالثة بعد تحذيرين تحظر كل حسابات الشخص تلقائيًا. تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+        de: "Änderung vom 28. November 2026: Die Namen von Zrzur, seinen Bots und bekannten Bots dürfen nicht verwendet werden; der Verkauf von Tokens oder Credits und das Horten von Einladungslinks sind verboten; ein dritter Verstoß nach zwei Verwarnungen sperrt alle Konten einer Person automatisch. Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
       },
     ),
   ],
