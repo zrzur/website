@@ -130,14 +130,14 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "2581818cbd293d0a47adc6c6fcbec285fe38141dbec91af3a4012f662277cfee",
-      "bytes": 65695,
+      "sha256": "d18c819eb2c64537b1c1698b6fc3e6fdb5280c2a54ec954885e6e6dd336007e5",
+      "bytes": 71654,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "package.json",
-      "sha256": "7a828c91ca1f872c5cd04534b796e1abb1218e3848c069d6512770fa8b4fb787",
-      "bytes": 1269,
+      "sha256": "9014a721137e0faa0e7f4c41a028b19ed16a4aa7bb6508a21b60465620d65998",
+      "bytes": 1268,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1816,8 +1816,8 @@
     },
     {
       "path": "src/policies/community-guidelines.ts",
-      "sha256": "04a6f7b8413f2e110c1fd65eb9923a0a004f5cbe2b4d378b57dcabc7e261d42d",
-      "bytes": 28676,
+      "sha256": "85d38a2641d05ae08f6865c1b23105c73099de65880e20ce54589a3ee4cbbfb9",
+      "bytes": 33190,
       "category": "product-source-or-build-manifest"
     },
     {
