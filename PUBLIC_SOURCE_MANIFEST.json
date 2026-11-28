@@ -1768,43 +1768,43 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "fcf9c71b6af54ee64d4dbe6a08f362b171a5d3d8a02b661fc7ec929a5f5c56b5",
+      "sha256": "0b9b2ddf76a903cad51629da878074d66b49749cdf3cd83f00a492fe0e5661f5",
       "bytes": 33376,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "2f01ca1dcf6c70608233e2a3f9dc4bed8cb1f970e2637a08594e559c02620929",
+      "sha256": "6e30505d4334ef6bf8e828798abe534eda6e87774264a6b34e2f09359886bf26",
       "bytes": 26703,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "af9e764c1977d9f10c6c276abe3f588617bba691b8aa2c1afbacfd5748630488",
+      "sha256": "561d591df724269825e545aeaa59d78a27789bb41e485540f4f56bfcf3d74ad1",
       "bytes": 24651,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "6fe5efad5645452c7dfd55dc7bc09a7fff45d9d08d0f6d3c174dd59734bdc7c4",
+      "sha256": "42ebb9c07feb1a204a5f96ef603c6eaba193e0c5531ff8dd7cb46acb4a46f719",
       "bytes": 26505,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "5e99fe62ccb9691a94e51b16c7e07616ba3a8d75e343e08ff8f8e09a662bce51",
+      "sha256": "e79cf71542573107d1657e90002c3f84ff3f04fd6157c3c025d2ae929aca7598",
       "bytes": 27860,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "be3677bf6fd6e29dd6a3f93b52a341858a4068bd31e8f9a134b8e76d30c4beeb",
+      "sha256": "a8205746f6bbdafa8574f29b9a9dcc7c1050d26a42a6a0692b327c6e2d163db9",
       "bytes": 38947,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "b6311de0dd7f87b6e092ef5babae27049dec89adb5513d7445d427cf83c81df0",
+      "sha256": "efc84ef8cbcb1ae293d3694716c9aa05c119bf711fcc716d0a96406c9d298123",
       "bytes": 23893,
       "category": "product-source-or-build-manifest"
     },
@@ -1888,7 +1888,7 @@
     },
     {
       "path": "src/releases.ts",
-      "sha256": "02389a00ca8b272b1bd60d41fa194ad687c1519ab8124179580c1a4814b09d20",
+      "sha256": "879c176bb3210b98b6dac9bd3a522a1e3aee155381e964b357e0210b489ea27f",
       "bytes": 5516,
       "category": "product-source-or-build-manifest"
     },
