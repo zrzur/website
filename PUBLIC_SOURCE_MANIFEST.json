@@ -16,8 +16,8 @@
     },
     {
       "path": ".github/dependabot.yml",
-      "sha256": "528deb10ac36da8ed34c6031ab3126aec8bbe5bf82b7eb59a0154963725128e2",
-      "bytes": 643,
+      "sha256": "1a599737c6be62fc30168052a5a48ad22e3f06a17f7fc866afdb5f1ca5d10562",
+      "bytes": 965,
       "category": "reviewed-build-and-ci"
     },
     {
