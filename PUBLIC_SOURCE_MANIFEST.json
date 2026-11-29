@@ -1888,7 +1888,7 @@
     },
     {
       "path": "src/releases.ts",
-      "sha256": "5d57812c654d29e1e6db9f030e4bce2f5f01a3a2713821e8599cac9a5045e1ff",
+      "sha256": "0305beaf08831b4d3c73280820df01f48ec2b566b11845d716787be2fb149a9e",
       "bytes": 5516,
       "category": "product-source-or-build-manifest"
     },
