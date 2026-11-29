@@ -54,7 +54,7 @@ export const RELEASES = {
   web: {
     repo: "web",
     version: "26.3.3",
-    commit: "12aea270e94829646109d7121e7708cd5e430984",
+    commit: "6f56d27b932d4de728f115219c54603f72420cfe",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
