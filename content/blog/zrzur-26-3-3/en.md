@@ -1,10 +1,10 @@
 ---
 title: Zrzur 26.3.3: everything new in this release
-summary: Profiles coloured by their banner, smooth motion, steadier calls and notifications, and a design studio that explains everything before you upload. All that changed in Zrzur 26.3.3.
+summary: Profiles coloured by their banner, smooth motion, steadier calls and notifications, and dozens of problems fixed. Everything new and everything we fixed in Zrzur 26.3.3.
 date: 2026-11-29
 tags: Zrzur 26.3.3, updates, new features, Discord alternative
 ---
-Zrzur 26.3.3 is out for everyone: on [app.zrzur.com](https://app.zrzur.com/) and in the desktop app from the [download page](/download). This release is about making Zrzur faster, smoother and clearer, and about fixing what you told us. Here is everything that changed.
+Zrzur 26.3.3 is out for everyone: on [app.zrzur.com](https://app.zrzur.com/) and in the desktop app from the [download page](/download). This release is about making Zrzur faster, smoother and clearer, and about fixing dozens of problems you told us about. Here is everything that changed, then everything we fixed.
 
 ## Profiles
 
@@ -63,6 +63,42 @@ Zrzur 26.3.3 is out for everyone: on [app.zrzur.com](https://app.zrzur.com/) and
 ## Faster and lighter
 
 The app's first download is smaller. The voice message player and the video player only load when a message needs them, so Zrzur opens faster, especially on a phone.
+
+## Problems we fixed
+
+This release also fixes a long list of things you reported or that we found while testing:
+
+**Profiles and designs**
+- A profile card showed its old colours for a moment before the banner's, and loaded slowly. It now opens in the right colours at once.
+- The creations section repeated designs and showed more than fit, and a nameplate's picture spilled out of its box. It now shows three designs, neatly, each one whole.
+- Effects were cut off after four seconds, whatever their length, so only half of them played. They now play in full.
+- Uploading a design pack silently dropped the effect. The studio now checks the length before sending and explains why.
+- A design refused for flashing came with no explanation. The studio now names the place, the time and how far it's over.
+- Effects waited for a review they didn't need. They now go live at once.
+- An effect's page showed an empty card instead of your profile, and the design window was cramped, with text breaking one word per line and an Apply button that looked like plain text. All of it is clear and tidy now.
+- In Arabic, a nameplate's art sat under the name. It's now always on the opposite side.
+- A grey box showed around a role-coloured name on a nameplate. The glow now sits on the letters alone.
+
+**Calls**
+- A direct message call stayed open after the last person left, and ringing went on after the app restarted. Both are fixed.
+- Opening Zrzur on a second device restarted the call. It now continues it.
+- Someone could ring you through a message request you hadn't accepted, and a blocked person stayed in the call. Both are closed.
+- A shared screen was small and wouldn't go full screen, and a phone's shared screen showed sideways. It's now large and upright.
+- People allowed to move members couldn't join a full voice channel. Now they can.
+
+**Notifications and signing in**
+- Notifications didn't arrive while Zrzur was open in another tab, and didn't work on Safari. They arrive in both cases now.
+- Your notification choices were ignored while the app was closed. They're respected now.
+- A banned or suspended person saw an unclear error when signing in. They now see the reason, in a clear card.
+
+**Across the app**
+- The channel list jumped to the top when you opened a channel. It now stays where it was.
+- Dragging servers was imprecise, and closed folders stacked their servers on top of each other. Dragging is precise now, and folders are tidy.
+- Some names stayed "Unknown user" if they failed to load the first time. Zrzur now tries again.
+- Error messages were technical and repeated themselves. They're now in plain words, and translated.
+- The Designs page went blank for a moment while loading, and the kinds row floated over it. It now opens at once and stays steady.
+- Steam game cards had uneven sizes. They're even now.
+- The Linux `.rpm` package didn't build. It's now available with the other installers.
 
 ## Thank you
 

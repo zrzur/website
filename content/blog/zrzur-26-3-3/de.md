@@ -1,10 +1,10 @@
 ---
 title: Zrzur 26.3.3: alles Neue in dieser Version
-summary: Profile in Bannerfarben, sanfte Bewegung, zuverlässigere Anrufe und Benachrichtigungen und ein Design-Studio, das vor dem Hochladen alles erklärt. Alles Neue in Zrzur 26.3.3.
+summary: Profile in Bannerfarben, sanfte Bewegung, zuverlässigere Anrufe und Benachrichtigungen und Dutzende behobene Probleme. Alles Neue und alles Behobene in Zrzur 26.3.3.
 date: 2026-11-29
 tags: Zrzur 26.3.3, Updates, neue Funktionen, Discord-Alternative
 ---
-Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/) und in der Desktop-App auf der [Download-Seite](/download). In dieser Version ging es darum, Zrzur schneller, ruhiger und klarer zu machen und zu beheben, was ihr uns gemeldet habt. Hier ist alles, was sich geändert hat.
+Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/) und in der Desktop-App auf der [Download-Seite](/download). In dieser Version ging es darum, Zrzur schneller, ruhiger und klarer zu machen und Dutzende Probleme zu beheben, die ihr uns gemeldet habt. Hier ist alles, was sich geändert hat, und danach alles, was wir behoben haben.
 
 ## Profile
 
@@ -63,6 +63,42 @@ Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/)
 ## Schneller und leichter
 
 Der erste Download der App ist kleiner. Der Player für Sprachnachrichten und der Videoplayer laden erst, wenn eine Nachricht sie braucht, sodass Zrzur schneller startet, besonders auf dem Handy.
+
+## Behobene Probleme
+
+Diese Version behebt auch eine lange Liste von Dingen, die ihr gemeldet oder wir beim Testen gefunden haben:
+
+**Profile und Designs**
+- Eine Profilkarte zeigte kurz ihre alten Farben vor denen des Banners und lud langsam. Jetzt öffnet sie sofort in den richtigen Farben.
+- Der Bereich Kreationen wiederholte Designs und zeigte mehr, als Platz hatte, und das Bild eines Namensschilds ragte aus seinem Kasten. Jetzt zeigt er drei Designs, ordentlich und jedes vollständig.
+- Effekte wurden nach vier Sekunden abgeschnitten, egal wie lang sie waren. Jetzt laufen sie vollständig.
+- Beim Hochladen eines Design-Pakets fiel der Effekt stillschweigend weg. Jetzt prüft das Studio die Länge vor dem Senden und erklärt den Grund.
+- Wurde ein Design wegen Blinkens abgelehnt, gab es keine Erklärung. Jetzt nennt das Studio Stelle, Zeitpunkt und wie weit es darüber liegt.
+- Effekte warteten auf eine unnötige Prüfung. Jetzt sind sie sofort live.
+- Die Seite eines Effekts zeigte eine leere Karte statt deines Profils, und das Designfenster war gedrängt: Text brach Wort für Wort um, und der Knopf „Anwenden“ sah aus wie normaler Text. Jetzt ist alles klar und aufgeräumt.
+- Im Arabischen lag die Grafik eines Namensschilds unter dem Namen. Jetzt steht sie immer auf der Gegenseite.
+- Um einen Namen in Rollenfarbe erschien auf einem Namensschild ein grauer Kasten. Jetzt liegt das Leuchten nur auf den Buchstaben.
+
+**Anrufe**
+- Ein Anruf in Direktnachrichten blieb offen, nachdem die letzte Person gegangen war, und das Klingeln ging nach einem Neustart weiter. Beides ist behoben.
+- Zrzur auf einem zweiten Gerät startete den Anruf neu. Jetzt läuft er dort weiter.
+- Über eine nicht angenommene Nachrichtenanfrage konnte dich jemand anrufen, und eine blockierte Person blieb im Anruf. Beides ist geschlossen.
+- Ein geteilter Bildschirm war klein und ließ sich nicht im Vollbild öffnen, und ein geteilter Handybildschirm erschien seitlich. Jetzt ist er groß und aufrecht.
+- Wer Mitglieder verschieben darf, kam nicht in einen vollen Sprachkanal. Jetzt geht es.
+
+**Benachrichtigungen und Anmeldung**
+- Benachrichtigungen kamen nicht an, wenn Zrzur in einem anderen Tab offen war, und funktionierten nicht in Safari. Jetzt kommen sie in beiden Fällen.
+- Deine Benachrichtigungseinstellungen wurden bei geschlossener App ignoriert. Jetzt gelten sie.
+- Wer gesperrt oder gebannt war, sah bei der Anmeldung einen unklaren Fehler. Jetzt steht der Grund in einer klaren Karte.
+
+**In der ganzen App**
+- Die Kanalliste sprang beim Öffnen eines Kanals nach oben. Jetzt bleibt sie, wo sie war.
+- Das Ziehen von Servern war ungenau, und geschlossene Ordner stapelten ihre Server übereinander. Jetzt ist das Ziehen präzise und die Ordner sind ordentlich.
+- Manche Namen blieben „Unbekannter Nutzer“, wenn sie beim ersten Mal nicht luden. Jetzt versucht Zrzur es erneut.
+- Fehlermeldungen waren technisch und wiederholten sich. Jetzt sind sie in einfachen Worten und übersetzt.
+- Die Designs-Seite war beim Laden kurz leer, und die Typenleiste schwebte darüber. Jetzt öffnet sie sofort und bleibt stabil.
+- Die Karten der Steam-Spiele waren ungleich groß. Jetzt sind sie gleich.
+- Das `.rpm`-Paket für Linux ließ sich nicht bauen. Jetzt gibt es es mit den anderen Installern.
 
 ## Danke
 
