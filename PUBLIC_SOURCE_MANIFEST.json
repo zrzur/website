@@ -1498,8 +1498,8 @@
     },
     {
       "path": "public/sitemap.xml",
-      "sha256": "701697a0688a83178ef0c1acf02e2db1068b1118993e541aa2f6c37783385438",
-      "bytes": 87948,
+      "sha256": "c7405da30bff7be5c0f23001e716d8f44782b9d678114170ce09d576c14c5197",
+      "bytes": 89391,
       "category": "reviewed-product-asset"
     },
     {
@@ -1666,8 +1666,8 @@
     },
     {
       "path": "src/blog-languages.ts",
-      "sha256": "8306d24005f95de3a462d6e6fa5e36c17e26660ae56da9348f787de4843a88de",
-      "bytes": 976,
+      "sha256": "cefb8d644863d798ee81618d64f689032016e944803966b91d9e572d6dd16a20",
+      "bytes": 1030,
       "category": "product-source-or-build-manifest"
     },
     {
