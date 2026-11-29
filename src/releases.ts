@@ -54,13 +54,13 @@ export const RELEASES = {
   web: {
     repo: "web",
     version: "26.3.3",
-    commit: "d82ec504fc8bbb3f33933c58aae29e90ac939805",
+    commit: "1ea072800b2e80014e4bef646fe0a9465ec383b9",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
     version: "26.3.3",
-    commit: "c9e22ff9a921dcddf3bc79e0e7667b4dec2dce30",
+    commit: "8bffe96aa8145cfa3dc782c24b02378f1ff92542",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   desktop: {
