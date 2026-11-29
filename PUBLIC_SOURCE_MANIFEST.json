@@ -16,8 +16,8 @@
     },
     {
       "path": ".github/dependabot.yml",
-      "sha256": "528deb10ac36da8ed34c6031ab3126aec8bbe5bf82b7eb59a0154963725128e2",
-      "bytes": 643,
+      "sha256": "1a599737c6be62fc30168052a5a48ad22e3f06a17f7fc866afdb5f1ca5d10562",
+      "bytes": 965,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -130,14 +130,14 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "d18c819eb2c64537b1c1698b6fc3e6fdb5280c2a54ec954885e6e6dd336007e5",
-      "bytes": 71654,
+      "sha256": "2581818cbd293d0a47adc6c6fcbec285fe38141dbec91af3a4012f662277cfee",
+      "bytes": 65695,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "package.json",
-      "sha256": "9014a721137e0faa0e7f4c41a028b19ed16a4aa7bb6508a21b60465620d65998",
-      "bytes": 1268,
+      "sha256": "7a828c91ca1f872c5cd04534b796e1abb1218e3848c069d6512770fa8b4fb787",
+      "bytes": 1269,
       "category": "product-source-or-build-manifest"
     },
     {
