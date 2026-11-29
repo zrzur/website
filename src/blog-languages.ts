@@ -1,6 +1,11 @@
 // Written by scripts/generate-sitemap.mjs from content/blog; do not edit by hand.
 /** The languages each blog post is written in */
 export const postLanguages: Record<string, readonly string[]> = {
+  "zrzur-26-3-3": [
+    "en",
+    "de",
+    "ar"
+  ],
   "everything-in-zrzur": [
     "en",
     "de",
