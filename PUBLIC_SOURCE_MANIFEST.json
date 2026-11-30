@@ -1990,8 +1990,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "7707dda33bd7a6ceba07c8c57898edef9b94cd8cb6edcb6c5030fb4d67e7bc55",
-      "bytes": 148852,
+      "sha256": "923c347454f5a8c77529430a37bcf5c837c5fe3e75e18608599fca3abeeba4a3",
+      "bytes": 148824,
       "category": "product-source-or-build-manifest"
     },
     {
