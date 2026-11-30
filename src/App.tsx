@@ -861,14 +861,13 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <h2 id="everything-title">{t("hpIxTitle")}</h2>
               <p>{t("hpIxBody")}</p>
             </div>
-            <div class="hp-ix-list" data-rise>
-              <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
+            {/* six parts of the app, one short line each, quick to read */}
+            <div class="hp-ix-grid" data-rise>
+              <For each={[1, 2, 3, 4, 5, 6] as const}>
                 {(n) => (
-                  <section class="hp-ix-row">
+                  <section class="hp-ix-item">
                     <h3>{t(`hpIx${n}T` as Label)}</h3>
-                    <ul>
-                      <For each={t(`hpIx${n}L` as Label).split("|")}>{(item) => <li dir="auto">{item}</li>}</For>
-                    </ul>
+                    <p>{t(`hpIx${n}S` as Label)}</p>
                   </section>
                 )}
               </For>

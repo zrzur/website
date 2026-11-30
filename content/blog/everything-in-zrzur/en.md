@@ -97,7 +97,7 @@ On a slow or expensive connection, turn on **Save data** in the settings. Zrzur 
 
 ## Bots and developers
 
-Bots can welcome members, run games or post updates. Zrzur has its own games bot, **Game Hall**. **Webhooks** let another service post into a channel.
+Bots can welcome members, run games or post updates. **Webhooks** let another service post into a channel.
 
 To build your own bot, the developer portal at [developers.zrzur.com](https://developers.zrzur.com/) has guides, the full API reference and examples, and the official JavaScript SDK is on npm as `@zrzur/sdk`.
 

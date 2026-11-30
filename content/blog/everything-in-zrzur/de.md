@@ -97,7 +97,7 @@ Bei einer langsamen oder teuren Verbindung schaltest du in den Einstellungen **�
 
 ## Bots und Entwickler
 
-Bots können Mitglieder begrüßen, Spiele leiten oder Neuigkeiten posten. Zrzur hat einen eigenen Spiele-Bot, **Game Hall**. Mit **Webhooks** kann ein anderer Dienst in einen Kanal posten.
+Bots können Mitglieder begrüßen, Spiele leiten oder Neuigkeiten posten. Mit **Webhooks** kann ein anderer Dienst in einen Kanal posten.
 
 Wenn du selbst einen Bot bauen willst, findest du im Entwicklerportal unter [developers.zrzur.com](https://developers.zrzur.com/) Anleitungen, die vollständige API-Referenz und Beispiele; das offizielle JavaScript-SDK gibt es auf npm als `@zrzur/sdk`.
 

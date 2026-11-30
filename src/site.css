@@ -4008,3 +4008,15 @@ html { scrollbar-width: none; }
   .hp-feature-words { gap: 10px; }
 }
 @media (max-width: 720px) { .hp-ix { display: none !important; } }
+
+/* everything inside: six parts, one short line each (owner, 2026-11-30: quick to read) */
+.hp-ix-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; border-block-start: 1px solid var(--z-border); }
+.hp-ix-item { padding-block: 24px; border-block-end: 1px solid var(--z-border); }
+.hp-ix-item h3 { margin-block-end: 8px; font-size: 19px !important; font-weight: 700; color: var(--z-title); }
+.hp .hp-ix-item p { font-size: 15.5px; line-height: 1.6; }
+@media (max-width: 1000px) { .hp-ix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* phones: the header already has "Open Zrzur"; the first screen keeps just the words and the app */
+@media (max-width: 720px) {
+  .hp-hero-top .hp-actions { display: none !important; }
+  .hp-phone-hero { margin-block-start: 32px; }
+}
