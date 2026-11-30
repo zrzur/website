@@ -135,7 +135,7 @@ const labels: Labels = {
   downloadTitle: "Zrzur 26.3.3 para tu ordenador.",
   downloadBody: "La app de escritorio para Windows, macOS y Linux, desde nuestras versiones en GitHub. O usa Zrzur en cualquier navegador actual, con la misma cuenta.",
   trustTitle: "Mantente seguro",
-  trustBody: "Las únicas direcciones oficiales son zrzur.com y github.com/zrzur. Una descarga ofrecida en otro sitio en nombre de Zrzur no es nuestra.",
+  trustBody: "Las únicas direcciones oficiales son zrzur.com, zrzur.cc para los enlaces de invitación, y github.com/zrzur. Una descarga ofrecida en otro sitio en nombre de Zrzur no es nuestra.",
   navDownload: "Descargar",
   downloadApp: "Descargar la app",
   downloadOpenWeb: "Abrir en el navegador",
@@ -419,9 +419,10 @@ const labels: Labels = {
   dlPhoneTitle: "Zrzur en tu móvil",
   dlPhoneBody: "Todavía no hay app para móvil en las tiendas. Zrzur funciona en el navegador de tu móvil, y puedes ponerlo en la pantalla de inicio para que se abra como una app: a pantalla completa y con su propio icono.",
   dlPhoneIosTitle: "iPhone y iPad",
-  dlPhoneIos: "Abre app.zrzur.com en Safari, toca Compartir y luego «Añadir a pantalla de inicio».",
   dlPhoneAndroidTitle: "Android",
-  dlPhoneAndroid: "Abre app.zrzur.com en Chrome, abre el menú ⋮ y luego «Instalar aplicación» o «Añadir a pantalla de inicio».",
+  dlPhoneAfter: "Zrzur se abre entonces a pantalla completa, sin la barra de direcciones del navegador, como cualquier otra app. Con la sesión iniciada, Zrzur también te lo ofrece a partir de tu segunda visita en el móvil.",
+  dlPhoneIos: "Abre Safari y ve a app.zrzur.com. Inicia sesión primero para seguir conectado.|Toca el botón Compartir: el cuadrado con una flecha hacia arriba, abajo en el iPhone y arriba en el iPad.|Desplázate hacia abajo y toca «Añadir a pantalla de inicio».|Deja el nombre Zrzur y toca «Añadir» arriba.|Abre Zrzur desde su icono en la pantalla de inicio.",
+  dlPhoneAndroid: "Abre Chrome y ve a app.zrzur.com. Inicia sesión primero para seguir conectado.|Toca el menú de tres puntos arriba.|Toca «Instalar aplicación». En algunos móviles se llama «Añadir a pantalla de inicio».|Toca «Instalar» para confirmar.|Abre Zrzur desde su icono en la pantalla de inicio o en la lista de apps.",
   callConnected: "Voz conectada",
 };
 
@@ -476,7 +477,7 @@ const pack: Pack = {
     },
     {
       question: "¿Tengo que instalarlo?",
-      answer: "Tú eliges. Zrzur funciona en cualquier navegador actual en ordenador o móvil, y la página de descarga tiene la app de escritorio para Windows, macOS y Linux.",
+      answer: "Tú eliges. Zrzur funciona en cualquier navegador actual en ordenador o móvil, y la página de descarga tiene la app de escritorio para Windows, macOS y Linux. En el móvil puedes añadir Zrzur a la pantalla de inicio para que se abra como una app.",
     },
     {
       question: "¿Por qué mi ordenador me avisa sobre la app?",

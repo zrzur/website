@@ -33,7 +33,7 @@ Then add **interest roles** that unlock topic channels, for example "Gaming", "D
 
 ## 4. Build your lobby
 
-The **lobby** is your server's welcome page. When it is on, everyone sees a Lobby row and the server **opens on it**. In **Server settings › Joining**, under Lobby design, you choose its **colours and layout**, a **welcome text**, **buttons** that lead to your most important channels, your **questions** and your **team**. Sections with nothing to show stay hidden by themselves, so you can start with just a welcome text.
+The **lobby** is your server's welcome page. When it is on, everyone sees a Lobby row and the server **opens on it**. In **Server settings › Lobby**, you choose its **colours and layout**, a **welcome text**, **buttons** that lead to your most important channels, your **questions** and your **team**. Sections with nothing to show stay hidden by themselves, so you can start with just a welcome text.
 
 ## 5. Ask welcome questions
 
@@ -62,7 +62,7 @@ Create an **invite link** from the server menu. It looks like `zrzur.cc/your-cod
 
 ## 9. Get found on Discover
 
-**Discover** lists public servers by topic, and people join in a click after reading your server's page. You ask to be listed in **Server settings › Overview**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
+**Discover** lists public servers by topic, and people join in a click after reading your server's page. As the owner, you ask to be listed in **Server settings › Discovery**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
 
 ## 10. Watch how it grows
 

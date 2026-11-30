@@ -135,7 +135,7 @@ const labels: Labels = {
   downloadTitle: "Zrzur 26.3.3 sur ton ordinateur.",
   downloadBody: "L'application de bureau pour Windows, macOS et Linux, depuis nos versions sur GitHub. Ou utilise Zrzur dans n'importe quel navigateur récent, avec le même compte.",
   trustTitle: "Reste prudent",
-  trustBody: "Les seules adresses officielles sont zrzur.com et github.com/zrzur. Un téléchargement proposé ailleurs au nom de Zrzur ne vient pas de nous.",
+  trustBody: "Les seules adresses officielles sont zrzur.com, zrzur.cc pour les liens d'invitation, et github.com/zrzur. Un téléchargement proposé ailleurs au nom de Zrzur ne vient pas de nous.",
   navDownload: "Télécharger",
   downloadApp: "Télécharger l'app",
   downloadOpenWeb: "Ouvrir dans le navigateur",
@@ -419,9 +419,10 @@ const labels: Labels = {
   dlPhoneTitle: "Zrzur sur ton téléphone",
   dlPhoneBody: "Il n'y a pas encore d'application mobile dans les stores. Zrzur fonctionne dans le navigateur de ton téléphone, et tu peux l'ajouter à ton écran d'accueil pour qu'il s'ouvre comme une application : en plein écran, avec sa propre icône.",
   dlPhoneIosTitle: "iPhone et iPad",
-  dlPhoneIos: "Ouvre app.zrzur.com dans Safari, touche Partager, puis « Sur l'écran d'accueil ».",
   dlPhoneAndroidTitle: "Android",
-  dlPhoneAndroid: "Ouvre app.zrzur.com dans Chrome, ouvre le menu ⋮, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
+  dlPhoneAfter: "Zrzur s'ouvre alors en plein écran, sans la barre d'adresse du navigateur, comme n'importe quelle application. Une fois connecté, Zrzur te le propose aussi lui-même à partir de ta deuxième visite sur téléphone.",
+  dlPhoneIos: "Ouvre Safari et va sur app.zrzur.com. Connecte-toi d'abord, pour rester connecté.|Touche le bouton Partager : le carré avec une flèche vers le haut, en bas sur iPhone et en haut sur iPad.|Fais défiler la liste et touche « Sur l'écran d'accueil ».|Laisse le nom Zrzur et touche « Ajouter » en haut.|Ouvre Zrzur depuis son icône sur l'écran d'accueil.",
+  dlPhoneAndroid: "Ouvre Chrome et va sur app.zrzur.com. Connecte-toi d'abord, pour rester connecté.|Touche le menu à trois points en haut.|Touche « Installer l'application ». Sur certains téléphones, c'est « Ajouter à l'écran d'accueil ».|Touche « Installer » pour confirmer.|Ouvre Zrzur depuis son icône sur l'écran d'accueil ou dans la liste des applications.",
   callConnected: "Vocal connecté",
 };
 
@@ -476,7 +477,7 @@ const pack: Pack = {
     },
     {
       question: "Dois-je l'installer \u0001",
-      answer: "Tu choisis. Zrzur fonctionne dans tout navigateur récent sur ordinateur ou téléphone, et la page de téléchargement propose l'application de bureau pour Windows, macOS et Linux.",
+      answer: "Tu choisis. Zrzur fonctionne dans tout navigateur récent sur ordinateur ou téléphone, et la page de téléchargement propose l'application de bureau pour Windows, macOS et Linux. Sur un téléphone, tu peux ajouter Zrzur à l'écran d'accueil pour qu'il s'ouvre comme une application.",
     },
     {
       question: "Pourquoi mon ordinateur m'avertit-il au sujet de l'application \u0001",

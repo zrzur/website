@@ -71,7 +71,7 @@ Voice is a core part of the experience. You join a channel and talk with your fr
 
 If you run a server, roles and permissions help you organise your community and decide who can see channels and who can manage them.
 
-There are other things we are building and testing, such as events, tools for organising content, ways to make things your own, and a smoother way to move a community over.
+Some of what we promised is already here, such as events and moving a community over from Discord, and we keep building tools for organising content and ways to make things your own.
 
 But we want to be clear here: not every feature we work on is ready for everyone. Sometimes we have to switch a feature off for a while, so we can fix its problems and make sure it works as it should.
 

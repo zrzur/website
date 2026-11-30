@@ -74,7 +74,7 @@ Entwicklerinnen und Entwickler können **Bots und Apps** für Zrzur bauen. Ein v
 ## Für dich gemacht
 
 - **Dunkel oder hell**, mit einer Akzentfarbe deiner Wahl.
-- **Tastenkürzel** für das, was du am häufigsten tust; mit Strg+/ siehst du alle.
+- **Tastenkürzel** für das, was du am häufigsten tust; mit Strg+/ (auf dem Mac Cmd+/) siehst du alle.
 - Der **Streamer-Modus** verbirgt deine persönlichen Daten, während du streamst.
 - **Bewegung reduzieren** für alle, die weniger Animation mögen.
 - **Daten sparen**: Auf diesem Gerät laden GIFs und Videos erst, wenn du sie antippst, und animierte Emoji bleiben still.

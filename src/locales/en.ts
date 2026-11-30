@@ -135,7 +135,7 @@ const labels = {
   downloadTitle: "Zrzur 26.3.3 for your computer.",
   downloadBody: "The desktop app for Windows, macOS and Linux, from our releases on GitHub. Or use Zrzur in any current browser, with the same account.",
   trustTitle: "Stay safe",
-  trustBody: "The only official addresses are zrzur.com and github.com/zrzur. A download offered anywhere else in Zrzur's name is not from us.",
+  trustBody: "The only official addresses are zrzur.com, zrzur.cc for invite links, and github.com/zrzur. A download offered anywhere else in Zrzur's name is not from us.",
   navDownload: "Download",
   downloadApp: "Download the app",
   downloadOpenWeb: "Open in the browser",
@@ -420,9 +420,10 @@ const labels = {
   dlPhoneTitle: "Zrzur on your phone",
   dlPhoneBody: "There's no phone app in the stores yet. Zrzur runs in your phone's browser, and you can put it on your home screen so it opens like an app: full screen, with its own icon.",
   dlPhoneIosTitle: "iPhone and iPad",
-  dlPhoneIos: "Open app.zrzur.com in Safari, tap the Share button, then Add to Home Screen.",
   dlPhoneAndroidTitle: "Android",
-  dlPhoneAndroid: "Open app.zrzur.com in Chrome, open the ⋮ menu, then Install app or Add to Home screen.",
+  dlPhoneAfter: "Zrzur then opens full screen, without the browser's address bar, like any other app. Once you're signed in, Zrzur also offers to do this for you from your second visit on a phone.",
+  dlPhoneIos: "Open Safari and go to app.zrzur.com. Sign in first, so you stay signed in.|Tap the Share button: the square with an arrow pointing up, at the bottom on iPhone and at the top on iPad.|Scroll down the list and tap Add to Home Screen.|Leave the name as Zrzur and tap Add in the top corner.|Open Zrzur from its icon on your home screen.",
+  dlPhoneAndroid: "Open Chrome and go to app.zrzur.com. Sign in first, so you stay signed in.|Tap the menu with three dots in the top corner.|Tap Install app. On some phones it is called Add to Home screen.|Tap Install to confirm.|Open Zrzur from its icon on your home screen or in your app list.",
   callConnected: "Voice connected",
 };
 
@@ -479,7 +480,7 @@ const pack: Pack = {
     },
     {
       question: "Do I need to install it?",
-      answer: "You choose. Zrzur runs in any current browser on a computer or a phone, and the download page has the desktop app for Windows, macOS and Linux.",
+      answer: "You choose. Zrzur runs in any current browser on a computer or a phone, and the download page has the desktop app for Windows, macOS and Linux. On a phone you can add Zrzur to your home screen so it opens like an app.",
     },
     {
       question: "Why does my computer warn me about the desktop app?",

@@ -135,7 +135,7 @@ const labels: Labels = {
   downloadTitle: "Zrzur 26.3.3 für deinen Computer.",
   downloadBody: "Die Desktop-App für Windows, macOS und Linux, aus unseren Releases auf GitHub. Oder nutze Zrzur in jedem aktuellen Browser, mit demselben Konto.",
   trustTitle: "Bleib sicher",
-  trustBody: "Die einzigen offiziellen Adressen sind zrzur.com und github.com/zrzur. Ein Download, der anderswo in Zrzurs Namen angeboten wird, ist nicht von uns.",
+  trustBody: "Die einzigen offiziellen Adressen sind zrzur.com, zrzur.cc für Einladungslinks und github.com/zrzur. Ein Download, der anderswo in Zrzurs Namen angeboten wird, ist nicht von uns.",
   navDownload: "Download",
   downloadApp: "Die App herunterladen",
   downloadOpenWeb: "Im Browser öffnen",
@@ -419,9 +419,10 @@ const labels: Labels = {
   dlPhoneTitle: "Zrzur auf dem Handy",
   dlPhoneBody: "Eine Handy-App in den Stores gibt es noch nicht. Zrzur läuft im Browser deines Handys, und du kannst es auf den Startbildschirm legen, damit es sich wie eine App öffnet: im Vollbild, mit eigenem Symbol.",
   dlPhoneIosTitle: "iPhone und iPad",
-  dlPhoneIos: "Öffne app.zrzur.com in Safari, tippe auf Teilen und dann auf „Zum Home-Bildschirm“.",
   dlPhoneAndroidTitle: "Android",
-  dlPhoneAndroid: "Öffne app.zrzur.com in Chrome, öffne das Menü ⋮ und tippe auf „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+  dlPhoneAfter: "Zrzur öffnet sich dann im Vollbild, ohne Adressleiste des Browsers, wie jede andere App. Wenn du angemeldet bist, bietet Zrzur dir das ab deinem zweiten Besuch auf dem Handy auch selbst an.",
+  dlPhoneIos: "Öffne Safari und gehe zu app.zrzur.com. Melde dich zuerst an, damit du angemeldet bleibst.|Tippe auf Teilen: das Quadrat mit dem Pfeil nach oben, auf dem iPhone unten, auf dem iPad oben.|Scrolle nach unten und tippe auf „Zum Home-Bildschirm“.|Lass den Namen Zrzur stehen und tippe oben auf „Hinzufügen“.|Öffne Zrzur über sein Symbol auf dem Home-Bildschirm.",
+  dlPhoneAndroid: "Öffne Chrome und gehe zu app.zrzur.com. Melde dich zuerst an, damit du angemeldet bleibst.|Tippe oben auf das Menü mit den drei Punkten.|Tippe auf „App installieren“. Auf manchen Handys heißt es „Zum Startbildschirm hinzufügen“.|Tippe zur Bestätigung auf „Installieren“.|Öffne Zrzur über sein Symbol auf dem Startbildschirm oder in der App-Liste.",
   callConnected: "Sprache verbunden",
 };
 
@@ -476,7 +477,7 @@ const pack: Pack = {
     },
     {
       question: "Muss ich etwas installieren?",
-      answer: "Du entscheidest. Zrzur läuft in jedem aktuellen Browser auf Computer und Handy, und auf der Download-Seite gibt es die Desktop-App für Windows, macOS und Linux.",
+      answer: "Du entscheidest. Zrzur läuft in jedem aktuellen Browser auf Computer und Handy, und auf der Download-Seite gibt es die Desktop-App für Windows, macOS und Linux. Auf dem Handy kannst du Zrzur auf den Startbildschirm legen, dann öffnet es sich wie eine App.",
     },
     {
       question: "Warum warnt mein Computer vor der Desktop-App?",

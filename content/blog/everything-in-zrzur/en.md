@@ -1,11 +1,11 @@
 ---
 title: Zrzur from A to Z: the idea and every feature
-summary: What Zrzur is, why it looks familiar, and every feature of version 26.2.0, from servers and voice to events, moderation, bots and the Arabic experience.
+summary: What Zrzur is, why it looks familiar, and every feature of Zrzur 26.3.3, from servers and voice to events, moderation, bots and the Arabic experience.
 date: 2026-11-20
 cover: /blog/everything-in-zrzur/cover.jpg
-tags: Zrzur 26.2.0, features, guide, Discord alternative, open source
+tags: Zrzur 26.3.3, features, guide, Discord alternative, open source
 ---
-Zrzur (زرزور, Arabic for starling) is a place where friends and communities talk: in text, by voice and on a shared screen. Version 26.2.0 is its first official release. This guide explains the idea behind it and then walks through everything you can do in it, one part at a time.
+Zrzur (زرزور, Arabic for starling) is a place where friends and communities talk: in text, by voice and on a shared screen. This guide explains the idea behind it and then walks through everything you can do in it, one part at a time.
 
 ## The idea
 
@@ -89,7 +89,7 @@ Plan something in your server: a game night, a stream or a meeting. An **event**
 
 Your **profile** has a banner, your badges and the accounts you choose to link, such as Steam. **Zrzur Designs** offers profile designs and decorations, such as frames around your picture, and they show on your profile and next to your name.
 
-In the settings you choose a **dark or light theme** and an **accent colour**. Almost every action has a **keyboard shortcut**; press Ctrl+/ to see them all.
+In the settings you choose a **dark or light theme** and an **accent colour**. Almost every action has a **keyboard shortcut**; press Ctrl+/ (Cmd+/ on a Mac) to see them all.
 
 ## Save data
 
@@ -97,7 +97,7 @@ On a slow or expensive connection, turn on **Save data** in the settings. Zrzur 
 
 ## Bots and developers
 
-Bots can welcome members, run games or post updates. **Webhooks** let another service post into a channel.
+Bots can welcome members, answer questions or post updates. **Webhooks** let another service post into a channel.
 
 To build your own bot, the developer portal at [developers.zrzur.com](https://developers.zrzur.com/) has guides, the full API reference and examples, and the official JavaScript SDK is on npm as `@zrzur/sdk`.
 

@@ -4154,23 +4154,27 @@ html { scrollbar-width: none; }
 .lg-pager-back { transform: scaleX(-1); }
 [dir="rtl"] .lg-pager-back { transform: none; }
 
-/* download: Zrzur on a phone, from the browser */
-.dl-phone { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-block: clamp(48px, 6vw, 88px); padding: clamp(24px, 4vw, 56px); border: 1px solid var(--z-border); border-radius: 28px; background: var(--z-nav); }
-.dl-phone-words { display: flex; flex-direction: column; gap: 14px; }
-.dl-phone-words h2 { font-size: clamp(26px, 3vw, 40px); font-weight: 800; letter-spacing: -.02em; }
-[dir="rtl"] .dl-phone-words h2 { letter-spacing: 0; }
-.dl-phone-words > p { color: var(--z-text-2); font-size: 17px; line-height: 1.7; max-width: 56ch; }
-.dl-phone-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 8px 0 0; padding: 0; list-style: none; }
-.dl-phone-steps li { padding: 18px 20px; border: 1px solid var(--z-border); border-radius: 16px; background: var(--z-frame); }
-.dl-phone-steps h3 { padding: 0; margin-block-end: 6px; font-size: 16px; font-weight: 700; color: var(--z-title); }
-.dl-phone-steps p { font-size: 15px; line-height: 1.65; color: var(--z-text-2); }
-.dl-phone-shot { justify-self: center; width: min(100%, 260px); }
-.dl-phone-shot .product-shot { border: 8px solid var(--z-frame); border-radius: 34px; background: var(--z-frame); box-shadow: 0 30px 60px -20px rgb(0 0 0 / .7), 0 0 0 1px var(--z-border); }
-.dl-phone-shot .product-shot img { border-radius: 26px; }
-@media (max-width: 900px) {
-  .dl-phone { grid-template-columns: minmax(0, 1fr); }
-  .dl-phone-steps { grid-template-columns: minmax(0, 1fr); }
-  .dl-phone-shot { width: min(70%, 240px); }
+/* download: Zrzur on a phone, from the browser; plain numbered steps, no boxes */
+.dl-phone { margin-block: clamp(64px, 8vw, 112px); padding-block-start: clamp(40px, 5vw, 64px); border-block-start: 1px solid var(--z-border); }
+.dl-phone-head { display: flex; flex-direction: column; gap: 12px; max-width: 62ch; margin-block-end: 36px; }
+.dl-phone-head h2 { font-size: clamp(28px, 3.2vw, 42px); font-weight: 800; letter-spacing: -.02em; }
+[dir="rtl"] .dl-phone-head h2 { letter-spacing: 0; }
+.dl-phone-head p { color: var(--z-text-2); font-size: 17px; line-height: 1.75; }
+.dl-phone-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 220px; gap: clamp(28px, 4vw, 56px); align-items: start; }
+.dl-phone-os h3 { padding: 0; margin-block-end: 14px; font-size: 19px; font-weight: 800; color: var(--z-title); }
+.dl-phone-os ol { counter-reset: step; display: flex; flex-direction: column; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.dl-phone-os li { counter-increment: step; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 15.5px; line-height: 1.65; color: var(--z-text); }
+.dl-phone-os li::before { content: counter(step); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--z-action-soft); color: var(--z-action-text); font-size: 13px; font-weight: 800; }
+.dl-phone-shot { width: 100%; }
+.dl-phone-shot .product-shot { border: 7px solid var(--z-nav); border-radius: 32px; background: var(--z-nav); box-shadow: 0 30px 60px -20px rgb(0 0 0 / .7), 0 0 0 1px var(--z-border); }
+.dl-phone-shot .product-shot img { border-radius: 25px; }
+.dl-phone-after { margin-block-start: 28px; color: var(--z-text-2); font-size: 15.5px; }
+@media (max-width: 1000px) {
+  .dl-phone-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .dl-phone-shot { display: none; }
+}
+@media (max-width: 720px) {
+  .dl-phone-body { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 }
 
 /* guide: four steps, each a panel with its phone screen */

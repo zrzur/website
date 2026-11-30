@@ -74,7 +74,7 @@ Developers can build **bots and apps** for Zrzur. A verified bot carries a clear
 ## Made for you
 
 - **Dark or light**, with an accent colour you choose.
-- **Keyboard shortcuts** for what you do most; press Ctrl+/ to see them all.
+- **Keyboard shortcuts** for what you do most; press Ctrl+/ (Cmd+/ on a Mac) to see them all.
 - **Streamer mode** hides your personal details while you stream.
 - **Reduce motion** for anyone who prefers less animation.
 - **Save data**: on this device, GIFs and videos wait until you tap them, and animated emoji show still.

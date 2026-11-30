@@ -1194,25 +1194,29 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <AppAction class="button-soft" label="downloadOpenWeb" arrow={false} />
           </div>
         </section>
-        {/* phones: no store app yet; the web app goes on the home screen like an app */}
+        {/* phones: no store app yet; the web app goes on the home screen like an app,
+            with every step written out for iPhone and iPad, and for Android */}
         <section class="container dl-phone" id="phone" aria-labelledby="dl-phone-title">
-          <div class="dl-phone-words" data-rise>
+          <div class="dl-phone-head" data-rise>
             <h2 id="dl-phone-title">{t("dlPhoneTitle")}</h2>
             <p>{t("dlPhoneBody")}</p>
-            <ol class="dl-phone-steps">
-              <li>
-                <h3>{t("dlPhoneIosTitle")}</h3>
-                <p>{t("dlPhoneIos")}</p>
-              </li>
-              <li>
-                <h3>{t("dlPhoneAndroidTitle")}</h3>
-                <p>{t("dlPhoneAndroid")}</p>
-              </li>
-            </ol>
           </div>
-          <div class="dl-phone-shot" data-rise>
-            <Slot id="m3" />
+          <div class="dl-phone-body">
+            <For each={[["dlPhoneIosTitle", "dlPhoneIos"], ["dlPhoneAndroidTitle", "dlPhoneAndroid"]] as const}>
+              {([title, steps]) => (
+                <div class="dl-phone-os" data-rise>
+                  <h3>{t(title)}</h3>
+                  <ol>
+                    <For each={t(steps).split("|")}>{(step) => <li>{step}</li>}</For>
+                  </ol>
+                </div>
+              )}
+            </For>
+            <div class="dl-phone-shot" data-rise>
+              <Slot id="m3" />
+            </div>
           </div>
+          <p class="dl-phone-after">{t("dlPhoneAfter")}</p>
         </section>
         <section class="container web-only">
           <div>

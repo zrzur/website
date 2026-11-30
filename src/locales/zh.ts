@@ -136,7 +136,7 @@ const labels: Labels = {
   downloadTitle: "电脑上的 Zrzur 26.3.3。",
   downloadBody: "适用于 Windows、macOS 和 Linux 的桌面应用，来自我们在 GitHub 上的发布。也可以在任何新版浏览器中使用同一账号。",
   trustTitle: "注意安全",
-  trustBody: "唯一的官方地址是 zrzur.com 和 github.com/zrzur。在其他地方以 Zrzur 名义提供的下载都不是我们提供的。",
+  trustBody: "唯一的官方地址是 zrzur.com、用于邀请链接的 zrzur.cc，以及 github.com/zrzur。在其他地方以 Zrzur 名义提供的下载都不是我们提供的。",
   navDownload: "下载",
   downloadApp: "下载应用",
   downloadOpenWeb: "在浏览器中打开",
@@ -420,9 +420,10 @@ const labels: Labels = {
   dlPhoneTitle: "手机上的 Zrzur",
   dlPhoneBody: "应用商店里还没有手机应用。Zrzur 可以在手机浏览器中使用，你也可以把它添加到主屏幕，像应用一样全屏打开，并有自己的图标。",
   dlPhoneIosTitle: "iPhone 和 iPad",
-  dlPhoneIos: "在 Safari 中打开 app.zrzur.com，点击分享按钮，然后选择“添加到主屏幕”。",
   dlPhoneAndroidTitle: "Android",
-  dlPhoneAndroid: "在 Chrome 中打开 app.zrzur.com，打开 ⋮ 菜单，然后选择“安装应用”或“添加到主屏幕”。",
+  dlPhoneAfter: "之后 Zrzur 会全屏打开，没有浏览器地址栏，就像其他应用一样。登录后，从你第二次在手机上访问开始，Zrzur 也会主动提示你这样做。",
+  dlPhoneIos: "打开 Safari，前往 app.zrzur.com。先登录，这样之后会保持登录。|点击分享按钮：那个带向上箭头的方框，iPhone 在底部，iPad 在顶部。|向下滑动列表，点击“添加到主屏幕”。|名称保留为 Zrzur，点击右上角的“添加”。|从主屏幕上的图标打开 Zrzur。",
+  dlPhoneAndroid: "打开 Chrome，前往 app.zrzur.com。先登录，这样之后会保持登录。|点击顶部的三点菜单。|点击“安装应用”。有些手机上叫“添加到主屏幕”。|点击“安装”确认。|从主屏幕或应用列表中的图标打开 Zrzur。",
   callConnected: "语音已连接",
 };
 
@@ -477,7 +478,7 @@ const pack: Pack = {
     },
     {
       question: "需要安装吗？",
-      answer: "由你决定。Zrzur 可在电脑或手机上的任何新版浏览器中运行，下载页面还提供 Windows、macOS 和 Linux 桌面应用。",
+      answer: "由你决定。Zrzur 可在电脑或手机上的任何新版浏览器中运行，下载页面还提供 Windows、macOS 和 Linux 桌面应用。在手机上，你可以把 Zrzur 添加到主屏幕，像应用一样打开。",
     },
     {
       question: "为什么电脑会对桌面应用发出警告？",
