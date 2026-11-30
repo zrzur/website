@@ -733,80 +733,153 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     );
   }
   function Home() {
-    // where the three notes point in the first window, in % of its width from
-    // the start side (the Arabic shot is the mirror image, so the same numbers hold)
-    const notes = [
-      { label: "hpNote1", at: 2.6 },
-      { label: "hpNote2", at: 13 },
-      { label: "hpNote3", at: 46 },
-    ] as const satisfies readonly { label: Label; at: number }[];
+    /** One feature in its own large rounded stage, in that part of the app's colour */
+    const Stage = (p: { id: string; tone: "mint" | "pink" | "blue" | "violet"; flip?: boolean; title: Label; body: Label[]; extra?: JSX.Element; children: JSX.Element }) => (
+      <section class={`hp-wrap hp-stage hp-feature hp-tone-${p.tone}`} classList={{ "hp-flip": !!p.flip }} id={p.id} aria-labelledby={`${p.id}-title`} data-rise>
+        <div class="hp-feature-words">
+          <h2 id={`${p.id}-title`}>{t(p.title)}</h2>
+          <For each={p.body}>{(key) => <p>{t(key)}</p>}</For>
+          {p.extra}
+        </div>
+        <div class="hp-feature-media">{p.children}</div>
+      </section>
+    );
     return (
       <div class="hp">
-        {/* the first screen: what Zrzur is in plain words on the start side,
-            the flock writing the name on the end side, then the real window,
-            wider than the page, with three notes on what you are looking at */}
+        {/* the first screen: one large stage in the Discover colours, the words
+            centred, the app rising out of its lower edge */}
         <section class="hp-hero" aria-labelledby="hero-title">
-          {/* the first screen, centred like the Discover page: the light from the
-              top, the flock over the name, what Zrzur is, the two ways in, where it
-              runs and what it promises */}
-          <div class="hp-wrap hp-hero-top">
-            <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
-            <p class="hp-eyebrow">
-              <span class="hp-eyebrow-dot" aria-hidden="true" />
-              {t("hpEyebrow")}
-            </p>
-            <h1 id="hero-title">{t("hpTitle")}</h1>
-            <p class="hp-lede">{t("hpBody")}</p>
-            <div class="hp-actions">
-              <AppAction arrow={false} />
-              <a class="button hp-button-raised" href={href("/download")}>
-                <Icon name="download" />
-                {t("downloadApp")}
+          <div class="hp-wrap hp-stage hp-hero-stage">
+            <div class="hp-hero-top">
+              <h1 id="hero-title">{t("hpTitle")}</h1>
+              <p class="hp-lede">{t("hpBody")}</p>
+              <div class="hp-actions">
+                <AppAction arrow={false} />
+                <a class="button hp-button-raised" href={href("/download")}>
+                  <Icon name="download" />
+                  {t("downloadApp")}
+                </a>
+              </div>
+              <ul class="hp-platforms" aria-label={t("navDownload")}>
+                <li><Icon name="globe" />{t("hpPlatWeb")}</li>
+                <li><Icon name="monitor" />Windows</li>
+                <li><Icon name="monitor" />macOS</li>
+                <li><Icon name="monitor" />Linux</li>
+              </ul>
+            </div>
+            <div class="hp-window" id="tour">
+              <div class="hp-window-shot">
+                <Slot id="d1" hero />
+              </div>
+            </div>
+            {/* on a phone, the app as it looks on a phone */}
+            <div class="hp-phone-only hp-phone-hero">
+              <Slot id="m2" />
+            </div>
+          </div>
+          <ul class="hp-wrap hp-trust">
+            <For each={["hpTrust1", "hpTrust2", "hpTrust3", "hpTrust4"] as const}>
+              {(key) => (
+                <li>
+                  <Icon name="check" />
+                  {t(key)}
+                </li>
+              )}
+            </For>
+          </ul>
+        </section>
+
+        {/* the four things you do, as a moving band with the face between them */}
+        <div class="hp-band" aria-hidden="true">
+          <div class="hp-band-row">
+            <For each={[0, 1, 2, 3]}>
+              {() => (
+                <div class="hp-band-run">
+                  <For each={["band1", "band2", "band3", "band4"] as const}>
+                    {(word) => (
+                      <>
+                        <span>{t(word)}</span>
+                        <i class="brand-symbol" />
+                      </>
+                    )}
+                  </For>
+                </div>
+              )}
+            </For>
+          </div>
+        </div>
+
+        {/* why people move: six short promises */}
+        <section class="hp-part hp-why" id="why" aria-labelledby="why-title">
+          <div class="hp-wrap">
+            <h2 id="why-title" class="hp-center-title">{t("hpWhyTitle")}</h2>
+            <ul class="hp-why-grid" data-rise>
+              <For each={[1, 2, 3, 4, 5, 6] as const}>
+                {(n) => (
+                  <li class="hp-box">
+                    <h3>{t(`hpWhy${n}T` as Label)}</h3>
+                    <p>{t(`hpWhy${n}B` as Label)}</p>
+                  </li>
+                )}
+              </For>
+            </ul>
+            <p class="hp-why-more">
+              <span>{t("hpFamiliar")}</span>
+              <a class="text-link" href={href(FAMILIAR_POST)}>
+                {t("familiarLink")}
+                <Icon name="arrow" class="directional" />
               </a>
-            </div>
-            <ul class="hp-platforms" aria-label={t("hpEyebrow")}>
-              <li><Icon name="globe" />{t("hpPlatWeb")}</li>
-              <li><Icon name="monitor" />Windows</li>
-              <li><Icon name="monitor" />macOS</li>
-              <li><Icon name="monitor" />Linux</li>
-            </ul>
-            <ul class="hp-trust">
-              <For each={["hpTrust1", "hpTrust2", "hpTrust3", "hpTrust4"] as const}>
-                {(key) => (
-                  <li>
-                    <Icon name="check" />
-                    {t(key)}
-                  </li>
-                )}
-              </For>
-            </ul>
+            </p>
           </div>
-          <div class="hp-window" id="tour">
-            <ol class="hp-notes" data-rise>
-              <For each={notes}>
-                {(note, index) => (
-                  <li style={{ "--at": `${note.at}%` }}>
-                    <span class="hp-note-n">{index() + 1}</span>
-                    <span class="hp-note-text">{t(note.label)}</span>
-                  </li>
-                )}
-              </For>
-            </ol>
-            <div class="hp-window-shot">
-              <Slot id="d1" hero />
-            </div>
-          </div>
-          {/* on a phone, the app as it looks on a phone */}
-          <div class="hp-phone-only hp-phone-hero">
-            <Slot id="m2" />
-          </div>
-          <div class="hp-wrap hp-familiar">
-            <p>{t("hpFamiliar")}</p>
-            <a class="text-link" href={href(FAMILIAR_POST)}>
-              {t("familiarLink")}
-              <Icon name="arrow" class="directional" />
-            </a>
-          </div>
+        </section>
+
+        {/* the features, each in its own stage */}
+        <div class="hp-part hp-features">
+          <Stage id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]}>
+            <CallScene
+              room={t("demoLounge")}
+              names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
+              label={`${t("demoLounge")}, ${t("voiceConnected")}, ${t("demoPeople1")} ${t("voiceSharing")}`}
+              screen={<Slot id="d2" />}
+            />
+          </Stage>
+          <Stage
+            id="run"
+            tone="pink"
+            flip
+            title="hpEventsTitle"
+            body={["hpEventsBody"]}
+            extra={
+              <div class="hp-feature-note">
+                <h3>{t("hpRunTitle")}</h3>
+                <p>{t("hpRunBody")}</p>
+              </div>
+            }
+          >
+            <div class="hp-desk-only"><Slot id="d8" /></div>
+            <div class="hp-phone-only hp-phone-fig"><Slot id="m6" /></div>
+          </Stage>
+          <Stage id="find" tone="blue" title="hpFindTitle" body={["hpFindBody", "hpDiscoverBody"]}>
+            <div class="hp-desk-only"><Slot id="d4" /></div>
+            <div class="hp-phone-only hp-phone-fig"><Slot id="m4" /></div>
+          </Stage>
+          <Stage id="yours" tone="violet" flip title="hpYoursTitle" body={["hpYoursBody"]}>
+            <Slot id="d5" />
+          </Stage>
+        </div>
+
+        {/* the facts in numbers */}
+        <section class="hp-part" aria-label={t("hpWhyTitle")}>
+          <dl class="hp-wrap hp-stats" data-rise>
+            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.3.3", "hpStat4"]] as const}>
+              {([n, key]) => (
+                <div class="hp-box">
+                  <dt dir="ltr">{n}</dt>
+                  <dd>{t(key)}</dd>
+                </div>
+              )}
+            </For>
+          </dl>
         </section>
 
         {/* every feature in one moving row, as the chips of the list below; still when motion is reduced */}
@@ -847,74 +920,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               </For>
             </ol>
           </div>
-        </section>
-
-        {/* 1: a voice room. The words above, the room large under them */}
-        <section class="hp-part hp-voice" id="talk" aria-labelledby="talk-title">
-          <div class="hp-wrap hp-head">
-            <h2 id="talk-title">{t("hpVoiceTitle")}</h2>
-            <p>{t("hpVoiceBody")}</p>
-          </div>
-          <figure class="hp-wrap hp-fig" data-rise>
-            <CallScene
-              room={t("demoLounge")}
-              names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
-              label={`${t("demoLounge")}, ${t("voiceConnected")}, ${t("demoPeople1")} ${t("voiceSharing")}`}
-              screen={<Slot id="d2" />}
-            />
-            <Caption n={1} text="hpVoiceCap" />
-          </figure>
-        </section>
-
-        {/* 2: running a server. The calendar wide, the words in two columns under it */}
-        <section class="hp-part" id="run" aria-labelledby="run-title">
-          <figure class="hp-wrap hp-fig hp-bleed-end" data-rise>
-            <div class="hp-desk-only">
-              <Slot id="d8" />
-            </div>
-            <div class="hp-phone-only hp-phone-fig">
-              <Slot id="m6" />
-            </div>
-            <Caption n={2} text="hpEventsCap" />
-          </figure>
-          <div class="hp-wrap hp-cols">
-            <div>
-              <h2 id="run-title">{t("hpEventsTitle")}</h2>
-              <p>{t("hpEventsBody")}</p>
-            </div>
-            <div class="hp-aside">
-              <h3>{t("hpRunTitle")}</h3>
-              <p>{t("hpRunBody")}</p>
-            </div>
-          </div>
-        </section>
-
-        {/* 3: bringing people. The words beside a desktop and a phone that overlap */}
-        <section class="hp-part" id="find" aria-labelledby="find-title">
-          <div class="hp-wrap hp-split">
-            <div class="hp-split-words">
-              <h2 id="find-title">{t("hpFindTitle")}</h2>
-              <p>{t("hpFindBody")}</p>
-              <p>{t("hpDiscoverBody")}</p>
-            </div>
-            <figure class="hp-fig hp-pair" data-rise>
-              <div class="hp-pair-desk"><Slot id="d4" /></div>
-              <div class="hp-pair-phone"><Slot id="m4" /></div>
-              <Caption n={3} text="hpFindCap" />
-            </figure>
-          </div>
-        </section>
-
-        {/* 4: your own look, as a short line and a wide shot */}
-        <section class="hp-part" id="yours" aria-labelledby="yours-title">
-          <div class="hp-wrap hp-head hp-head-end">
-            <h2 id="yours-title">{t("hpYoursTitle")}</h2>
-            <p>{t("hpYoursBody")}</p>
-          </div>
-          <figure class="hp-wrap hp-fig" data-rise>
-            <Slot id="d5" />
-            <Caption n={4} text="hpYoursCap" />
-          </figure>
         </section>
 
         {/* every feature, grouped as in the app */}
@@ -1014,16 +1019,17 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </div>
         </section>
 
-        {/* the end: no banner, one line and the two ways in */}
-        <section class="hp-part hp-end" aria-labelledby="start-title">
-          <div class="hp-wrap hp-end-inner">
-            <h2 id="start-title">{t("hpEndTitle")}</h2>
-            <p>{t("hpEndBody")}</p>
+        {/* the end: one big stage, the same light as the first screen */}
+        <section class="hp-part hp-final" aria-labelledby="start-title">
+          <div class="hp-wrap hp-stage hp-final-stage">
+            <span class="hp-final-mark brand-symbol" aria-hidden="true" />
+            <h2 id="start-title">{t("hpFinalTitle")}</h2>
+            <p>{t("hpFinalBody")}</p>
             <div class="hp-actions">
               <AppAction arrow={false} />
-              <a class="hp-quiet" href={href("/download")}>
-                {t("hpOrDownload")}
-                <Icon name="arrow" class="directional" />
+              <a class="button hp-button-raised" href={href("/download")}>
+                <Icon name="download" />
+                {t("downloadApp")}
               </a>
             </div>
           </div>
