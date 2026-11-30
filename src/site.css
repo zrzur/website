@@ -4071,3 +4071,9 @@ html { scrollbar-width: none; }
 [dir="rtl"] .project-repos .hp-repos h2 { letter-spacing: 0; }
 .project-repos .hp-repos a { grid-template-columns: 160px minmax(0, 1fr) auto; padding: 16px; }
 @media (max-width: 600px) { .project-repos .hp-repos a { grid-template-columns: minmax(0, 1fr) auto; } }
+
+/* the first screen without a box: the words and the app straight on the page (owner, 2026-11-30) */
+.hp-hero-stage { border: 0 !important; border-radius: 0 !important; background: none !important; overflow: visible !important; padding-inline: 0 !important; }
+.hp-hero-stage::before { display: none !important; }
+.hp-hero-stage .hp-window-shot .product-shot { border-radius: 16px !important; aspect-ratio: auto !important; }
+@media (max-width: 720px) { .hp-hero-stage { margin-inline: auto !important; width: var(--page) !important; padding-block: 24px 0 !important; } }
