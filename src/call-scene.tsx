@@ -21,6 +21,8 @@ const ICONS = {
   shareScreen: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M16 3H8c-2.828 0-4.243 0-5.121.879C2 4.757 2 6.172 2 9v2c0 2.828 0 4.243.879 5.121C3.757 17 5.172 17 8 17h8c2.828 0 4.243 0 5.121-.879C22 15.243 22 13.828 22 11V9c0-2.828 0-4.243-.879-5.121C20.243 3 18.828 3 16 3\" class=z-shape /><path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M14.25 21H16m-1.75 0a1.5 1.5 0 0 1-1.5-1.5V17H12m2.25 4h-4.5m0 0H8m1.75 0a1.5 1.5 0 0 0 1.5-1.5V17H12m0 0v4M9 10s2.21-3 3-3 3 3 3 3m-3-2.5V13\"/>",
   sounds: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M7 9.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 0V2c.333.5.6 2.6 3 3\"/><circle cx=10.5 cy=19.5 r=2.5 stroke=currentColor class=z-shape /><circle cx=20 cy=18 r=2 stroke=currentColor class=z-shape /><path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M13 19.5V11c0-.91 0-1.365.247-1.648.246-.282.747-.35 1.748-.487 3.014-.411 5.206-1.667 6.375-2.436.28-.184.42-.276.525-.22s.105.223.105.554v11.163\"/><path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M13 13c4.8 0 8-2.333 9-3\"/>",
   fullscreen: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M15.5 21c1.396 0 2.093 0 2.661-.172a4 4 0 0 0 2.667-2.667C21 17.593 21 16.896 21 15.5m0-7c0-1.396 0-2.093-.172-2.661a4 4 0 0 0-2.667-2.667C17.593 3 16.896 3 15.5 3m-7 18c-1.396 0-2.093 0-2.661-.172a4 4 0 0 1-2.667-2.667C3 17.593 3 16.896 3 15.5m0-7c0-1.396 0-2.093.172-2.661A4 4 0 0 1 5.84 3.172C6.407 3 7.104 3 8.5 3\"/>",
+  mic: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M17 7v4a5 5 0 0 1-10 0V7a5 5 0 0 1 10 0\" class=z-shape /><path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M20 11a8 8 0 0 1-16 0M12 19v3m0 0h3m-3 0H9\"/>",
+  headphones: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M4 15v-3a8 8 0 1 1 16 0v3\"/><path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M8 14.5c0-1.105-.895-1.5-2-1.5s-2 .395-2 1.5v3c0 1.105.895 1.5 2 1.5s2-.395 2-1.5zM20 14.5c0-1.105-.895-1.5-2-1.5s-2 .395-2 1.5v3c0 1.105.895 1.5 2 1.5s2-.395 2-1.5z\" class=z-shape />",
   caretDown: "<path stroke=currentColor stroke-linecap=round stroke-linejoin=round d=\"M18 9s-4.419 6-6 6-6-6-6-6\"/>",
 } as const;
 
@@ -115,10 +117,11 @@ export function CallScene(props: {
           ) : (
             // the call's buttons, as the app draws them under a call
             <div class="cs-controls">
-              <span class="cs-control"><AppIcon name="speaker" size={20} /></span>
-              <span class="cs-control"><AppIcon name="cameraOff" size={20} /></span>
-              <span class="cs-control"><AppIcon name="shareScreen" size={20} /></span>
-              <span class="cs-control cs-control-leave"><AppIcon name="hangUp" size={20} /></span>
+              <span class="cs-control"><AppIcon name="mic" size={22} /></span>
+              <span class="cs-control"><AppIcon name="headphones" size={22} /></span>
+              <span class="cs-control cs-control-off"><AppIcon name="cameraOff" size={22} /></span>
+              <span class="cs-control"><AppIcon name="shareScreen" size={22} /></span>
+              <span class="cs-control cs-control-leave"><AppIcon name="hangUp" size={22} /></span>
             </div>
           )}
         </div>

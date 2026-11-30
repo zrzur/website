@@ -4168,16 +4168,29 @@ html { scrollbar-width: none; }
 .footer-word { margin-block-start: clamp(8px, 2vw, 24px) !important; margin-block-end: -.14em !important; }
 [dir="rtl"] .footer-word { line-height: 1.05 !important; margin-block-end: -.12em !important; }
 
-/* the voice room on the home page: the call itself, the people large, the call's buttons */
-.cs-grid-call { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.cs-grid-call .cs-person { flex: none; aspect-ratio: 16 / 10; }
-.cs-grid-call .cs-person-a { grid-column: 1 / -1; aspect-ratio: 16 / 6; }
-.cs-grid-call .cs-avatar { width: clamp(56px, 7vw, 92px); height: auto; }
-.cs-controls { display: flex; justify-content: center; gap: 12px; padding-block: 14px 4px; }
-.cs-control { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--z-raised); color: var(--z-title); }
-.cs-control-leave { background: #d92d2d; color: #fff; }
+/* the voice room on the home page: the call itself, drawn as the app draws a
+   call (web callCard: ParticipantTile, VoiceCallCardActions): 16:9 tiles on
+   the panel colour with a thin edge, the one who speaks outlined in mint,
+   dark name pills, and the buttons in one raised pill with a wide red leave */
+.cs-grid-call { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.cs-grid-call .cs-person { flex: 0 0 calc(50% - 5px); aspect-ratio: 16 / 9; border-radius: 12px; background: var(--z-nav); border: 1px solid var(--z-border); }
+.cs-grid-call .cs-avatar { width: auto; height: 34%; min-height: 40px; }
+.cs-grid-call .cs-pill { background: rgb(0 0 0 / .65); color: #fff; border-radius: 8px; }
+.cs-controls { display: flex; align-self: center; justify-content: center; gap: 10px; width: fit-content; margin: 14px auto 2px; padding: 8px; border: 1px solid var(--z-border); border-radius: 999px; background: var(--z-raised); box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
+.cs-control { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; background: color-mix(in srgb, var(--z-text) 10%, var(--z-raised)); color: var(--z-text); }
+.cs-control-off { color: #f27488; background: color-mix(in srgb, #f27488 18%, var(--z-raised)); }
+.cs-control-leave { width: 64px; background: #d92d2d; color: #fff; }
+.hp-feature-media .call-scene .cs-room { background: var(--z-frame); }
+@media (max-width: 720px) {
+  .cs-controls { gap: 6px; padding: 5px; }
+  .cs-control { width: 40px; height: 40px; }
+  .cs-control-leave { width: 52px; }
+  .cs-grid-call { gap: 8px; }
+  .cs-grid-call .cs-person { flex-basis: calc(50% - 4px); }
+}
 /* the feature pictures: no extra coloured frame around them, so there are no lines inside lines */
 .hp-feature-media { padding: 0 !important; background: none !important; border-radius: 0 !important; }
 .hp-feature-media .call-scene { border-radius: 18px; overflow: hidden; }
 /* the note under the events text: no box, a line above it */
 .hp-feature-note { margin-block-start: 8px !important; padding: 18px 0 0 !important; border: 0 !important; border-block-start: 1px solid var(--z-border) !important; border-radius: 0 !important; background: none !important; }
+.cs-view:has(.cs-controls) { padding-block-end: 12px !important; }
