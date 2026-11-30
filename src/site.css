@@ -4131,3 +4131,25 @@ html { scrollbar-width: none; }
 .header-cta .button:hover { background: var(--z-action-hover) !important; }
 /* version names such as AGPL-3.0 never break at their hyphen */
 .lg-text, .hp p { hyphens: manual; }
+
+/* the rest of the audit (2026-11-30) */
+/* features: the five phones in one even row on a computer, two by two on a phone */
+#phone .languages-phones { display: grid !important; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px) !important; align-items: start; width: 100%; padding: 0 !important; margin: 0 !important; overflow: visible !important; }
+#phone .languages-phones .product-shot { display: block !important; width: auto !important; margin: 0 !important; transform: none !important; }
+@media (max-width: 720px) {
+  #phone .languages-phones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #phone .languages-phones .product-shot:nth-child(3) { display: block !important; }
+  #phone .languages-phones .product-shot:nth-child(5) { display: none !important; }
+}
+/* features: a card is as tall as its words, centred beside its picture */
+.home-row { align-items: center; }
+.home-row .home-card { align-self: center; height: auto; }
+/* download: the "stay safe" box spans the page like the others */
+.web-only { justify-items: stretch !important; }
+.web-only > div { max-width: none !important; }
+/* legal: the previous and next cards carry their arrows */
+.lg-pager-k { display: inline-flex; align-items: center; gap: 6px; }
+.lg-pager-next .lg-pager-k { justify-content: flex-end; }
+.lg-pager-k svg { width: 16px; height: 16px; }
+.lg-pager-back { transform: scaleX(-1); }
+[dir="rtl"] .lg-pager-back { transform: none; }

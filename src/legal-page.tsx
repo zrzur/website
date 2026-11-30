@@ -249,7 +249,10 @@ export default function LegalPage(props: { language: Language; path: string; t: 
               <Show when={previous} fallback={<span />}>
                 {(prev) => (
                   <a class="lg-pager-prev" href={href(`/legal/${prev().slug}`)}>
-                    <span class="lg-pager-k">{t("legalPrev")}</span>
+                    <span class="lg-pager-k">
+                      <Icon name="arrow" class="directional lg-pager-back" />
+                      {t("legalPrev")}
+                    </span>
                     <span class="lg-pager-t" lang={titleLang(prev())}>{l(prev().title)}</span>
                   </a>
                 )}
@@ -257,7 +260,10 @@ export default function LegalPage(props: { language: Language; path: string; t: 
               <Show when={next}>
                 {(nxt) => (
                   <a class="lg-pager-next" href={href(`/legal/${nxt().slug}`)}>
-                    <span class="lg-pager-k">{t("legalNext")}</span>
+                    <span class="lg-pager-k">
+                      {t("legalNext")}
+                      <Icon name="arrow" class="directional" />
+                    </span>
                     <span class="lg-pager-t" lang={titleLang(nxt())}>{l(nxt().title)}</span>
                   </a>
                 )}
