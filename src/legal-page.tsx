@@ -1,10 +1,12 @@
-import { For, Show, createEffect } from "solid-js";
+import { For, Show, createEffect, createSignal, onCleanup, onMount } from "solid-js";
 
 import { localize, type Label, type Partial } from "./content";
 import { Icon } from "./icon";
-import { BINDING_LANGUAGES, localizedPath, tagOf, type Language } from "./i18n";
-import { bindingNotice, shownLanguage } from "./legal-binding";
+import { localizedPath, tagOf, type Language } from "./i18n";
+import { shownLanguage } from "./legal-binding";
 import { legalDocuments, legalGroups } from "./legal";
+import type { LegalDocument } from "./policies/shared";
+import { Murmur } from "./murmur";
 
 const MAIL = /([a-z]+@zrzur.com|zrzur@proton.me)/g;
 
@@ -38,6 +40,30 @@ function LegalBody(props: { text: string }) {
   );
 }
 
+/** The three documents everyone should know, shown first on the hub */
+const START_HERE = ["terms", "privacy", "community-guidelines"] as const;
+const START_ICON = { terms: "seal", privacy: "shield", "community-guidelines": "community" } as const;
+
+/** Who answers questions about a document */
+const mailFor = (doc: LegalDocument) => (doc.slug === "privacy" ? "privacy@zrzur.com" : "support@zrzur.com");
+
+/** About how long a text takes to read: 220 words a minute, 450 Chinese characters */
+export function readMinutes(text: string, language: string): number {
+  const units = language === "zh" ? text.replace(/\s/g, "").length / 2.05 : text.split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(units / 220));
+}
+
+/** "n minutes" in Arabic, the noun agreeing with the number (as on the blog) */
+function arabicMinutes(n: number): string {
+  if (n === 1) return "دقيقة واحدة";
+  if (n === 2) return "دقيقتان";
+  const rest = n % 100;
+  return rest >= 3 && rest <= 10 ? `${n} دقائق` : `${n} دقيقة`;
+}
+
+/** Two digits, the way the sections are numbered */
+const two = (n: number) => String(n).padStart(2, "0");
+
 /** The legal hub and every policy; split from the first load, the text stays as written */
 export default function LegalPage(props: { language: Language; path: string; t: (key: Label) => string }) {
   const legalDoc = legalDocuments.find((doc) => props.path === `/legal/${doc.slug}`);
@@ -49,169 +75,259 @@ export default function LegalPage(props: { language: Language; path: string; t: 
   const shown = () => (legalDoc ? shownLanguage(legalDoc, language()) : language());
   const body = (value: Partial) => localize(value, shown());
   const href = (target: string) => localizedPath(target, language());
-  const notice = () => (legalDoc ? bindingNotice(legalDoc, language()) : null);
+  const titleLang = (doc: LegalDocument) => (doc.title[language()] ? undefined : "en");
   createEffect(() => {
     if (legalDoc) document.title = `${l(legalDoc.title)} — ${t("brand")}`;
   });
 
-  function Page() {
+  /** The band at the top of every legal page: where you are, the title, the facts */
+  function Hero(p: { doc?: LegalDocument }) {
+    const minutes = () => {
+      const doc = p.doc!;
+      return readMinutes(doc.sections.map((s) => `${body(s.title)} ${body(s.body)}`).join(" "), shown());
+    };
     return (
-      <>
-        <header class="page-heading page-heading-quiet container">
-          <div>
-            <h1 lang={legalDoc && !legalDoc.title[language()] ? "en" : undefined}>{legalDoc ? l(legalDoc.title) : t("legalTitle")}</h1>
-            <p lang={legalDoc && !legalDoc.intro[language()] ? "en" : undefined}>{legalDoc ? l(legalDoc.intro) : t("legalIntro")}</p>
-          </div>
-        </header>
-        <Show when={legalDoc} fallback={<Index />}>
-          <section class="container legal-layout">
-            <aside class="legal-navigation">
-              <h2>{t("documents")}</h2>
-              <For each={legalGroups}>
-                {(group) => (
-                  <>
-                    <h3>{t(group.title)}</h3>
-                    <For each={legalDocuments.filter((doc) => doc.group === group.id)}>
-                      {(doc) => (
-                        <a
-                          href={href(`/legal/${doc.slug}`)}
-                          aria-current={doc === legalDoc ? "page" : undefined}
-                          lang={doc.title[language()] ? undefined : "en"}
-                        >
-                          {l(doc.title)}
-                        </a>
-                      )}
-                    </For>
-                  </>
-                )}
-              </For>
-            </aside>
-            <div class="legal-content">
-              <Binding />
-              <Updated />
-              <Show when={legalDoc}>
-                {(doc) => (
-                  <div lang={shown() !== language() ? tagOf(shown()) : undefined}>
-                    <nav class="legal-toc" aria-label={t("docContents")}>
-                      <For each={doc().sections}>
-                        {(section) => <a href={`#${section.id}`}>{body(section.title)}</a>}
-                      </For>
-                    </nav>
-                    <For each={doc().sections}>
-                      {(section, index) => (
-                        <section id={section.id} class="legal-section">
-                          <span class="section-index">{index() + 1}</span>
-                          <div>
-                            <h2>{body(section.title)}</h2>
-                            <LegalBody text={body(section.body)} />
-                          </div>
-                        </section>
-                      )}
-                    </For>
-                    <Show when={doc().sources.length > 0}>
-                      <div class="legal-sources" lang={tagOf(language())}>
-                        <h2>{t("draftSources")}</h2>
-                        <p>{t("draftSourcesBody")}</p>
-                        <For each={doc().sources}>
-                          {(url) => (
-                            <a href={url} target="_blank" rel="noopener noreferrer">
-                              {url.replace("https://", "")}
-                            </a>
-                          )}
-                        </For>
-                      </div>
-                    </Show>
-                  </div>
-                )}
+      <header class="lg-hero">
+        <div class="lg-wrap lg-hero-inner">
+          <div class="lg-hero-words">
+            <nav class="lg-crumbs" aria-label={t("footerLegal")}>
+              <Show when={p.doc} fallback={<span>{t("footerLegal")}</span>}>
+                <a href={href("/legal")}>{t("footerLegal")}</a>
+                <Icon name="arrow" class="directional" />
+                <span aria-current="page" lang={titleLang(p.doc!)}>{l(p.doc!.title)}</span>
               </Show>
-            </div>
-          </section>
-        </Show>
-      </>
-    );
-  }
-  /**
-   * On a page that is not a binding version: what this page is, which
-   * versions bind, and a link to each of them (owner brief 2026-11-10).
-   */
-  function Binding() {
-    return (
-      <Show when={notice()}>
-        {(info) => (
-          <div class="legal-binding" role="note" id="legal-binding">
-            <Icon name="globe" />
-            <div>
-              <p>
-                <strong>{t(info().kind === "translation" ? "legalTranslationNote" : "legalEnglishNote")}</strong>{" "}
-                {t(info().binding.includes("de") ? "legalBindingDe" : "legalBindingEn")}
-              </p>
-              <p class="legal-binding-links">
-                <For each={info().binding}>
-                  {(code) => (
-                    <a href={localizedPath(props.path, code)} hreflang={tagOf(code)} data-binding={code}>
-                      {t(code === "de" ? "legalReadGerman" : "legalReadEnglish")}
-                      <Icon name="arrow" class="directional" />
-                    </a>
-                  )}
-                </For>
-              </p>
-            </div>
+            </nav>
+            <h1 lang={p.doc ? titleLang(p.doc) : undefined}>{p.doc ? l(p.doc.title) : t("legalTitle")}</h1>
+            <p class="lg-intro" lang={p.doc && !p.doc.intro[language()] ? "en" : undefined}>{p.doc ? l(p.doc.intro) : t("legalIntro")}</p>
+            <Show when={p.doc}>
+              {(doc) => (
+                <dl class="lg-facts">
+                  <div>
+                    <dt class="sr-only">{t("legalVersion")}</dt>
+                    <dd lang={shown() !== language() ? tagOf(shown()) : undefined}>{body(doc().lastUpdated)}</dd>
+                  </div>
+                  <div>
+                    <dt class="sr-only">{t("legalReadTimeLabel")}</dt>
+                    <dd>{t("legalReadTime").replace("{n}", language() === "ar" ? arabicMinutes(minutes()) : String(minutes()))}</dd>
+                  </div>
+                  <Show when={shown() !== language()}>
+                    <div>
+                      <dt class="sr-only">{t("language")}</dt>
+                      <dd class="lg-chip">{t("legalShownInEnglish")}</dd>
+                    </div>
+                  </Show>
+                </dl>
+              )}
+            </Show>
           </div>
-        )}
-      </Show>
-    );
-  }
-  /** The date of the version shown, on a policy page */
-  function Updated() {
-    return (
-      <Show when={legalDoc}>
-        {(doc) => <p class="legal-updated" lang={shown() !== language() ? tagOf(shown()) : undefined}>{body(doc().lastUpdated)}</p>}
-      </Show>
-    );
-  }
-  /** The index of policies: each group is a shelf, each document one line */
-  function Index() {
-    return (
-      <section class="container legal-shelves">
-        <Show when={!BINDING_LANGUAGES.includes(language())}>
-          <div class="legal-binding" role="note" id="legal-binding">
-            <Icon name="globe" />
-            <div>
-              <p>{t("legalHubNote")}</p>
-              <p class="legal-binding-links">
-                <For each={BINDING_LANGUAGES}>
-                  {(code) => (
-                    <a href={localizedPath("/legal", code)} hreflang={tagOf(code)} data-binding={code}>
-                      {t(code === "de" ? "legalReadGerman" : "legalReadEnglish")}
-                      <Icon name="arrow" class="directional" />
-                    </a>
-                  )}
-                </For>
-              </p>
-            </div>
-          </div>
-        </Show>
-        <For each={legalGroups}>
-          {(group) => (
-            <section class="legal-shelf">
-              <h2>{t(group.title)}</h2>
-              <div class="legal-index">
-                <For each={legalDocuments.filter((doc) => doc.group === group.id)}>
-                  {(doc) => (
-                    <a href={href(`/legal/${doc.slug}`)} lang={doc.title[language()] ? undefined : "en"}>
-                      <h3>{l(doc.title)}</h3>
-                      <p>{l(doc.intro)}</p>
-                      <Icon name="arrow" class="directional" />
-                    </a>
-                  )}
-                </For>
-              </div>
-            </section>
-          )}
-        </For>
-      </section>
+          <Murmur class="lg-murmur" seed={p.doc ? p.doc.slug.length * 7 + 3 : 11} />
+        </div>
+      </header>
     );
   }
 
-  return <Page />;
+  /** One policy: the contents on the side, the text, then questions and the next document */
+  function Policy(p: { doc: LegalDocument }) {
+    const doc = p.doc;
+    const [active, setActive] = createSignal(doc.sections[0]?.id ?? "");
+    const [progress, setProgress] = createSignal(0);
+    let article: HTMLElement | undefined;
+    onMount(() => {
+      const sections = [...document.querySelectorAll<HTMLElement>(".lg-section")];
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) if (entry.isIntersecting) setActive(entry.target.id);
+        },
+        { rootMargin: "-20% 0px -70% 0px" },
+      );
+      sections.forEach((section) => observer.observe(section));
+      const onScroll = () => {
+        if (!article) return;
+        const box = article.getBoundingClientRect();
+        const total = box.height - innerHeight * 0.6;
+        setProgress(Math.min(1, Math.max(0, -box.top / Math.max(1, total))));
+      };
+      addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+      onCleanup(() => {
+        observer.disconnect();
+        removeEventListener("scroll", onScroll);
+      });
+    });
+    const order = legalDocuments;
+    const at = order.indexOf(doc);
+    const previous = at > 0 ? order[at - 1] : undefined;
+    const next = at < order.length - 1 ? order[at + 1] : undefined;
+    return (
+      <>
+        <div class="lg-progress" aria-hidden="true" style={{ "--p": String(progress()) }} />
+        <div class="lg-wrap lg-layout">
+          <aside class="lg-side">
+            <div class="lg-side-inner">
+              <details class="lg-toc" ref={(el) => onMount(() => { if (matchMedia("(min-width: 1001px)").matches) el.open = true; })}>
+                <summary>{t("legalOnThisPage")}</summary>
+                <nav aria-label={t("docContents")} lang={shown() !== language() ? tagOf(shown()) : undefined}>
+                  <ol>
+                    <For each={doc.sections}>
+                      {(section, index) => (
+                        <li>
+                          <a href={`#${section.id}`} aria-current={active() === section.id ? "true" : undefined}>
+                            <span class="lg-toc-n">{two(index() + 1)}</span>
+                            <span>{body(section.title)}</span>
+                          </a>
+                        </li>
+                      )}
+                    </For>
+                  </ol>
+                </nav>
+              </details>
+              <div class="lg-side-tools">
+                <a href={href("/legal")}>
+                  <Icon name="grid" />
+                  {t("legalAll")}
+                </a>
+                <button type="button" onClick={() => print()}>
+                  <Icon name="download" />
+                  {t("legalPrint")}
+                </button>
+              </div>
+            </div>
+          </aside>
+          <article class="lg-article" ref={article} lang={shown() !== language() ? tagOf(shown()) : undefined}>
+            <For each={doc.sections}>
+              {(section, index) => (
+                <section id={section.id} class="lg-section">
+                  <h2>
+                    <a class="lg-anchor" href={`#${section.id}`} aria-hidden="true" tabindex="-1">
+                      {two(index() + 1)}
+                    </a>
+                    <span>{body(section.title)}</span>
+                  </h2>
+                  <div class="lg-text">
+                    <LegalBody text={body(section.body)} />
+                  </div>
+                </section>
+              )}
+            </For>
+            <aside class="lg-ask" lang={tagOf(language())}>
+              <div>
+                <h2>{t("legalQuestionsTitle")}</h2>
+                <p>{t("legalQuestionsBody")}</p>
+              </div>
+              <a class="button button-primary" href={`mailto:${mailFor(doc)}`} dir="ltr">
+                {mailFor(doc)}
+              </a>
+            </aside>
+            <nav class="lg-pager" aria-label={t("documents")} lang={tagOf(language())}>
+              <Show when={previous} fallback={<span />}>
+                {(prev) => (
+                  <a class="lg-pager-prev" href={href(`/legal/${prev().slug}`)}>
+                    <span class="lg-pager-k">{t("legalPrev")}</span>
+                    <span class="lg-pager-t" lang={titleLang(prev())}>{l(prev().title)}</span>
+                  </a>
+                )}
+              </Show>
+              <Show when={next}>
+                {(nxt) => (
+                  <a class="lg-pager-next" href={href(`/legal/${nxt().slug}`)}>
+                    <span class="lg-pager-k">{t("legalNext")}</span>
+                    <span class="lg-pager-t" lang={titleLang(nxt())}>{l(nxt().title)}</span>
+                  </a>
+                )}
+              </Show>
+            </nav>
+          </article>
+        </div>
+      </>
+    );
+  }
+
+  /** The hub: the three documents to start with, then every group, then where to write */
+  function Hub() {
+    const start = START_HERE.map((slug) => legalDocuments.find((doc) => doc.slug === slug)!);
+    return (
+      <div class="lg-wrap lg-hub">
+        <section class="lg-start" aria-labelledby="lg-start-title">
+          <h2 id="lg-start-title" class="lg-kicker">{t("legalStartHere")}</h2>
+          <div class="lg-start-grid">
+            <For each={start}>
+              {(doc) => (
+                <a class="lg-start-card" href={href(`/legal/${doc.slug}`)}>
+                  <span class="lg-start-icon">
+                    <Icon name={START_ICON[doc.slug as (typeof START_HERE)[number]]} />
+                  </span>
+                  <h3 lang={titleLang(doc)}>{l(doc.title)}</h3>
+                  <p lang={doc.intro[language()] ? undefined : "en"}>{l(doc.intro)}</p>
+                  <span class="lg-start-foot">
+                    <span>{l(doc.lastUpdated)}</span>
+                    <Icon name="arrow" class="directional" />
+                  </span>
+                </a>
+              )}
+            </For>
+          </div>
+        </section>
+        <For each={legalGroups}>
+          {(group) => {
+            const docs = legalDocuments.filter((doc) => doc.group === group.id && !START_HERE.includes(doc.slug as never));
+            return (
+              <Show when={docs.length}>
+                <section class="lg-group">
+                  <h2 class="lg-kicker">{t(group.title)}</h2>
+                  <ul class="lg-rows">
+                    <For each={docs}>
+                      {(doc) => (
+                        <li>
+                          <a href={href(`/legal/${doc.slug}`)}>
+                            <span class="lg-row-title" lang={titleLang(doc)}>{l(doc.title)}</span>
+                            <span class="lg-row-intro" lang={doc.intro[language()] ? undefined : "en"}>{l(doc.intro)}</span>
+                            <Icon name="arrow" class="directional" />
+                          </a>
+                        </li>
+                      )}
+                    </For>
+                  </ul>
+                </section>
+              </Show>
+            );
+          }}
+        </For>
+        <section class="lg-help" aria-labelledby="lg-help-title">
+          <h2 id="lg-help-title">{t("legalHelpTitle")}</h2>
+          <div class="lg-help-grid">
+            <a href={href("/report")}>
+              <Icon name="shield" />
+              <span>
+                <strong>{t("reportTitle")}</strong>
+                <span>{t("legalHelpReport")}</span>
+              </span>
+            </a>
+            <a href="mailto:privacy@zrzur.com">
+              <Icon name="seal" />
+              <span>
+                <strong dir="ltr">privacy@zrzur.com</strong>
+                <span>{t("legalHelpPrivacy")}</span>
+              </span>
+            </a>
+            <a href="mailto:support@zrzur.com">
+              <Icon name="users" />
+              <span>
+                <strong dir="ltr">support@zrzur.com</strong>
+                <span>{t("legalHelpSupport")}</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+    );
+  }
+
+  return (
+    <div class="lg">
+      <Hero doc={legalDoc} />
+      <Show when={legalDoc} fallback={<Hub />}>
+        {(doc) => <Policy doc={doc()} />}
+      </Show>
+    </div>
+  );
 }

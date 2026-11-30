@@ -9,7 +9,7 @@ import {
   policyVersions,
 } from "../src/legal.ts";
 import { CREATOR_TERMS_VERSION } from "../src/policies/creator-terms.ts";
-import { bindingLanguages, bindingNotice, hasLanguage, shownLanguage } from "../src/legal-binding.ts";
+import { bindingLanguages, hasLanguage, shownLanguage } from "../src/legal-binding.ts";
 import { LOCALES } from "../src/i18n.ts";
 import en from "../src/locales/en.ts";
 
@@ -316,41 +316,14 @@ test("the German text is the binding one", () => {
   assert.deepEqual(bindingLanguages(noGerman), ["en"]);
 });
 
-test("every page that is not a binding version says so and names the binding versions", () => {
-  for (const doc of legalDocuments)
-    for (const { code } of LOCALES) {
-      const notice = bindingNotice(doc, code);
-      if (bindingLanguages(doc).includes(code)) {
-        assert.equal(notice, null, `${doc.slug} ${code}`);
-        continue;
-      }
-      assert(notice, `${doc.slug} ${code} needs a notice`);
-      assert.deepEqual(notice.binding, bindingLanguages(doc));
-      // a page in its own language is a translation; otherwise the English text is shown
-      assert.equal(notice.kind, hasLanguage(doc, code) ? "translation" : "english", `${doc.slug} ${code}`);
-      assert.equal(shownLanguage(doc, code), hasLanguage(doc, code) ? code : "en");
-    }
-  // the Arabic and English privacy policies are translations; the French one shows the English text
-  const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
-  assert.deepEqual(bindingNotice(privacy, "ar"), { kind: "translation", binding: ["de"] });
-  assert.deepEqual(bindingNotice(privacy, "en"), { kind: "translation", binding: ["de"] });
-  assert.deepEqual(bindingNotice(privacy, "fr"), { kind: "english", binding: ["de"] });
-  // the German terms page is the binding text itself
-  const terms = legalDocuments.find((doc) => doc.slug === "terms");
-  assert.equal(bindingNotice(terms, "de"), null);
-  assert.deepEqual(bindingNotice(terms, "fr"), { kind: "english", binding: ["de"] });
-});
-
-test("the binding notice has its words in every language", async () => {
-  const keys = ["legalTranslationNote", "legalEnglishNote", "legalBindingEn", "legalBindingDe", "legalReadEnglish", "legalReadGerman", "legalHubNote"];
-  for (const { code } of LOCALES) {
-    const { labels } = (await import(`../src/locales/${code}.ts`)).default;
-    for (const key of keys) assert(labels[key]?.trim(), `${code} ${key}`);
-  }
+// Owner 2026-11-30: no notice about translations or the binding version on
+// the pages; a page without its own text shows the English one and says so
+test("a policy page carries no translation notice, and shows English where its language is missing", async () => {
   const page = await readFile(new URL("../src/legal-page.tsx", import.meta.url), "utf8");
-  // the notice links to each binding version, in its own language
-  assert(page.includes("localizedPath(props.path, code)"));
-  assert(page.includes("hreflang={tagOf(code)}"));
+  for (const word of ["legalTranslationNote", "legalBindingDe", "legalHubNote", "id=\"legal-binding\""]) assert(!page.includes(word), word);
+  assert(page.includes("legalShownInEnglish"));
+  for (const doc of legalDocuments)
+    for (const { code } of LOCALES) assert.equal(shownLanguage(doc, code), hasLanguage(doc, code) ? code : "en", `${doc.slug} ${code}`);
 });
 
 // Review 2026-11-10: a policy page that shows the English text under another

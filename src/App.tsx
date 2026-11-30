@@ -925,12 +925,15 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   /** Heading of an inner page: the title on one side, the flock's shape on the other */
   function PageHeading(props: { title: Label; body: Label; words?: string }) {
     return (
-      <header class="page-heading container">
-        <div>
-          <h1>{t(props.title)}</h1>
-          <p>{t(props.body)}</p>
+      // the same band as the legal pages: one heading style across the site
+      <header class="pg-band">
+        <div class="page-heading container">
+          <div>
+            <h1>{t(props.title)}</h1>
+            <p>{t(props.body)}</p>
+          </div>
+          <div class="flock-stage heading-stage" data-flock="word" data-words={props.words} aria-hidden="true" />
         </div>
-        <div class="flock-stage heading-stage" data-flock="word" data-words={props.words} aria-hidden="true" />
       </header>
     );
   }
