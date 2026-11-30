@@ -307,3 +307,14 @@ test("a post points at its English page in languages it is not written in", asyn
     }
   }
 });
+
+test("the IndexNow key file serves the key the publish step sends", async () => {
+  const { INDEXNOW_KEY, SEARCH_VERIFICATION } = await import("../src/search-engines.ts");
+  assert.match(INDEXNOW_KEY, /^[0-9a-f]{32}$/);
+  const served = await readFile(new URL(`../public/${INDEXNOW_KEY}.txt`, import.meta.url), "utf8");
+  assert.equal(served, INDEXNOW_KEY);
+  // the codes are pasted bare, never as a whole <meta> tag
+  for (const code of Object.values(SEARCH_VERIFICATION)) assert.match(code, /^[\w-]*$/);
+  const workflow = await readFile(new URL("../.github/workflows/publish.yml", import.meta.url), "utf8");
+  assert.match(workflow, /scripts\/indexnow\.mjs https:\/\/zrzur\.com/);
+});

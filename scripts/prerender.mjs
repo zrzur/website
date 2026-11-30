@@ -17,6 +17,7 @@ import { readPosts } from "./blog-files.mjs";
 import { postText } from "../src/blog-posts.ts";
 import { LOCALES, localizedPath, tagOf } from "../src/i18n.ts";
 import { canonicalUrl } from "../src/config.ts";
+import { SEARCH_VERIFICATION } from "../src/search-engines.ts";
 import { legalDocuments } from "../src/legal.ts";
 import { localize } from "../src/content.ts";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "../src/seo.ts";
@@ -226,6 +227,9 @@ async function page(path, code) {
           ...languages.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${esc(url(path, l.code))}" />`),
           ...(isCanonical ? [`<link rel="alternate" hreflang="x-default" href="${esc(url(path, "en"))}" />`] : []),
         ]),
+    // the owner's codes for Google Search Console and Bing Webmaster Tools, home page only
+    ...(path === "/" && SEARCH_VERIFICATION.google ? [`<meta name="google-site-verification" content="${esc(SEARCH_VERIFICATION.google)}" />`] : []),
+    ...(path === "/" && SEARCH_VERIFICATION.bing ? [`<meta name="msvalidate.01" content="${esc(SEARCH_VERIFICATION.bing)}" />`] : []),
     `<meta property="og:locale" content="${OG_LOCALE[code]}" />`,
     ...languages.filter((l) => l.code !== code).map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l.code]}" />`),
     `<meta name="twitter:title" content="${esc(words.title)}" />`,
