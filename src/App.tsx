@@ -889,17 +889,17 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <h2 id="basics-title">{t("hpGlTitle")}</h2>
               <p>{t("hpGlBody")}</p>
             </div>
-            <ol class="hp-gl-grid" data-rise>
+            {/* a plain glossary: the word, then what it means, one line each */}
+            <dl class="hp-gl-list" data-rise>
               <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
                 {(n) => (
-                  <li class="hp-box">
-                    <span class="hp-gl-n">{String(n).padStart(2, "0")}</span>
-                    <h3>{t(`hpGl${n}T` as Label)}</h3>
-                    <p>{t(`hpGl${n}B` as Label)}</p>
-                  </li>
+                  <div>
+                    <dt>{t(`hpGl${n}T` as Label)}</dt>
+                    <dd>{t(`hpGl${n}B` as Label)}</dd>
+                  </div>
                 )}
               </For>
-            </ol>
+            </dl>
           </div>
         </section>
 
@@ -910,10 +910,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <h2 id="everything-title">{t("hpIxTitle")}</h2>
               <p>{t("hpIxBody")}</p>
             </div>
-            <div class="hp-ix-grid" data-rise>
+            <div class="hp-ix-list" data-rise>
               <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
                 {(n) => (
-                  <section class="hp-box hp-ix-box">
+                  <section class="hp-ix-row">
                     <h3>{t(`hpIx${n}T` as Label)}</h3>
                     <ul>
                       <For each={t(`hpIx${n}L` as Label).split("|")}>{(item) => <li dir="auto">{item}</li>}</For>

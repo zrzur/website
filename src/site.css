@@ -4096,3 +4096,26 @@ html { scrollbar-width: none; }
   .hp-hero-stage .hp-hero-top .hp-platforms { grid-area: platforms; justify-content: flex-start; }
   .hp-hero-stage .hp-flock { grid-area: flock; align-self: center; width: 100% !important; height: clamp(220px, 22vw, 320px) !important; margin: 0 !important; }
 }
+
+/* the eight words: a glossary on hairlines, two columns on a computer, one on a phone */
+.hp-gl-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; margin: 0; border-block-start: 1px solid var(--z-border); }
+.hp-gl-list > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 20px; padding-block: 22px; border-block-end: 1px solid var(--z-border); }
+.hp-gl-list dt { font-size: 18px; font-weight: 700; color: var(--z-title); }
+.hp-gl-list dd { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--z-text-2); }
+/* everything inside: one row per part of the app, its chips beside it, in the site's chip colours */
+.hp-ix-list { display: flex; flex-direction: column; border-block-start: 1px solid var(--z-border); }
+.hp-ix-row { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 12px 32px; align-items: start; padding-block: 22px; border-block-end: 1px solid var(--z-border); }
+.hp-ix-row h3 { font-size: 18px !important; font-weight: 700; color: var(--z-title); padding-block-start: 6px; }
+.hp-ix-row ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.hp-ix-row li { padding: 7px 13px; border: 1px solid var(--z-border); border-radius: 999px; background: var(--z-nav); font-size: 14px; line-height: 1.35; color: var(--z-text-2); }
+@media (max-width: 1000px) {
+  .hp-gl-list { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .hp-gl-list > div { grid-template-columns: minmax(0, 1fr); padding-block: 16px; }
+  .hp-gl-list dt { font-size: 17px; }
+  .hp-gl-list dd { font-size: 15px; }
+  .hp-ix-row { grid-template-columns: minmax(0, 1fr); padding-block: 18px; }
+  .hp-ix-row h3 { padding: 0; font-size: 17px !important; }
+  .hp-ix-row li { font-size: 13.5px; padding: 6px 11px; }
+}
