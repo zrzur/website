@@ -4202,3 +4202,27 @@ html { scrollbar-width: none; }
 @media (max-width: 1000px) {
   .lg-side { top: 0 !important; padding-block-start: calc(var(--header) + 6px) !important; background: var(--z-frame) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
 }
+
+/* legal side contents on a computer (owner, 2026-11-30): no box; a clean
+   list on a thin line, the section you are in marked by a raspberry bar on
+   that line, and the tools as plain links */
+@media (min-width: 1001px) {
+  .lg-side { top: calc(var(--header) + 32px); }
+  .lg-side-inner { gap: 20px; }
+  .lg-toc { padding: 0; border: 0; border-radius: 0; background: none; }
+  .lg-toc summary { padding: 0 0 12px; }
+  .lg-toc-label { font-size: 13px; font-weight: 700; color: var(--z-title); letter-spacing: 0; text-transform: none; }
+  .lg-toc nav { max-height: calc(100vh - var(--header) - 200px); }
+  .lg-toc ol { gap: 0; border-inline-start: 1px solid var(--z-border); }
+  .lg-toc a { position: relative; grid-template-columns: 24px minmax(0, 1fr); padding: 7px 14px; border-radius: 0; background: none !important; color: var(--z-muted); font-size: 14px; }
+  .lg-toc a::before { content: ""; position: absolute; inset-inline-start: -1px; top: 6px; bottom: 6px; width: 2px; border-radius: 2px; background: transparent; transition: background-color 140ms; }
+  .lg-toc a:hover { color: var(--z-title); }
+  .lg-toc a[aria-current] { color: var(--z-title); font-weight: 600; }
+  .lg-toc a[aria-current]::before { background: var(--z-action); }
+  .lg-toc-n { font-size: 11.5px; color: var(--z-muted); opacity: .8; }
+  .lg-toc a[aria-current] .lg-toc-n { color: var(--z-action-text); opacity: 1; }
+  .lg-side-tools { flex-direction: column; gap: 2px; padding-block-start: 16px; border-block-start: 1px solid var(--z-border); }
+  .lg-side-tools a, .lg-side-tools button { flex: none; justify-content: flex-start; min-height: 36px; padding: 0; border: 0; border-radius: 0; background: none !important; color: var(--z-text-2); }
+  .lg-side-tools a:hover, .lg-side-tools button:hover { color: var(--z-title); }
+}
+@media (min-width: 1001px) { .lg-side { top: calc(var(--header) + 48px) !important; } }

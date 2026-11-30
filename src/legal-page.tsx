@@ -149,6 +149,11 @@ export default function LegalPage(props: { language: Language; path: string; t: 
       );
       sections.forEach((section) => observer.observe(section));
       const onScroll = () => {
+        // the section you are reading: the last one whose title has passed a third of the screen
+        let current = sections[0]?.id ?? "";
+        for (const section of sections) if (section.getBoundingClientRect().top < innerHeight * 0.33) current = section.id;
+        if (scrollY + innerHeight >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1]?.id ?? current;
+        setActive(current);
         if (!article) return;
         const box = article.getBoundingClientRect();
         const total = box.height - innerHeight * 0.6;
