@@ -4077,3 +4077,22 @@ html { scrollbar-width: none; }
 .hp-hero-stage::before { display: none !important; }
 .hp-hero-stage .hp-window-shot .product-shot { border-radius: 16px !important; aspect-ratio: auto !important; }
 @media (max-width: 720px) { .hp-hero-stage { margin-inline: auto !important; width: var(--page) !important; padding-block: 24px 0 !important; } }
+
+/* the first screen on a computer: the words on the start side (right in
+   Arabic), the flock writing the name on the end side (owner, 2026-11-30) */
+@media (min-width: 1001px) {
+  .hp-hero-stage .hp-hero-top {
+    display: grid !important;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-areas: "title flock" "lede flock" "actions flock" "platforms flock";
+    column-gap: 48px;
+    align-items: start;
+    justify-items: start;
+    text-align: start;
+  }
+  .hp-hero-stage .hp-hero-top h1 { grid-area: title; margin-inline: 0 !important; font-size: clamp(48px, 5.6vw, 84px) !important; }
+  .hp-hero-stage .hp-hero-top .hp-lede { grid-area: lede; margin-inline: 0 !important; }
+  .hp-hero-stage .hp-hero-top .hp-actions { grid-area: actions; justify-content: flex-start; }
+  .hp-hero-stage .hp-hero-top .hp-platforms { grid-area: platforms; justify-content: flex-start; }
+  .hp-hero-stage .hp-flock { grid-area: flock; align-self: center; width: 100% !important; height: clamp(220px, 22vw, 320px) !important; margin: 0 !important; }
+}

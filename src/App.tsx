@@ -751,6 +751,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-hero" aria-labelledby="hero-title">
           <div class="hp-wrap hp-stage hp-hero-stage">
             <div class="hp-hero-top">
+              {/* on a computer the flock writes the name on the end side; on a phone it stays home */}
+              <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
               <h1 id="hero-title">{t("hpTitle")}</h1>
               <p class="hp-lede">{t("hpBody")}</p>
               <div class="hp-actions">
