@@ -61,8 +61,9 @@ export function CallScene(props: {
   room: string;
   names: readonly [string, string, string];
   label: string;
-  /** the shared screen: the owner's shot of a voice room */
-  screen: JSX.Element;
+  /** the shared screen: the owner's shot of a voice room; without it the
+   * room shows the call itself, the people large and the call's buttons */
+  screen?: JSX.Element;
 }) {
   return (
     <figure class="call-scene" role="img" aria-label={props.label}>
@@ -74,19 +75,23 @@ export function CallScene(props: {
         </div>
         <div class="cs-view">
           {/* the shared screen, focused; its name pill at the start of the bottom edge */}
-          <div class="cs-tile cs-focus">
-            <div class="cs-screen">{props.screen}</div>
-            <div class="cs-overlay">
-              <span class="cs-pill">
-                <AppIcon name="speaker" size={16} />
-                <span>{props.names[0]}</span>
+          {props.screen && (
+            <>
+              <div class="cs-tile cs-focus">
+                <div class="cs-screen">{props.screen}</div>
+                <div class="cs-overlay">
+                  <span class="cs-pill">
+                    <AppIcon name="speaker" size={16} />
+                    <span>{props.names[0]}</span>
+                  </span>
+                </div>
+              </div>
+              <span class="cs-toggle">
+                <AppIcon name="caretDown" size={16} />
               </span>
-            </div>
-          </div>
-          <span class="cs-toggle">
-            <AppIcon name="caretDown" size={16} />
-          </span>
-          <div class="cs-grid">
+            </>
+          )}
+          <div classList={{ "cs-grid": true, "cs-grid-call": !props.screen }}>
             <For each={PEOPLE}>
               {(person, index) => (
                 <div class={`cs-tile cs-person cs-person-${person.key}`}>
@@ -95,7 +100,7 @@ export function CallScene(props: {
                   </div>
                   <div class="cs-overlay">
                     <span class="cs-pill">
-                      {person.sharing && <AppIcon name="shareScreen" size={16} />}
+                      {person.sharing && props.screen && <AppIcon name="shareScreen" size={16} />}
                       <span>{props.names[index()]}</span>
                     </span>
                   </div>
@@ -103,9 +108,19 @@ export function CallScene(props: {
               )}
             </For>
           </div>
-          <span class="cs-fullscreen">
-            <AppIcon name="fullscreen" size={20} />
-          </span>
+          {props.screen ? (
+            <span class="cs-fullscreen">
+              <AppIcon name="fullscreen" size={20} />
+            </span>
+          ) : (
+            // the call's buttons, as the app draws them under a call
+            <div class="cs-controls">
+              <span class="cs-control"><AppIcon name="speaker" size={20} /></span>
+              <span class="cs-control"><AppIcon name="cameraOff" size={20} /></span>
+              <span class="cs-control"><AppIcon name="shareScreen" size={20} /></span>
+              <span class="cs-control cs-control-leave"><AppIcon name="hangUp" size={20} /></span>
+            </div>
+          )}
         </div>
       </div>
     </figure>

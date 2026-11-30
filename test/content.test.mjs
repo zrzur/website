@@ -81,7 +81,8 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   assert.match(app, /<CallScene[\s\S]*?screen=\{<Slot id="d1" \/>\}/);
   const { SLOTS, shotFor, shotFiles, heroPreload } = await import("../src/shots.ts");
   const ids = [...app.matchAll(/<Slot id="(\w+)"|"(m\d)"/g)].flatMap((m) => m.slice(1).filter(Boolean));
-  for (const id of ["d1", "d2", "d6", "d7", "m1", "m2", "m3", "m4", "m5", "m6"]) assert(ids.includes(id), `slot ${id} is on a page`);
+  // d2 (the lobby) rests for now: the home page's voice room shows the call itself (owner, 2026-11-30)
+  for (const id of ["d1", "d6", "d7", "m1", "m2", "m3", "m4", "m5", "m6"]) assert(ids.includes(id), `slot ${id} is on a page`);
   for (const id of Object.keys(SLOTS)) assert.match(SLOTS[id].alt, /^shot[DM]\dAlt$/);
   // Arabic pages take the Arabic shot, the others the English one, else the other language
   const shots = { "ar-d1": { w: 2400, h: 1500, widths: [800, 1400, 2400], v: "abc" }, "en-d2": { w: 1400, h: 875, widths: [800, 1400], v: "def" } };

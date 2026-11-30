@@ -820,8 +820,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <CallScene
               room={t("demoLounge")}
               names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
-              label={`${t("demoLounge")}, ${t("voiceConnected")}, ${t("demoPeople1")} ${t("voiceSharing")}`}
-              screen={<Slot id="d2" />}
+              label={`${t("demoLounge")}, ${t("voiceConnected")}`}
             />
           </Stage>
           <Stage

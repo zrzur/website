@@ -4167,3 +4167,17 @@ html { scrollbar-width: none; }
 [dir="rtl"] .footer-word { letter-spacing: 0 !important; line-height: 1.2 !important; margin-block-end: calc(-0.3 * clamp(120px, 27vw, 460px)) !important; }
 .footer-word { margin-block-start: clamp(8px, 2vw, 24px) !important; margin-block-end: -.14em !important; }
 [dir="rtl"] .footer-word { line-height: 1.05 !important; margin-block-end: -.12em !important; }
+
+/* the voice room on the home page: the call itself, the people large, the call's buttons */
+.cs-grid-call { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.cs-grid-call .cs-person { flex: none; aspect-ratio: 16 / 10; }
+.cs-grid-call .cs-person-a { grid-column: 1 / -1; aspect-ratio: 16 / 6; }
+.cs-grid-call .cs-avatar { width: clamp(56px, 7vw, 92px); height: auto; }
+.cs-controls { display: flex; justify-content: center; gap: 12px; padding-block: 14px 4px; }
+.cs-control { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--z-raised); color: var(--z-title); }
+.cs-control-leave { background: #d92d2d; color: #fff; }
+/* the feature pictures: no extra coloured frame around them, so there are no lines inside lines */
+.hp-feature-media { padding: 0 !important; background: none !important; border-radius: 0 !important; }
+.hp-feature-media .call-scene { border-radius: 18px; overflow: hidden; }
+/* the note under the events text: no box, a line above it */
+.hp-feature-note { margin-block-start: 8px !important; padding: 18px 0 0 !important; border: 0 !important; border-block-start: 1px solid var(--z-border) !important; border-radius: 0 !important; background: none !important; }
