@@ -1660,8 +1660,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "0f62f02f890db811d7ab67f5425ba0e6d4a5beb019bf17924a7a003c146dd24d",
-      "bytes": 63462,
+      "sha256": "9dcaccaf46fa9aa0c9f3d2310831feee7fffdf41bb70f861ca9006b9b9ef09de",
+      "bytes": 63594,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1744,8 +1744,8 @@
     },
     {
       "path": "src/legal-binding.ts",
-      "sha256": "cd97ee6336554241fc37e1b8718033002f3391545c772256419193dce6cfe258",
-      "bytes": 1992,
+      "sha256": "56afd688381e9931e12091d7e1955ba5d0647e749d73a9808640bad945de4ba9",
+      "bytes": 1345,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1756,8 +1756,8 @@
     },
     {
       "path": "src/legal-page.tsx",
-      "sha256": "ee93acbeeb6b6e83d53d45227f5bf17280ad7eeaeb367f857ff9c658b07952a1",
-      "bytes": 8517,
+      "sha256": "9253aca00e51e5bae86812b73b0d4ec3004ee7932d20f97c235f3d32dd6e7a81",
+      "bytes": 13978,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1768,50 +1768,56 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "b2e9e961c6a90ffe9321168e8380a27da401b18e4368e4d7aac5ca00fb540641",
-      "bytes": 38096,
+      "sha256": "dd7e7eb77579a406e17dfe8802af636849c347fd084a6e7a92ebdf0b47d66aad",
+      "bytes": 37943,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "cd8da8397d5c6f109ea9ff375fd22db130bbf0addf1af88b329723daf6dc23a2",
-      "bytes": 30462,
+      "sha256": "05ed593121f0c6bfbd9943c704f1865217e1f138769b0b6be998e4eea0658050",
+      "bytes": 30397,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "4db27d1a8b45da4e736db1d178af4bd436e55cf8c9a448c21b26ea4f377d1da1",
-      "bytes": 28110,
+      "sha256": "997090febe87bdb309118e113063cf39a52a05a8702727ac3a09e089ed021626",
+      "bytes": 28074,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "23c34b2100258839b39cedc6491afa3a35363b454f5e177f660c0b0b719f58d8",
-      "bytes": 30139,
+      "sha256": "9780909b522b05cc234225ef564261b66648508d4cb5e87eef6553cfb57411e3",
+      "bytes": 30083,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "7b7e6e55354756861a82209fb94fa8dcaf88e2642404fce6d1ffa5966c1af2d6",
-      "bytes": 31718,
+      "sha256": "786219d2467f30bbd27ce96ac3a0a29ed12b28e66b92369819456fb54749e2e9",
+      "bytes": 31693,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "5721f80ba86dc316f74eebd87f472e38725f953bdd0baf44dc7862a2dfc64ccd",
-      "bytes": 44581,
+      "sha256": "c43a8d00ec64a5cf5c42363b5870dd5c458fbbed8618f1edb60dc790037cd3a1",
+      "bytes": 44352,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "3b38bf9278f1eef5b36603b8d013f40b8f15d345c30ecd56c7315a7f8e1e3e60",
-      "bytes": 27317,
+      "sha256": "04899d7dbb187ba2b811c1688bbda0a5815958c457f627f12ef964a1b0e213d1",
+      "bytes": 27377,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/main.tsx",
       "sha256": "967a225dbc52d71370581d809d7d85eebdb9aeb29bfb5d0b892fd82ebf479754",
       "bytes": 3812,
+      "category": "product-source-or-build-manifest"
+    },
+    {
+      "path": "src/murmur.tsx",
+      "sha256": "814edc0aa25a2de141f6cb5b7558b240822b5e0bb8ee52b1356780ff307dff6a",
+      "bytes": 2081,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1984,8 +1990,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "2fb90c53671136c45f737a727675dd43685181c3688438d19bb9131aa771d374",
-      "bytes": 133336,
+      "sha256": "4ab991e4fcfd60ccb4cdc260ff2a83f240579e9fa700b50461bfbba5cc5d4411",
+      "bytes": 140607,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2008,14 +2014,14 @@
     },
     {
       "path": "test/i18n.test.mjs",
-      "sha256": "58dc7adaa1ac8790c1ee1abe1bbc7db0973710567a6a0a8d137fa9b664acb883",
-      "bytes": 10254,
+      "sha256": "0a7e008ce44eef54467cca41592d1e7d76fd1a905e3abffa8fc5d60ffae31df4",
+      "bytes": 10270,
       "category": "synthetic-test-source-or-fixture"
     },
     {
       "path": "test/legal.test.mjs",
-      "sha256": "1ffe002b080149d2eae05ba64404744d1234f192608d0fa27ffab833b334f3e9",
-      "bytes": 27572,
+      "sha256": "c5bc60411337c681da13f80a145db573835a3df395f58d7f5c912beb21acc7a9",
+      "bytes": 26121,
       "category": "synthetic-test-source-or-fixture"
     },
     {
