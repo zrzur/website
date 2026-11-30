@@ -80,3 +80,5 @@ jobs:
           node --experimental-strip-types scripts/site-check.mjs --live https://zrzur.com
       - name: Every installer on the download page matches its SHA-256
         run: node --experimental-strip-types scripts/check-downloads.mjs https://zrzur.com
+      - name: Tell Bing and the other IndexNow engines about every page (a failure only warns)
+        run: node --experimental-strip-types scripts/indexnow.mjs https://zrzur.com
