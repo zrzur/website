@@ -4057,3 +4057,17 @@ html { scrollbar-width: none; }
   .blog-list:not(.blog-more) > .blog-card:first-of-type { grid-template-columns: minmax(0, 1fr); }
   .blog-list:not(.blog-more) > .blog-card:first-of-type .blog-card-text { padding: 0 8px 8px; }
 }
+
+/* the band: raspberry, white words, nothing between them but space (owner, 2026-11-30) */
+.hp-band { border: 0; background: var(--z-action); padding-block: 20px; box-shadow: 0 20px 60px -20px color-mix(in srgb, var(--z-action) 60%, transparent); transform: rotate(-1.2deg); margin-inline: -2vw; }
+[dir="rtl"] .hp-band { transform: rotate(1.2deg); }
+.hp-band-run { gap: clamp(40px, 5vw, 72px); padding-inline-end: clamp(40px, 5vw, 72px); }
+.hp-band span { color: #fff; font-size: clamp(32px, 4.4vw, 58px); }
+.hp-band-row { animation-duration: 36s; }
+.hp-why { padding-block-start: clamp(96px, 11vw, 160px); }
+/* the repositories on the About page */
+.project-repos { padding-block: clamp(48px, 6vw, 80px); }
+.project-repos .hp-repos h2 { margin-block-end: 18px; font-size: clamp(26px, 2.8vw, 36px); text-transform: none; letter-spacing: -.02em; color: var(--z-title); }
+[dir="rtl"] .project-repos .hp-repos h2 { letter-spacing: 0; }
+.project-repos .hp-repos a { grid-template-columns: 160px minmax(0, 1fr) auto; padding: 16px; }
+@media (max-width: 600px) { .project-repos .hp-repos a { grid-template-columns: minmax(0, 1fr) auto; } }

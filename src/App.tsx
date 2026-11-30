@@ -777,31 +777,16 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <Slot id="m2" />
             </div>
           </div>
-          <ul class="hp-wrap hp-trust">
-            <For each={["hpTrust1", "hpTrust2", "hpTrust3", "hpTrust4"] as const}>
-              {(key) => (
-                <li>
-                  <Icon name="check" />
-                  {t(key)}
-                </li>
-              )}
-            </For>
-          </ul>
         </section>
 
-        {/* the four things you do, as a moving band with the face between them */}
+        {/* the four things you do, as a moving raspberry band */}
         <div class="hp-band" aria-hidden="true">
           <div class="hp-band-row">
             <For each={[0, 1, 2, 3]}>
               {() => (
                 <div class="hp-band-run">
                   <For each={["band1", "band2", "band3", "band4"] as const}>
-                    {(word) => (
-                      <>
-                        <span>{t(word)}</span>
-                        <i class="brand-symbol" />
-                      </>
-                    )}
+                    {(word) => <span>{t(word)}</span>}
                   </For>
                 </div>
               )}
@@ -973,23 +958,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <div class="hp-who-text">
               <p>{t("hpWhoBody1")}</p>
               <p>{t("hpWhoBody2")}</p>
-              {/* the repositories, as the GitHub organization lists them */}
-              <div class="hp-repos">
-                <h3>{t("hpRepos")}</h3>
-                <ul>
-                  <For each={REPOS}>
-                    {(repo) => (
-                      <li>
-                        <a href={`${GITHUB}/${repo.name}`} target="_blank" rel="noopener noreferrer">
-                          <span class="hp-repo-name" dir="ltr">{repo.name}</span>
-                          <span class="hp-repo-what">{t(repo.what)}</span>
-                          <span class="hp-repo-lang" dir="ltr">{repo.lang}</span>
-                        </a>
-                      </li>
-                    )}
-                  </For>
-                </ul>
-              </div>
               <p class="hp-links">
                 <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
                   {t("hpKofi")}
@@ -1134,6 +1102,25 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <Icon name="arrow" class="directional" />
             </a>
           </nav>
+        </section>
+        {/* the repositories, as the GitHub organization lists them (moved here from the home page, owner 2026-11-30) */}
+        <section class="container project-repos" aria-labelledby="repos-title">
+          <div class="hp-repos" data-rise>
+            <h2 id="repos-title">{t("hpRepos")}</h2>
+            <ul>
+              <For each={REPOS}>
+                {(repo) => (
+                  <li>
+                    <a href={`${GITHUB}/${repo.name}`} target="_blank" rel="noopener noreferrer">
+                      <span class="hp-repo-name" dir="ltr">{repo.name}</span>
+                      <span class="hp-repo-what">{t(repo.what)}</span>
+                      <span class="hp-repo-lang" dir="ltr">{repo.lang}</span>
+                    </a>
+                  </li>
+                )}
+              </For>
+            </ul>
+          </div>
         </section>
         {/* who builds it: volunteers, what that means, how to help, and a request for patience */}
         <section class="container volunteer-section" id="volunteers" aria-labelledby="volunteers-title">
