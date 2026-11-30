@@ -28,8 +28,8 @@
     },
     {
       "path": ".github/workflows/publish.yml",
-      "sha256": "65cd35115f3fd6af024bdeee98a5a3e57edad8d5061265481ca3d39aadb2a3da",
-      "bytes": 3758,
+      "sha256": "477d7ea74e5fadd08b7c8de0913983d7f7abfc862d153ad0c66d81d72e50a100",
+      "bytes": 3937,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -139,6 +139,12 @@
       "sha256": "7a828c91ca1f872c5cd04534b796e1abb1218e3848c069d6512770fa8b4fb787",
       "bytes": 1269,
       "category": "product-source-or-build-manifest"
+    },
+    {
+      "path": "public/0ea1fc7885f907a1c9afb97eb78fee55.txt",
+      "sha256": "5aa7b907eb8d93e20819a34ec6035c53d4dbbdc9675c0b54a35dfefb82f64031",
+      "bytes": 32,
+      "category": "reviewed-product-asset"
     },
     {
       "path": "public/apple-touch-icon.png",
@@ -1551,6 +1557,12 @@
       "category": "reviewed-build-and-ci"
     },
     {
+      "path": "scripts/indexnow.mjs",
+      "sha256": "f3877d89a20a24ec5fe5d1e4f4363221dc5349a485a4131db8b8f55885bbe4b9",
+      "bytes": 2492,
+      "category": "reviewed-build-and-ci"
+    },
+    {
       "path": "scripts/make-favicons.mjs",
       "sha256": "029cd8949c2d8a3c28c6ad24f2192bcd23d6cf9569904d3a27c2bb97f0e13a3f",
       "bytes": 3167,
@@ -1570,8 +1582,8 @@
     },
     {
       "path": "scripts/prerender.mjs",
-      "sha256": "98f2d7121357ea5d2f04eaa974e8eef84cf3877aca9369fd1a3865ee627d226b",
-      "bytes": 19900,
+      "sha256": "4bddbfd23d34f733f3895ce1e47e64b7ed50f8335014b2a76e7d0afebfc721ee",
+      "bytes": 20341,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1965,6 +1977,12 @@
       "category": "product-source-or-build-manifest"
     },
     {
+      "path": "src/search-engines.ts",
+      "sha256": "7e00bf2da6d116f53f3c4c4fc3f23e38af29cabc1683d9018650a9053b47b8fb",
+      "bytes": 1018,
+      "category": "product-source-or-build-manifest"
+    },
+    {
       "path": "src/seo.ts",
       "sha256": "e83a7adc8b816ffded28de71d84947f8ee9c7e0b5f0bb74d57abaa46f6666de2",
       "bytes": 2722,
@@ -2002,8 +2020,8 @@
     },
     {
       "path": "test/content.test.mjs",
-      "sha256": "375a116d3e4a82072e58af1fdaa11d46b8d0537fe37a8cefb2f65a0141600670",
-      "bytes": 16851,
+      "sha256": "f7c6f6f21352f626a110156f8e17a9fb55068cbed77dbb80e2f6d6f8137cab76",
+      "bytes": 17541,
       "category": "synthetic-test-source-or-fixture"
     },
     {
