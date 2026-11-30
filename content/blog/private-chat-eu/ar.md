@@ -63,4 +63,4 @@ tags: الخصوصية, اللائحة الأوروبية لحماية البي�
 
 ## جرّبه
 
-[افتح زرزور](https://app.zrzur.com) وأنشئ حسابًا. وأرسل أسئلتك عن بياناتك إلى privacy@zrzur.com. ولترى كل ما يستطيع زرزور فعله، اقرأ [زرزور بديلًا لـ Discord](/ar/blog/discord-alternative).
+[افتح زرزور](https://app.zrzur.com) وأنشئ حسابًا. وأرسل أسئلتك عن بياناتك إلى privacy@zrzur.com. ولترى كل ما يستطيع زرزور فعله، اقرأ [زرزور بديلًا لديسكورد](/ar/blog/discord-alternative).
