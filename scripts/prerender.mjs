@@ -145,6 +145,8 @@ function structured(path, code, words) {
       description: t.seoHomeBody,
       inLanguage: tagOf(code),
       license: "https://www.gnu.org/licenses/agpl-3.0.html",
+      // what people search for when they look for an app like this
+      keywords: "Discord alternative, open-source chat, group chat, voice chat, screen sharing, communities, Arabic chat app, بديل ديسكورد",
       // no Offer and no price: search engines would show it as "free", which
       // the site does not claim without the owner's word (website rule 2)
       publisher: { "@id": `${SITE}/#org` },

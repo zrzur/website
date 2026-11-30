@@ -746,22 +746,40 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             the flock writing the name on the end side, then the real window,
             wider than the page, with three notes on what you are looking at */}
         <section class="hp-hero" aria-labelledby="hero-title">
+          {/* the first screen, centred like the Discover page: the light from the
+              top, the flock over the name, what Zrzur is, the two ways in, where it
+              runs and what it promises */}
           <div class="hp-wrap hp-hero-top">
-            <div class="hp-hero-words">
-              <h1 id="hero-title">{t("hpTitle")}</h1>
-              <p class="hp-lede">{t("hpBody")}</p>
-              <div class="hp-actions">
-                <AppAction arrow={false} />
-                <a class="hp-quiet" href={href("/download")}>
-                  {t("hpOrDownload")}
-                  <Icon name="arrow" class="directional" />
-                </a>
-              </div>
-              <p class="hp-bird">{t("hpBird")}</p>
+            <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
+            <p class="hp-eyebrow">
+              <span class="hp-eyebrow-dot" aria-hidden="true" />
+              {t("hpEyebrow")}
+            </p>
+            <h1 id="hero-title">{t("hpTitle")}</h1>
+            <p class="hp-lede">{t("hpBody")}</p>
+            <div class="hp-actions">
+              <AppAction arrow={false} />
+              <a class="button hp-button-raised" href={href("/download")}>
+                <Icon name="download" />
+                {t("downloadApp")}
+              </a>
             </div>
-            <div class="hp-hero-side">
-              <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
-            </div>
+            <ul class="hp-platforms" aria-label={t("hpEyebrow")}>
+              <li><Icon name="globe" />{t("hpPlatWeb")}</li>
+              <li><Icon name="monitor" />Windows</li>
+              <li><Icon name="monitor" />macOS</li>
+              <li><Icon name="monitor" />Linux</li>
+            </ul>
+            <ul class="hp-trust">
+              <For each={["hpTrust1", "hpTrust2", "hpTrust3", "hpTrust4"] as const}>
+                {(key) => (
+                  <li>
+                    <Icon name="check" />
+                    {t(key)}
+                  </li>
+                )}
+              </For>
+            </ul>
           </div>
           <div class="hp-window" id="tour">
             <ol class="hp-notes" data-rise>
@@ -790,6 +808,25 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             </a>
           </div>
         </section>
+
+        {/* every feature in one moving row, as the chips of the list below; still when motion is reduced */}
+        <div class="hp-marquee" aria-hidden="true">
+          <For each={[0, 1]}>
+            {(row) => (
+              <div classList={{ "hp-marquee-row": true, "hp-marquee-back": row === 1 }}>
+                <For each={[0, 1]}>
+                  {() => (
+                    <div class="hp-marquee-run">
+                      <For each={(row === 0 ? [1, 2, 3, 4] : [5, 6, 7, 8]).flatMap((n) => t(`hpIx${n}L` as Label).split("|"))}>
+                        {(item) => <span dir="auto">{item}</span>}
+                      </For>
+                    </div>
+                  )}
+                </For>
+              </div>
+            )}
+          </For>
+        </div>
 
         {/* Zrzur explained from its parts: eight words, each a box */}
         <section class="hp-part hp-gl" id="basics" aria-labelledby="basics-title">
