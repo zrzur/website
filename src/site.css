@@ -4084,7 +4084,7 @@ html { scrollbar-width: none; }
   .hp-hero-stage .hp-hero-top {
     display: grid !important;
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    grid-template-areas: "title flock" "lede flock" "actions flock" "platforms flock";
+    grid-template-areas: "title flock" "lede flock" "actions flock";
     column-gap: 48px;
     align-items: start;
     justify-items: start;

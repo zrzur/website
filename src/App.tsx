@@ -762,12 +762,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                   {t("downloadApp")}
                 </a>
               </div>
-              <ul class="hp-platforms" aria-label={t("navDownload")}>
-                <li><Icon name="globe" />{t("hpPlatWeb")}</li>
-                <li><Icon name="monitor" />Windows</li>
-                <li><Icon name="monitor" />macOS</li>
-                <li><Icon name="monitor" />Linux</li>
-              </ul>
             </div>
             <div class="hp-window" id="tour">
               <div class="hp-window-shot">
