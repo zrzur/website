@@ -145,6 +145,15 @@ export function arabicMinutes(n: number, shown = String(n)): string {
 const FEATURES_POST = "/blog/everything-in-zrzur";
 const FAMILIAR_POST = "/blog/why-it-looks-familiar";
 const GITHUB = "https://github.com/zrzur";
+/** The public repositories of the GitHub organization (its README, 2026-11-30) */
+const REPOS = [
+  { name: "backend", what: "hpRepoBackend", lang: "Rust" },
+  { name: "web", what: "hpRepoWeb", lang: "Solid.js" },
+  { name: "desktop", what: "hpRepoDesktop", lang: "Electron" },
+  { name: "sdk-js", what: "hpRepoSdk", lang: "TypeScript" },
+  { name: "self-hosted", what: "hpRepoSelf", lang: "Docker" },
+  { name: "website", what: "hpRepoSite", lang: "Solid.js" },
+] as const satisfies readonly { name: string; what: Label; lang: string }[];
 
 /**
  * The site. main.tsx hands it the words of the first language (already
@@ -185,8 +194,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
 
   // dark as at build time, so the page takes the prerendered nodes over as
   // they are; the visitor's theme (set by theme.js) right after
-  const [theme, setTheme] = createSignal<"dark" | "light">("dark");
-  onMount(() => setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark"));
+  const [theme] = createSignal<"dark">("dark");
   const [menuOpen, setMenuOpen] = createSignal(false);
   const [scrolled, setScrolled] = createSignal(false);
   // only drawn while there is no app address (ZR-004): a build with
@@ -281,11 +289,13 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     }
   });
   createEffect(() => {
+    // dark only, in the app's colours (owner, 2026-11-30); an old saved
+    // "light" choice is forgotten
     document.documentElement.dataset.theme = theme();
     try {
-      localStorage.setItem("zrzur-site-theme", theme());
+      localStorage.removeItem("zrzur-site-theme");
     } catch {
-      /* optional preference */
+      /* optional */
     }
   });
   // back and forward between languages
@@ -396,18 +406,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <span class="brand-symbol" aria-hidden="true" />
         <span>{t("brand")}</span>
       </a>
-    );
-  }
-  function ThemeToggle() {
-    return (
-      <button
-        type="button"
-        class="icon-button theme-button"
-        aria-label={theme() === "dark" ? t("themeLight") : t("themeDark")}
-        onClick={() => setTheme(theme() === "dark" ? "light" : "dark")}
-      >
-        <Icon name={theme() === "dark" ? "sun" : "moon"} />
-      </button>
     );
   }
   /** A design-system menu instead of a native select: keyboard, Escape and outside click */
@@ -779,6 +777,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <Slot id="d1" hero />
             </div>
           </div>
+          {/* on a phone, the app as it looks on a phone */}
+          <div class="hp-phone-only hp-phone-hero">
+            <Slot id="m2" />
+          </div>
           <div class="hp-wrap hp-familiar">
             <p>{t("hpFamiliar")}</p>
             <a class="text-link" href={href(FAMILIAR_POST)}>
@@ -808,7 +810,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* 2: running a server. The calendar wide, the words in two columns under it */}
         <section class="hp-part" id="run" aria-labelledby="run-title">
           <figure class="hp-wrap hp-fig hp-bleed-end" data-rise>
-            <Slot id="d8" />
+            <div class="hp-desk-only">
+              <Slot id="d8" />
+            </div>
+            <div class="hp-phone-only hp-phone-fig">
+              <Slot id="m6" />
+            </div>
             <Caption n={2} text="hpEventsCap" />
           </figure>
           <div class="hp-wrap hp-cols">
@@ -880,7 +887,28 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <div class="hp-who-text">
               <p>{t("hpWhoBody1")}</p>
               <p>{t("hpWhoBody2")}</p>
+              {/* the repositories, as the GitHub organization lists them */}
+              <div class="hp-repos">
+                <h3>{t("hpRepos")}</h3>
+                <ul>
+                  <For each={REPOS}>
+                    {(repo) => (
+                      <li>
+                        <a href={`${GITHUB}/${repo.name}`} target="_blank" rel="noopener noreferrer">
+                          <span class="hp-repo-name" dir="ltr">{repo.name}</span>
+                          <span class="hp-repo-what">{t(repo.what)}</span>
+                          <span class="hp-repo-lang" dir="ltr">{repo.lang}</span>
+                        </a>
+                      </li>
+                    )}
+                  </For>
+                </ul>
+              </div>
               <p class="hp-links">
+                <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
+                  {t("hpKofi")}
+                  <Icon name="arrowDiagonal" />
+                </a>
                 <a class="text-link" href={href("/source")}>
                   {t("homeOpenSource")}
                   <Icon name="arrow" class="directional" />
@@ -1406,7 +1434,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <span class="footer-language-label" id="footer-language-label">{t("language")}</span>
               <div class="footer-controls">
                 <LanguageMenu id="footer-language" up />
-                <ThemeToggle />
               </div>
             </div>
             <div class="footer-columns">

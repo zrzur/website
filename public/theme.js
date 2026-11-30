@@ -13,8 +13,8 @@
     }
   };
 
-  // dark is the default; light only when the visitor chose it here
-  root.dataset.theme = read("zrzur-site-theme") === "light" ? "light" : "dark";
+  // the site wears the app's dark colours only (owner, 2026-11-30)
+  root.dataset.theme = "dark";
 
   // "/" + the rest of a path with no leading slashes or backslashes: a
   // target such as "//evil.com" or "/\evil.com" would leave the site

@@ -132,6 +132,11 @@ export default function LegalPage(props: { language: Language; path: string; t: 
     const [active, setActive] = createSignal(doc.sections[0]?.id ?? "");
     const [progress, setProgress] = createSignal(0);
     let article: HTMLElement | undefined;
+    let toc: HTMLDetailsElement | undefined;
+    /** On a phone the contents close again once a section is picked */
+    const picked = () => {
+      if (toc && !matchMedia("(min-width: 1001px)").matches) toc.open = false;
+    };
     onMount(() => {
       const sections = [...document.querySelectorAll<HTMLElement>(".lg-section")];
       const observer = new IntersectionObserver(
@@ -164,14 +169,31 @@ export default function LegalPage(props: { language: Language; path: string; t: 
         <div class="lg-wrap lg-layout">
           <aside class="lg-side">
             <div class="lg-side-inner">
-              <details class="lg-toc" ref={(el) => onMount(() => { if (matchMedia("(min-width: 1001px)").matches) el.open = true; })}>
-                <summary>{t("legalOnThisPage")}</summary>
+              <details class="lg-toc" ref={(el) => {
+                toc = el;
+                // open beside the text on a computer, folded into the bar on a phone
+                onMount(() => {
+                  const wide = matchMedia("(min-width: 1001px)");
+                  const fit = () => (el.open = wide.matches);
+                  fit();
+                  wide.addEventListener("change", fit);
+                  onCleanup(() => wide.removeEventListener("change", fit));
+                });
+              }}>
+                <summary>
+                  <span class="lg-toc-label">{t("legalOnThisPage")}</span>
+                  <span class="lg-toc-current" lang={shown() !== language() ? tagOf(shown()) : undefined}>
+                    <span class="lg-toc-n">{two(Math.max(0, doc.sections.findIndex((s) => s.id === active())) + 1)}</span>
+                    <span>{body(doc.sections.find((s) => s.id === active())?.title ?? doc.sections[0].title)}</span>
+                  </span>
+                  <svg class="lg-toc-chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 9s-4.419 6-6 6-6-6-6-6" /></svg>
+                </summary>
                 <nav aria-label={t("docContents")} lang={shown() !== language() ? tagOf(shown()) : undefined}>
                   <ol>
                     <For each={doc.sections}>
                       {(section, index) => (
                         <li>
-                          <a href={`#${section.id}`} aria-current={active() === section.id ? "true" : undefined}>
+                          <a href={`#${section.id}`} aria-current={active() === section.id ? "true" : undefined} onClick={picked}>
                             <span class="lg-toc-n">{two(index() + 1)}</span>
                             <span>{body(section.title)}</span>
                           </a>
@@ -186,8 +208,11 @@ export default function LegalPage(props: { language: Language; path: string; t: 
                   <Icon name="grid" />
                   {t("legalAll")}
                 </a>
-                <button type="button" onClick={() => print()}>
-                  <Icon name="download" />
+                <button type="button" class="lg-print" onClick={() => print()}>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17H5a2 2 0 0 1-2-2v-4a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v4a2 2 0 0 1-2 2h-2" />
+                    <path d="M7 8V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3M7 14h10v5a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z" />
+                  </svg>
                   {t("legalPrint")}
                 </button>
               </div>

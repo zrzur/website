@@ -104,14 +104,14 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   assert(!/filter:\s*invert/.test(await readFile(new URL("../src/site.css", import.meta.url), "utf8")));
 });
 
-test("the site has no native select and dark is the default theme", async () => {
+test("the site has no native select and is dark only", async () => {
   for (const file of ["App.tsx", "report.tsx", "legal-page.tsx"]) {
     const source = await readFile(new URL(`../src/${file}`, import.meta.url), "utf8");
     assert.doesNotMatch(source, /<select\b/, file);
   }
   const theme = await readFile(new URL("../public/theme.js", import.meta.url), "utf8");
-  // dark unless the visitor chose light here (behaviour: test/theme-script.test.mjs)
-  assert(theme.includes('=== "light" ? "light" : "dark"'));
+  // dark only, in the app's colours (owner, 2026-11-30; behaviour: test/theme-script.test.mjs)
+  assert(theme.includes('root.dataset.theme = "dark";'));
   assert.doesNotMatch(theme, /prefers-color-scheme/);
 });
 
