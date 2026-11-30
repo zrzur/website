@@ -144,8 +144,6 @@ export function arabicMinutes(n: number, shown = String(n)): string {
 /** The two posts of the 26.2.0 launch */
 const FEATURES_POST = "/blog/everything-in-zrzur";
 const FAMILIAR_POST = "/blog/why-it-looks-familiar";
-/** The post of the current release, linked from the top of the home page */
-const RELEASE_POST = "/blog/zrzur-26-3-3";
 const GITHUB = "https://github.com/zrzur";
 
 /**
@@ -751,14 +749,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-hero" aria-labelledby="hero-title">
           <div class="hp-wrap hp-hero-top">
             <div class="hp-hero-words">
-              <a class="hp-stamp" href={href(RELEASE_POST)}>
-                <span class="hp-stamp-dot" aria-hidden="true" />
-                <span>{t("heroRelease")}</span>
-                <span class="hp-stamp-link">
-                  {t("heroReleaseLink")}
-                  <Icon name="arrow" class="directional" />
-                </span>
-              </a>
               <h1 id="hero-title">{t("hpTitle")}</h1>
               <p class="hp-lede">{t("hpBody")}</p>
               <div class="hp-actions">

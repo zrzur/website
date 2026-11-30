@@ -3688,17 +3688,6 @@ html { scrollbar-width: none; }
 .hp-hero { padding-block-start: calc(var(--header) + clamp(28px, 5vw, 72px)); }
 .hp-hero-top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; }
 .hp-hero-words { display: flex; flex-direction: column; align-items: flex-start; }
-.hp-stamp {
-  display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;
-  margin-block-end: 32px; padding: 6px 12px 6px 10px;
-  border: 1px solid var(--z-border); border-radius: 999px;
-  font-size: 14px; color: var(--z-text-2);
-  transition: border-color 160ms, color 160ms;
-}
-.hp-stamp:hover { border-color: var(--z-border-strong); color: var(--z-title); }
-.hp-stamp-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--z-online); box-shadow: 0 0 0 4px color-mix(in srgb, var(--z-online) 18%, transparent); }
-.hp-stamp-link { display: inline-flex; align-items: center; gap: 4px; color: var(--z-action-text); font-weight: 600; }
-.hp-stamp-link svg { width: 14px; height: 14px; }
 .hp h1 { font-size: clamp(40px, 5.6vw, 80px); line-height: 1.02; max-width: 12ch; }
 :root:lang(ar) .hp h1, [dir="rtl"] .hp h1 { line-height: 1.25; max-width: 12ch; }
 .hp-lede { margin-block-start: 28px; font-size: clamp(18px, 1.5vw, 20px) !important; max-width: 48ch !important; }
