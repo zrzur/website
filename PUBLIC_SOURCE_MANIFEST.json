@@ -1816,8 +1816,8 @@
     },
     {
       "path": "src/policies/community-guidelines.ts",
-      "sha256": "18e82eedffd316b3d41bad93cdccdb73a7218cf60aafa0c4183bf39ae57ea501",
-      "bytes": 34289,
+      "sha256": "e1a7fba9c3d4b67c7b07995baccb4059ae90a4a9b412cdbb0f2708393ed3dd19",
+      "bytes": 34383,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1828,8 +1828,8 @@
     },
     {
       "path": "src/policies/creator-terms.ts",
-      "sha256": "0bd11ea542cd72278b1f094d6a9b37c44383fa417d9e5558452d07f1b58010e4",
-      "bytes": 31348,
+      "sha256": "142dbda25d09d6f7e89808bc5375c75ca6bc501278b461b0f68d3f036056aed9",
+      "bytes": 31434,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1840,8 +1840,8 @@
     },
     {
       "path": "src/policies/discover-guidelines.ts",
-      "sha256": "8eff4111bcd6ed9877a87f628ea61d75d682dff0e38d23c57a8b4e8355673183",
-      "bytes": 17411,
+      "sha256": "025a5c2dfca0540cab044918596164be2ecb76d64cb228b6513c5e936bf7b8d8",
+      "bytes": 17508,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1858,20 +1858,20 @@
     },
     {
       "path": "src/policies/paid-services.ts",
-      "sha256": "279b0e3ffddece18449fd93ce3ee19d2c8dc5354be5ce1bdd03169747c22a803",
-      "bytes": 24333,
+      "sha256": "10d927e13266364161cc6acd3d44ad212ce2604abdd295257992d833cae0974d",
+      "bytes": 24335,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/privacy.ts",
-      "sha256": "914adcb7ee769dad25205b1660edcf514a20b1b1c97c17e67686c5e9dcd64f97",
-      "bytes": 153454,
+      "sha256": "2afe5a43655b1d96390193cbfc721dbcda20de25bb22813e3a40f2161f2d2e39",
+      "bytes": 153547,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/server-owner-rules.ts",
-      "sha256": "0b4d80656cf9c142fc7c2f8230bf55776b52f799da2be7fe7dd2d87b0cadbae3",
-      "bytes": 17299,
+      "sha256": "f94e079a33b11f1496aa69db60fe81f94878ea6309d84f7ea54e7222fcecbe7a",
+      "bytes": 17301,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1882,8 +1882,8 @@
     },
     {
       "path": "src/policies/terms.ts",
-      "sha256": "d1b0f24a2663c95307b6fad388953aa0730dc9145b0605e069b9f42d5a0e9c13",
-      "bytes": 38283,
+      "sha256": "5a6c1e962da9494facfe77910ee21368f2ef38a423b8724b76571a72838ea257",
+      "bytes": 38968,
       "category": "product-source-or-build-manifest"
     },
     {
