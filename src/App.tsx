@@ -882,27 +882,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </For>
         </div>
 
-        {/* Zrzur explained from its parts: eight words, each a box */}
-        <section class="hp-part hp-gl" id="basics" aria-labelledby="basics-title">
-          <div class="hp-wrap">
-            <div class="hp-head">
-              <h2 id="basics-title">{t("hpGlTitle")}</h2>
-              <p>{t("hpGlBody")}</p>
-            </div>
-            {/* a plain glossary: the word, then what it means, one line each */}
-            <dl class="hp-gl-list" data-rise>
-              <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
-                {(n) => (
-                  <div>
-                    <dt>{t(`hpGl${n}T` as Label)}</dt>
-                    <dd>{t(`hpGl${n}B` as Label)}</dd>
-                  </div>
-                )}
-              </For>
-            </dl>
-          </div>
-        </section>
-
         {/* every feature, grouped as in the app */}
         <section class="hp-part hp-ix" id="everything" aria-labelledby="everything-title">
           <div class="hp-wrap">
