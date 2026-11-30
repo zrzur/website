@@ -1660,8 +1660,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "889f2d4177566b3f5af98e9aab15cf0559e91ee261d40e3b8f139825e5ef019e",
-      "bytes": 66673,
+      "sha256": "b358bac6b97af875f88616df9c807e9b87b94995f07685f63bfebebc35edf794",
+      "bytes": 66815,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1990,8 +1990,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "923c347454f5a8c77529430a37bcf5c837c5fe3e75e18608599fca3abeeba4a3",
-      "bytes": 148824,
+      "sha256": "3344dbdd3a6c5ab1f7e28bf2fc53030e8f6892155d42a44d00a4ce785ef20cfa",
+      "bytes": 150228,
       "category": "product-source-or-build-manifest"
     },
     {
