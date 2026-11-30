@@ -4067,3 +4067,33 @@ html { scrollbar-width: none; }
   .hp-lang-phones .product-shot:nth-child(2) { transform: translateY(18px) !important; }
   .hp-lang { padding-block-end: 18px; }
 }
+
+/* every resting box in the site's panel colour; the lighter raised colour
+   only on hover or when open (owner, 2026-11-30: the language box was lighter
+   than the other boxes) */
+.footer-controls .language-button { background: var(--z-nav) !important; }
+.footer-controls .language-button:hover,
+.footer-controls .language-button[aria-expanded="true"] { background: var(--z-raised) !important; }
+.feature-row > ul > li { background: var(--z-nav); }
+.hp-repo-lang { background: var(--z-frame); border: 1px solid var(--z-border); }
+.language-list { background: var(--z-nav) !important; border-radius: 14px !important; }
+.language-option { border-radius: 10px !important; }
+.language-option.is-focus { background: var(--z-raised) !important; }
+
+/* who builds it: a day, to scale (owner, 2026-11-30: make it clear how the project is built) */
+.hp .hp-who-lead { color: var(--z-title); font-size: 19px; font-weight: 600; }
+.hp-day { display: flex; gap: 6px; margin: 4px 0 6px; padding: 0; list-style: none; }
+.hp-day li { flex: var(--h) 1 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.hp-day-bar { height: 14px; border-radius: 999px; background: var(--z-raised); }
+.hp-day-school .hp-day-bar { background: var(--z-selected); }
+.hp-day-zrzur .hp-day-bar { background: var(--z-action); box-shadow: 0 0 18px -2px color-mix(in srgb, var(--z-action) 70%, transparent); }
+.hp-day strong { font-size: 15px; color: var(--z-title); }
+.hp-day-zrzur strong { color: var(--z-action-text); }
+.hp-day-time { font-size: 13px; color: var(--z-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hp .hp-who-cost { padding: 14px 16px; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-nav); color: var(--z-text); font-size: 16px; }
+.hp .hp-who-small { font-size: 14.5px; color: var(--z-muted); }
+@media (max-width: 720px) {
+  .hp-day { gap: 4px; }
+  .hp-day strong { font-size: 14px; }
+  .hp-day-time { font-size: 11.5px; }
+}

@@ -908,8 +908,28 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           <div class="hp-wrap hp-who-inner">
             <h2 id="open-title">{t("hpWhoTitle")}</h2>
             <div class="hp-who-text">
-              <p>{t("hpWhoBody1")}</p>
-              <p>{t("hpWhoBody2")}</p>
+              <p class="hp-who-lead">{t("hpWhoLead")}</p>
+              {/* the day, to scale: work, school, then the hours that are left for Zrzur */}
+              <ol class="hp-day" aria-label={t("hpWhoLead")}>
+                <li class="hp-day-work" style={{ "--h": "11" }}>
+                  <span class="hp-day-bar" />
+                  <strong>{t("hpDay1")}</strong>
+                  <span class="hp-day-time" dir="ltr">06:00 – 17:00</span>
+                </li>
+                <li class="hp-day-school" style={{ "--h": "5" }}>
+                  <span class="hp-day-bar" />
+                  <strong>{t("hpDay2")}</strong>
+                  <span class="hp-day-time" dir="ltr">17:00 – 22:00</span>
+                </li>
+                <li class="hp-day-zrzur" style={{ "--h": "3.5" }}>
+                  <span class="hp-day-bar" />
+                  <strong>{t("hpDay3")}</strong>
+                  <span class="hp-day-time">{t("hpDayAfter")}</span>
+                </li>
+              </ol>
+              <p class="hp-who-cost">{t("hpWhoCost")}</p>
+              <p>{t("hpWhoPromise")}</p>
+              <p class="hp-who-small">{t("hpWhoBody2")}</p>
               <p class="hp-links">
                 <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
                   {t("hpKofi")}
