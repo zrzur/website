@@ -1750,8 +1750,8 @@
     },
     {
       "path": "src/legal-page.tsx",
-      "sha256": "a63c5d05737c4568defd61adc71da0cb9d8cc2cf2b9974b2720ed89ac12a9380",
-      "bytes": 15819,
+      "sha256": "b81637212d44652fc0ec1680c26b37777f6e2514ae0101dccc4d9b42e1a5da75",
+      "bytes": 16049,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1984,8 +1984,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "370edcd31271c42a421d1faf9bdcea2f801ba41cd5f68a4b289adab910c653fd",
-      "bytes": 172951,
+      "sha256": "60944f228617ef920d214bddb3829891f1442c9641efe9c457e9d4bf700af731",
+      "bytes": 174412,
       "category": "product-source-or-build-manifest"
     },
     {
