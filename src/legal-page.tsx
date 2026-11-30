@@ -58,7 +58,9 @@ function arabicMinutes(n: number): string {
   if (n === 1) return "دقيقة واحدة";
   if (n === 2) return "دقيقتان";
   const rest = n % 100;
-  return rest >= 3 && rest <= 10 ? `${n} دقائق` : `${n} دقيقة`;
+  // the same Arabic-Indic digits as the date beside it
+  const shown = n.toLocaleString("ar-EG");
+  return rest >= 3 && rest <= 10 ? `${shown} دقائق` : `${shown} دقيقة`;
 }
 
 /** Two digits, the way the sections are numbered */

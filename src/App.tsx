@@ -914,7 +914,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <p class="hp-links">
                 <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
                   {t("hpKofi")}
-                  <Icon name="arrowDiagonal" />
+                  <Icon name="arrowDiagonal" class="directional" />
                 </a>
                 <a class="text-link" href={href("/source")}>
                   {t("homeOpenSource")}
@@ -922,7 +922,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 </a>
                 <a class="text-link" href={GITHUB} target="_blank" rel="noopener noreferrer">
                   {t("openGithub")}
-                  <Icon name="arrowDiagonal" />
+                  <Icon name="arrowDiagonal" class="directional" />
                 </a>
                 <a class="text-link" href={href("/project#volunteers")}>
                   {t("volunteerMore")}
@@ -1075,7 +1075,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <p>
               <a class="text-link" href={GITHUB} target="_blank" rel="noopener noreferrer">
                 {t("openGithub")}
-                <Icon name="arrowDiagonal" />
+                <Icon name="arrowDiagonal" class="directional" />
               </a>
             </p>
             <p>{t("volunteerRespect")}</p>
@@ -1181,7 +1181,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             </p>
             <a class="text-link" href={RELEASE_PAGE} target="_blank" rel="noopener noreferrer">
               {t("dlRelease")}
-              <Icon name="arrowDiagonal" />
+              <Icon name="arrowDiagonal" class="directional" />
             </a>
           </div>
         </section>

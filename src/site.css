@@ -4114,3 +4114,20 @@ html { scrollbar-width: none; }
 /* the three phones: more air between them (owner, 2026-11-30) */
 .hp-lang-phones { gap: clamp(28px, 5vw, 64px) !important; width: min(100%, 760px) !important; }
 @media (max-width: 720px) { .hp-lang-phones { gap: 16px !important; padding-inline: 6px !important; } }
+
+/* small details from the audit (2026-11-30) */
+/* the languages title: one line where it fits, never cut off */
+.hp-lang-words h2 { white-space: normal !important; text-wrap: balance; }
+[dir="rtl"] .hp-lang-words h2 { white-space: nowrap !important; }
+/* numbers start on the same side as their labels */
+.hp-stats dt { text-align: start; }
+[dir="rtl"] .hp-stats dt { direction: ltr; text-align: right; }
+/* the legal help cards: addresses on the same side as their lines */
+[dir="rtl"] .lg-help-grid strong { text-align: right; }
+/* headings that broke into short stacks */
+.hp-faq-grid h2 { max-width: 16ch !important; text-wrap: balance; }
+/* "Open Zrzur" in the header is the one solid raspberry action, scrolled or not */
+.header-cta .button { background: var(--z-action) !important; color: var(--z-on-action) !important; border-color: transparent !important; }
+.header-cta .button:hover { background: var(--z-action-hover) !important; }
+/* version names such as AGPL-3.0 never break at their hyphen */
+.lg-text, .hp p { hyphens: manual; }
