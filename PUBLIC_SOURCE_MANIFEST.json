@@ -1864,8 +1864,8 @@
     },
     {
       "path": "src/policies/privacy.ts",
-      "sha256": "2afe5a43655b1d96390193cbfc721dbcda20de25bb22813e3a40f2161f2d2e39",
-      "bytes": 153547,
+      "sha256": "fce31a12d0b0ac480e352635e2a6b60034656d98404ead25582ab0d893062c7f",
+      "bytes": 154505,
       "category": "product-source-or-build-manifest"
     },
     {
