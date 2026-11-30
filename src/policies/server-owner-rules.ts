@@ -1,6 +1,7 @@
-import { doc, list, para, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
-export const serverOwnerRules = doc({
+// 30 November 2026: screening blocks polls, not direct messages, and has no questions; only channels can be marked as mature
+export const serverOwnerRules = revisedOn(REVISION_2026_11_30, doc({
   slug: "server-owner-rules",
   group: "servers",
   title: { en: "Server Owner Rules", ar: "قواعد مالكي السيرفرات",
@@ -38,7 +39,7 @@ export const serverOwnerRules = doc({
           "Write the rules in the main language of your Server. Tell members when you change them in an important way.",
         ),
         ar: para(
-          "يجب أن تكون لكل سيرفر عام، أو مُدرج في «اكتشف»، أو يزيد عدد أعضائه على 50، قواعد مكتوبة. اجعلها قصيرة وواضحة. ويجوز أن تكون قواعدك أشدّ من قواعدنا، لكنها لا يجوز أبدًا أن تسمح بما تحظره سياساتنا.",
+          "يجب أن تكون لكل سيرفر عام، أو مُدرج في «اكتشف»، أو يزيد عدد أعضائه على ٥٠، قواعد مكتوبة. اجعلها قصيرة وواضحة. ويجوز أن تكون قواعدك أشدّ من قواعدنا، لكنها لا يجوز أبدًا أن تسمح بما تحظره سياساتنا.",
           "اكتب القواعد باللغة الرئيسية لسيرفرك، وأخبر الأعضاء عند تغييرها تغييرًا مهمًا.",
         ),
         de: para(
@@ -54,24 +55,24 @@ export const serverOwnerRules = doc({
         en: para(
           "When a Server owner turns on rules screening, Zrzur shows the server rules to every member who joins after that, and they must accept them before they can post:",
           list(
-            "new members can read the Server's public channels, but cannot send messages, react, join voice or send direct messages through the Server until they accept the server rules;",
-            "you may add simple questions, but do not ask for passwords, ID documents, phone numbers or other sensitive personal data.",
+            "new members can read the Server's public channels, but cannot send messages, react, vote in polls or join voice until they accept the server rules;",
+            "screening has no questions of its own. If you use questions in the Lobby, do not ask for passwords, ID documents, phone numbers or other sensitive personal data.",
           ),
           "Rules screening is your choice, and we recommend it for every public Server. Members who do not accept can leave at any time.",
         ),
         ar: para(
           "عندما يفعّل مالك السيرفر فحص القواعد، يعرض زرزور قواعد السيرفر على كل عضو ينضم بعد ذلك، ويجب عليه قبولها قبل أن يتمكّن من النشر:",
           list(
-            "يستطيع الأعضاء الجدد قراءة القنوات العامة في السيرفر، لكنهم لا يستطيعون إرسال الرسائل أو التفاعل أو الانضمام إلى الصوت أو إرسال رسائل خاصة عبر السيرفر حتى يقبلوا قواعده؛",
-            "يجوز لك إضافة أسئلة بسيطة، لكن لا تطلب كلمات المرور أو وثائق الهوية أو أرقام الهواتف أو غيرها من البيانات الشخصية الحساسة.",
+            "يستطيع الأعضاء الجدد قراءة القنوات العامة في السيرفر، لكنهم لا يستطيعون إرسال الرسائل أو التفاعل أو التصويت في الاستطلاعات أو الانضمام إلى الصوت حتى يقبلوا قواعده؛",
+            "لا يتضمن الفحص أسئلة خاصة به. وإن استخدمت أسئلة في الردهة، فلا تطلب كلمات المرور أو وثائق الهوية أو أرقام الهواتف أو غيرها من البيانات الشخصية الحساسة.",
           ),
           "فحص القواعد اختيارك، وننصح به لكل سيرفر عام. ويستطيع من لا يقبل القواعد المغادرة في أي وقت.",
         ),
         de: para(
           "Wenn ein Serverinhaber die Regelprüfung einschaltet, zeigt Zrzur die Serverregeln jedem Mitglied, das danach beitritt, und es muss sie annehmen, bevor es Beiträge schreiben kann:",
           list(
-            "neue Mitglieder können die öffentlichen Kanäle des Servers lesen, aber keine Nachrichten senden, nicht reagieren, keinem Sprachkanal beitreten und über den Server keine Direktnachrichten senden, bis sie die Serverregeln annehmen;",
-            "du darfst einfache Fragen hinzufügen, aber frage nicht nach Passwörtern, Ausweisdokumenten, Telefonnummern oder anderen sensiblen personenbezogenen Daten.",
+            "neue Mitglieder können die öffentlichen Kanäle des Servers lesen, aber keine Nachrichten senden, nicht reagieren, nicht an Umfragen teilnehmen und keinem Sprachkanal beitreten, bis sie die Serverregeln annehmen;",
+            "die Prüfung hat keine eigenen Fragen. Wenn du Fragen in der Lobby verwendest, frage nicht nach Passwörtern, Ausweisdokumenten, Telefonnummern oder anderen sensiblen personenbezogenen Daten.",
           ),
           "Die Regelprüfung ist deine Entscheidung; wir empfehlen sie für jeden öffentlichen Server. Wer nicht annimmt, kann jederzeit gehen.",
         ),
@@ -108,9 +109,9 @@ export const serverOwnerRules = doc({
       "mature",
       { en: "Mature channels and age", ar: "قنوات البالغين والعمر", de: "Kanäle für Erwachsene und Alter" },
       {
-        en: "Content for adults only is allowed only in channels or Servers you mark as mature, and pornography is not allowed anywhere (see the Community Guidelines). For now, these are closed to everyone, because a stated age is not proof of age. Mark them before posting such content, and never use mature content in your Server name, icon, banner, invite page or public channels. If your Server is clearly aimed at minors, it must not have mature channels.",
-        ar: "يُسمح بالمحتوى المخصّص للبالغين فقط في القنوات أو السيرفرات التي تحدّدها كمحتوى للبالغين، ولا يُسمح بالمواد الإباحية في أي مكان (راجع إرشادات المجتمع). وهي مغلقة أمام الجميع حاليًا، لأن العمر المصرَّح به ليس إثباتًا للعمر. حدّدها قبل نشر هذا المحتوى، ولا تستخدم أبدًا محتوى البالغين في اسم سيرفرك أو أيقونته أو غلافه أو صفحة دعوته أو قنواته العامة. وإذا كان سيرفرك موجّهًا بوضوح إلى القاصرين، فلا يجوز أن يحتوي على قنوات للبالغين.",
-        de: "Inhalte nur für Erwachsene sind nur in Kanälen oder Servern erlaubt, die du als nur für Erwachsene markierst, und Pornografie ist nirgends erlaubt (siehe die Community-Richtlinien). Sie sind vorerst für alle geschlossen, weil eine Altersangabe kein Altersnachweis ist. Markiere sie, bevor du solche Inhalte veröffentlichst, und verwende niemals Inhalte für Erwachsene in deinem Servernamen, Symbol, Banner, deiner Einladungsseite oder in öffentlichen Kanälen. Richtet sich dein Server erkennbar an Minderjährige, darf er keine Kanäle für Erwachsene haben.",
+        en: "Content for adults only is allowed only in channels you mark as mature, and pornography is not allowed anywhere (see the Community Guidelines). For now, these are closed to everyone, because a stated age is not proof of age. Mark them before posting such content, and never use mature content in your Server name, icon, banner, invite page or public channels. If your Server is clearly aimed at minors, it must not have mature channels.",
+        ar: "يُسمح بالمحتوى المخصّص للبالغين فقط في القنوات التي تحدّدها كمحتوى للبالغين، ولا يُسمح بالمواد الإباحية في أي مكان (راجع إرشادات المجتمع). وهي مغلقة أمام الجميع حاليًا، لأن العمر المصرَّح به ليس إثباتًا للعمر. حدّدها قبل نشر هذا المحتوى، ولا تستخدم أبدًا محتوى البالغين في اسم سيرفرك أو أيقونته أو غلافه أو صفحة دعوته أو قنواته العامة. وإذا كان سيرفرك موجّهًا بوضوح إلى القاصرين، فلا يجوز أن يحتوي على قنوات للبالغين.",
+        de: "Inhalte nur für Erwachsene sind nur in Kanälen erlaubt, die du als nur für Erwachsene markierst, und Pornografie ist nirgends erlaubt (siehe die Community-Richtlinien). Sie sind vorerst für alle geschlossen, weil eine Altersangabe kein Altersnachweis ist. Markiere sie, bevor du solche Inhalte veröffentlichst, und verwende niemals Inhalte für Erwachsene in deinem Servernamen, Symbol, Banner, deiner Einladungsseite oder in öffentlichen Kanälen. Richtet sich dein Server erkennbar an Minderjährige, darf er keine Kanäle für Erwachsene haben.",
       },
     ),
     section(
@@ -177,4 +178,4 @@ export const serverOwnerRules = doc({
       },
     ),
   ],
-});
+}));

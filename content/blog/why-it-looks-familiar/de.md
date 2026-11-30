@@ -71,7 +71,7 @@ Sprache ist ein zentraler Teil von Zrzur. Du betrittst einen Kanal und redest mi
 
 Wenn du einen Server leitest, helfen dir Rollen und Rechte, deine Community zu ordnen und festzulegen, wer Kanäle sehen und wer sie verwalten darf.
 
-Andere Dinge entwickeln und testen wir gerade, etwa Events, Werkzeuge zum Ordnen von Inhalten, mehr Möglichkeiten zur persönlichen Gestaltung und einen einfacheren Umzug für ganze Communities.
+Manches, was wir versprochen haben, ist schon da, etwa Events und der Umzug einer Community von Discord, und wir bauen weiter an Werkzeugen zum Ordnen von Inhalten und an mehr Möglichkeiten zur persönlichen Gestaltung.
 
 Aber hier wollen wir ehrlich sein: Nicht jede Funktion, an der wir arbeiten, ist schon für alle bereit. Manchmal müssen wir eine Funktion vorübergehend abschalten, um ihre Fehler zu beheben und sicherzugehen, dass sie richtig funktioniert.
 

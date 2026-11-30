@@ -33,7 +33,7 @@ Dann füge **Interessen-Rollen** hinzu, die Themenkanäle freischalten, zum Beis
 
 ## 4. Bau deine Lobby
 
-Die **Lobby** ist die Willkommensseite deines Servers. Ist sie an, sehen alle eine Lobby-Zeile, und der Server **öffnet sich darauf**. Unter **Servereinstellungen › Beitritt**, beim Lobby-Design, wählst du **Farben und Aufbau**, einen **Willkommenstext**, **Buttons** zu deinen wichtigsten Kanälen, deine **Fragen** und dein **Team**. Abschnitte ohne Inhalt bleiben von selbst ausgeblendet, du kannst also nur mit einem Willkommenstext anfangen.
+Die **Lobby** ist die Willkommensseite deines Servers. Ist sie an, sehen alle eine Lobby-Zeile, und der Server **öffnet sich darauf**. Unter **Servereinstellungen › Lobby** wählst du **Farben und Aufbau**, einen **Willkommenstext**, **Buttons** zu deinen wichtigsten Kanälen, deine **Fragen** und dein **Team**. Abschnitte ohne Inhalt bleiben von selbst ausgeblendet, du kannst also nur mit einem Willkommenstext anfangen.
 
 ## 5. Stell Willkommensfragen
 
@@ -62,7 +62,7 @@ Erstelle im Servermenü einen **Einladungslink**. Er sieht aus wie `zrzur.cc/dei
 
 ## 9. Werde in Entdecken gefunden
 
-**Entdecken** listet öffentliche Server nach Thema, und die Leute treten mit einem Klick bei, nachdem sie die Seite deines Servers gelesen haben. Du beantragst die Aufnahme unter **Servereinstellungen › Übersicht**. Entdecken listet nur Server, deren Besitzer darum gebeten haben, und das Zrzur-Team prüft jeden vorher.
+**Entdecken** listet öffentliche Server nach Thema, und die Leute treten mit einem Klick bei, nachdem sie die Seite deines Servers gelesen haben. Als Besitzer beantragst du die Aufnahme unter **Servereinstellungen › Entdecken**. Entdecken listet nur Server, deren Besitzer darum gebeten haben, und das Zrzur-Team prüft jeden vorher.
 
 ## 10. Sieh zu, wie er wächst
 

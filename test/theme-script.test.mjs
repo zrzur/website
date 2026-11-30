@@ -69,9 +69,10 @@ test("an English address sends a visitor of another language to their own addres
 });
 
 test("the theme and direction are set before the paint", () => {
-  const light = run({ pathname: "/ar/", saved: { "zrzur-site-theme": "light" } });
-  assert.equal(light.document.documentElement.dataset.theme, "light");
-  assert.equal(light.document.documentElement.dir, "rtl");
+  // dark only, in the app's colours (owner, 2026-11-30): an old saved "light" is ignored
+  const saved = run({ pathname: "/ar/", saved: { "zrzur-site-theme": "light" } });
+  assert.equal(saved.document.documentElement.dataset.theme, "dark");
+  assert.equal(saved.document.documentElement.dir, "rtl");
   assert.equal(run({ pathname: "/zh/" }).document.documentElement.lang, "zh-Hans");
   assert.equal(run({}).document.documentElement.dataset.theme, "dark");
 });
@@ -92,8 +93,9 @@ test("the shown shade of the first picture is preloaded, the other never", () =>
   assert.deepEqual(dark.map((n) => n.href ?? n.imagesrcset), ["/d-phone.avif", "/d-1152.avif 1152w, /d-2304.avif 2304w"]);
   assert(dark.every((n) => n.fetchpriority === "high" && n.type === "image/avif" && n.media));
   assert.equal(dark[1].imagesizes, "100vw");
-  const light = images(run({ pathname: "/fr/", saved: { "zrzur-site-theme": "light" }, meta: { "zrzur-hero": hero } }));
-  assert.deepEqual(light.map((n) => n.href), ["/l-phone.avif"]);
+  // the site is dark only, so a saved "light" still preloads the dark picture
+  const saved = images(run({ pathname: "/fr/", saved: { "zrzur-site-theme": "light" }, meta: { "zrzur-hero": hero } }));
+  assert.deepEqual(saved.map((n) => n.href ?? n.imagesrcset), ["/d-phone.avif", "/d-1152.avif 1152w, /d-2304.avif 2304w"]);
   // a visitor being sent to their own address preloads nothing here
   assert.equal(images(run({ pathname: "/", languages: ["de"], meta: { "zrzur-hero": hero } })).length, 0);
 });

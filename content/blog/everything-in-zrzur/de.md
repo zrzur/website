@@ -1,11 +1,11 @@
 ---
 title: Zrzur von A bis Z: die Idee und alle Funktionen
-summary: Was Zrzur ist, warum es vertraut aussieht, und jede Funktion von Version 26.2.0, von Servern und Sprache bis zu Events, Moderation, Bots und Arabisch.
+summary: Was Zrzur ist, warum es vertraut aussieht, und jede Funktion von Zrzur 26.3.3, von Servern und Sprache bis zu Events, Moderation, Bots und Arabisch.
 date: 2026-11-20
 cover: /blog/everything-in-zrzur/cover.jpg
-tags: Zrzur 26.2.0, Funktionen, Anleitung, Discord-Alternative, Open Source
+tags: Zrzur 26.3.3, Funktionen, Anleitung, Discord-Alternative, Open Source
 ---
-Zrzur (زرزور, arabisch für Star, den Vogel) ist ein Ort, an dem Freunde und Communities reden: im Text, per Sprache und auf einem geteilten Bildschirm. Version 26.2.0 ist die erste offizielle Version. Diese Anleitung erklärt die Idee dahinter und geht dann Schritt für Schritt durch alles, was du damit machen kannst.
+Zrzur (زرزور, arabisch für Star, den Vogel) ist ein Ort, an dem Freunde und Communities reden: im Text, per Sprache und auf einem geteilten Bildschirm. Diese Anleitung erklärt die Idee dahinter und geht dann Schritt für Schritt durch alles, was du damit machen kannst.
 
 ## Die Idee
 
@@ -89,7 +89,7 @@ Unter **„Entdecken“** stehen die öffentlichen Server. Stöbere nach Thema o
 
 Zu deinem **Profil** gehören ein Banner, deine Abzeichen und die Konten, die du verknüpfen möchtest, etwa Steam. **Zrzur Designs** bietet Profildesigns und Rahmen um dein Profilbild; sie erscheinen in deinem Profil und neben deinem Namen.
 
-In den Einstellungen wählst du ein **dunkles oder helles Theme** und eine **Akzentfarbe**. Fast jede Aktion hat ein **Tastenkürzel**; mit Strg+/ siehst du alle.
+In den Einstellungen wählst du ein **dunkles oder helles Theme** und eine **Akzentfarbe**. Fast jede Aktion hat ein **Tastenkürzel**; mit Strg+/ (auf dem Mac Cmd+/) siehst du alle.
 
 ## Daten sparen
 
@@ -97,7 +97,7 @@ Bei einer langsamen oder teuren Verbindung schaltest du in den Einstellungen **�
 
 ## Bots und Entwickler
 
-Bots können Mitglieder begrüßen, Spiele leiten oder Neuigkeiten posten. Zrzur hat einen eigenen Spiele-Bot, **Game Hall**. Mit **Webhooks** kann ein anderer Dienst in einen Kanal posten.
+Bots können Mitglieder begrüßen, Fragen beantworten oder Neuigkeiten posten. Mit **Webhooks** kann ein anderer Dienst in einen Kanal posten.
 
 Wenn du selbst einen Bot bauen willst, findest du im Entwicklerportal unter [developers.zrzur.com](https://developers.zrzur.com/) Anleitungen, die vollständige API-Referenz und Beispiele; das offizielle JavaScript-SDK gibt es auf npm als `@zrzur/sdk`.
 

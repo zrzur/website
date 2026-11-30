@@ -1,10 +1,10 @@
-import { doc, list, para, REVISION_2026_11_15, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
 // Text in square brackets is still to be supplied.
 
 // 15 November 2026: report data purposes, CSAM retention, voluntary appeals, transparency report (legal audit);
 // plugins are not offered, the Plugin Policy was withdrawn
-export const enforcementAppeals = revisedOn(REVISION_2026_11_15, doc({
+export const enforcementAppeals = revisedOn(REVISION_2026_11_30, doc({
   slug: "enforcement-appeals",
   group: "everyone",
   title: { en: "Enforcement and Appeals", ar: "الإنفاذ والاعتراض",
@@ -25,7 +25,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_11_15, doc({
             "Server moderation: Server owners and their moderators enforce their own server rules inside their Server (for example, deleting messages, timing out or banning members). Their decisions are theirs; contact the Server's staff first.",
             "Zrzur moderation: our safety team enforces the Terms of Service and the Community Guidelines across the whole Service, including in private messages when they are reported.",
           ),
-          "We find problems mainly through user reports and legal notices, and through our own review. Two automated tools exist. Server owners can turn on AutoMod, which acts in their Server on rules they set. The Zrzur team keeps a list of blocked words that is checked when you change public profile text; a match stops the change and tells you why. We do not scan messages or direct messages automatically.",
+          "We find problems mainly through user reports and legal notices, and through our own review. Some checks run automatically. Links in messages, including direct messages, are checked against lists of known scam and phishing sites, and a message with such a link is not sent. Uploaded designs and effects are checked for flashing and other file problems before they go live. The Zrzur team keeps a list of blocked words that is checked when you change public profile text; a match stops the change and tells you why. A third violation after two warnings leads to an automatic ban, as the Community Guidelines explain. Server owners can turn on AutoMod, which acts in their Server on rules they set. Apart from the link check, we do not scan the content of messages or direct messages automatically.",
           "We do not read private conversations unless they are reported to us, or the law requires it, or we need to investigate a serious security problem.",
         ),
         ar: para(
@@ -34,7 +34,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_11_15, doc({
             "إشراف السيرفر: يطبّق مالكو السيرفرات ومشرفوهم قواعد سيرفراتهم داخلها (كحذف الرسائل أو الإسكات المؤقت أو حظر الأعضاء). والقرار في ذلك لهم، فتواصل أولًا مع فريق إدارة السيرفر.",
             "إشراف زرزور: يطبّق فريق السلامة لدينا شروط الخدمة وإرشادات المجتمع في الخدمة كلها، ومنها الرسائل الخاصة عند الإبلاغ عنها.",
           ),
-          "نكتشف المشكلات أساسًا عبر بلاغات المستخدمين والإشعارات القانونية ومراجعتنا نحن. توجد أداتان آليتان. يمكن لمالكي السيرفرات تفعيل AutoMod، الذي يعمل في سيرفراتهم وفق قواعد يضعونها. ويدير فريق زرزور قائمة كلمات محظورة تُفحص عند تغيير نص الملف الشخصي العام؛ وإذا وُجدت كلمة منها يتوقف التغيير ونخبرك بالسبب. ولا نفحص الرسائل ولا الرسائل المباشرة آليًا.",
+          "نكتشف المشكلات أساسًا عبر بلاغات المستخدمين والإشعارات القانونية ومراجعتنا نحن. وتجري بعض الفحوص آليًا: تُفحص الروابط في الرسائل، ومنها الرسائل المباشرة، مقابل قوائم مواقع الاحتيال والتصيّد المعروفة، ولا تُرسَل الرسالة التي تحتوي رابطًا كهذا. وتُفحص التصاميم والمؤثرات المرفوعة بحثًا عن الوميض وعن مشكلات أخرى في الملف قبل نشرها. ويدير فريق زرزور قائمة كلمات محظورة تُفحص عند تغيير نص الملف الشخصي العام؛ وإذا وُجدت كلمة منها يتوقف التغيير ونخبرك بالسبب. والمخالفة الثالثة بعد تحذيرين تؤدي إلى حظر تلقائي، كما توضّح إرشادات المجتمع. ويمكن لمالكي السيرفرات تفعيل AutoMod، الذي يعمل في سيرفراتهم وفق قواعد يضعونها. وباستثناء فحص الروابط، لا نفحص محتوى الرسائل ولا الرسائل المباشرة آليًا.",
           "لا نقرأ المحادثات الخاصة إلا إذا أُبلغنا عنها، أو أوجب القانون ذلك، أو احتجنا إلى التحقيق في مشكلة أمنية خطيرة.",
         ),
         de: para(
@@ -43,7 +43,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_11_15, doc({
             "Server-Moderation: Server-Inhaber und ihre Moderatoren setzen die eigenen Serverregeln in ihrem Server durch (zum Beispiel Nachrichten löschen, Mitglieder stummschalten oder sperren). Diese Entscheidungen sind ihre; wende dich zuerst an das Team des Servers.",
             "Zrzur-Moderation: Unser Sicherheitsteam setzt die Nutzungsbedingungen und die Community-Richtlinien im gesamten Dienst durch, auch in privaten Nachrichten, wenn sie gemeldet werden.",
           ),
-          "Probleme finden wir hauptsächlich durch Meldungen von Nutzenden und rechtliche Hinweise sowie durch eigene Prüfung. Es gibt zwei automatische Werkzeuge. Server-Inhaber können AutoMod einschalten, das in ihrem Server nach selbst gesetzten Regeln handelt. Das Zrzur-Team pflegt eine Liste gesperrter Wörter, die geprüft wird, wenn du öffentlichen Profiltext änderst; bei einem Treffer wird die Änderung gestoppt und wir sagen dir, warum. Nachrichten und Direktnachrichten durchsuchen wir nicht automatisch.",
+          "Probleme finden wir hauptsächlich durch Meldungen von Nutzenden und rechtliche Hinweise sowie durch eigene Prüfung. Manche Prüfungen laufen automatisch. Links in Nachrichten, auch in Direktnachrichten, werden mit Listen bekannter Betrugs- und Phishing-Seiten abgeglichen; eine Nachricht mit einem solchen Link wird nicht gesendet. Hochgeladene Designs und Effekte werden vor der Veröffentlichung auf Blitzen und andere Dateiprobleme geprüft. Das Zrzur-Team pflegt eine Liste gesperrter Wörter, die geprüft wird, wenn du öffentlichen Profiltext änderst; bei einem Treffer wird die Änderung gestoppt und wir sagen dir, warum. Ein dritter Verstoß nach zwei Verwarnungen führt zu einer automatischen Sperre, wie die Community-Richtlinien erklären. Server-Inhaber können AutoMod einschalten, das in ihrem Server nach selbst gesetzten Regeln handelt. Abgesehen von der Link-Prüfung durchsuchen wir den Inhalt von Nachrichten und Direktnachrichten nicht automatisch.",
           "Wir lesen private Unterhaltungen nicht, es sei denn, sie werden uns gemeldet, das Gesetz verlangt es oder wir müssen ein ernstes Sicherheitsproblem untersuchen.",
         ),
       },
@@ -307,9 +307,9 @@ export const enforcementAppeals = revisedOn(REVISION_2026_11_15, doc({
       "changes",
       { en: "Changes to this policy", ar: "التغييرات على هذه السياسة", de: "Änderungen dieser Richtlinie" },
       {
-        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
-        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
-        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn. Change on 30 November 2026: the automatic checks are listed in full, including the link check in messages, the file checks of designs and effects, and the automatic ban after a third violation.",
+        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات. تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: ذكرنا الفحوص الآلية كلها، ومنها فحص الروابط في الرسائل، وفحوص ملفات التصاميم والمؤثرات، والحظر التلقائي بعد المخالفة الثالثة.",
+        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen. Änderung vom 30. November 2026: Die automatischen Prüfungen sind vollständig aufgeführt, darunter die Link-Prüfung in Nachrichten, die Dateiprüfungen von Designs und Effekten und die automatische Sperre nach einem dritten Verstoß.",
       },
     ),
   ],

@@ -21,7 +21,7 @@ Keep announcement channels write-only for your team, and give new members their 
 
 ## AutoMod: filters that work while you sleep
 
-**AutoMod** checks messages before they appear. You find it in **Server settings › Safety**, under Filters. Each rule looks for one thing:
+**AutoMod** checks messages before they appear. You find it in **Server settings › Protection**, under Filters. Each rule looks for one thing:
 
 - **Blocked words**: words and phrases, one per line. Put `*` at the start or end to match part of a word, and keep a list of words that are **always allowed**. An optional list of common **Arabic insults** is there to start from: switch it on and it becomes a rule you can edit.
 - **Mention spam**: the most mentions allowed in one message.
@@ -46,7 +46,7 @@ When you act on a member, you can write a **reason**. It is saved in the audit l
 
 ## Who may join
 
-In **Server settings › Joining** you decide how people come in:
+In **Server settings › Access** you decide how people come in:
 
 - **Verification**: before someone can write, ask for a verified email; or a verified email and an account older than 5 minutes; or all of that and 10 minutes in your server.
 - **Rules to accept**: new members read and accept your rules before they write.
@@ -54,7 +54,7 @@ In **Server settings › Joining** you decide how people come in:
 
 ## Emergency: pause in one click
 
-Sometimes a server is attacked: many new accounts join at once and start posting. For that there is **Server settings › Safety**, under Emergency. In one click you can:
+Sometimes a server is attacked: many new accounts join at once and start posting. For that there is **Server settings › Protection**, under Emergency. In one click you can:
 
 - **Pause invites**: nobody new can join, even with a link.
 - **Pause direct messages** between members of your server.

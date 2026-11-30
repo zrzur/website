@@ -78,10 +78,12 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   assert.equal((app.match(/<img\b(?![^>]*class="blog-)/g) ?? []).length, 1, "one product <img>, inside Slot");
   // the drawn call (owner, 2026-11-20) frames a real shot; no other drawn screens
   assert.doesNotMatch(app, /VoiceChannels|<Shot\b/, "no drawn app screens on the page");
-  assert.match(app, /<CallScene[\s\S]*?screen=\{<Slot id="d1" \/>\}/);
+  // the drawn call is gone (owner, 2026-11-30); voice waits for the owner's own call screenshots
+  assert.doesNotMatch(app, /CallScene/);
   const { SLOTS, shotFor, shotFiles, heroPreload } = await import("../src/shots.ts");
   const ids = [...app.matchAll(/<Slot id="(\w+)"|"(m\d)"/g)].flatMap((m) => m.slice(1).filter(Boolean));
-  for (const id of ["d1", "d2", "d6", "d7", "m1", "m2", "m3", "m4", "m5", "m6"]) assert(ids.includes(id), `slot ${id} is on a page`);
+  // d2 (the lobby) rests for now: the home page's voice room shows the call itself (owner, 2026-11-30)
+  for (const id of ["d1", "d6", "d7", "m1", "m2", "m3", "m4", "m5", "m6"]) assert(ids.includes(id), `slot ${id} is on a page`);
   for (const id of Object.keys(SLOTS)) assert.match(SLOTS[id].alt, /^shot[DM]\dAlt$/);
   // Arabic pages take the Arabic shot, the others the English one, else the other language
   const shots = { "ar-d1": { w: 2400, h: 1500, widths: [800, 1400, 2400], v: "abc" }, "en-d2": { w: 1400, h: 875, widths: [800, 1400], v: "def" } };
@@ -104,14 +106,14 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   assert(!/filter:\s*invert/.test(await readFile(new URL("../src/site.css", import.meta.url), "utf8")));
 });
 
-test("the site has no native select and dark is the default theme", async () => {
+test("the site has no native select and is dark only", async () => {
   for (const file of ["App.tsx", "report.tsx", "legal-page.tsx"]) {
     const source = await readFile(new URL(`../src/${file}`, import.meta.url), "utf8");
     assert.doesNotMatch(source, /<select\b/, file);
   }
   const theme = await readFile(new URL("../public/theme.js", import.meta.url), "utf8");
-  // dark unless the visitor chose light here (behaviour: test/theme-script.test.mjs)
-  assert(theme.includes('=== "light" ? "light" : "dark"'));
+  // dark only, in the app's colours (owner, 2026-11-30; behaviour: test/theme-script.test.mjs)
+  assert(theme.includes('root.dataset.theme = "dark";'));
   assert.doesNotMatch(theme, /prefers-color-scheme/);
 });
 

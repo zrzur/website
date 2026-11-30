@@ -58,7 +58,7 @@ Zrzur 26.3.3 is out for everyone: on [app.zrzur.com](https://app.zrzur.com/) and
 
 - Zrzur's own notifications on Windows and an unread count on every system. Clicking a notification brings the window back.
 - **New installers:** a branded macOS disk image, an `.rpm` for Fedora, plus Flatpak and AppImage for Linux.
-- Get it from the [download page](/download).
+- Get it from the [download page](/download); the new installers are on the [GitHub release page](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
 
 ## Faster and lighter
 
