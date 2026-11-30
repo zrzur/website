@@ -4097,3 +4097,14 @@ html { scrollbar-width: none; }
   .hp-day strong { font-size: 14px; }
   .hp-day-time { font-size: 11.5px; }
 }
+
+/* who builds it: plain lines, no boxes and no bars (owner, 2026-11-30) */
+.hp-day { display: flex !important; flex-direction: column; gap: 10px !important; margin: 6px 0 8px !important; }
+.hp-day > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 16px; align-items: baseline; }
+.hp-day dt { font-size: 15px; font-weight: 700; color: var(--z-action-text); font-variant-numeric: tabular-nums; }
+[dir="rtl"] .hp-day dt { text-align: right; }
+.hp-day dd { margin: 0; font-size: 17px; color: var(--z-title); }
+.hp .hp-who-cost { padding: 0 !important; border: 0 !important; background: none !important; color: var(--z-text) !important; }
+@media (max-width: 720px) {
+  .hp-day > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
