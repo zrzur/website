@@ -962,22 +962,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </div>
         </section>
 
-        {/* the end: one big stage, the same light as the first screen */}
-        <section class="hp-part hp-final" aria-labelledby="start-title">
-          <div class="hp-wrap hp-stage hp-final-stage">
-            <h2 id="start-title">{t("hpFinalTitle")}</h2>
-            <p>{t("hpFinalBody")}</p>
-            <div class="hp-actions">
-              <AppAction arrow={false} />
-              <a class="button hp-button-raised" href={href("/download")}>
-                <Icon name="download" />
-                {t("downloadApp")}
-              </a>
-            </div>
-            {/* the name itself, huge, rising out of the bottom edge */}
-            <span class="hp-final-name" aria-hidden="true">{t("brand")}</span>
-          </div>
-        </section>
       </div>
     );
   }

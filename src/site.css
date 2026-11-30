@@ -4146,5 +4146,24 @@ html { scrollbar-width: none; }
   .hp-final-stage .hp-actions { width: 100%; }
   .hp-final-stage .hp-actions .button { width: 100%; }
 }
-/* the home page already ends with the name; the footer does not repeat it there */
-body:has(.hp-final-name) .footer-word { display: none; }
+
+/* the very end of every page: the name, huge, edge to edge, rising out of
+   the bottom of the page (owner, 2026-11-30: "like Discord's footer") */
+.site-footer { overflow: hidden; }
+.footer-word {
+  margin-block: clamp(40px, 6vw, 88px) 0 !important;
+  margin-block-end: calc(-0.2 * clamp(120px, 27vw, 460px)) !important;
+  padding-inline: var(--gutter);
+  text-align: center;
+  font-size: clamp(120px, 27vw, 460px) !important;
+  font-weight: 800 !important;
+  line-height: .95 !important;
+  letter-spacing: -.055em !important;
+  color: transparent !important;
+  background: linear-gradient(180deg, var(--z-title) 0%, #ff7aa8 38%, var(--z-action) 62%, color-mix(in srgb, var(--z-action) 0%, transparent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+[dir="rtl"] .footer-word { letter-spacing: 0 !important; line-height: 1.2 !important; margin-block-end: calc(-0.3 * clamp(120px, 27vw, 460px)) !important; }
+.footer-word { margin-block-start: clamp(8px, 2vw, 24px) !important; margin-block-end: -.14em !important; }
+[dir="rtl"] .footer-word { line-height: 1.05 !important; margin-block-end: -.12em !important; }
