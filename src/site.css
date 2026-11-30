@@ -4194,3 +4194,11 @@ html { scrollbar-width: none; }
 }
 /* page headings: the line under the title stays clear of the flock beside it */
 .pg-band .page-heading p { max-width: 44ch; }
+
+/* legal pages on a phone (owner, 2026-11-30): no red progress line, and
+   the contents bar and the header sit on one solid strip, so no text shows
+   through between them */
+.lg-progress { display: none !important; }
+@media (max-width: 1000px) {
+  .lg-side { top: 0 !important; padding-block-start: calc(var(--header) + 6px) !important; background: var(--z-frame) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+}
