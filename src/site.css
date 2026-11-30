@@ -4119,3 +4119,32 @@ html { scrollbar-width: none; }
   .hp-ix-row h3 { padding: 0; font-size: 17px !important; }
   .hp-ix-row li { font-size: 13.5px; padding: 6px 11px; }
 }
+
+/* the last call: the line on one line, and the name, huge, rising out of the panel (owner, 2026-11-30) */
+.hp-final-stage { padding-block-end: 0 !important; gap: 18px; }
+.hp-final-stage h2 { max-width: none !important; white-space: nowrap; font-size: clamp(24px, 5.2vw, 68px) !important; }
+.hp-final-name {
+  display: block;
+  margin-block-start: clamp(24px, 4vw, 48px);
+  margin-block-end: calc(-0.22 * clamp(110px, 24vw, 340px));
+  font-size: clamp(110px, 24vw, 340px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.05em;
+  white-space: nowrap;
+  color: transparent;
+  background: linear-gradient(180deg, #ff7aa8 0%, var(--z-action) 45%, color-mix(in srgb, var(--z-action) 25%, transparent) 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  user-select: none;
+  pointer-events: none;
+}
+[dir="rtl"] .hp-final-name { letter-spacing: 0; line-height: 1.15; margin-block-end: calc(-0.3 * clamp(110px, 24vw, 340px)); }
+.hp-final-stage::before { background: radial-gradient(60% 70% at 50% 110%, color-mix(in srgb, var(--z-action) 34%, transparent), transparent 70%) !important; }
+@media (max-width: 720px) {
+  .hp-final-stage { padding-inline: 16px !important; }
+  .hp-final-stage .hp-actions { width: 100%; }
+  .hp-final-stage .hp-actions .button { width: 100%; }
+}
+/* the home page already ends with the name; the footer does not repeat it there */
+body:has(.hp-final-name) .footer-word { display: none; }

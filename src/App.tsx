@@ -965,7 +965,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the end: one big stage, the same light as the first screen */}
         <section class="hp-part hp-final" aria-labelledby="start-title">
           <div class="hp-wrap hp-stage hp-final-stage">
-            <span class="hp-final-mark brand-symbol" aria-hidden="true" />
             <h2 id="start-title">{t("hpFinalTitle")}</h2>
             <p>{t("hpFinalBody")}</p>
             <div class="hp-actions">
@@ -975,6 +974,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 {t("downloadApp")}
               </a>
             </div>
+            {/* the name itself, huge, rising out of the bottom edge */}
+            <span class="hp-final-name" aria-hidden="true">{t("brand")}</span>
           </div>
         </section>
       </div>
