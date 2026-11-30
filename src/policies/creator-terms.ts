@@ -1,7 +1,7 @@
 import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
 /**
- * What a creator accepts with each effect. The server refuses any other
+ * What a creator accepts with each item they publish. The server refuses any other
  * value, so backend and web carry the same one; it changes when these terms
  * change in substance.
  */
@@ -13,9 +13,9 @@ const terms = doc({
   title: { en: "Creator Terms", ar: "شروط المبدعين",
     de: "Bedingungen für Creator" },
   intro: {
-    en: "The rules for publishing community items — avatar decorations, effects, nameplates and themes — and for the Zrzur Creator Program.",
-    ar: "قواعد نشر عناصر المجتمع — زينة الصورة، والمؤثرات، ولوحات الأسماء، والسمات — وقواعد برنامج المبدعين في زرزور.",
-    de: "Die Regeln für die Veröffentlichung von Community-Elementen – Avatar-Rahmen, Effekte, Namensschilder und Themes – und für das Zrzur-Creator-Programm.",
+    en: "The rules for publishing community items — avatar decorations, nameplates and effects — and for the Zrzur Creator Program.",
+    ar: "قواعد نشر عناصر المجتمع — زينة الصورة، ولوحات الأسماء، والمؤثرات — وقواعد برنامج المبدعين في زرزور.",
+    de: "Die Regeln für die Veröffentlichung von Community-Elementen – Avatar-Dekorationen, Namensschilder und Effekte – und für das Zrzur-Creator-Programm.",
   },
   sections: [
     section(
@@ -39,6 +39,7 @@ const terms = doc({
             "Do not use pictures of real people without their consent.",
             "If you use third-party parts with an open licence (for example a font), name the source and the licence in your submission.",
             "AI-generated parts are allowed only if you have the right to use them, you say so in your submission, and they do not copy a recognisable existing work or style of a living artist on request.",
+            "With each item you publish you confirm that you made it or hold the rights to it, and you name any third-party or AI parts. We store this with the item.",
           ),
         ),
         ar: para(
@@ -48,7 +49,8 @@ const terms = doc({
             "لا تستخدم العلامات التجارية أو الشعارات أو أسماء العلامات أو الشخصيات المشهورة دون إذن مالكها.",
             "لا تستخدم صور أشخاص حقيقيين دون موافقتهم.",
             "إذا استخدمت أجزاءً من أطراف أخرى بترخيص مفتوح (كخط مثلًا)، فاذكر المصدر والترخيص في تقديمك.",
-            "يُسمح بالأجزاء المولّدة بالذكاء الاصطناعي فقط إذا كان يحق لك استخدامها، وصرّحت بذلك في تقديمك، ولم تكن نسخًا لعمل قائم معروف أو تقليدًا مقصودًا لأسلوب فنان على قيد الحياة.",
+            "يُسمح بالأجزاء المولّدة بالذكاء الاصطناعي فقط إذا كان يحق لك استخدامها، وصرّحت بذلك في تقديمك، ولم تكن نسخًا لعمل قائم يمكن التعرّف عليه، ولا تقليدًا لأسلوب فنان على قيد الحياة بناءً على طلب.",
+            "مع كل عنصر تنشره تؤكد أنك صنعته أو أنك تملك حقوقه، وتذكر أي أجزاء من أطراف أخرى أو مولّدة بالذكاء الاصطناعي، ونحفظ ذلك مع العنصر.",
           ),
         ),
         de: para(
@@ -59,6 +61,7 @@ const terms = doc({
             "Verwende Bilder echter Menschen nur mit deren Einwilligung.",
             "Wenn du Teile Dritter mit offener Lizenz verwendest (zum Beispiel eine Schrift), nenne in deiner Einreichung die Quelle und die Lizenz.",
             "KI-generierte Teile sind nur erlaubt, wenn du sie nutzen darfst, sie in deiner Einreichung angibst und sie weder ein erkennbares bestehendes Werk kopieren noch auf Anweisung den Stil lebender Künstlerinnen oder Künstler nachahmen.",
+            "Mit jedem Element, das du veröffentlichst, bestätigst du, dass du es geschaffen hast oder die Rechte daran hältst, und du nennst alle Teile Dritter und alle KI-Teile. Wir speichern diese Angaben mit dem Element.",
           ),
         ),
       },
@@ -82,7 +85,6 @@ const terms = doc({
           "Effects play once. How long an effect may be depends on your rank: up to 8 seconds as a Creator and up to 15 seconds as a Super Creator. Files set to repeat are refused.",
           "Effects have no sound and a transparent background, and the profile under them must stay readable.",
           "Effects must not show real people, even with their consent.",
-          "With each effect you confirm that you made it or hold the rights to it, and you name any third-party or AI parts. We store this with the item.",
           "You can upload a decoration, nameplate or effect as a WebM file. We convert it to an animated image and remove any audio. We do not store the WebM, and the checks run on the image.",
         ),
         ar: list(
@@ -91,17 +93,15 @@ const terms = doc({
           "تُعرض المؤثرات مرة واحدة. وتعتمد أطول مدة للمؤثر على رتبتك: حتى ٨ ثوانٍ لرتبة «مصمم»، وحتى ١٥ ثانية لرتبة «مصمم متميز». وتُرفض الملفات المضبوطة على التكرار.",
           "لا صوت في المؤثرات، وخلفيتها شفافة، ويجب أن يبقى الملف الشخصي تحتها مقروءًا.",
           "يُمنع ظهور أشخاص حقيقيين في المؤثرات، ولو بموافقتهم.",
-          "مع كل مؤثر تؤكد أنك صنعته أو أنك تملك حقوقه، وتذكر أي أجزاء من أطراف أخرى أو مولّدة بالذكاء الاصطناعي، ونحفظ ذلك مع العنصر.",
           "يمكنك رفع زينة أو لوحة اسم أو مؤثر بصيغة WebM، فنحوّله إلى صورة متحركة ونزيل منه الصوت. ولا نحتفظ بملف WebM، وتجري الفحوص على الصورة الناتجة.",
         ),
         de: list(
           "Kein Element darf blitzen oder stroboskopartig flackern.",
-          "Ein Effekt oder ein animierter Avatar-Rahmen oder ein animiertes Namensschild, das mehr als dreimal pro Sekunde blitzt oder unsere automatische Prüfung nicht besteht, wird abgelehnt.",
+          "Ein Effekt oder eine animierte Avatar-Dekoration oder ein animiertes Namensschild, das mehr als dreimal pro Sekunde blitzt oder unsere automatische Prüfung nicht besteht, wird abgelehnt.",
           "Effekte laufen einmal ab. Wie lang ein Effekt sein darf, hängt von deinem Rang ab: bis zu 8 Sekunden als Designer und bis zu 15 Sekunden als Top-Designer. Dateien, die auf Wiederholung eingestellt sind, werden abgelehnt.",
           "Effekte haben keinen Ton und einen transparenten Hintergrund, und das Profil darunter muss lesbar bleiben.",
           "Effekte dürfen keine echten Menschen zeigen, auch nicht mit deren Einwilligung.",
-          "Mit jedem Effekt bestätigst du, dass du ihn geschaffen hast oder die Rechte daran hältst, und du nennst alle Teile Dritter und alle KI-Teile. Wir speichern diese Angaben mit dem Element.",
-          "Du kannst einen Avatar-Rahmen, ein Namensschild oder einen Effekt als WebM-Datei hochladen. Wir wandeln sie in ein animiertes Bild um und entfernen jeden Ton. Die WebM-Datei speichern wir nicht, und die Prüfungen laufen auf dem Bild.",
+          "Du kannst eine Avatar-Dekoration, ein Namensschild oder einen Effekt als WebM-Datei hochladen. Wir wandeln sie in ein animiertes Bild um und entfernen jeden Ton. Die WebM-Datei speichern wir nicht, und die Prüfungen laufen auf dem Bild.",
         ),
       },
     ),
@@ -144,7 +144,7 @@ const terms = doc({
           "وقد نطلب تعديلات أو نرفض العنصر، ونخبرك بالسبب. وقد يختفي العنصر الذي يبلّغ عنه عدة أشخاص من التصاميم إلى أن ينظر فيه مراجع. ولا يعني نشر العنصر أننا تحقّقنا من كل الحقوق في العمل، فأنت تبقى مسؤولًا عنه.",
         ),
         de: para(
-          "Avatar-Rahmen und Namensschilder gehen nach automatischen Prüfungen der Datei (Typ, Größe, Frames, Länge und, wenn animiert, Blitzen) online. Prüferinnen und Prüfer können sie jederzeit ansehen und entfernen.",
+          "Avatar-Dekorationen und Namensschilder gehen nach automatischen Prüfungen der Datei (Typ, Größe, Frames, Länge und, wenn animiert, Blitzen) online. Prüferinnen und Prüfer können sie jederzeit ansehen und entfernen.",
           "Effekte durchlaufen dieselben Prüfungen und die aus dem Abschnitt Animierte Elemente und gehen online, sobald du sie veröffentlichst. Prüferinnen und Prüfer können sie jederzeit ansehen und entfernen.",
           "Wir können Änderungen verlangen oder ein Element ablehnen und sagen dir, warum. Ein Element, das von mehreren Personen gemeldet wird, kann aus Designs verschwinden, bis es geprüft wurde. Dass ein Element online ist, bedeutet nicht, dass wir alle Rechte am Werk geprüft haben – du bleibst dafür verantwortlich.",
         ),

@@ -26,7 +26,7 @@ export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
       { en: "Who can be listed", ar: "من يمكن إدراجه", de: "Wer gelistet werden kann" },
       {
         en: para(
-          "A person reviews every listing before it appears in Discover, and checks that:",
+          "Before a listing appears in Discover, a person reviews it against these rules:",
           list(
           "The Server or bot follows the Terms of Service, the Community Guidelines and, for bots, the Developer Terms.",
           "The Server has clear server rules and membership screening turned on.",
@@ -36,7 +36,7 @@ export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
           ),
         ),
         ar: para(
-          "يراجع شخصٌ كل إدراج قبل أن يظهر في «اكتشف»، ويتحقق من أن:",
+          "قبل أن يظهر أي إدراج في «اكتشف»، يراجعه شخصٌ ويتحقق مما يلي:",
           list(
           "يلتزم السيرفر أو البوت بشروط الخدمة وإرشادات المجتمع، وبشروط المطوّرين في حالة البوتات.",
           "لدى السيرفر قواعد واضحة، وفحص العضوية مفعّل فيه.",
@@ -46,7 +46,7 @@ export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
           ),
         ),
         de: para(
-          "Jeder Eintrag wird von einer Person geprüft, bevor er in Entdecken erscheint. Sie prüft, dass:",
+          "Bevor ein Eintrag in Entdecken erscheint, prüft eine Person ihn anhand dieser Punkte:",
           list(
           "Der Server oder Bot hält die Nutzungsbedingungen, die Community-Richtlinien und, bei Bots, die Entwicklerbedingungen ein.",
           "Der Server hat klare Serverregeln und eine eingeschaltete Mitgliederprüfung.",
@@ -127,7 +127,7 @@ export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
           "Prices, duration and refunds are covered by the Paid Services terms.",
         ),
         ar: para(
-          "مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول، أماكن ظهور مدفوعة. وهي إعلانات، ويَسِمها زرزور دائمًا بوضوح بكلمة «إعلان» ليميّزها الناس من النتائج غير المدفوعة. والترويج المدفوع غير متاح بعد.",
+          "مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول، أماكن ظهور مدفوعة. وهي إعلانات، ويَسِمها زرزور دائمًا بوضوح بكلمة «إعلان» ليميّزها الناس من النتائج غير المدفوعة («Ad» / «إعلان» / «Anzeige» بالإنجليزية والعربية والألمانية). والترويج المدفوع غير متاح بعد.",
           list(
             "الدفع لا يُعفي من المراجعة: يجب أن تلتزم القوائم المروَّج لها بكل قاعدة في هذه الصفحة.",
             "الدفع لا يغيّر أبدًا نتيجة المراجعة ولا أي شارة؛ ونشرح أدناه كيف تؤثر الأماكن المدفوعة في الترتيب.",

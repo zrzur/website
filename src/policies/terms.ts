@@ -112,7 +112,7 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
             "pretend to be Zrzur, our staff, or another person or organisation;",
             "use the Service to send unwanted advertising.",
           ),
-          "Security researchers acting in good faith may test the Service under our security policy and should report findings to security@zrzur.com.",
+          "Security researchers acting in good faith may test the Service in line with the security section of our Contact page and should report findings to security@zrzur.com.",
         ),
         ar: para(
           "التزم بإرشادات المجتمع في كل مكان على زرزور، ومنه الرسائل الخاصة. ويُحظر عليك كذلك:",
@@ -125,7 +125,7 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
             "انتحال صفة زرزور أو فريقه أو أي شخص أو جهة أخرى؛",
             "استخدام الخدمة لإرسال إعلانات غير مرغوب فيها.",
           ),
-          "يجوز للباحثين الأمنيين الذين يعملون بحسن نية اختبار الخدمة وفق سياسة الأمان لدينا، وعليهم إبلاغ ما يجدونه إلى security@zrzur.com.",
+          "يجوز للباحثين الأمنيين الذين يعملون بحسن نية اختبار الخدمة وفق قسم الأمان في صفحة التواصل لدينا، وينبغي لهم إبلاغ ما يجدونه إلى security@zrzur.com.",
         ),
         de: para(
           "Befolge die Community-Richtlinien überall auf Zrzur, auch in privaten Nachrichten. Außerdem darfst du nicht:",
@@ -138,7 +138,7 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
             "dich als Zrzur, unsere Mitarbeitenden oder eine andere Person oder Organisation ausgeben;",
             "den Dienst zum Versand unerwünschter Werbung nutzen.",
           ),
-          "Sicherheitsforschende, die in gutem Glauben handeln, dürfen den Dienst nach unserer Sicherheitsrichtlinie testen und sollten ihre Ergebnisse an security@zrzur.com melden.",
+          "Sicherheitsforschende, die in gutem Glauben handeln, dürfen den Dienst gemäß dem Abschnitt zur Sicherheit auf unserer Kontaktseite testen und sollten ihre Ergebnisse an security@zrzur.com melden.",
         ),
       },
     ),
@@ -202,7 +202,7 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
         ar: para(
           "يمكنك التوقف عن استخدام زرزور وحذف حسابك في أي وقت من إعدادات التطبيق.",
           "يجوز لنا إزالة محتوى، أو تقييد ميزات، أو إيقاف حساب أو سيرفر أو إغلاقه، إذا خالفت هذه الشروط أو سياساتنا، أو إذا أوجب القانون ذلك، أو لحماية المستخدمين أو الخدمة. ونتّبع سياسة الإنفاذ والاعتراض: نخبرك بما فعلناه وسببه، ويمكنك الاعتراض من داخل التطبيق. وفي الحالات الخطيرة (مثل مواد الاعتداء الجنسي على الأطفال أو التهديدات الجدية بالعنف) قد نتصرّف فورًا ودون إنذار.",
-          "يجوز لنا إيقاف تقديم الخدمة أو ميزة منها. وإذا أغلقنا الخدمة كلها، فسنُعلن ذلك قبل 30 يومًا على الأقل متى أمكن، لتتمكّن من تنزيل بياناتك، وسنردّ قيمة المدة المدفوعة مسبقًا غير المستخدمة في الخدمات المدفوعة.",
+          "يجوز لنا إيقاف تقديم الخدمة أو ميزة منها. وإذا أغلقنا الخدمة كلها، فسنُعلن ذلك قبل ٣٠ يومًا على الأقل متى أمكن، لتتمكّن من تنزيل بياناتك، وسنردّ قيمة المدة المدفوعة مسبقًا غير المستخدمة في الخدمات المدفوعة.",
         ),
         de: para(
           "Du kannst die Nutzung von Zrzur jederzeit beenden und dein Konto in den App-Einstellungen löschen.",
@@ -258,18 +258,21 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
           "We may update these terms when the Service or the law changes. For important changes we will tell you in the app or by email at least 30 days before they take effect, and the app will ask you to read and accept the new version. Small changes that do not affect your rights (such as fixing typos) may take effect right away.",
           "If you do not agree with a change, you can stop using the Service and delete your account before the change takes effect. The date at the top of this page shows the current version.",
           "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+          "Change on 28 November 2026: channels and Servers marked as mature were to open to accounts with a stated age of 18 or over.",
           "Change on 30 November 2026: mature channels are closed to everyone for now; links in messages are checked against known scam and phishing sites; profile effects go live after automatic checks, without waiting for a reviewer.",
         ),
         ar: para(
-          "قد نحدّث هذه الشروط عند تغيّر الخدمة أو القانون. وفي التغييرات المهمة سنخبرك داخل التطبيق أو بالبريد الإلكتروني قبل 30 يومًا على الأقل من نفاذها، وسيطلب منك التطبيق قراءة النسخة الجديدة وقبولها. أما التغييرات الصغيرة التي لا تمسّ حقوقك (كتصحيح الأخطاء الإملائية) فقد تسري فورًا.",
+          "قد نحدّث هذه الشروط عند تغيّر الخدمة أو القانون. وفي التغييرات المهمة سنخبرك داخل التطبيق أو بالبريد الإلكتروني قبل ٣٠ يومًا على الأقل من نفاذها، وسيطلب منك التطبيق قراءة النسخة الجديدة وقبولها. أما التغييرات الصغيرة التي لا تمسّ حقوقك (كتصحيح الأخطاء الإملائية) فقد تسري فورًا.",
           "وإن لم توافق على تغيير ما، فيمكنك التوقف عن استخدام الخدمة وحذف حسابك قبل نفاذه. ويبيّن التاريخ في أعلى هذه الصفحة النسخة الحالية.",
           "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+          "تغيير بتاريخ ٢٨ نوفمبر ٢٠٢٦: كان من المقرر أن تُفتح القنوات والسيرفرات المحددة كمحتوى للبالغين للحسابات التي صرّح أصحابها بأن عمرهم ١٨ عامًا فأكثر.",
           "تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: القنوات المحددة كمحتوى للبالغين مغلقة أمام الجميع حاليًا؛ وتُفحص الروابط في الرسائل مقابل مواقع الاحتيال والتصيّد المعروفة؛ وتُنشر مؤثرات الملف الشخصي بعد الفحوص الآلية دون انتظار مراجع.",
         ),
         de: para(
           "Wir können diese Bedingungen aktualisieren, wenn sich der Dienst oder die Rechtslage ändert. Über wichtige Änderungen informieren wir dich mindestens 30 Tage vor ihrem Inkrafttreten in der App oder per E-Mail, und die App bittet dich, die neue Fassung zu lesen und zu akzeptieren. Kleine Änderungen, die deine Rechte nicht berühren (etwa die Korrektur von Tippfehlern), können sofort wirksam werden.",
           "Wenn du mit einer Änderung nicht einverstanden bist, kannst du die Nutzung des Dienstes beenden und dein Konto löschen, bevor die Änderung wirksam wird. Das Datum oben auf dieser Seite zeigt die aktuelle Fassung.",
           "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+          "Änderung vom 28. November 2026: Als nur für Erwachsene markierte Kanäle und Server sollten sich für Konten mit einem angegebenen Alter ab 18 Jahren öffnen.",
           "Änderung vom 30. November 2026: Als nur für Erwachsene markierte Kanäle sind vorerst für alle geschlossen; Links in Nachrichten werden mit bekannten Betrugs- und Phishing-Seiten abgeglichen; Profileffekte werden nach den automatischen Prüfungen veröffentlicht, ohne auf eine prüfende Person zu warten.",
         ),
       },
