@@ -1,6 +1,7 @@
-import { doc, list, para, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
-export const discoverGuidelines = doc({
+// 30 November 2026: the listing rules are what a reviewer checks by hand
+export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
   slug: "discover-guidelines",
   group: "servers",
   title: { en: "Discover Guidelines", ar: "إرشادات «اكتشف»",
@@ -24,26 +25,35 @@ export const discoverGuidelines = doc({
       "eligibility",
       { en: "Who can be listed", ar: "من يمكن إدراجه", de: "Wer gelistet werden kann" },
       {
-        en: list(
+        en: para(
+          "A person reviews every listing before it appears in Discover, and checks that:",
+          list(
           "The Server or bot follows the Terms of Service, the Community Guidelines and, for bots, the Developer Terms.",
           "The Server has clear server rules and membership screening turned on.",
           "The owner's account is in good standing and has two-factor authentication turned on.",
           "The Server has active moderation — someone responds to reports and keeps channels clean.",
           "A bot is online and works as described, and its privacy information is filled in.",
+          ),
         ),
-        ar: list(
+        ar: para(
+          "يراجع شخصٌ كل إدراج قبل أن يظهر في «اكتشف»، ويتحقق من أن:",
+          list(
           "يلتزم السيرفر أو البوت بشروط الخدمة وإرشادات المجتمع، وبشروط المطوّرين في حالة البوتات.",
           "لدى السيرفر قواعد واضحة، وفحص العضوية مفعّل فيه.",
           "حساب المالك في وضع سليم، والتحقق بخطوتين مفعّل فيه.",
           "في السيرفر إشراف نشط — أي من يستجيب للبلاغات ويحافظ على نظافة القنوات.",
           "البوت متصل ويعمل كما هو موصوف، ومعلومات الخصوصية الخاصة به مكتملة.",
+          ),
         ),
-        de: list(
+        de: para(
+          "Jeder Eintrag wird von einer Person geprüft, bevor er in Entdecken erscheint. Sie prüft, dass:",
+          list(
           "Der Server oder Bot hält die Nutzungsbedingungen, die Community-Richtlinien und, bei Bots, die Entwicklerbedingungen ein.",
           "Der Server hat klare Serverregeln und eine eingeschaltete Mitgliederprüfung.",
           "Das Konto des Inhabers ist in gutem Zustand und hat die Zwei-Faktor-Authentifizierung aktiviert.",
           "Der Server wird aktiv moderiert – jemand reagiert auf Meldungen und hält die Kanäle sauber.",
           "Ein Bot ist online und funktioniert wie beschrieben, und seine Datenschutzangaben sind ausgefüllt.",
+          ),
         ),
       },
     ),
@@ -168,4 +178,4 @@ export const discoverGuidelines = doc({
       },
     ),
   ],
-});
+}));

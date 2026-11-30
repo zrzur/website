@@ -1,8 +1,8 @@
-import { doc, list, para, REVISION_2026_11_28, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: no native apps, licence after deletion, liability cap (legal audit);
 // plugins are not offered, the Plugin Policy was withdrawn
-export const terms = revisedOn(REVISION_2026_11_28, doc({
+export const terms = revisedOn(REVISION_2026_11_30, doc({
   slug: "terms",
   group: "everyone",
   title: { en: "Terms of Service", ar: "شروط الخدمة",
@@ -39,7 +39,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       { en: "Your account and minimum age", ar: "حسابك والحد الأدنى للعمر", de: "Dein Konto und Mindestalter" },
       {
         en: para(
-          "You must be at least 16 years old to use Zrzur, wherever you live. When you sign up you give your month and year of birth, and it must be true. This is your own statement: Zrzur does not verify ages. Channels and Servers marked as mature open only to accounts whose stated age is 18 or over. Because a stated age is not proof of age, pornography is not allowed anywhere, not even there. The Privacy Policy explains how we use your age and how you can correct it.",
+          "You must be at least 16 years old to use Zrzur, wherever you live. When you sign up you give your month and year of birth, and it must be true. This is your own statement: Zrzur does not verify ages. Channels marked as mature are closed to everyone for now. When we open them, only accounts whose stated age is 18 or over will be able to enter. Because a stated age is not proof of age, pornography is not allowed anywhere, not even there. The Privacy Policy explains how we use your age and how you can correct it.",
           "When you create an account:",
           list(
             "give accurate information, including a working email address;",
@@ -50,7 +50,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "You are responsible for what happens through your account, unless it was used without your fault after you told us it was compromised.",
         ),
         ar: para(
-          "يجب ألا يقلّ عمرك عن ١٦ عامًا لاستخدام زرزور أينما كنت تقيم. وعند التسجيل تذكر شهر ميلادك وسنته، ويجب أن يكونا صحيحين. وهذا تصريح منك، ولا يتحقق زرزور من الأعمار. ولا تُفتح القنوات والسيرفرات المحددة كمحتوى للبالغين إلا للحسابات التي صرّح أصحابها بأن عمرهم ١٨ عامًا فأكثر. ولأن العمر المصرَّح به ليس إثباتًا للعمر، لا يُسمح بالمواد الإباحية في أي مكان، ولا حتى فيها. وتشرح سياسة الخصوصية كيف نستخدم عمرك وكيف يمكنك تصحيحه.",
+          "يجب ألا يقلّ عمرك عن ١٦ عامًا لاستخدام زرزور أينما كنت تقيم. وعند التسجيل تذكر شهر ميلادك وسنته، ويجب أن يكونا صحيحين. وهذا تصريح منك، ولا يتحقق زرزور من الأعمار. والقنوات المحددة كمحتوى للبالغين مغلقة أمام الجميع حاليًا، وحين نفتحها لن يدخلها إلا الحسابات التي صرّح أصحابها بأن عمرهم ١٨ عامًا فأكثر. ولأن العمر المصرَّح به ليس إثباتًا للعمر، لا يُسمح بالمواد الإباحية في أي مكان، ولا حتى فيها. وتشرح سياسة الخصوصية كيف نستخدم عمرك وكيف يمكنك تصحيحه.",
           "عند إنشاء حسابك:",
           list(
             "قدّم معلومات صحيحة، ومنها بريد إلكتروني فعّال؛",
@@ -61,7 +61,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "أنت مسؤول عمّا يحدث عبر حسابك، إلا إذا استُخدم دون تقصير منك بعد أن أبلغتنا باختراقه.",
         ),
         de: para(
-          "Du musst mindestens 16 Jahre alt sein, um Zrzur zu nutzen, unabhängig davon, wo du lebst. Bei der Registrierung gibst du Monat und Jahr deiner Geburt an, und diese Angabe muss wahr sein. Es handelt sich um deine eigene Erklärung: Zrzur überprüft das Alter nicht. Als nur für Erwachsene markierte Kanäle und Server öffnen sich nur für Konten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Weil eine Altersangabe kein Altersnachweis ist, ist Pornografie nirgends erlaubt, auch dort nicht. Die Datenschutzerklärung erläutert, wie wir dein Alter verwenden und wie du es berichtigen kannst.",
+          "Du musst mindestens 16 Jahre alt sein, um Zrzur zu nutzen, unabhängig davon, wo du lebst. Bei der Registrierung gibst du Monat und Jahr deiner Geburt an, und diese Angabe muss wahr sein. Es handelt sich um deine eigene Erklärung: Zrzur überprüft das Alter nicht. Als nur für Erwachsene markierte Kanäle sind vorerst für alle geschlossen. Wenn wir sie öffnen, können nur Konten sie betreten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Weil eine Altersangabe kein Altersnachweis ist, ist Pornografie nirgends erlaubt, auch dort nicht. Die Datenschutzerklärung erläutert, wie wir dein Alter verwenden und wie du es berichtigen kannst.",
           "Wenn du ein Konto erstellst:",
           list(
             "mache zutreffende Angaben, einschließlich einer funktionierenden E-Mail-Adresse;",
@@ -148,17 +148,17 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       {
         en: para(
           "Anyone can create a Server on Zrzur. Server owners set their own server rules, but those rules can never allow what our policies forbid. Owners and moderators must also follow the Server Owner Rules.",
-          "Content on Zrzur comes from its users, bots and creators, not from us. We do not check messages before they are sent. Some things are checked first: a reviewer approves each profile effect before it is published, avatar decorations and nameplates pass automatic file checks, and public profile text is checked against a list of blocked words that the Zrzur team keeps. Server owners can also use automatic moderation (AutoMod) in their own Server. We act on reports and on illegal content we become aware of, as described in the Enforcement and Appeals policy.",
+          "Content on Zrzur comes from its users, bots and creators, not from us. We do not review messages before they are sent, apart from an automatic check that blocks links to known scam and phishing sites. Some other things are checked automatically: profile effects, avatar decorations and nameplates pass file checks, including a check for flashing, before they go live, and reviewers can take any of them down later; public profile text is checked against a list of blocked words that the Zrzur team keeps. Server owners can also use automatic moderation (AutoMod) in their own Server. We act on reports and on illegal content we become aware of, as described in the Enforcement and Appeals policy.",
           "Bots and apps are made by third parties. Their makers are responsible for them under the Developer Terms. Check what a bot asks for before you add it.",
         ),
         ar: para(
           "يمكن لأي شخص إنشاء سيرفر على زرزور. ويضع مالكو السيرفرات قواعدهم الخاصة، لكن هذه القواعد لا يجوز أن تسمح أبدًا بما تحظره سياساتنا. وعلى المالكين والمشرفين الالتزام كذلك بقواعد مالكي السيرفرات.",
-          "المحتوى على زرزور يأتي من المستخدمين والبوتات والمبدعين، لا منّا. ولا نراجع الرسائل قبل إرسالها. لكن بعض الأشياء تُفحص أولًا: يوافق مراجع على كل مؤثر للملف الشخصي قبل نشره، وتمرّ زينة الصورة ولوحات الأسماء بفحوص آلية للملف، ويُفحص نص الملف الشخصي العام مقابل قائمة كلمات محظورة يديرها فريق زرزور. ويمكن لمالكي السيرفرات أيضًا استخدام الإشراف الآلي (AutoMod) في سيرفراتهم. ونتعامل مع البلاغات ومع المحتوى غير القانوني الذي نعلم به، كما توضّح سياسة الإنفاذ والاعتراض.",
+          "المحتوى على زرزور يأتي من المستخدمين والبوتات والمبدعين، لا منّا. ولا نراجع الرسائل قبل إرسالها، باستثناء فحص آلي يمنع الروابط إلى مواقع الاحتيال والتصيّد المعروفة. وتُفحص أشياء أخرى آليًا: تمرّ مؤثرات الملف الشخصي وزينة الصورة ولوحات الأسماء بفحوص آلية للملف، منها فحص للوميض، قبل نشرها، ويمكن للمراجعين إزالة أيٍّ منها لاحقًا؛ ويُفحص نص الملف الشخصي العام مقابل قائمة كلمات محظورة يديرها فريق زرزور. ويمكن لمالكي السيرفرات أيضًا استخدام الإشراف الآلي (AutoMod) في سيرفراتهم. ونتعامل مع البلاغات ومع المحتوى غير القانوني الذي نعلم به، كما توضّح سياسة الإنفاذ والاعتراض.",
           "البوتات والتطبيقات يصنعها أطراف آخرون، وهم مسؤولون عنها بموجب شروط المطوّرين. تحقّق ممّا يطلبه البوت قبل إضافته.",
         ),
         de: para(
           "Jeder kann auf Zrzur einen Server erstellen. Serverinhaber legen eigene Serverregeln fest, aber diese Regeln dürfen niemals erlauben, was unsere Richtlinien verbieten. Inhaber und Moderatoren müssen außerdem die Regeln für Serverinhaber einhalten.",
-          "Inhalte auf Zrzur stammen von seinen Nutzern, Bots und Creatorn, nicht von uns. Nachrichten prüfen wir nicht, bevor sie gesendet werden. Manches wird vorher geprüft: Jeder Profileffekt wird vor der Veröffentlichung von einer prüfenden Person freigegeben, Avatar-Dekorationen und Namensschilder durchlaufen automatische Dateiprüfungen, und öffentlicher Profiltext wird mit einer Liste gesperrter Wörter abgeglichen, die das Zrzur-Team pflegt. Serverinhaber können in ihrem eigenen Server außerdem automatische Moderation (AutoMod) nutzen. Wir gehen Meldungen und rechtswidrigen Inhalten nach, von denen wir Kenntnis erlangen, wie in der Richtlinie zu Durchsetzung und Einspruch beschrieben.",
+          "Inhalte auf Zrzur stammen von seinen Nutzern, Bots und Creatorn, nicht von uns. Nachrichten prüfen wir nicht, bevor sie gesendet werden, abgesehen von einer automatischen Prüfung, die Links zu bekannten Betrugs- und Phishing-Seiten blockiert. Manches andere wird automatisch geprüft: Profileffekte, Avatar-Dekorationen und Namensschilder durchlaufen vor der Veröffentlichung Dateiprüfungen, auch auf Blitzen, und prüfende Personen können jedes davon später entfernen; öffentlicher Profiltext wird mit einer Liste gesperrter Wörter abgeglichen, die das Zrzur-Team pflegt. Serverinhaber können in ihrem eigenen Server außerdem automatische Moderation (AutoMod) nutzen. Wir gehen Meldungen und rechtswidrigen Inhalten nach, von denen wir Kenntnis erlangen, wie in der Richtlinie zu Durchsetzung und Einspruch beschrieben.",
           "Bots und Apps werden von Dritten erstellt. Ihre Ersteller sind nach den Entwicklerbedingungen für sie verantwortlich. Prüfe, welche Berechtigungen ein Bot verlangt, bevor du ihn hinzufügst.",
         ),
       },
@@ -258,16 +258,19 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "We may update these terms when the Service or the law changes. For important changes we will tell you in the app or by email at least 30 days before they take effect, and the app will ask you to read and accept the new version. Small changes that do not affect your rights (such as fixing typos) may take effect right away.",
           "If you do not agree with a change, you can stop using the Service and delete your account before the change takes effect. The date at the top of this page shows the current version.",
           "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+          "Change on 30 November 2026: mature channels are closed to everyone for now; links in messages are checked against known scam and phishing sites; profile effects go live after automatic checks, without waiting for a reviewer.",
         ),
         ar: para(
           "قد نحدّث هذه الشروط عند تغيّر الخدمة أو القانون. وفي التغييرات المهمة سنخبرك داخل التطبيق أو بالبريد الإلكتروني قبل 30 يومًا على الأقل من نفاذها، وسيطلب منك التطبيق قراءة النسخة الجديدة وقبولها. أما التغييرات الصغيرة التي لا تمسّ حقوقك (كتصحيح الأخطاء الإملائية) فقد تسري فورًا.",
           "وإن لم توافق على تغيير ما، فيمكنك التوقف عن استخدام الخدمة وحذف حسابك قبل نفاذه. ويبيّن التاريخ في أعلى هذه الصفحة النسخة الحالية.",
           "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+          "تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: القنوات المحددة كمحتوى للبالغين مغلقة أمام الجميع حاليًا؛ وتُفحص الروابط في الرسائل مقابل مواقع الاحتيال والتصيّد المعروفة؛ وتُنشر مؤثرات الملف الشخصي بعد الفحوص الآلية دون انتظار مراجع.",
         ),
         de: para(
           "Wir können diese Bedingungen aktualisieren, wenn sich der Dienst oder die Rechtslage ändert. Über wichtige Änderungen informieren wir dich mindestens 30 Tage vor ihrem Inkrafttreten in der App oder per E-Mail, und die App bittet dich, die neue Fassung zu lesen und zu akzeptieren. Kleine Änderungen, die deine Rechte nicht berühren (etwa die Korrektur von Tippfehlern), können sofort wirksam werden.",
           "Wenn du mit einer Änderung nicht einverstanden bist, kannst du die Nutzung des Dienstes beenden und dein Konto löschen, bevor die Änderung wirksam wird. Das Datum oben auf dieser Seite zeigt die aktuelle Fassung.",
           "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+          "Änderung vom 30. November 2026: Als nur für Erwachsene markierte Kanäle sind vorerst für alle geschlossen; Links in Nachrichten werden mit bekannten Betrugs- und Phishing-Seiten abgeglichen; Profileffekte werden nach den automatischen Prüfungen veröffentlicht, ohne auf eine prüfende Person zu warten.",
         ),
       },
     ),

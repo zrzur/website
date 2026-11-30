@@ -1,6 +1,7 @@
-import { doc, list, para, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
 
-export const developerTerms = doc({
+// 30 November 2026: presence is a privileged intent; only bots in more than 100 Servers must be verified
+export const developerTerms = revisedOn(REVISION_2026_11_30, doc({
   slug: "developer-terms",
   group: "builders",
   title: { en: "Developer Terms and Policy", ar: "شروط المطوّرين وسياستهم",
@@ -96,7 +97,7 @@ export const developerTerms = doc({
             "Keep the data secure and tell affected users and us quickly about any breach.",
           ),
           "You are responsible for following data-protection law for the data your app processes. For that data you are usually an independent controller, not Zrzur.",
-          "Privileged intents (message content and the member list) are for bots that need them for a feature people use. A bot in more than 100 Servers keeps them only after our approval. If your bot receives interactions over HTTP, the endpoint must use HTTPS, check our signature on every request, and keep the signing secret like a token; tell us at security@zrzur.com at once if it leaks.",
+          "Privileged intents (message content, the member list and presence) are for bots that need them for a feature people use. A bot in more than 100 Servers keeps them only after our approval. If your bot receives interactions over HTTP, the endpoint must use HTTPS, check our signature on every request, and keep the signing secret like a token; tell us at security@zrzur.com at once if it leaks.",
         ),
         ar: para(
           list(
@@ -107,7 +108,7 @@ export const developerTerms = doc({
             "حافظ على أمان البيانات، وأخبر المستخدمين المتأثرين وأخبرنا سريعًا بأي اختراق.",
           ),
           "أنت مسؤول عن الالتزام بقوانين حماية البيانات فيما يخص البيانات التي يعالجها تطبيقك، وتكون في الغالب متحكّمًا مستقلًا فيها، لا زرزور.",
-          "الصلاحيات المميّزة (محتوى الرسائل وقائمة الأعضاء) مخصّصة للبوتات التي تحتاجها لميزة يستخدمها الناس. ولا يحتفظ بها البوت الموجود في أكثر من ١٠٠ سيرفر إلا بعد موافقتنا. وإذا كان بوتك يتلقّى التفاعلات عبر HTTP، فيجب أن يستخدم العنوان HTTPS، وأن يتحقق من توقيعنا في كل طلب، وأن تحفظ سرّ التوقيع كما تحفظ الرمز؛ وأخبرنا فورًا على security@zrzur.com إذا تسرّب.",
+          "الصلاحيات المميّزة (محتوى الرسائل وقائمة الأعضاء وحالة الاتصال) مخصّصة للبوتات التي تحتاجها لميزة يستخدمها الناس. ولا يحتفظ بها البوت الموجود في أكثر من ١٠٠ سيرفر إلا بعد موافقتنا. وإذا كان بوتك يتلقّى التفاعلات عبر HTTP، فيجب أن يستخدم العنوان HTTPS، وأن يتحقق من توقيعنا في كل طلب، وأن تحفظ سرّ التوقيع كما تحفظ الرمز؛ وأخبرنا فورًا على security@zrzur.com إذا تسرّب.",
         ),
         de: para(
           list(
@@ -118,7 +119,7 @@ export const developerTerms = doc({
             "Halte die Daten sicher und informiere betroffene Nutzer und uns umgehend über jede Datenschutzverletzung.",
           ),
           "Du bist dafür verantwortlich, das Datenschutzrecht für die Daten einzuhalten, die deine App verarbeitet. Für diese Daten bist in der Regel du selbst eigenständiger Verantwortlicher, nicht Zrzur.",
-          "Privilegierte Intents (Nachrichteninhalte und Mitgliederliste) sind für Bots gedacht, die sie für eine genutzte Funktion brauchen. Ein Bot in mehr als 100 Servern behält sie nur mit unserer Freigabe. Empfängt dein Bot Interaktionen über HTTP, muss der Endpunkt HTTPS nutzen und unsere Signatur bei jeder Anfrage prüfen, und du musst das Signaturgeheimnis wie ein Token schützen; melde uns ein Leck sofort an security@zrzur.com.",
+          "Privilegierte Intents (Nachrichteninhalte, Mitgliederliste und Online-Status) sind für Bots gedacht, die sie für eine genutzte Funktion brauchen. Ein Bot in mehr als 100 Servern behält sie nur mit unserer Freigabe. Empfängt dein Bot Interaktionen über HTTP, muss der Endpunkt HTTPS nutzen und unsere Signatur bei jeder Anfrage prüfen, und du musst das Signaturgeheimnis wie ein Token schützen; melde uns ein Leck sofort an security@zrzur.com.",
         ),
       },
     ),
@@ -207,9 +208,9 @@ export const developerTerms = doc({
       "verification",
       { en: "Verification", ar: "التحقّق", de: "Verifizierung" },
       {
-        en: "Bots in more than 100 Servers, bots listed in Discover, and apps that request sensitive scopes must be verified. Verification means confirming who is responsible for the app, turning on two-factor authentication, and passing a short review of the app's purpose, permissions and privacy notice. We may ask for more information at any time.",
-        ar: "يجب توثيق البوتات الموجودة في أكثر من ١٠٠ سيرفر، والبوتات المُدرجة في «اكتشف»، والتطبيقات التي تطلب نطاقات حساسة. ويعني التوثيق تأكيد الجهة المسؤولة عن التطبيق، وتفعيل التحقق بخطوتين، واجتياز مراجعة قصيرة لغرض التطبيق وصلاحياته وإشعار الخصوصية الخاص به. وقد نطلب مزيدًا من المعلومات في أي وقت.",
-        de: "Bots in mehr als 100 Servern, in Entdecken gelistete Bots und Apps, die sensible Scopes anfordern, müssen verifiziert sein. Verifizierung bedeutet, zu bestätigen, wer für die App verantwortlich ist, die Zwei-Faktor-Authentifizierung zu aktivieren und eine kurze Prüfung von Zweck, Berechtigungen und Datenschutzerklärung der App zu bestehen. Wir können jederzeit weitere Informationen anfordern.",
+        en: "Bots in more than 100 Servers must be verified. We may also ask a bot listed in Discover, or an app that requests sensitive scopes, to be verified. Verification means confirming who is responsible for the app, turning on two-factor authentication, and passing a short review of the app's purpose, permissions and privacy notice. We may ask for more information at any time.",
+        ar: "يجب توثيق البوتات الموجودة في أكثر من ١٠٠ سيرفر. وقد نطلب أيضًا توثيق البوت المُدرج في «اكتشف»، أو التطبيق الذي يطلب نطاقات حساسة. ويعني التوثيق تأكيد الجهة المسؤولة عن التطبيق، وتفعيل التحقق بخطوتين، واجتياز مراجعة قصيرة لغرض التطبيق وصلاحياته وإشعار الخصوصية الخاص به. وقد نطلب مزيدًا من المعلومات في أي وقت.",
+        de: "Bots in mehr als 100 Servern müssen verifiziert sein. Wir können auch einen in Entdecken gelisteten Bot oder eine App, die sensible Scopes anfordert, um eine Verifizierung bitten. Verifizierung bedeutet, zu bestätigen, wer für die App verantwortlich ist, die Zwei-Faktor-Authentifizierung zu aktivieren und eine kurze Prüfung von Zweck, Berechtigungen und Datenschutzerklärung der App zu bestehen. Wir können jederzeit weitere Informationen anfordern.",
       },
     ),
     section(
@@ -234,4 +235,4 @@ export const developerTerms = doc({
       },
     ),
   ],
-});
+}));

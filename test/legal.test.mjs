@@ -54,6 +54,10 @@ test("every policy has Arabic and English title, intro and sections", () => {
 // privacy was revised again on 21 November (Zrzur Team applications and volunteers)
 // 28 November: mature content by stated age (terms, privacy, community
 // guidelines) and badge applications (privacy)
+// 30 November 2026: brought in line with the app after 26.3.3; the Creator Terms show the
+// new date but keep the version people accepted (CREATOR_TERMS_VERSION)
+const REVISED_30 = ["privacy", "terms", "community-guidelines", "enforcement-appeals", "server-owner-rules", "discover-guidelines", "developer-terms"];
+const DATED_30 = [...REVISED_30, "creator-terms"];
 const REVISED_28 = ["privacy", "terms", "community-guidelines"];
 const REVISED_21 = ["privacy"];
 const REVISED_15 = ["privacy", "terms", "paid-services", "enforcement-appeals", "creator-terms", "community-guidelines"];
@@ -65,7 +69,11 @@ test("no policy shows a draft banner, a lawyer note or a placeholder (owner, 202
     // paid services, enforcement and appeals, creator terms (legal audit),
     // community guidelines (plugins withdrawn); the rest on 12 November
     const revised13 = REVISED_15.includes(doc.slug);
-    if (REVISED_28.includes(doc.slug)) {
+    if (DATED_30.includes(doc.slug)) {
+      assert.equal(doc.lastUpdated.en, "Last updated: 30 November 2026", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٣٠ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.de, "Stand: 30. November 2026", doc.slug);
+    } else if (REVISED_28.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 28 November 2026", doc.slug);
       assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٢٨ نوفمبر ٢٠٢٦", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 28. November 2026", doc.slug);
@@ -124,10 +132,10 @@ test("policyVersions covers every slug with the policy date", () => {
   assert.deepEqual(Object.keys(policyVersions).sort(), [...EXPECTED_SLUGS].sort());
   assert.equal(CREATOR_TERMS_VERSION, "2026-11-15");
   for (const slug of EXPECTED_SLUGS)
-    assert.equal(policyVersions[slug], REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
+    assert.equal(policyVersions[slug], REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
   // the date shown matches the version
   const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
-  assert.match(privacy.lastUpdated.en, /28 November 2026/);
+  assert.match(privacy.lastUpdated.en, /30 November 2026/);
   assert.match(JSON.stringify(privacy), /team-volunteers/);
   assert.match(JSON.stringify(privacy), /linked-accounts/);
   assert.match(JSON.stringify(privacy), /ko-fi\.com\/zrzur/);
@@ -160,7 +168,12 @@ test("the Creator Terms say what the code does", () => {
   assert(body("creator-terms", "content", "en").includes("aged 16 and 17"));
   assert(body("creator-terms", "content", "ar").includes("١٦"));
   assert(body("creator-terms", "review", "en").includes("automatic checks"));
-  assert(body("creator-terms", "review", "en").includes("a reviewer must approve"));
+  // 26.3.3: effects go live without a review; their length depends on the creator's rank
+  // (backend DesignTier::limits: Creator 8 s, Super Creator 15 s), never one fixed "4 seconds"
+  assert(!all("creator-terms", "en").includes("a reviewer must approve"));
+  assert(body("creator-terms", "review", "en").includes("go live as soon as you publish them"));
+  for (const lang of ["en", "ar", "de"]) assert(!/\b4 (seconds|Sekunden)|٤ ثوان/.test(all("creator-terms", lang)), lang);
+  assert.match(body("creator-terms", "animated", "en"), /8 seconds as a Creator and up to 15 seconds as a Super Creator/);
   assert(body("creator-terms", "public", "en").includes("Show my name on the public Designs site"));
 });
 
@@ -405,7 +418,7 @@ test("plugins are not offered: no Plugin Policy and no plugin text in any policy
 
 test("each policy changed for the withdrawal says so in en, ar and de, with the 15 November version or a later one", () => {
   for (const slug of ["terms", "privacy", "community-guidelines", "enforcement-appeals"]) {
-    assert.equal(policyVersions[slug], REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
+    assert.equal(policyVersions[slug], REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
     const changes = policy(slug).sections.find((s) => s.id === "changes");
     assert(changes, `${slug} has a changes section`);
     for (const lang of ["en", "ar", "de"]) assert.match(changes.body[lang], new RegExp(WITHDRAWN[lang].source), `${slug} ${lang}`);
@@ -440,10 +453,20 @@ test("the fixes from the outside legal audit stay in every policy language", asy
   assert.match(JSON.stringify(report), /protect reporting from misuse/);
 });
 
-test("mature content opens by stated age 18+, and badge applications are in the privacy policy, in en, ar and de", () => {
+// owner 2026-11-30: production keeps mature content blocked (Revolt.toml
+// [features.age_safety] mature_content = "blocked"), so every policy says it
+// is closed for now, and that it opens by stated age 18+ once it does
+test("mature channels are closed for now and will open by stated age 18+, and badge applications are in the privacy policy, in en, ar and de", () => {
+  for (const slug of ["terms", "privacy", "community-guidelines", "server-owner-rules"]) {
+    const text = JSON.stringify(policy(slug));
+    assert.match(text, /closed to everyone/, slug);
+    assert.match(text, /مغلقة أمام الجميع/, slug);
+    assert.match(text, /vorerst für alle geschlossen/, slug);
+    // only channels can be marked as mature by owners, not whole Servers
+    assert.doesNotMatch(text, /channels or Servers (you )?mark/, slug);
+  }
   for (const slug of ["terms", "privacy", "community-guidelines"]) {
     const text = JSON.stringify(policy(slug));
-    assert.doesNotMatch(text, /closed to everyone|مغلقة أمام الجميع|تُغلق القنوات|vorerst für alle geschlossen/, slug);
     assert.match(text, /18 or over/, slug);
     assert.match(text, /١٨ عامًا فأكثر/, slug);
     assert.match(text, /18 Jahre/, slug);

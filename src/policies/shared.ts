@@ -103,6 +103,22 @@ export const REVISION_2026_11_28: Revision = {
 };
 
 /**
+ * 30 November 2026: the texts brought in line with the app after 26.3.3:
+ * mature channels are closed to everyone for now; the automatic link check;
+ * effects go live without a review; report and suspension records as the
+ * code keeps them (terms, privacy, community guidelines, enforcement and
+ * appeals, server owner rules, Discover guidelines, developer terms)
+ */
+export const REVISION_2026_11_30: Revision = {
+  version: "2026-11-30",
+  lastUpdated: {
+    en: "Last updated: 30 November 2026",
+    ar: "آخر تحديث: ٣٠ نوفمبر ٢٠٢٦",
+    de: "Stand: 30. November 2026",
+  },
+};
+
+/**
  * Section bodies are plain text. Blocks are separated by a blank line.
  * A block whose lines all start with "- " is rendered as a bullet list.
  */
