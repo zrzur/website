@@ -416,6 +416,12 @@ const labels: Labels = {
   dlUnsignedBody: "La app de escritorio todavía no está firmada con un certificado de desarrollador de pago. Por eso Windows y macOS te avisan la primera vez que la abres, y ese aviso es lo esperado. Los archivos son los de nuestra página de versión en GitHub, compilados a partir del código público, y puedes comprobar cada uno con su suma SHA-256.",
   dlRelease: "Todos los archivos en GitHub",
   dlChecksums: "Comprueba una descarga con SHA256SUMS-{version}.txt en la página de la versión.",
+  dlPhoneTitle: "Zrzur en tu móvil",
+  dlPhoneBody: "Todavía no hay app para móvil en las tiendas. Zrzur funciona en el navegador de tu móvil, y puedes ponerlo en la pantalla de inicio para que se abra como una app: a pantalla completa y con su propio icono.",
+  dlPhoneIosTitle: "iPhone y iPad",
+  dlPhoneIos: "Abre app.zrzur.com en Safari, toca Compartir y luego «Añadir a pantalla de inicio».",
+  dlPhoneAndroidTitle: "Android",
+  dlPhoneAndroid: "Abre app.zrzur.com en Chrome, abre el menú ⋮ y luego «Instalar aplicación» o «Añadir a pantalla de inicio».",
   callConnected: "Voz conectada",
 };
 

@@ -417,6 +417,12 @@ const labels = {
   dlUnsignedBody: "The desktop app is not signed with a paid developer certificate yet. That is why Windows and macOS warn you the first time you open it, and that warning is expected. The files are the ones on our GitHub release page, built from the public source code, and you can check each one against its SHA-256 checksum.",
   dlRelease: "All files on GitHub",
   dlChecksums: "Check a download against SHA256SUMS-{version}.txt on the release page.",
+  dlPhoneTitle: "Zrzur on your phone",
+  dlPhoneBody: "There's no phone app in the stores yet. Zrzur runs in your phone's browser, and you can put it on your home screen so it opens like an app: full screen, with its own icon.",
+  dlPhoneIosTitle: "iPhone and iPad",
+  dlPhoneIos: "Open app.zrzur.com in Safari, tap the Share button, then Add to Home Screen.",
+  dlPhoneAndroidTitle: "Android",
+  dlPhoneAndroid: "Open app.zrzur.com in Chrome, open the ⋮ menu, then Install app or Add to Home screen.",
   callConnected: "Voice connected",
 };
 

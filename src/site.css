@@ -4153,3 +4153,40 @@ html { scrollbar-width: none; }
 .lg-pager-k svg { width: 16px; height: 16px; }
 .lg-pager-back { transform: scaleX(-1); }
 [dir="rtl"] .lg-pager-back { transform: none; }
+
+/* download: Zrzur on a phone, from the browser */
+.dl-phone { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-block: clamp(48px, 6vw, 88px); padding: clamp(24px, 4vw, 56px); border: 1px solid var(--z-border); border-radius: 28px; background: var(--z-nav); }
+.dl-phone-words { display: flex; flex-direction: column; gap: 14px; }
+.dl-phone-words h2 { font-size: clamp(26px, 3vw, 40px); font-weight: 800; letter-spacing: -.02em; }
+[dir="rtl"] .dl-phone-words h2 { letter-spacing: 0; }
+.dl-phone-words > p { color: var(--z-text-2); font-size: 17px; line-height: 1.7; max-width: 56ch; }
+.dl-phone-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 8px 0 0; padding: 0; list-style: none; }
+.dl-phone-steps li { padding: 18px 20px; border: 1px solid var(--z-border); border-radius: 16px; background: var(--z-frame); }
+.dl-phone-steps h3 { padding: 0; margin-block-end: 6px; font-size: 16px; font-weight: 700; color: var(--z-title); }
+.dl-phone-steps p { font-size: 15px; line-height: 1.65; color: var(--z-text-2); }
+.dl-phone-shot { justify-self: center; width: min(100%, 260px); }
+.dl-phone-shot .product-shot { border: 8px solid var(--z-frame); border-radius: 34px; background: var(--z-frame); box-shadow: 0 30px 60px -20px rgb(0 0 0 / .7), 0 0 0 1px var(--z-border); }
+.dl-phone-shot .product-shot img { border-radius: 26px; }
+@media (max-width: 900px) {
+  .dl-phone { grid-template-columns: minmax(0, 1fr); }
+  .dl-phone-steps { grid-template-columns: minmax(0, 1fr); }
+  .dl-phone-shot { width: min(70%, 240px); }
+}
+
+/* guide: four steps, each a panel with its phone screen */
+.gd-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block: clamp(40px, 5vw, 72px) 0; padding: 0; list-style: none; }
+.gd-step { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 20px; align-items: center; padding: clamp(20px, 2.6vw, 32px); border: 1px solid var(--z-border); border-radius: 24px; background: var(--z-nav); overflow: hidden; }
+.gd-step-words { display: flex; flex-direction: column; gap: 10px; }
+.gd-step-n { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--z-action); color: #fff; font-weight: 800; font-size: 18px; }
+.gd-step h2 { padding: 0; font-size: clamp(20px, 2vw, 26px) !important; font-weight: 800; }
+.gd-step p { font-size: 15.5px; line-height: 1.65; color: var(--z-text-2); }
+.gd-step-shot .product-shot { border: 6px solid var(--z-frame); border-radius: 26px; background: var(--z-frame); margin-block-end: -60px; box-shadow: 0 0 0 1px var(--z-border); }
+.gd-step-shot .product-shot img { border-radius: 20px; }
+.gd-more { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-block-start: 24px; }
+@media (max-width: 900px) { .gd-steps { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) {
+  .gd-step { grid-template-columns: minmax(0, 1fr) 110px; gap: 14px; }
+  .gd-step-shot .product-shot { margin-block-end: -40px; }
+}
+/* page headings: the line under the title stays clear of the flock beside it */
+.pg-band .page-heading p { max-width: 44ch; }

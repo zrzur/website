@@ -416,6 +416,12 @@ const labels: Labels = {
   dlUnsignedBody: "Die Desktop-App ist noch nicht mit einem kostenpflichtigen Entwicklerzertifikat signiert. Deshalb warnen Windows und macOS beim ersten Öffnen, und diese Warnung ist zu erwarten. Die Dateien sind die von unserer Release-Seite auf GitHub, gebaut aus dem öffentlichen Quellcode, und du kannst jede anhand ihrer SHA-256-Prüfsumme kontrollieren.",
   dlRelease: "Alle Dateien auf GitHub",
   dlChecksums: "Prüfe einen Download mit SHA256SUMS-{version}.txt auf der Release-Seite.",
+  dlPhoneTitle: "Zrzur auf dem Handy",
+  dlPhoneBody: "Eine Handy-App in den Stores gibt es noch nicht. Zrzur läuft im Browser deines Handys, und du kannst es auf den Startbildschirm legen, damit es sich wie eine App öffnet: im Vollbild, mit eigenem Symbol.",
+  dlPhoneIosTitle: "iPhone und iPad",
+  dlPhoneIos: "Öffne app.zrzur.com in Safari, tippe auf Teilen und dann auf „Zum Home-Bildschirm“.",
+  dlPhoneAndroidTitle: "Android",
+  dlPhoneAndroid: "Öffne app.zrzur.com in Chrome, öffne das Menü ⋮ und tippe auf „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
   callConnected: "Sprache verbunden",
 };
 

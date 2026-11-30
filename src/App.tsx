@@ -1194,6 +1194,26 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <AppAction class="button-soft" label="downloadOpenWeb" arrow={false} />
           </div>
         </section>
+        {/* phones: no store app yet; the web app goes on the home screen like an app */}
+        <section class="container dl-phone" id="phone" aria-labelledby="dl-phone-title">
+          <div class="dl-phone-words" data-rise>
+            <h2 id="dl-phone-title">{t("dlPhoneTitle")}</h2>
+            <p>{t("dlPhoneBody")}</p>
+            <ol class="dl-phone-steps">
+              <li>
+                <h3>{t("dlPhoneIosTitle")}</h3>
+                <p>{t("dlPhoneIos")}</p>
+              </li>
+              <li>
+                <h3>{t("dlPhoneAndroidTitle")}</h3>
+                <p>{t("dlPhoneAndroid")}</p>
+              </li>
+            </ol>
+          </div>
+          <div class="dl-phone-shot" data-rise>
+            <Slot id="m3" />
+          </div>
+        </section>
         <section class="container web-only">
           <div>
             <h2>{t("trustTitle")}</h2>
@@ -1355,33 +1375,51 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     );
   }
   function Guide() {
+    // each step beside the phone screen where it happens
+    const steps = [
+      { n: 1, shot: "m2" },
+      { n: 2, shot: "m4" },
+      { n: 3, shot: "m1" },
+      { n: 4, shot: "m5" },
+    ] as const;
     return (
       <>
         <PageHeading title="helpTitle" body="helpBody" words={t("guideGreeting")} />
-        <section class="container guide-layout">
-          <ol class="guide-steps">
-            <For each={[1, 2, 3, 4]}>
-              {(n) => (
-                <li data-rise>
-                  <h2>{t(`step${n}` as Label)}</h2>
-                  <p>{t(`step${n}Body` as Label)}</p>
+        <div class="hp">
+          {/* four steps, each a panel with its phone screen; a line joins them */}
+          <ol class="hp-wrap gd-steps">
+            <For each={steps}>
+              {(step) => (
+                <li class="gd-step" data-rise>
+                  <div class="gd-step-words">
+                    <span class="gd-step-n">{step.n}</span>
+                    <h2>{t(`step${step.n}` as Label)}</h2>
+                    <p>{t(`step${step.n}Body` as Label)}</p>
+                  </div>
+                  <div class="gd-step-shot">
+                    <Slot id={step.shot} />
+                  </div>
                 </li>
               )}
             </For>
           </ol>
-          <aside class="guide-aside">
-            <p>{t("footerTag")}</p>
-            <AppAction arrow={false} />
+          <p class="hp-wrap gd-more">
+            <a class="text-link" href={href("/download#phone")}>
+              {t("dlPhoneTitle")}
+              <Icon name="arrow" class="directional" />
+            </a>
             <a class="text-link" href={href("/legal/community-guidelines")}>
               {t("safety")}
               <Icon name="arrow" class="directional" />
             </a>
-          </aside>
-        </section>
-        <section class="questions container home-faq" id="faq" aria-labelledby="faq-title">
-          <h2 id="faq-title">{t("faqTitle")}</h2>
-          <FAQ />
-        </section>
+          </p>
+          <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
+            <div class="hp-wrap hp-faq-grid">
+              <h2 id="faq-title">{t("hpFaqTitle")}</h2>
+              <FAQ />
+            </div>
+          </section>
+        </div>
       </>
     );
   }

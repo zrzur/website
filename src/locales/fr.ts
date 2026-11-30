@@ -416,6 +416,12 @@ const labels: Labels = {
   dlUnsignedBody: "L'application de bureau n'est pas encore signée avec un certificat de développeur payant. C'est pourquoi Windows et macOS t'avertissent à la première ouverture, et cet avertissement est normal. Les fichiers sont ceux de notre page de version sur GitHub, construits à partir du code source public, et tu peux vérifier chacun avec sa somme SHA-256.",
   dlRelease: "Tous les fichiers sur GitHub",
   dlChecksums: "Vérifie un téléchargement avec SHA256SUMS-{version}.txt sur la page de version.",
+  dlPhoneTitle: "Zrzur sur ton téléphone",
+  dlPhoneBody: "Il n'y a pas encore d'application mobile dans les stores. Zrzur fonctionne dans le navigateur de ton téléphone, et tu peux l'ajouter à ton écran d'accueil pour qu'il s'ouvre comme une application : en plein écran, avec sa propre icône.",
+  dlPhoneIosTitle: "iPhone et iPad",
+  dlPhoneIos: "Ouvre app.zrzur.com dans Safari, touche Partager, puis « Sur l'écran d'accueil ».",
+  dlPhoneAndroidTitle: "Android",
+  dlPhoneAndroid: "Ouvre app.zrzur.com dans Chrome, ouvre le menu ⋮, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
   callConnected: "Vocal connecté",
 };
 

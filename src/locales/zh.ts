@@ -417,6 +417,12 @@ const labels: Labels = {
   dlUnsignedBody: "桌面应用尚未使用付费开发者证书签名。因此首次打开时 Windows 和 macOS 会发出警告，这是预料之中的。文件与 GitHub 发布页面上的相同，由公开源代码构建，每个文件都可以用 SHA-256 校验和核对。",
   dlRelease: "GitHub 上的全部文件",
   dlChecksums: "用发布页面上的 SHA256SUMS-{version}.txt 核对下载的文件。",
+  dlPhoneTitle: "手机上的 Zrzur",
+  dlPhoneBody: "应用商店里还没有手机应用。Zrzur 可以在手机浏览器中使用，你也可以把它添加到主屏幕，像应用一样全屏打开，并有自己的图标。",
+  dlPhoneIosTitle: "iPhone 和 iPad",
+  dlPhoneIos: "在 Safari 中打开 app.zrzur.com，点击分享按钮，然后选择“添加到主屏幕”。",
+  dlPhoneAndroidTitle: "Android",
+  dlPhoneAndroid: "在 Chrome 中打开 app.zrzur.com，打开 ⋮ 菜单，然后选择“安装应用”或“添加到主屏幕”。",
   callConnected: "语音已连接",
 };
 
