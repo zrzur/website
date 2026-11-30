@@ -3874,3 +3874,25 @@ html { scrollbar-width: none; }
   .hp-ix-grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .hp-ix-box { padding: 16px; }
 }
+
+/* phones: nothing sits on top of anything else (owner, 2026-11-30) */
+@media (max-width: 720px) {
+  .flock-canvas, .flock-stage { display: none !important; }
+  /* Discover: the phone screen alone, no computer behind it */
+  .hp-pair { display: block; }
+  .hp-pair-desk { display: none; }
+  .hp-pair-phone { width: min(70%, 280px); margin: 0 auto; }
+  .hp-pair .hp-cap { margin-block-start: 20px; justify-content: center; }
+  /* the same screen in three languages: the visitor's own, whole and centred */
+  .hp-lang-phones { display: block; overflow: visible; margin: 0; padding: 0; }
+  .hp-lang-phones .product-shot { width: min(70%, 280px); margin: 0 auto !important; }
+  .hp-lang-phones .product-shot:not(:first-child) { display: none; }
+  /* other pages: rows of phones become a tidy grid, never cut at the edge */
+  .languages-phones { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px !important; overflow: visible !important; margin-inline: 0 !important; padding-inline: 0 !important; }
+  .languages-phones .product-shot { width: auto !important; flex: none !important; margin: 0 !important; transform: none !important; }
+  .languages-phones .product-shot:nth-child(3) { display: none; }
+  /* more air between parts */
+  .hp-part { padding-block-start: 88px; }
+  .hp-head { margin-block-end: 28px; }
+}
+@media (max-width: 720px) { .hp-bird { display: none; } }

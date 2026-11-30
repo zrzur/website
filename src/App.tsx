@@ -306,7 +306,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   });
   // the flock comes after the first paint and never holds the page back
   onMount(() => {
-    if (!flockCanvas) return;
+    // on a phone the flock would fly over the words, so it stays home (owner, 2026-11-30)
+    if (!flockCanvas || matchMedia("(max-width: 720px)").matches) return;
     const start = () =>
       void import("./flock").then(({ startFlock }) => {
         flock = startFlock(flockCanvas!);
@@ -634,24 +635,24 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </figure>
     );
   }
+  /** The end of a page: one line and the two ways in, the same as on the home page */
   function CTA() {
     return (
-      <section class="home-screen home-start" aria-labelledby="closing-title">
-        <div class="container">
-          <div class="home-end" data-rise>
-            <span class="home-end-mark brand-symbol" aria-hidden="true" />
-            <h2 id="closing-title">{t("endTitle")}</h2>
-            <p>{t("startBody")}</p>
-            <div class="home-actions">
+      <div class="hp">
+        <section class="hp-part hp-end" aria-labelledby="closing-title">
+          <div class="hp-wrap hp-end-inner">
+            <h2 id="closing-title">{t("hpEndTitle")}</h2>
+            <p>{t("hpEndBody")}</p>
+            <div class="hp-actions">
               <AppAction arrow={false} />
-              <a class="button button-soft" href={href("/download")}>
-                <Icon name="download" />
-                {t("downloadApp")}
+              <a class="hp-quiet" href={href("/download")}>
+                {t("hpOrDownload")}
+                <Icon name="arrow" class="directional" />
               </a>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
     );
   }
   /** A short list of what a service does: a name and one line each */
