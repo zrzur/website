@@ -299,7 +299,7 @@ const labels: Labels = {
   hpWhoTitle: "Construit après le travail et l'école.",
   hpWhoBody1: "Zrzur est un projet bénévole, sans entreprise ni équipe à plein temps derrière lui. Son fondateur travaille de 6 h à 17 h, a l'école jusqu'à 22 h, et construit Zrzur avec le temps qui reste. Les serveurs, l'hébergement et les services sont payés de sa poche, sans salaire.",
   hpWhoBody2: "Le code est public sous AGPL-3.0, construit sur Stoat (anciennement Revolt), dont les licences et les crédits sont conservés.",
-  hpWhoLead: "Zrzur est un projet bénévole et open source que je construis sur mon temps libre. Je travaille de 6 h à 17 h, puis j'ai l'école jusqu'à 22 h, et Zrzur reçoit le temps qui reste après, avec mes week-ends et mes vacances.",
+  hpWhoLead: "Zrzur est un projet bénévole et open source que je construis sur mon temps libre. Je travaille de 6 h à 17 h, puis j'ai l'école jusqu'à 22 h, avec des examens environ toutes les deux semaines, et Zrzur reçoit le temps qui reste après, avec mes week-ends et mes vacances.",
   hpWhoCost: "Je paie les serveurs, l'hébergement et les services de ma poche, sans salaire ni revenu garanti.",
   hpWhoPromise: "Une mise à jour, un correctif ou une réponse peut donc parfois prendre du temps. Ce n'est pas que Zrzur ne compte pas pour moi ; mon temps est limité, et je ne promets pas de dates que je ne peux pas tenir.",
   hpWhyTitle: "Pourquoi on passe à Zrzur.",
