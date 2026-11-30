@@ -78,7 +78,8 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   assert.equal((app.match(/<img\b(?![^>]*class="blog-)/g) ?? []).length, 1, "one product <img>, inside Slot");
   // the drawn call (owner, 2026-11-20) frames a real shot; no other drawn screens
   assert.doesNotMatch(app, /VoiceChannels|<Shot\b/, "no drawn app screens on the page");
-  assert.match(app, /<CallScene[\s\S]*?screen=\{<Slot id="d1" \/>\}/);
+  // the drawn call is gone (owner, 2026-11-30); voice waits for the owner's own call screenshots
+  assert.doesNotMatch(app, /CallScene/);
   const { SLOTS, shotFor, shotFiles, heroPreload } = await import("../src/shots.ts");
   const ids = [...app.matchAll(/<Slot id="(\w+)"|"(m\d)"/g)].flatMap((m) => m.slice(1).filter(Boolean));
   // d2 (the lobby) rests for now: the home page's voice room shows the call itself (owner, 2026-11-30)

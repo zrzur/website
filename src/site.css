@@ -2664,8 +2664,6 @@ p { text-wrap: pretty; }
   box-shadow: none;
 }
 .button-soft:hover { background: color-mix(in srgb, var(--z-action) 21%, transparent); color: var(--z-title); }
-.home-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-block-start: 12px; }
-.home-actions .button { min-height: 56px; padding-inline: 30px; border-radius: 14px; font-size: 17px; }
 .header-cta .button-soft { min-height: 44px; padding-inline: 20px; border-radius: 12px; }
 
 /* the hero: one screen, centred */
@@ -2720,15 +2718,11 @@ p { text-wrap: pretty; }
 .languages.home-screen .languages-phones .product-shot img { border-radius: 37px; }
 .languages.home-screen .languages-phones .product-shot:nth-child(2) { transform: translateY(-64px); }
 
-.home-start { overflow: hidden; }
-
 @media (max-width: 900px) {
   .home-copy > p { max-width: 44ch; }
   .home-screen { min-height: 0; padding-block: 96px; }
 }
 @media (max-width: 600px) {
-  .home-actions { flex-direction: column; align-self: stretch; }
-  .home-actions .button { width: 100%; justify-content: center; }
   .home-screen { padding-block: 64px; }
   .languages.home-screen .languages-phones { padding-block-start: 32px; }
   .languages.home-screen .languages-phones .product-shot { border-width: 7px; border-radius: 30px; }
@@ -2771,9 +2765,6 @@ p { text-wrap: pretty; }
 .home-copy > p { max-width: 36ch; }
 
 /* the voice screen: words, then the flock as the sound of the call, then the call */
-.home-voice { flex-direction: column; align-items: stretch; }
-.home-wave { position: relative; width: var(--page); height: clamp(130px, 17vw, 230px); margin: 8px auto 40px; }
-.home-voice .voice-call { position: relative; margin: 0; }
 
 /* a phone picture in a phone body */
 .home-phone-frame { display: flex; justify-content: center; }
@@ -2797,17 +2788,13 @@ p { text-wrap: pretty; }
 @media (max-width: 600px) {
   .home-phone-frame .product-shot { width: min(100%, 280px); border-width: 8px; border-radius: 36px; }
   .home-phone-frame .product-shot img { border-radius: 28px; }
-  .home-wave { margin-block-end: 24px; }
   /* 44 px: phone targets */
   .site-header.is-scrolled .brand, .site-header.is-scrolled .header-cta .button { min-height: 44px; }
 }
 
 /* the call screen keeps to one screen with its points */
-.home-wave { height: clamp(110px, 12vw, 180px); margin-block: 0 32px; }
 
 /* on a phone the whole window is too small to read; the chat phone follows below */
-
-.home-voice .voice-call { max-width: 600px; margin-inline: auto; }
 
 /* ==== Home, round six (owner, 2026-11-08): ideas from three chat sites ====
    The window in the first screen, a moving band of what you do, each
@@ -2843,24 +2830,6 @@ p { text-wrap: pretty; }
 .home-faq .faq-list details { border-radius: 20px; background: var(--z-nav); border: 0; }
 
 /* the invitation */
-.home-start { padding-block: clamp(24px, 3vw, 48px) clamp(72px, 8vw, 120px); }
-.home-end {
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-  padding: clamp(56px, 7vw, 112px) clamp(24px, 4vw, 64px);
-  border-radius: clamp(28px, 3.6vw, 52px);
-  background: var(--z-nav);
-  text-align: center;
-}
-.home-end > * { position: relative; }
-.home-end-mark.brand-symbol { width: 72px; height: 72px; color: var(--z-action); }
-.home-end h2 { margin: 0; font-size: clamp(34px, 4.6vw, 64px); line-height: 1.15; letter-spacing: -.02em; }
-[dir="rtl"] .home-end h2 { line-height: 1.35; letter-spacing: 0; }
-.home-end p { margin: 0; max-width: 46ch; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.8; color: var(--z-text-2); }
 
 @media (max-width: 600px) {
   .languages.home-screen .languages-grid { padding: 28px 22px; border-radius: 28px; }
@@ -2903,8 +2872,6 @@ main { overflow-x: clip; }
 .home-with-phone { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 .home-with-phone .home-phone-frame .product-shot { width: min(100%, 380px); }
 .home-media .voice-call { position: relative; max-width: none; margin: 0; }
-.home-voice { padding-block-start: clamp(48px, 6vw, 96px); }
-.home-voice .home-wave { width: min(100% - 48px, 1360px); margin: 0 auto 8px; }
 
 /* the band follows the reading direction: Arabic runs right to left,
    English and German left to right */
@@ -3182,7 +3149,6 @@ html { scrollbar-width: none; }
    rest); the reasons as plain text in four columns, not four equal boxes;
    the invitation as a field of our own colour. */
 .home-row { width: var(--page); }
-.home-voice .home-wave { width: var(--page); }
 @media (max-width: 600px) { .home-row { width: var(--page); } }
 
 /* the longest word of the headline decides the width of its column, so the
@@ -3191,17 +3157,9 @@ html { scrollbar-width: none; }
 /* the reasons */
 
 /* the invitation: our colour as the whole field, the buttons in white */
-.home-end { background: var(--z-action); color: #fff; }
-.home-end h2 { color: #fff; }
-.home-end p { color: #fff; }
-.home-end-mark.brand-symbol { color: #fff; width: 56px; height: 56px; }
-.home-end .button-primary { background: #fff; color: #171925; }
-.home-end .button-primary:hover { background: #f1f2f8; color: #171925; }
+
 /* white on a darker tint of the field: 4.5:1 or more (white on a lighter
    tint was 3.96:1, below WCAG AA for 17 px text) */
-.home-end .button-soft { background: rgb(0 0 0 / .2); color: #fff; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .45); }
-.home-end .button-soft:hover { background: rgb(0 0 0 / .3); color: #fff; }
-.home-end :is(a, button):focus-visible { outline-color: #fff; }
 
 /* pictures lie flat on the page: the tone step is their edge, no drop shadow
    (menus and the header pills float, so they keep theirs) */
@@ -3213,8 +3171,6 @@ html { scrollbar-width: none; }
 .story-media,
 .story-media .product-shot { box-shadow: none; }
 /* the flock's wave sits close to the call it becomes; no empty screen before it */
-.home-voice { padding-block-start: 0; }
-.home-voice .home-row { margin-block-start: 16px; }
 
 /* ---- 26.2.0: screenshot slots, release line, open source, download frame ---- */
 /* An empty slot: the frame of the owner's coming screenshot, the same size,
@@ -3293,178 +3249,21 @@ html { scrollbar-width: none; }
 
 }
 
-/* ---- the voice room, a copy of the app's (src/call-scene.tsx) ----
-   Values from web 26.2.0: tiles 16:9, 12 px corners, the channel list's
-   surface and a subtle border; the speaker's 2 px online outline with a
-   3 px ring at 25 %; the name pill rgba(0,0,0,.55) 13 px semi-bold; the
-   voice card 13 px online status, 11 px place, 32 px buttons at 7 %. */
-.call-scene { display: grid; gap: 12px; margin: 0; width: 100%; }
-.cs-icon { display: block; flex: none; }
-.cs-room {
-  border: 1px solid var(--z-border);
-  border-radius: 14px;
-  background: var(--z-frame);
-  overflow: hidden;
-}
-.cs-header {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  height: 52px;
-  padding-inline: 16px;
-  border-block-end: 1px solid var(--z-border);
-  font-size: 15px;
-  font-weight: 700;
-  color: var(--z-text);
-}
-.cs-header .cs-icon { color: var(--z-text-2); }
-.cs-view { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 12px 12px 48px; }
-.cs-tile {
-  position: relative;
-  display: grid;
-  overflow: hidden;
-  border-radius: 12px;
-  background: var(--z-nav);
-  border: 1px solid color-mix(in srgb, var(--z-border) 75%, transparent);
-  outline: 2px solid transparent;
-  outline-offset: -2px;
-}
-.cs-tile > * { grid-area: 1 / 1; min-width: 0; }
-.cs-focus { aspect-ratio: 16 / 10; }
-.cs-screen { display: grid; }
-.cs-screen .product-shot { border: 0; border-radius: 0; width: 100%; height: 100%; aspect-ratio: auto; }
-.cs-overlay { display: flex; align-items: flex-end; padding: 10px; pointer-events: none; }
-.cs-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  max-width: 100%;
-  padding: 4px 10px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 20px;
-  color: #fff;
-  background: rgba(0, 0, 0, .55);
-  backdrop-filter: blur(6px);
-  white-space: nowrap;
-}
-/* the button that hides the others: the app's small tonal round button */
-.cs-toggle {
-  align-self: center;
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  margin-block: -2px;
-  border-radius: 50%;
-  color: var(--z-action-text);
-  background: color-mix(in srgb, var(--z-action) 22%, transparent);
-}
-.cs-grid { display: flex; justify-content: center; gap: 12px; }
-.cs-person { flex: 0 1 calc((100% - 24px) / 3); aspect-ratio: 16 / 9; }
-.cs-avatar-holder { display: grid; place-items: center; }
-.cs-avatar { width: auto; height: min(30%, 112px); min-height: 40px; aspect-ratio: 1; }
-/* who speaks: the outline moves from one person to the next, as in a real call */
-.cs-person-a { animation: cs-speak 7.5s infinite; }
-.cs-person-b { animation: cs-speak 7.5s 2.5s infinite; }
-.cs-person-c { animation: cs-speak 7.5s 5s infinite; }
-@keyframes cs-speak {
-  0%, 30% { outline-color: var(--z-online); box-shadow: 0 0 0 3px color-mix(in srgb, var(--z-online) 25%, transparent); }
-  34%, 100% { outline-color: transparent; box-shadow: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cs-person { animation: none; }
-  .cs-person-a { outline-color: var(--z-online); box-shadow: 0 0 0 3px color-mix(in srgb, var(--z-online) 25%, transparent); }
-}
-/* full screen: at the end of the bottom edge, as the app places it */
-.cs-fullscreen { position: absolute; inset-block-end: 12px; inset-inline-end: 16px; color: var(--z-text-2); }
-/* the voice card at the foot of the app's channel list */
-.cs-card {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  justify-self: start;
-  width: min(100%, 300px);
-  padding: 8px 6px 10px 8px;
-  border: 1px solid var(--z-border);
-  border-radius: 12px;
-  background: var(--z-nav);
-}
-.cs-card-head { display: flex; align-items: center; gap: 4px; min-width: 0; }
-.cs-card-target { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; padding: 4px 6px; }
-.cs-status { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; line-height: 16px; color: var(--z-online); }
-.cs-bars { display: inline-flex; align-items: flex-end; justify-content: center; gap: 2px; width: 16px; height: 16px; padding-block: 2px; }
-.cs-bars > span { width: 3.2px; border-radius: 999px; background: currentColor; }
-.cs-bars > span:nth-child(1) { height: 40%; }
-.cs-bars > span:nth-child(2) { height: 70%; }
-.cs-bars > span:nth-child(3) { height: 100%; }
-.cs-location { font-size: 11px; line-height: 14px; color: var(--z-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.cs-hangup { display: grid; place-items: center; width: 32px; height: 32px; color: var(--z-danger); }
-.cs-actions { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; }
-.cs-action {
-  display: grid;
-  place-items: center;
-  height: 32px;
-  border-radius: 8px;
-  color: var(--z-text-2);
-  background: color-mix(in srgb, var(--z-text) 7%, transparent);
-}
-@media (max-width: 600px) {
-  .cs-view { padding: 8px 8px 40px; }
-  .cs-grid { gap: 8px; }
-  .cs-person { flex-basis: calc((100% - 16px) / 3); }
-  .cs-pill { font-size: 12px; padding: 2px 8px; gap: 6px; }
-  .cs-overlay { padding: 6px; }
-  .cs-card { justify-self: stretch; width: auto; }
-}
+
 /* a person's tile: the avatar in the middle and the name pill on top of the
    same box, as the app layers them (both fill the tile) */
-.cs-person > .cs-avatar-holder,
-.cs-person > .cs-overlay { position: absolute; inset: 0; }
-.cs-person > .cs-avatar-holder { display: grid; place-items: center; }
-.cs-person .cs-avatar { height: 34%; min-height: 32px; width: auto; }
-.cs-focus > .cs-overlay { position: absolute; inset: 0; }
-.cs-focus { position: relative; }
+
 @media (max-width: 600px) {
   /* narrow tiles: square, the avatar above the name, nothing covering it */
-  .cs-person { aspect-ratio: 1 / 1; }
-  .cs-person > .cs-avatar-holder { padding-block-end: 26px; }
-  .cs-person .cs-avatar { height: 40%; }
+
 }
 
 /* ---- the voice room, round 2 (owner 2026-11-20): the same surface and
    corners as the words' box beside it, no card under it, the box and the
    words centred on each other, tiles one step lighter than the box ---- */
-.cs-room {
-  border: 0;
-  border-radius: clamp(24px, 2.8vw, 40px);
-  background: var(--z-nav);
-}
-.cs-header { height: 60px; padding-inline: clamp(20px, 2.4vw, 32px); border-block-end-color: color-mix(in srgb, var(--z-border) 80%, transparent); }
-.cs-view { padding: clamp(14px, 1.6vw, 20px) clamp(14px, 1.6vw, 20px) 52px; }
-.cs-tile { background: var(--z-page); }
-.cs-fullscreen { inset-block-end: 16px; inset-inline-end: clamp(20px, 2.4vw, 32px); }
-.home-voice .home-row { align-items: center; }
-.home-voice .home-card { align-self: center; }
-@media (max-width: 600px) {
-  .cs-header { height: 52px; padding-inline: 18px; }
-  .cs-view { padding: 10px 10px 44px; }
-}
+
 /* round 3 (owner 2026-11-20): the words' box and the room are the same
    height, the words centred in theirs; the header shows the icon, then the name */
-.home-voice .home-row { align-items: stretch; }
-.home-voice .home-card { align-self: stretch; justify-content: center; }
-.home-voice .home-media { display: flex; }
-.home-voice .home-media > .call-scene { height: 100%; }
-.call-scene .cs-room { height: 100%; display: flex; flex-direction: column; }
-.call-scene .cs-view { flex: 1; justify-content: center; }
-.cs-header { height: 56px; gap: 10px; }
-.cs-header .cs-icon { width: 20px; height: 20px; }
-.cs-header-name { line-height: 1; }
-@media (max-width: 900px) {
-  .home-voice .home-media > .call-scene { height: auto; }
-}
 
 /* ==== home page (2026-11-30): one column of real screens with captions ====
    Everything is scoped to .hp, so the inner pages keep their own styles.
@@ -3540,7 +3339,6 @@ html { scrollbar-width: none; }
 .hp-cap { display: flex; gap: 14px; align-items: baseline; margin-block-start: 18px; font-size: 13.5px; line-height: 1.5; color: var(--z-muted); }
 .hp-cap-n { flex: none; font-family: var(--hp-cap); font-size: 12px; letter-spacing: .02em; color: var(--z-text-2); padding-inline-end: 14px; border-inline-end: 1px solid var(--z-border); }
 [dir="rtl"] .hp-cap-n { font-family: var(--font); font-size: 13px; }
-.hp-voice .call-scene { box-shadow: var(--hp-window-shadow); border-radius: 16px; }
 
 .hp-bleed-end { width: calc(var(--page) + var(--edge)); margin-inline-start: var(--edge); margin-inline-end: 0; }
 .hp-bleed-end .product-shot { aspect-ratio: 1440 / 690 !important; border-start-end-radius: 0; border-end-end-radius: 0; }
@@ -3995,7 +3793,7 @@ html { scrollbar-width: none; }
 .hp-feature-words { display: flex; flex-direction: column; gap: 16px; }
 .hp-feature-words h2 { font-size: clamp(30px, 3.6vw, 48px); font-weight: 800; letter-spacing: -.025em; }
 [dir="rtl"] .hp-feature-words h2 { letter-spacing: 0; }
-.hp-feature-media .product-shot, .hp-feature-media .call-scene { border-radius: 16px; box-shadow: 0 0 0 1px var(--z-border-strong), 0 30px 70px -30px rgb(0 0 0 / .8) !important; }
+.hp-feature-media .product-shot { border-radius: 16px; box-shadow: 0 0 0 1px var(--z-border-strong), 0 30px 70px -30px rgb(0 0 0 / .8) !important; }
 .hp-feature-media { padding: 10px; border-radius: 22px; background: color-mix(in srgb, var(--acc) 26%, var(--z-frame)); }
 .hp-feature-note { margin-block-start: 6px; padding: 18px 20px; border: 1px solid var(--z-border); border-radius: 16px; background: var(--z-frame); }
 .hp-feature-note h3 { margin-block-end: 6px; font-size: 16px !important; font-weight: 700; color: var(--z-title); }
@@ -4172,25 +3970,41 @@ html { scrollbar-width: none; }
    call (web callCard: ParticipantTile, VoiceCallCardActions): 16:9 tiles on
    the panel colour with a thin edge, the one who speaks outlined in mint,
    dark name pills, and the buttons in one raised pill with a wide red leave */
-.cs-grid-call { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 10px; }
-.cs-grid-call .cs-person { flex: 0 0 calc(50% - 5px); aspect-ratio: 16 / 9; border-radius: 12px; background: var(--z-nav); border: 1px solid var(--z-border); }
-.cs-grid-call .cs-avatar { width: auto; height: 34%; min-height: 40px; }
-.cs-grid-call .cs-pill { background: rgb(0 0 0 / .65); color: #fff; border-radius: 8px; }
-.cs-controls { display: flex; align-self: center; justify-content: center; gap: 10px; width: fit-content; margin: 14px auto 2px; padding: 8px; border: 1px solid var(--z-border); border-radius: 999px; background: var(--z-raised); box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
-.cs-control { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; background: color-mix(in srgb, var(--z-text) 10%, var(--z-raised)); color: var(--z-text); }
-.cs-control-off { color: #f27488; background: color-mix(in srgb, #f27488 18%, var(--z-raised)); }
-.cs-control-leave { width: 64px; background: #d92d2d; color: #fff; }
-.hp-feature-media .call-scene .cs-room { background: var(--z-frame); }
-@media (max-width: 720px) {
-  .cs-controls { gap: 6px; padding: 5px; }
-  .cs-control { width: 40px; height: 40px; }
-  .cs-control-leave { width: 52px; }
-  .cs-grid-call { gap: 8px; }
-  .cs-grid-call .cs-person { flex-basis: calc(50% - 4px); }
-}
+
 /* the feature pictures: no extra coloured frame around them, so there are no lines inside lines */
 .hp-feature-media { padding: 0 !important; background: none !important; border-radius: 0 !important; }
-.hp-feature-media .call-scene { border-radius: 18px; overflow: hidden; }
 /* the note under the events text: no box, a line above it */
 .hp-feature-note { margin-block-start: 8px !important; padding: 18px 0 0 !important; border: 0 !important; border-block-start: 1px solid var(--z-border) !important; border-radius: 0 !important; background: none !important; }
-.cs-view:has(.cs-controls) { padding-block-end: 12px !important; }
+
+/* a stage with words only (voice, until the owner's own call screenshots exist) */
+.hp-feature-words-only { grid-template-columns: minmax(0, 1fr) !important; text-align: center; justify-items: center; }
+.hp-feature-words-only .hp-feature-words { align-items: center; max-width: 60ch; }
+
+/* the phone home page: few things, in a clear order (owner, 2026-11-30):
+   the first screen, the band, why Zrzur, the features with their phone
+   screens, Arabic, who builds it, questions. The moving chips, the numbers,
+   the long feature list, the extra notes and the second pictures stay on
+   the computer. */
+@media (max-width: 720px) {
+  .hp-marquee,
+  .hp-part:has(> .hp-stats),
+  .hp-ix-list, .hp-ix .hp-head p,
+  .hp-why-more,
+  .hp-feature-note,
+  .hp-lang-phones { display: none !important; }
+  .hp-ix { padding-block-start: 48px; }
+  .hp-ix .hp-head { margin-block-end: 8px; }
+  .hp-ix .hp-all { margin-block-start: 0; }
+  .hp-part { padding-block-start: 72px; }
+  .hp-band { margin-block-start: 56px; }
+  .hp-center-title { margin-block-end: 24px; }
+  .hp-why-grid { gap: 10px; }
+  .hp-why-grid li { padding: 20px 18px; border-radius: 18px; gap: 6px; }
+  .hp-why-grid h3 { font-size: 20px !important; }
+  .hp .hp-why-grid p { font-size: 15px; }
+  .hp-features { gap: 14px; }
+  .hp-feature { gap: 18px; }
+  .hp-feature-words h2 { font-size: 28px; }
+  .hp-feature-words { gap: 10px; }
+}
+@media (max-width: 720px) { .hp-ix { display: none !important; } }

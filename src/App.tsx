@@ -28,7 +28,6 @@ import {
 } from "./i18n";
 import { legalFooterLinks, legalSlugs } from "./legal-nav";
 import { Icon } from "./icon";
-import { CallScene } from "./call-scene";
 import { hasPost, loadPosts, type Post } from "./blog";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./seo";
 import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotFiles, shotFor, type SlotId } from "./shots";
@@ -115,7 +114,6 @@ const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "d
  * with its own real screen (src/shots.ts), so there is no row of identical cards.
  */
 const GROUPS = [
-  // drawn as the call scene (CallScene); its shared screen shows the real app shot d1 (no live call to capture)
   { id: "talk", title: "groupTalkTitle", body: "groupTalkBody", items: ["fServers", "fDms", "fVoice"], slot: "d1" },
   { id: "run", title: "groupRunTitle", body: "groupRunBody", items: ["fRoles", "fEvents", "fBots"], slot: "d8" },
   { id: "find", title: "groupFindTitle", body: "groupFindBody", items: ["fDiscover", "fJoin", "fImport"], slot: "d4" },
@@ -694,31 +692,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     return (
       <For each={GROUPS}>
         {(group) =>
-          group.id === "talk" ? (
-            <section class="home-screen home-voice" id={group.id} aria-labelledby={`${group.id}-title`}>
-              {/* the flock leaves the name and becomes the sound of the call */}
-              <div class="flock-stage voice-stage home-wave" data-flock="wave" data-tone="voice" aria-hidden="true" />
-              <div class="home-row" data-rise>
-                <div class="home-copy home-card">
-                  <h2 id={`${group.id}-title`}>{t(group.title)}</h2>
-                  <p>{t(group.body)}</p>
-                  <Points class="home-points" items={[...group.items]} />
-                </div>
-                <div class="home-media">
-                  <CallScene
-                    room={t("demoLounge")}
-                    names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
-                    label={`${t("demoLounge")}, ${t("voiceConnected")}, ${t("demoPeople1")} ${t("voiceSharing")}`}
-                    screen={<Slot id="d1" />}
-                  />
-                </div>
-              </div>
-            </section>
-          ) : (
-            <Chapter id={group.id} title={t(group.title)} body={t(group.body)} points={[...group.items]}>
-              <Slot id={group.slot} />
-            </Chapter>
-          )
+          <Chapter id={group.id} title={t(group.title)} body={t(group.body)} points={[...group.items]}>
+            <Slot id={group.slot} />
+          </Chapter>
         }
       </For>
     );
@@ -734,14 +710,16 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   }
   function Home() {
     /** One feature in its own large rounded stage, in that part of the app's colour */
-    const Stage = (p: { id: string; tone: "mint" | "pink" | "blue" | "violet"; flip?: boolean; title: Label; body: Label[]; extra?: JSX.Element; children: JSX.Element }) => (
-      <section class={`hp-wrap hp-stage hp-feature hp-tone-${p.tone}`} classList={{ "hp-flip": !!p.flip }} id={p.id} aria-labelledby={`${p.id}-title`} data-rise>
+    const Stage = (p: { id: string; tone: "mint" | "pink" | "blue" | "violet"; flip?: boolean; title: Label; body: Label[]; extra?: JSX.Element; children?: JSX.Element }) => (
+      <section class={`hp-wrap hp-stage hp-feature hp-tone-${p.tone}`} classList={{ "hp-flip": !!p.flip, "hp-feature-words-only": !p.children }} id={p.id} aria-labelledby={`${p.id}-title`} data-rise>
         <div class="hp-feature-words">
           <h2 id={`${p.id}-title`}>{t(p.title)}</h2>
           <For each={p.body}>{(key) => <p>{t(key)}</p>}</For>
           {p.extra}
         </div>
-        <div class="hp-feature-media">{p.children}</div>
+        <Show when={p.children}>
+          <div class="hp-feature-media">{p.children}</div>
+        </Show>
       </section>
     );
     return (
@@ -816,13 +794,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
 
         {/* the features, each in its own stage */}
         <div class="hp-part hp-features">
-          <Stage id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]}>
-            <CallScene
-              room={t("demoLounge")}
-              names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
-              label={`${t("demoLounge")}, ${t("voiceConnected")}`}
-            />
-          </Stage>
+          {/* voice: words only until the owner's own call screenshots exist */}
+          <Stage id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]} />
           <Stage
             id="run"
             tone="pink"
