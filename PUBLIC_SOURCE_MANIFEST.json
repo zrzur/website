@@ -1696,8 +1696,8 @@
     },
     {
       "path": "src/call-scene.tsx",
-      "sha256": "8a5753033be21f5c99b7b9de1a322d52368a838abe116b8a3cf91a5dad230fed",
-      "bytes": 8913,
+      "sha256": "a27639efb6cb9118ebae369e6140b916ca7f5f3028951e09091beaacfa0e549f",
+      "bytes": 9648,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1990,8 +1990,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "a1da10ad50a6dc8da498ff369fed627d038710e99cf1e3fd51581dfecbf3448f",
-      "bytes": 172432,
+      "sha256": "e1311b9232d0fe6ba0397752f197925bb14ebe53dc4f5db2245d24b56e1f35f7",
+      "bytes": 173472,
       "category": "product-source-or-build-manifest"
     },
     {
