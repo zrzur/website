@@ -1504,8 +1504,8 @@
     },
     {
       "path": "public/theme.js",
-      "sha256": "3eafeefbc4ced8c532cc09e0519e560b36938fded50dfb5635ede05c114f3e93",
-      "bytes": 6713,
+      "sha256": "bad49790adad3b9bd3709294b574119782b5b4f709bd0154dad2bc4caaa749b3",
+      "bytes": 6664,
       "category": "reviewed-product-asset"
     },
     {
@@ -1660,8 +1660,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "9dcaccaf46fa9aa0c9f3d2310831feee7fffdf41bb70f861ca9006b9b9ef09de",
-      "bytes": 63594,
+      "sha256": "a592e5f77786e65b12b3b3ae80773c328a9b1d26ecae367c77f03ac0f3f31aa3",
+      "bytes": 64998,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1756,8 +1756,8 @@
     },
     {
       "path": "src/legal-page.tsx",
-      "sha256": "9253aca00e51e5bae86812b73b0d4ec3004ee7932d20f97c235f3d32dd6e7a81",
-      "bytes": 13978,
+      "sha256": "8213ba636b24098ff4658dfc6072362e8fdcb54efb47459afc35658b67c86231",
+      "bytes": 15712,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1768,44 +1768,44 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "dd7e7eb77579a406e17dfe8802af636849c347fd084a6e7a92ebdf0b47d66aad",
-      "bytes": 37943,
+      "sha256": "63db5a3ceff76f94b5c032656c1472d76ee8dd3c17ac81cf15bd196eea129fd3",
+      "bytes": 38678,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "05ed593121f0c6bfbd9943c704f1865217e1f138769b0b6be998e4eea0658050",
-      "bytes": 30397,
+      "sha256": "c4adafbd74ac4303d54daca8a3f99a5e37d304c6116146915b1f33b26e8fefc4",
+      "bytes": 30910,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "997090febe87bdb309118e113063cf39a52a05a8702727ac3a09e089ed021626",
-      "bytes": 28074,
+      "sha256": "d6a83cc68eb54e40176a342f0238277cc37a0561c45cb06f587d14cbe0020d2c",
+      "bytes": 28538,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "9780909b522b05cc234225ef564261b66648508d4cb5e87eef6553cfb57411e3",
-      "bytes": 30083,
+      "sha256": "b6dc476c63b341d06b79047d41ac6372d66f328c98bc90b5a7d1e8a0bd97279b",
+      "bytes": 30571,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "786219d2467f30bbd27ce96ac3a0a29ed12b28e66b92369819456fb54749e2e9",
-      "bytes": 31693,
+      "sha256": "5dc244afe8726edd7cd7c6a4ce638b42e9b735572193c674e9bee33da64d6684",
+      "bytes": 32225,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "c43a8d00ec64a5cf5c42363b5870dd5c458fbbed8618f1edb60dc790037cd3a1",
-      "bytes": 44352,
+      "sha256": "4d1ab70425e8fe22d50eab1c3eace7f0e5c09b96761500eb49b87ea657d3b751",
+      "bytes": 45070,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "04899d7dbb187ba2b811c1688bbda0a5815958c457f627f12ef964a1b0e213d1",
-      "bytes": 27377,
+      "sha256": "3a7d1eb260b3fd03ef70f48005e0b51064989767c64c324ea29d593b743a6257",
+      "bytes": 27799,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1990,8 +1990,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "4ab991e4fcfd60ccb4cdc260ff2a83f240579e9fa700b50461bfbba5cc5d4411",
-      "bytes": 140607,
+      "sha256": "888ac6fff5c40bf7b452ae1b4518a5645fd4e87ffa986b07d3b40f6c1519a10a",
+      "bytes": 146708,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2008,8 +2008,8 @@
     },
     {
       "path": "test/content.test.mjs",
-      "sha256": "0d1216aad3a5fbad1def1f839c47fe62b2684de999e3a3a4dc79abd7b428dda7",
-      "bytes": 16690,
+      "sha256": "7c3a4101d179f341be38677b791b5d0f816fe9a61c9adc54ef83c4689ce208b3",
+      "bytes": 16685,
       "category": "synthetic-test-source-or-fixture"
     },
     {
@@ -2068,8 +2068,8 @@
     },
     {
       "path": "test/theme-script.test.mjs",
-      "sha256": "daa129ffd90440720e7a41b447452c509793d1064dce42c8ab536cdf7102b1b2",
-      "bytes": 8526,
+      "sha256": "de755d90a0307860b3c1ba984e0ef108d61a166aea20a3f1a5d13a5185ea191a",
+      "bytes": 8753,
       "category": "synthetic-test-source-or-fixture"
     },
     {
