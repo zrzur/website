@@ -4020,3 +4020,20 @@ html { scrollbar-width: none; }
   .hp-hero-top .hp-actions { display: none !important; }
   .hp-phone-hero { margin-block-start: 32px; }
 }
+
+/* the languages part on a phone, as it was: the words, the greeting in the
+   middle, then the same screen in three languages side by side (owner, 2026-11-30) */
+.hp-hello { display: none; }
+@media (max-width: 720px) {
+  .hp-lang-words { align-items: center; text-align: center; }
+  .hp-hello { display: grid; place-items: center; height: 72px; margin-block: 8px 0; }
+  .hp-hello span { grid-area: 1 / 1; font-size: 44px; font-weight: 800; letter-spacing: -.02em; color: var(--z-title); opacity: 0; animation: hp-hello 7.5s infinite; }
+  .hp-hello span:nth-child(2) { animation-delay: 2.5s; }
+  .hp-hello span:nth-child(3) { animation-delay: 5s; }
+  .hp-lang-phones { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 8px 0 0 !important; padding: 0 !important; overflow: visible !important; align-items: start; }
+  .hp-lang-phones .product-shot { display: block !important; width: auto !important; margin: 0 !important; border-width: 5px !important; border-radius: 20px !important; }
+  .hp-lang-phones .product-shot img { border-radius: 15px !important; }
+  .hp-lang-phones .product-shot:nth-child(2) { margin-block-start: 22px !important; }
+}
+@keyframes hp-hello { 0% { opacity: 0; transform: translateY(8px); } 6%, 28% { opacity: 1; transform: none; } 34%, 100% { opacity: 0; transform: translateY(-8px); } }
+@media (max-width: 720px) and (prefers-reduced-motion: reduce) { .hp-hello span { animation: none; } .hp-hello span:first-child { opacity: 1; } }

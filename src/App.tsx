@@ -888,6 +888,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <h2 id="languages-title">{t("hpLangTitle")}</h2>
               <p>{t("hpLangBody")}</p>
               <div class="flock-stage hp-greet" data-flock="word" data-words="أهلًا|Hello|Hallo" aria-hidden="true" />
+              {/* on a phone, where the flock stays home, the greeting changes by itself */}
+              <div class="hp-hello" aria-hidden="true">
+                <span>أهلًا</span>
+                <span lang="en">Hello</span>
+                <span lang="de">Hallo</span>
+              </div>
             </div>
             <div class="hp-lang-phones" data-rise tabindex="0" role="group" aria-labelledby="languages-title">
               <For each={(["ar", "en", "de"] as const).slice().sort((a, b) => Number(b === language()) - Number(a === language()))}>
