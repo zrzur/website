@@ -1768,8 +1768,8 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "de37f6688de9ef29b14211983b8864371a3c75fddffe93a4eb29640c0e85e490",
-      "bytes": 42742,
+      "sha256": "9444edbd3265acebf6e93e7cceb26b9fd31e0f888a5989574e55d4cc1959a514",
+      "bytes": 42858,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1834,8 +1834,8 @@
     },
     {
       "path": "src/policies/creator-terms.ts",
-      "sha256": "d4a438fe06c1d63375a45ad909b3222add732fc1ea4f60b47e51580d3c05e7af",
-      "bytes": 31341,
+      "sha256": "0bd11ea542cd72278b1f094d6a9b37c44383fa417d9e5558452d07f1b58010e4",
+      "bytes": 31348,
       "category": "product-source-or-build-manifest"
     },
     {
