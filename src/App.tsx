@@ -790,6 +790,27 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </div>
         </section>
 
+        {/* Zrzur explained from its parts: eight words, each a box */}
+        <section class="hp-part hp-gl" id="basics" aria-labelledby="basics-title">
+          <div class="hp-wrap">
+            <div class="hp-head">
+              <h2 id="basics-title">{t("hpGlTitle")}</h2>
+              <p>{t("hpGlBody")}</p>
+            </div>
+            <ol class="hp-gl-grid" data-rise>
+              <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
+                {(n) => (
+                  <li class="hp-box">
+                    <span class="hp-gl-n">{String(n).padStart(2, "0")}</span>
+                    <h3>{t(`hpGl${n}T` as Label)}</h3>
+                    <p>{t(`hpGl${n}B` as Label)}</p>
+                  </li>
+                )}
+              </For>
+            </ol>
+          </div>
+        </section>
+
         {/* 1: a voice room. The words above, the room large under them */}
         <section class="hp-part hp-voice" id="talk" aria-labelledby="talk-title">
           <div class="hp-wrap hp-head">
@@ -856,12 +877,34 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <Slot id="d5" />
             <Caption n={4} text="hpYoursCap" />
           </figure>
-          <p class="hp-wrap hp-all">
-            <a class="text-link" href={href(FEATURES_POST)}>
-              {t("featuresAll")}
-              <Icon name="arrow" class="directional" />
-            </a>
-          </p>
+        </section>
+
+        {/* every feature, grouped as in the app */}
+        <section class="hp-part hp-ix" id="everything" aria-labelledby="everything-title">
+          <div class="hp-wrap">
+            <div class="hp-head">
+              <h2 id="everything-title">{t("hpIxTitle")}</h2>
+              <p>{t("hpIxBody")}</p>
+            </div>
+            <div class="hp-ix-grid" data-rise>
+              <For each={[1, 2, 3, 4, 5, 6, 7, 8] as const}>
+                {(n) => (
+                  <section class="hp-box hp-ix-box">
+                    <h3>{t(`hpIx${n}T` as Label)}</h3>
+                    <ul>
+                      <For each={t(`hpIx${n}L` as Label).split("|")}>{(item) => <li dir="auto">{item}</li>}</For>
+                    </ul>
+                  </section>
+                )}
+              </For>
+            </div>
+            <p class="hp-all">
+              <a class="text-link" href={href(FEATURES_POST)}>
+                {t("featuresAll")}
+                <Icon name="arrow" class="directional" />
+              </a>
+            </p>
+          </div>
         </section>
 
         {/* Arabic written by people: the claim, then the same screen in three languages */}
