@@ -4037,3 +4037,21 @@ html { scrollbar-width: none; }
 }
 @keyframes hp-hello { 0% { opacity: 0; transform: translateY(8px); } 6%, 28% { opacity: 1; transform: none; } 34%, 100% { opacity: 0; transform: translateY(-8px); } }
 @media (max-width: 720px) and (prefers-reduced-motion: reduce) { .hp-hello span { animation: none; } .hp-hello span:first-child { opacity: 1; } }
+
+/* the languages part everywhere: centred, the words, the greeting in the
+   middle, then the three phones centred under it, the middle one raised
+   (owner, 2026-11-30) */
+.hp-lang-grid { display: flex !important; flex-direction: column; align-items: center; text-align: center; gap: 0 !important; }
+.hp-lang-words { align-items: center !important; text-align: center; max-width: 720px; }
+.hp-lang-words h2 { margin-inline: auto; }
+.hp-lang-words p { margin-inline: auto; }
+.hp-greet { width: min(100%, 520px); height: 120px !important; margin: 8px auto 0 !important; }
+.hp-lang-phones { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 3vw, 36px) !important; width: min(100%, 680px); margin: 16px auto 0 !important; align-items: start; }
+.hp-lang-phones .product-shot { margin: 0 !important; }
+.hp-lang-phones .product-shot:nth-child(2) { margin-block-start: 0 !important; transform: translateY(-28px); }
+.hp-lang-phones .product-shot:nth-child(1), .hp-lang-phones .product-shot:nth-child(3) { margin-block-start: 28px !important; }
+@media (max-width: 720px) {
+  .hp-lang-phones .product-shot:nth-child(2) { transform: translateY(-10px); }
+  .hp-lang-phones .product-shot:nth-child(1), .hp-lang-phones .product-shot:nth-child(3) { margin-block-start: 14px !important; }
+}
+.hp-greet { margin-block-end: 36px !important; }
