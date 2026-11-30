@@ -4055,3 +4055,15 @@ html { scrollbar-width: none; }
   .hp-lang-phones .product-shot:nth-child(1), .hp-lang-phones .product-shot:nth-child(3) { margin-block-start: 14px !important; }
 }
 .hp-greet { margin-block-end: 36px !important; }
+
+/* languages: the title on one line, one short line under it, and the phones
+   the other way round: the middle one lower, the two at the sides raised (owner, 2026-11-30) */
+.hp-lang-words h2 { max-width: none !important; white-space: nowrap; font-size: clamp(24px, 4.2vw, 52px) !important; }
+.hp-lang-words p { max-width: 52ch !important; }
+.hp-lang-phones .product-shot:nth-child(2) { transform: translateY(36px) !important; margin-block-start: 0 !important; }
+.hp-lang-phones .product-shot:nth-child(1), .hp-lang-phones .product-shot:nth-child(3) { margin-block-start: 0 !important; transform: none !important; }
+.hp-lang { padding-block-end: 36px; }
+@media (max-width: 720px) {
+  .hp-lang-phones .product-shot:nth-child(2) { transform: translateY(18px) !important; }
+  .hp-lang { padding-block-end: 18px; }
+}

@@ -295,7 +295,7 @@ const labels: Labels = {
   hpYoursBody: "Elige un diseño de perfil y un marco para tu foto en Zrzur Designs, luego claro u oscuro y tu propio color de acento. Con una conexión lenta o cara, Zrzur carga imágenes más pequeñas y usa menos datos en la voz.",
   hpYoursCap: "Zrzur Designs, donde están los diseños de perfil, los marcos y los efectos.",
   hpLangTitle: "Árabe, escrito por gente que lo habla.",
-  hpLangBody: "Escribimos ⁨سيرفر⁩ porque es la palabra que la gente dice de verdad. En árabe, cada pantalla se lee de derecha a izquierda, una persona revisa el texto línea a línea y no queda ningún botón en inglés. El inglés y el alemán reciben el mismo cuidado, y la app sigue el idioma de tu dispositivo.",
+  hpLangBody: "Escribimos ⁨سيرفر⁩, porque es la palabra que la gente dice de verdad.",
   hpWhoTitle: "Hecho después del trabajo y la escuela.",
   hpWhoBody1: "Zrzur es un proyecto voluntario, sin empresa ni equipo a tiempo completo detrás. Su fundador trabaja de 6 de la mañana a 5 de la tarde, tiene escuela hasta las 10 de la noche y construye Zrzur con el tiempo que queda. Los servidores, el alojamiento y los servicios se pagan de su bolsillo, sin sueldo.",
   hpWhoBody2: "Por eso una actualización o una respuesta pueden tardar. Crece paso a paso, y no prometemos fechas que no podemos cumplir. El código es público bajo la AGPL-3.0, basado en Stoat (antes Revolt), conservando sus licencias y créditos.",

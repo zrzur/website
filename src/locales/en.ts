@@ -296,7 +296,7 @@ const labels = {
   hpYoursBody: "Pick a profile design and a frame for your picture in Zrzur Designs, then light or dark and your own accent colour. On a slow or costly connection, Zrzur loads smaller pictures and uses less data for voice.",
   hpYoursCap: "Zrzur Designs, where the profile designs, frames and effects live.",
   hpLangTitle: "Arabic, written by people who speak it.",
-  hpLangBody: "We write ⁨سيرفر⁩, because that's the word people actually say. In Arabic, every screen reads right to left, a person checks the text line by line, and no English button gets left behind. English and German get the same care, and the app follows your device's language.",
+  hpLangBody: "We write ⁨سيرفر⁩, because that's the word people actually say.",
   hpWhoTitle: "Built after work and school.",
   hpWhoBody1: "Zrzur is a volunteer project with no company and no full-time team behind it. Its founder works from 6 in the morning to 5 in the afternoon, has school until 10 at night, and builds Zrzur in the time that is left. The servers, hosting and services are paid out of pocket, with no salary.",
   hpWhoBody2: "So an update or a reply can take a while. It grows step by step, and we don't promise dates we can't keep. The code is public under the AGPL-3.0, built on Stoat (formerly Revolt), with its licences and credits kept.",
