@@ -144,6 +144,8 @@ export function arabicMinutes(n: number, shown = String(n)): string {
 /** The two posts of the 26.2.0 launch */
 const FEATURES_POST = "/blog/everything-in-zrzur";
 const FAMILIAR_POST = "/blog/why-it-looks-familiar";
+/** The post of the current release, linked from the top of the home page */
+const RELEASE_POST = "/blog/zrzur-26-3-3";
 const GITHUB = "https://github.com/zrzur";
 
 /**
@@ -636,27 +638,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </figure>
     );
   }
-  /** Arabic done properly: the words, the flock greeting, and the same screen in three languages */
-  function Languages() {
-    const phoneLanguages = () =>
-      (["ar", "en", "de"] as const).slice().sort((a, b) => Number(b === language()) - Number(a === language()));
-    return (
-      <section class="languages home-screen" id="languages" aria-labelledby="languages-title">
-        <div class="container languages-grid">
-          <div class="languages-copy" data-rise>
-            <h2 id="languages-title">{t("langTitle")}</h2>
-            <p>{t("langBody")}</p>
-          </div>
-          {/* the flock greets in each language, one after another */}
-          <div class="flock-stage home-greet" data-flock="word" data-words="أهلًا|Hello|Hallo" aria-hidden="true" />
-          {/* scrolls sideways on phones: reachable and named for the keyboard */}
-          <div class="languages-phones" data-rise tabindex="0" role="group" aria-labelledby="languages-title">
-            <For each={phoneLanguages()}>{(code) => <Slot id="m2" in={code} />}</For>
-          </div>
-        </div>
-      </section>
-    );
-  }
   function CTA() {
     return (
       <section class="home-screen home-start" aria-labelledby="closing-title">
@@ -711,28 +692,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </section>
     );
   }
-  /** The four things you do on Zrzur, moving across the page; still when motion is reduced */
-  function Band() {
-    const words = ["band1", "band2", "band3", "band4"] as const;
-    const run = () => (
-      <For each={[...words, ...words]}>
-        {(word) => (
-          <>
-            <span>{t(word)}</span>
-            <span class="band-mark brand-symbol" aria-hidden="true" />
-          </>
-        )}
-      </For>
-    );
-    return (
-      <div class="home-band" aria-hidden="true">
-        <div class="home-band-track">
-          <div class="home-band-run">{run()}</div>
-          <div class="home-band-run">{run()}</div>
-        </div>
-      </div>
-    );
-  }
   /** The four groups of what you can do, each a panel with its screen; the sides take turns */
   function Groups() {
     return (
@@ -767,66 +726,171 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </For>
     );
   }
-  function Home() {
+  /** A figure's caption: its number in the page, then what it shows */
+  function Caption(props: { n: number; text: Label }) {
     return (
-      <>
-        {/* the first screen: the release line, the headline, its line and the
-            two buttons on the start side, the flock writing the name beside
-            them on the end side, and the real window under both */}
-        <section class="home-hero" aria-labelledby="hero-title">
-          <div class="container home-hero-top">
-            <div class="home-hero-words">
-              {/* --longest: the width of the longest word in em, so CSS can size the
-                  headline to fit its column without ever breaking a word */}
-              <h1 id="hero-title" style={{ "--longest": String(longestWord(t("heroTitle"))) }}>{t("heroTitle")}</h1>
-              <p>{t("heroBody")}</p>
-              <div class="home-actions">
+      <figcaption class="hp-cap">
+        <span class="hp-cap-n">{t("hpFig")} {props.n}</span>
+        <span>{t(props.text)}</span>
+      </figcaption>
+    );
+  }
+  function Home() {
+    // where the three notes point in the first window, in % of its width from
+    // the start side (the Arabic shot is the mirror image, so the same numbers hold)
+    const notes = [
+      { label: "hpNote1", at: 2.6 },
+      { label: "hpNote2", at: 13 },
+      { label: "hpNote3", at: 46 },
+    ] as const satisfies readonly { label: Label; at: number }[];
+    return (
+      <div class="hp">
+        {/* the first screen: what Zrzur is in plain words on the start side,
+            the flock writing the name on the end side, then the real window,
+            wider than the page, with three notes on what you are looking at */}
+        <section class="hp-hero" aria-labelledby="hero-title">
+          <div class="hp-wrap hp-hero-top">
+            <div class="hp-hero-words">
+              <a class="hp-stamp" href={href(RELEASE_POST)}>
+                <span class="hp-stamp-dot" aria-hidden="true" />
+                <span>{t("heroRelease")}</span>
+                <span class="hp-stamp-link">
+                  {t("heroReleaseLink")}
+                  <Icon name="arrow" class="directional" />
+                </span>
+              </a>
+              <h1 id="hero-title">{t("hpTitle")}</h1>
+              <p class="hp-lede">{t("hpBody")}</p>
+              <div class="hp-actions">
                 <AppAction arrow={false} />
-                <a class="button button-soft" href={href("/download")}>
-                  <Icon name="download" />
-                  {t("downloadApp")}
+                <a class="hp-quiet" href={href("/download")}>
+                  {t("hpOrDownload")}
+                  <Icon name="arrow" class="directional" />
                 </a>
               </div>
+              <p class="hp-bird">{t("hpBird")}</p>
             </div>
-            <div class="flock-stage hero-stage" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
+            <div class="hp-hero-side">
+              <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
+            </div>
           </div>
-          <div class="container home-window" id="tour">
-            <div class="home-window-frame">
+          <div class="hp-window" id="tour">
+            <ol class="hp-notes" data-rise>
+              <For each={notes}>
+                {(note, index) => (
+                  <li style={{ "--at": `${note.at}%` }}>
+                    <span class="hp-note-n">{index() + 1}</span>
+                    <span class="hp-note-text">{t(note.label)}</span>
+                  </li>
+                )}
+              </For>
+            </ol>
+            <div class="hp-window-shot">
               <Slot id="d1" hero />
             </div>
           </div>
-        </section>
-        <Band />
-        {/* why it looks familiar: the layout people know, kept on purpose */}
-        <Chapter
-          id="familiar"
-          title={t("familiarTitle")}
-          body={t("familiarBody")}
-          after={
+          <div class="hp-wrap hp-familiar">
+            <p>{t("hpFamiliar")}</p>
             <a class="text-link" href={href(FAMILIAR_POST)}>
               {t("familiarLink")}
               <Icon name="arrow" class="directional" />
             </a>
-          }
-        >
-          <Slot id="d2" />
-        </Chapter>
-        <Groups />
-        <div class="container home-all">
-          <a class="text-link" href={href(FEATURES_POST)}>
-            {t("featuresAll")}
-            <Icon name="arrow" class="directional" />
-          </a>
-        </div>
-        <Languages />
-        {/* open source, and the project it is built on */}
-        <section class="home-screen home-open" id="open-source" aria-labelledby="open-title">
-          <div class="container home-open-inner" data-rise>
-            <h2 id="open-title">{t("openTitle")}</h2>
+          </div>
+        </section>
+
+        {/* 1: a voice room. The words above, the room large under them */}
+        <section class="hp-part hp-voice" id="talk" aria-labelledby="talk-title">
+          <div class="hp-wrap hp-head">
+            <h2 id="talk-title">{t("hpVoiceTitle")}</h2>
+            <p>{t("hpVoiceBody")}</p>
+          </div>
+          <figure class="hp-wrap hp-fig" data-rise>
+            <CallScene
+              room={t("demoLounge")}
+              names={[t("demoPeople1"), t("demoPeople2"), t("demoPeople3")]}
+              label={`${t("demoLounge")}, ${t("voiceConnected")}, ${t("demoPeople1")} ${t("voiceSharing")}`}
+              screen={<Slot id="d2" />}
+            />
+            <Caption n={1} text="hpVoiceCap" />
+          </figure>
+        </section>
+
+        {/* 2: running a server. The calendar wide, the words in two columns under it */}
+        <section class="hp-part" id="run" aria-labelledby="run-title">
+          <figure class="hp-wrap hp-fig hp-bleed-end" data-rise>
+            <Slot id="d8" />
+            <Caption n={2} text="hpEventsCap" />
+          </figure>
+          <div class="hp-wrap hp-cols">
             <div>
-              <p>{t("openBody")}</p>
-              <p class="home-open-volunteer">{t("volunteerLine")}</p>
-              <p class="home-open-links">
+              <h2 id="run-title">{t("hpEventsTitle")}</h2>
+              <p>{t("hpEventsBody")}</p>
+            </div>
+            <div class="hp-aside">
+              <h3>{t("hpRunTitle")}</h3>
+              <p>{t("hpRunBody")}</p>
+            </div>
+          </div>
+        </section>
+
+        {/* 3: bringing people. The words beside a desktop and a phone that overlap */}
+        <section class="hp-part" id="find" aria-labelledby="find-title">
+          <div class="hp-wrap hp-split">
+            <div class="hp-split-words">
+              <h2 id="find-title">{t("hpFindTitle")}</h2>
+              <p>{t("hpFindBody")}</p>
+              <p>{t("hpDiscoverBody")}</p>
+            </div>
+            <figure class="hp-fig hp-pair" data-rise>
+              <div class="hp-pair-desk"><Slot id="d4" /></div>
+              <div class="hp-pair-phone"><Slot id="m4" /></div>
+              <Caption n={3} text="hpFindCap" />
+            </figure>
+          </div>
+        </section>
+
+        {/* 4: your own look, as a short line and a wide shot */}
+        <section class="hp-part" id="yours" aria-labelledby="yours-title">
+          <div class="hp-wrap hp-head hp-head-end">
+            <h2 id="yours-title">{t("hpYoursTitle")}</h2>
+            <p>{t("hpYoursBody")}</p>
+          </div>
+          <figure class="hp-wrap hp-fig" data-rise>
+            <Slot id="d5" />
+            <Caption n={4} text="hpYoursCap" />
+          </figure>
+          <p class="hp-wrap hp-all">
+            <a class="text-link" href={href(FEATURES_POST)}>
+              {t("featuresAll")}
+              <Icon name="arrow" class="directional" />
+            </a>
+          </p>
+        </section>
+
+        {/* Arabic written by people: the claim, then the same screen in three languages */}
+        <section class="hp-part hp-lang" id="languages" aria-labelledby="languages-title">
+          <div class="hp-wrap hp-lang-grid">
+            <div class="hp-lang-words">
+              <h2 id="languages-title">{t("hpLangTitle")}</h2>
+              <p>{t("hpLangBody")}</p>
+              <div class="flock-stage hp-greet" data-flock="word" data-words="أهلًا|Hello|Hallo" aria-hidden="true" />
+            </div>
+            <div class="hp-lang-phones" data-rise tabindex="0" role="group" aria-labelledby="languages-title">
+              <For each={(["ar", "en", "de"] as const).slice().sort((a, b) => Number(b === language()) - Number(a === language()))}>
+                {(code) => <Slot id="m2" in={code} />}
+              </For>
+            </div>
+          </div>
+        </section>
+
+        {/* who makes it, in a few honest lines */}
+        <section class="hp-part hp-who" id="open-source" aria-labelledby="open-title">
+          <div class="hp-wrap hp-who-inner">
+            <h2 id="open-title">{t("hpWhoTitle")}</h2>
+            <div class="hp-who-text">
+              <p>{t("hpWhoBody1")}</p>
+              <p>{t("hpWhoBody2")}</p>
+              <p class="hp-links">
                 <a class="text-link" href={href("/source")}>
                   {t("homeOpenSource")}
                   <Icon name="arrow" class="directional" />
@@ -843,30 +907,29 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             </div>
           </div>
         </section>
-        <section class="home-screen home-faq" id="faq" aria-labelledby="faq-title">
-          <div class="container home-faq-grid">
-            <h2 id="faq-title" data-rise>{t("faqTitle")}</h2>
+
+        <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
+          <div class="hp-wrap hp-faq-grid">
+            <h2 id="faq-title">{t("hpFaqTitle")}</h2>
             <FAQ />
           </div>
         </section>
-        {/* the invitation: the logo, one line, the two ways to start */}
-        <section class="home-screen home-start" aria-labelledby="start-title">
-          <div class="container">
-            <div class="home-end" data-rise>
-              <span class="home-end-mark brand-symbol" aria-hidden="true" />
-              <h2 id="start-title">{t("endTitle")}</h2>
-              <p>{t("startBody")}</p>
-              <div class="home-actions">
-                <AppAction arrow={false} />
-                <a class="button button-soft" href={href("/download")}>
-                  <Icon name="download" />
-                  {t("downloadApp")}
-                </a>
-              </div>
+
+        {/* the end: no banner, one line and the two ways in */}
+        <section class="hp-part hp-end" aria-labelledby="start-title">
+          <div class="hp-wrap hp-end-inner">
+            <h2 id="start-title">{t("hpEndTitle")}</h2>
+            <p>{t("hpEndBody")}</p>
+            <div class="hp-actions">
+              <AppAction arrow={false} />
+              <a class="hp-quiet" href={href("/download")}>
+                {t("hpOrDownload")}
+                <Icon name="arrow" class="directional" />
+              </a>
             </div>
           </div>
         </section>
-      </>
+      </div>
     );
   }
   /** Heading of an inner page: the title on one side, the flock's shape on the other */
