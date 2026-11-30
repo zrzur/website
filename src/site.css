@@ -4111,3 +4111,6 @@ html { scrollbar-width: none; }
 /* who builds it: one story, told like a book (owner, 2026-11-30) */
 .hp-who-text p:not(.hp-links):not(.hp-who-small) { color: var(--z-text) !important; font-size: 18px !important; line-height: 1.85 !important; }
 [dir="rtl"] .hp-who-text p:not(.hp-links):not(.hp-who-small) { line-height: 2 !important; }
+/* the three phones: more air between them (owner, 2026-11-30) */
+.hp-lang-phones { gap: clamp(28px, 5vw, 64px) !important; width: min(100%, 760px) !important; }
+@media (max-width: 720px) { .hp-lang-phones { gap: 16px !important; padding-inline: 6px !important; } }
