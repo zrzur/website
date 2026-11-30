@@ -908,24 +908,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           <div class="hp-wrap hp-who-inner">
             <h2 id="open-title">{t("hpWhoTitle")}</h2>
             <div class="hp-who-text">
-              <p class="hp-who-lead">{t("hpWhoLead")}</p>
-              {/* the day, in plain lines: the hours, then what happens in them */}
-              <dl class="hp-day">
-                <div>
-                  <dt dir="ltr">06:00 – 17:00</dt>
-                  <dd>{t("hpDay1")}</dd>
-                </div>
-                <div>
-                  <dt dir="ltr">17:00 – 22:00</dt>
-                  <dd>{t("hpDay2")}</dd>
-                </div>
-                <div>
-                  <dt>{t("hpDayAfter")}</dt>
-                  <dd>{t("hpDay3")}</dd>
-                </div>
-              </dl>
-              <p class="hp-who-cost">{t("hpWhoCost")}</p>
-              <p>{t("hpWhoPromise")}</p>
+              {/* one story, one paragraph, like a page of a book */}
+              <p>{`${t("hpWhoLead")} ${t("hpWhoCost")} ${t("hpWhoPromise")}`}</p>
               <p class="hp-who-small">{t("hpWhoBody2")}</p>
               <p class="hp-links">
                 <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
