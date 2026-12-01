@@ -15,7 +15,8 @@
  */
 import { runInNewContext } from "node:vm";
 
-const SCRIPT = /<script\b[^>]*>([\s\S]*?)<\/script>/gi;
+// browsers also end a script at "</script >"
+const SCRIPT = /<script\b[^>]*>([\s\S]*?)<\/script\s*>/gi;
 const KEY = /^[0-9a-z]+$/;
 
 /** What one inline script hands over: { key: value } for every _$HY.r entry */

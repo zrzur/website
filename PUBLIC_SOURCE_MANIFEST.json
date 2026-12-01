@@ -1612,8 +1612,8 @@
     },
     {
       "path": "scripts/site-check.mjs",
-      "sha256": "61f404ae6afcbc8e0456e2a23f7b295e00e900a3108dac45e9c18de24058f083",
-      "bytes": 14708,
+      "sha256": "08dea11b1635170731a95f874842e5e8a253b178019bc04c52821500769d7f5f",
+      "bytes": 14772,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1642,8 +1642,8 @@
     },
     {
       "path": "scripts/ssr-scripts.mjs",
-      "sha256": "691c653300210ff2851fd289d831cecba19208bcba0e62d901cd2be2788fc7d9",
-      "bytes": 2652,
+      "sha256": "a3e9598a74c50d691d840d23a873b6f451de75d34bddcc20e6f78c37373abe1c",
+      "bytes": 2701,
       "category": "reviewed-build-and-ci"
     },
     {
