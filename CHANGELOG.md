@@ -1,0 +1,102 @@
+# Changelog
+
+All notable changes to the Zrzur website are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions follow the Zrzur product scheme `YY.M.N` described in the [README](./README.md#releases-and-changelog); release notes are also on [GitHub Releases](https://github.com/zrzur/website/releases).
+
+zrzur.com is published from `beta`, so entries under Unreleased may already be live.
+
+## [Unreleased]
+
+### Added
+
+- A new site design, policies checked against the app, and a guide to installing the app on a phone. ([#28](https://github.com/zrzur/website/pull/28))
+- IndexNow and ownership tags, so search engines find the site. ([#29](https://github.com/zrzur/website/pull/29))
+- Blog: everything new in Zrzur 26.3.3, and every problem it fixed. ([#26](https://github.com/zrzur/website/pull/26), [#27](https://github.com/zrzur/website/pull/27))
+- Downloads and the release manifest for Zrzur 26.3.2 and 26.3.3. ([#22](https://github.com/zrzur/website/pull/22), [#25](https://github.com/zrzur/website/pull/25))
+
+### Changed
+
+- Community Guidelines: names, tokens and credits, invite links and three strikes. ([#23](https://github.com/zrzur/website/pull/23))
+
+### Security
+
+- The site check decodes `&amp;` last, and inline scripts end at `</script >` too. ([#30](https://github.com/zrzur/website/pull/30))
+
+## [26.3.2] - 2026-11-28
+
+### Changed
+
+- Policies of 28 November 2026: mature content by a stated age of 18 or more, and badge applications. ([#20](https://github.com/zrzur/website/pull/20), [#21](https://github.com/zrzur/website/pull/21))
+- Downloads for Zrzur 26.3.0. ([#18](https://github.com/zrzur/website/pull/18))
+
+## [26.3.0] - 2026-11-25
+
+### Added
+
+- The website for Zrzur 26.2.0: a new home page, download page, blog and real screenshots of the app, with Arabic and German text in the Arabic and German pages.
+- Every page says that Zrzur is built by volunteers. ([#11](https://github.com/zrzur/website/pull/11))
+- Privacy Policy: Zrzur Team applications and volunteers.
+
+### Changed
+
+- Release 26.3.0. ([#16](https://github.com/zrzur/website/pull/16), [#17](https://github.com/zrzur/website/pull/17))
+- Updated security policy, contributing guide and code of conduct, and GitHub Actions. ([#12](https://github.com/zrzur/website/pull/12), [#13](https://github.com/zrzur/website/pull/13))
+
+### Fixed
+
+- Test assertions flagged by CodeQL are stricter. ([#15](https://github.com/zrzur/website/pull/15))
+
+## [26.1.0-beta.3] - 2026-11-16
+
+### Changed
+
+- Product version 26.1.0-beta.3, the running commits and the desktop downloads.
+
+## [26.1.0-beta.2] - 2026-11-15
+
+### Added
+
+- `/source` shows the commits that are running.
+- Privacy Policy: linked accounts (Steam, Twitch, GitHub and Battle.net).
+
+### Changed
+
+- Legal texts after an outside legal audit; German is the binding language. The Plugin Policy is withdrawn.
+- The home page title and description, in seven languages, and no "free" in the site's copy.
+- Download page: desktop 26.1.0 Beta 2, and Mac files that open, with the current macOS steps.
+- CI builds the site as published, runs an accessibility check, and publishing waits for approval and checks every page and installer.
+
+## [26.1.0-beta.1] - 2026-11-14
+
+### Added
+
+- The website in seven languages, each page with only its own words.
+- Blog: why Zrzur was built and everything it can do, feature guides, and a post on who runs Zrzur.
+- Third-party notices as a page in every site language.
+- Ko-fi in the footer.
+- `llms.txt`, and a `robots.txt` that names the AI crawlers.
+
+### Changed
+
+- Every policy dated 12 November 2026, with German text for every policy.
+- The Privacy Policy names the hosting provider, the sign-up limit, the Turnstile checks and how long support tickets are kept.
+- Pages are prerendered, with the stylesheet first and scripts after the first paint.
+- Flat surfaces, a blog grid with covers and a language menu.
+- Download page: Zrzur 26.1.0 Beta desktop files.
+
+### Fixed
+
+- The public report form loads Cloudflare Turnstile, the captcha the API checks.
+- Tap targets of 44 px on phones, and readable download sizes.
+- 404 pages, one address per page, and no open redirect.
+
+## [26.0.0] - 2026-11-08
+
+First release of the Zrzur website.
+
+[Unreleased]: https://github.com/zrzur/website/compare/v26.3.2...HEAD
+[26.3.2]: https://github.com/zrzur/website/releases/tag/v26.3.2
+[26.3.0]: https://github.com/zrzur/website/releases/tag/v26.3.0
+[26.1.0-beta.3]: https://github.com/zrzur/website/releases/tag/v26.1.0-beta.3
+[26.1.0-beta.2]: https://github.com/zrzur/website/releases/tag/v26.1.0-beta.2
+[26.1.0-beta.1]: https://github.com/zrzur/website/releases/tag/v26.1.0-beta.1
+[26.0.0]: https://github.com/zrzur/website/releases/tag/v26.0.0

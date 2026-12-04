@@ -1,9 +1,41 @@
 <!-- zrzur-publication -->
-# Zrzur Website
+<p align="center">
+  <a href="https://zrzur.com"><img src="https://zrzur.com/brand/icon-192.png" alt="Zrzur" width="96" height="96"></a>
+</p>
 
-The source of [zrzur.com](https://zrzur.com): home, features, download, guide, blog and the legal pages, in seven languages. Built with Solid.js, TypeScript and Vite, and rendered to static pages at build time.
+<h1 align="center">Zrzur Website</h1>
 
-## Quick start
+<p align="center">The source of zrzur.com, built with Solid.js, TypeScript and Vite.</p>
+
+<p align="center">
+  <a href="https://github.com/zrzur/website/releases/latest"><img src="https://img.shields.io/github/v/release/zrzur/website?label=release" alt="Latest release"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/zrzur/website" alt="License: AGPL-3.0"></a>
+  <a href="https://github.com/zrzur/website/actions/workflows/ci.yml"><img src="https://github.com/zrzur/website/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/zrzur/website/actions/workflows/publish.yml"><img src="https://github.com/zrzur/website/actions/workflows/publish.yml/badge.svg?branch=beta" alt="Publish the website"></a>
+</p>
+
+<p align="center">
+  <a href="https://zrzur.com">Website</a> ·
+  <a href="https://app.zrzur.com">Open the app</a> ·
+  <a href="https://developers.zrzur.com">Developers</a> ·
+  <a href="https://zrzur.cc/zrzur">Official server</a>
+</p>
+
+## What is this
+
+This repository is the public website of [Zrzur](https://zrzur.com), an open-source chat platform for friends and communities. It introduces the product, links to the [web app](https://github.com/zrzur/web), offers the [desktop app](https://github.com/zrzur/desktop) for download, and holds the blog and the legal pages. The pages are rendered to static files at build time.
+
+## Features
+
+- Home, features, download, guide, blog and the legal pages
+- Seven languages, with Arabic from right to left
+- Static pages rendered at build time, with a sitemap and a site check
+- Blog posts in Markdown under `content/blog/`, published by CI
+- Fonts and icons served locally: no Google Fonts or other remote font request
+
+## Getting started
+
+Needs Git and Node.js 24.
 
 ```bash
 git clone https://github.com/zrzur/website.git
@@ -14,7 +46,7 @@ npm run build
 npm run preview
 ```
 
-Needs Git and Node.js 24. The preview is at http://127.0.0.1:14826/.
+The preview is at http://127.0.0.1:14826/.
 
 | Command | What it does |
 | --- | --- |
@@ -28,7 +60,7 @@ Needs Git and Node.js 24. The preview is at http://127.0.0.1:14826/.
 
 The public addresses are optional and go in `.env.local`; [`.env.example`](./.env.example) lists them. Nothing is filled in by default.
 
-## Hosting
+### Hosting
 
 `dist/` is plain static files. The host needs a fallback to `index.html` for addresses that have no file of their own.
 
@@ -38,19 +70,35 @@ The public addresses are optional and go in `.env.local`; [`.env.example`](./.en
 | --- | --- |
 | `src/` | Pages and components |
 | `src/locales/` | The texts, one file per language |
-| `content/blog/` | Blog posts in Markdown |
+| `content/blog/` | Blog posts in Markdown ([how to write one](./content/blog/README.md)) |
 | `public/` | Images, fonts and downloads |
-| `scripts/` | Sitemap and static rendering |
+| `scripts/` | Sitemap, static rendering and site checks |
 
-## Contributing and security
+## Releases and changelog
 
-- Contributing: [CONTRIBUTING.md](./CONTRIBUTING.md). Open pull requests into `beta`.
-- Security reports: [SECURITY.md](./SECURITY.md).
-- Code of conduct: [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
+- What changed: [CHANGELOG.md](./CHANGELOG.md). Release notes: [GitHub Releases](https://github.com/zrzur/website/releases).
+- Zrzur products share one version in the form **YY.M.N**: the year (`26` is 2026), the release line within that year, and the release in that line. For example `26.3.2`. Pre-releases add `-beta.N`. Tags are `v` plus the version, such as `v26.3.2`.
+- `beta` is published to zrzur.com by the [Publish the website](https://github.com/zrzur/website/actions/workflows/publish.yml) workflow; `main` holds the released source.
 
-## Licence and origin
+## Contributing
+
+Read [CONTRIBUTING.md](./CONTRIBUTING.md) first. Open pull requests into `beta`, keep changes focused and keep the attribution. This project follows the [Code of Conduct](./CODE_OF_CONDUCT.md).
+
+## Security
+
+Do not open a public issue for a security problem. Follow [SECURITY.md](./SECURITY.md).
+
+## License
 
 Zrzur is an independent chat platform based on the open-source Stoat software (formerly Revolt), licensed under AGPL-3.0 or later. Zrzur is not affiliated with Stoat, stoat.chat or Revolt Platforms Ltd. Please do not report Zrzur issues to the Stoat team.
 
 - Licence: see [LICENSE](./LICENSE).
 - Notices and changes: [NOTICE](./NOTICE), [NOTICE.md](./NOTICE.md) (images and other assets), [MODIFICATIONS.md](./MODIFICATIONS.md), [THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md).
+
+## Links
+
+- Website: https://zrzur.com
+- Web app: https://app.zrzur.com
+- Developers: https://developers.zrzur.com
+- Official server: https://zrzur.cc/zrzur
+- Other repositories: [backend](https://github.com/zrzur/backend) · [web](https://github.com/zrzur/web) · [desktop](https://github.com/zrzur/desktop) · [mobile](https://github.com/zrzur/mobile) · [sdk-js](https://github.com/zrzur/sdk-js) · [self-hosted](https://github.com/zrzur/self-hosted)
