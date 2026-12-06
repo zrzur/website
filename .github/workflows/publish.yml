@@ -6,7 +6,10 @@ name: Publish the website
 # The job runs in the protected environment "production": GitHub holds it
 # until a required reviewer (the owner) approves it (ZR-007). The environment
 # and its reviewer are set in the repository settings; without them GitHub
-# would create an unprotected environment, so set them up first.
+# would create an unprotected environment, so set them up first. The
+# environment must also allow deployments from the beta branch only
+# (deployment branches and tags), and ZRZUR_SITE_DEPLOY_KEY must be an
+# environment secret of "production", not a repository secret.
 #
 # The server key (secret ZRZUR_SITE_DEPLOY_KEY) can do one thing only: hand
 # the server a built site. The server side keeps the old site beside the new
@@ -25,6 +28,9 @@ concurrency:
 jobs:
   publish:
     name: Check, build and publish
+    # only the beta branch publishes, also when started by hand: another
+    # branch cannot ask for the deploy key
+    if: github.ref == 'refs/heads/beta'
     runs-on: ubuntu-latest
     environment:
       name: production
@@ -74,6 +80,10 @@ jobs:
           # the server's own public host key: anything else is refused
           echo "176.100.37.233 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINnZnQdBZ3grSj+o7J1K9FFDm+eRbohpnDTeBvpoyf+e" > ~/.ssh/known_hosts
           tar -C dist -czf - . | ssh -i ~/.ssh/site_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes zrzur@176.100.37.233 publish
+      # the live checks below run repository scripts: the key is gone by then
+      - name: Remove the deploy key from the runner
+        if: always()
+        run: rm -f ~/.ssh/site_key
       - name: Every page in every language, live (status, lang/dir, canonical, hreflang, title, no placeholders, 404, redirects, /source)
         run: |
           sleep 5
