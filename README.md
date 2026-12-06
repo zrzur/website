@@ -1,5 +1,24 @@
 <!-- zrzur-publication -->
-# Zrzur Website
+<p align="center">
+  <a href="https://zrzur.com"><img src="https://zrzur.com/brand/favicon.svg" alt="Zrzur" width="96"></a>
+</p>
+
+<h1 align="center">Zrzur Website</h1>
+
+<p align="center">The source of zrzur.com: home, features, download, guide, blog and the legal pages.</p>
+
+<p align="center">
+  <a href="https://github.com/zrzur/website/releases/latest"><img src="https://img.shields.io/github/v/release/zrzur/website?label=release" alt="Latest release"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/zrzur/website" alt="License: AGPL-3.0"></a>
+  <a href="https://github.com/zrzur/website/actions/workflows/ci.yml"><img src="https://github.com/zrzur/website/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+</p>
+
+<p align="center">
+  <a href="https://zrzur.com">Website</a> ·
+  <a href="https://app.zrzur.com">Open the app</a> ·
+  <a href="https://developers.zrzur.com">Developers</a> ·
+  <a href="https://zrzur.cc/zrzur">Official server</a>
+</p>
 
 The source of [zrzur.com](https://zrzur.com): home, features, download, guide, blog and the legal pages, in seven languages. Built with Solid.js, TypeScript and Vite, and rendered to static pages at build time.
 
