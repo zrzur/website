@@ -216,20 +216,20 @@ export const privacy = revisedOn(REVISION_2026_11_30, doc({
       { en: "Players from other sites", ar: "مشغّلات من مواقع أخرى", de: "Player von anderen Seiten" },
       {
         en: para(
-          "When someone posts a link to YouTube, Twitch, Spotify, SoundCloud or Bandcamp, Zrzur first shows a box with the title and a preview picture. The picture comes through our own link service, so nothing is sent to that site while you only look at the box.",
-          "The player loads only when you press \"Load\". Your device then connects directly to the company named in the box: Google for YouTube, Amazon for Twitch, or Spotify, SoundCloud or Bandcamp. That company receives your IP address, information about your browser and device, and the fact that you came from Zrzur. It may also store cookies or similar data on your device. From then on, that company is responsible for this data under its own privacy policy, and it may process it outside the EU. We receive no data from these players.",
+          "When someone posts a link to YouTube, Twitch, Spotify, SoundCloud, Bandcamp, Streamable or Apple Music, Zrzur first shows a box with the title and a preview picture. The picture comes through our own link service, so nothing is sent to that site while you only look at the box.",
+          "The player loads only when you press \"Load\". Your device then connects directly to the company named in the box: Google for YouTube, Amazon for Twitch, Apple for Apple Music, or Spotify, SoundCloud, Bandcamp or Streamable. That company receives your IP address, information about your browser and device, and the fact that you came from Zrzur. It may also store cookies or similar data on your device. From then on, that company is responsible for this data under its own privacy policy, and it may process it outside the EU. We receive no data from these players.",
           "The legal basis is your consent, which you give by pressing \"Load\" (Art. 6(1)(a) GDPR; § 165(3) TKG 2021).",
           "Under Settings › My account › Privacy you can turn on \"Always load media players from other sites\". Players then load without asking, on that device only. You can turn it off there at any time. This stops future loads; it does not undo loads that already happened.",
         ),
         ar: para(
-          "عندما ينشر أحدهم رابطًا إلى YouTube أو Twitch أو Spotify أو SoundCloud أو Bandcamp، يعرض زرزور أولًا صندوقًا فيه العنوان وصورة معاينة. وتأتي الصورة عبر خدمة الروابط لدينا، فلا يُرسل شيء إلى ذلك الموقع ما دمت تنظر إلى الصندوق فقط.",
-          "ولا يُحمَّل المشغّل إلا عندما تضغط «تحميل». عندها يتصل جهازك مباشرة بالشركة المذكورة في الصندوق: Google لـYouTube، وAmazon لـTwitch، أو Spotify أو SoundCloud أو Bandcamp. وتتلقّى تلك الشركة عنوان IP الخاص بك ومعلومات عن متصفحك وجهازك وأنك جئت من زرزور، وقد تخزّن أيضًا ملفات تعريف ارتباط أو بيانات مشابهة على جهازك. ومنذ ذلك الحين تكون تلك الشركة مسؤولة عن هذه البيانات وفق سياسة خصوصيتها، وقد تعالجها خارج الاتحاد الأوروبي. ولا نتلقّى أي بيانات من هذه المشغّلات.",
+          "عندما ينشر أحدهم رابطًا إلى YouTube أو Twitch أو Spotify أو SoundCloud أو Bandcamp أو Streamable أو Apple Music، يعرض زرزور أولًا صندوقًا فيه العنوان وصورة معاينة. وتأتي الصورة عبر خدمة الروابط لدينا، فلا يُرسل شيء إلى ذلك الموقع ما دمت تنظر إلى الصندوق فقط.",
+          "ولا يُحمَّل المشغّل إلا عندما تضغط «تحميل». عندها يتصل جهازك مباشرة بالشركة المذكورة في الصندوق: Google لـYouTube، وAmazon لـTwitch، وApple لـApple Music، أو Spotify أو SoundCloud أو Bandcamp أو Streamable. وتتلقّى تلك الشركة عنوان IP الخاص بك ومعلومات عن متصفحك وجهازك وأنك جئت من زرزور، وقد تخزّن أيضًا ملفات تعريف ارتباط أو بيانات مشابهة على جهازك. ومنذ ذلك الحين تكون تلك الشركة مسؤولة عن هذه البيانات وفق سياسة خصوصيتها، وقد تعالجها خارج الاتحاد الأوروبي. ولا نتلقّى أي بيانات من هذه المشغّلات.",
           "الأساس القانوني هو موافقتك التي تعطيها بالضغط على «تحميل» (المادة 6(1)(أ) من اللائحة؛ المادة 165(3) من قانون الاتصالات النمساوي TKG 2021).",
           "ومن الإعدادات › حسابي › الخصوصية يمكنك تفعيل «تحميل مشغّلات الوسائط من المواقع الأخرى دائمًا». عندها تُحمَّل المشغّلات دون سؤال، على ذلك الجهاز فقط. ويمكنك إيقاف ذلك في أي وقت. وهذا يوقف التحميلات المستقبلية، ولا يلغي ما حدث من تحميلات.",
         ),
         de: para(
-          "Wenn jemand einen Link zu YouTube, Twitch, Spotify, SoundCloud oder Bandcamp postet, zeigt Zrzur zuerst ein Feld mit Titel und Vorschaubild. Das Bild kommt über unseren eigenen Link-Dienst, daher wird nichts an die jeweilige Seite gesendet, solange du das Feld nur ansiehst.",
-          "Der Player lädt erst, wenn du auf „Laden“ drückst. Dein Gerät verbindet sich dann direkt mit dem im Feld genannten Unternehmen: Google für YouTube, Amazon für Twitch oder Spotify, SoundCloud oder Bandcamp. Dieses Unternehmen erhält deine IP-Adresse, Informationen zu deinem Browser und Gerät und die Tatsache, dass du von Zrzur kommst. Es kann außerdem Cookies oder ähnliche Daten auf deinem Gerät speichern. Ab diesem Zeitpunkt ist das Unternehmen für diese Daten nach seiner eigenen Datenschutzerklärung verantwortlich und kann sie auch außerhalb der EU verarbeiten. Wir erhalten keine Daten von diesen Playern.",
+          "Wenn jemand einen Link zu YouTube, Twitch, Spotify, SoundCloud, Bandcamp, Streamable oder Apple Music postet, zeigt Zrzur zuerst ein Feld mit Titel und Vorschaubild. Das Bild kommt über unseren eigenen Link-Dienst, daher wird nichts an die jeweilige Seite gesendet, solange du das Feld nur ansiehst.",
+          "Der Player lädt erst, wenn du auf „Laden“ drückst. Dein Gerät verbindet sich dann direkt mit dem im Feld genannten Unternehmen: Google für YouTube, Amazon für Twitch, Apple für Apple Music oder Spotify, SoundCloud, Bandcamp oder Streamable. Dieses Unternehmen erhält deine IP-Adresse, Informationen zu deinem Browser und Gerät und die Tatsache, dass du von Zrzur kommst. Es kann außerdem Cookies oder ähnliche Daten auf deinem Gerät speichern. Ab diesem Zeitpunkt ist das Unternehmen für diese Daten nach seiner eigenen Datenschutzerklärung verantwortlich und kann sie auch außerhalb der EU verarbeiten. Wir erhalten keine Daten von diesen Playern.",
           "Rechtsgrundlage ist deine Einwilligung, die du durch Drücken von „Laden“ erteilst (Art. 6 Abs. 1 lit. a DSGVO; § 165 Abs. 3 TKG 2021).",
           "Unter Einstellungen › Mein Konto › Datenschutz kannst du „Medien-Player von anderen Seiten immer laden“ einschalten. Player laden dann ohne Nachfrage, nur auf diesem Gerät. Du kannst das dort jederzeit ausschalten. Das stoppt künftiges Laden; bereits erfolgtes Laden wird dadurch nicht rückgängig gemacht.",
         ),
@@ -277,6 +277,27 @@ export const privacy = revisedOn(REVISION_2026_11_30, doc({
           "Deine Abzeichen erscheinen neben deinem Namen und in deinem Profil. Manche sagen etwas über dich, zum Beispiel, dass du Zrzur Plus hast und seit wie vielen Monaten am Stück, dass du Creator bist oder früh dabei warst. Das Zrzur-Plus-Abzeichen kannst du unter Einstellungen › Abonnements ausblenden; dann erscheinen weder das Abzeichen noch die Dauer.",
           "Verknüpfte Konten sehen alle, die dein Profil öffnen können, außer du blendest sie aus. Bei Steam: dein Name und Link, deine Zahlen, deine meistgespielten Spiele mit Bildern und deine neuesten Erfolge mit dem Tag der Freischaltung. Bei Twitch: dein Name, Bild und deine Beschreibung, ob du Partner oder Affiliate bist, die Kategorie deines Kanals und ob du live bist, mit Titel. Bei GitHub: dein Benutzername, Name, Bild, deine Bio, Zahlen und die Repositorys, die du ausgewählt hast. Bei Battle.net: dein BattleTag, den andere kopieren können, um dich dort hinzuzufügen. Die Tage der Erfolge und der Live-Status zeigen, wann du spielst oder streamst. Eine Verknüpfung kann zeigen, wer du auf anderen Websites bist, und was du spielst oder baust, kann viel über dich verraten. Bots erhalten deine verknüpften Konten nie.",
           "Wenn du Inhalte meldest, erfährt die gemeldete Person nicht, wer gemeldet hat. Unser Sicherheitsteam kann gemeldete Inhalte und den zur Prüfung nötigen Zusammenhang sehen.",
+        ),
+      },
+    ),
+    section(
+      "activity-status",
+      { en: "Activity status", ar: "حالة النشاط", de: "Aktivitätsstatus" },
+      {
+        en: para(
+          "The desktop app can show what you are playing or using. To do this, it checks the names of the programs running on your computer about every 15 seconds; only the name of a program it recognises leaves your device. Games and apps can also send it your activity through a local connection on your computer, and extensions for your browser or code editor can pair with it. If you link Steam, it can also read what you are playing on Steam.",
+          "Your activity is shown to the people who can see your status. We hold it only while you are online. You can switch it off at any time in the settings.",
+          "The legal basis is our contract with you: showing your activity is part of the Service you use (Art. 6(1)(b) GDPR).",
+        ),
+        ar: para(
+          "يستطيع تطبيق سطح المكتب أن يعرض ما تلعبه أو تستخدمه. ولهذا يفحص أسماء البرامج التي تعمل على حاسوبك كل ١٥ ثانية تقريبًا، ولا يغادر جهازك إلا اسم برنامج يتعرّف عليه. ويمكن للألعاب والتطبيقات أيضًا أن ترسل إليه نشاطك عبر اتصال محلي على حاسوبك، ويمكن لإضافات المتصفح أو محرّر الشيفرة أن تقترن به. وإذا ربطت حسابك في Steam، يستطيع أيضًا قراءة ما تلعبه على Steam.",
+          "يظهر نشاطك لمن يستطيعون رؤية حالتك. ولا نحتفظ به إلا ما دمت متصلًا. ويمكنك إيقافه في أي وقت من الإعدادات.",
+          "الأساس القانوني هو العقد بيننا: فعرض نشاطك جزء من الخدمة التي تستخدمها (المادة 6(1)(ب) من اللائحة).",
+        ),
+        de: para(
+          "Die Desktop-App kann zeigen, was du gerade spielst oder nutzt. Dafür prüft sie etwa alle 15 Sekunden die Namen der Programme, die auf deinem Computer laufen; nur der Name eines Programms, das sie erkennt, verlässt dein Gerät. Spiele und Apps können ihr deine Aktivität außerdem über eine lokale Verbindung auf deinem Computer senden, und Add-ons für deinen Browser oder Code-Editor können sich mit ihr koppeln. Wenn du Steam verknüpfst, kann sie auch lesen, was du auf Steam spielst.",
+          "Deine Aktivität sehen die Personen, die deinen Status sehen können. Wir halten sie nur, solange du online bist. Du kannst sie jederzeit in den Einstellungen ausschalten.",
+          "Rechtsgrundlage ist unser Vertrag mit dir: Deine Aktivität anzuzeigen ist Teil des Dienstes, den du nutzt (Art. 6 Abs. 1 lit. b DSGVO).",
         ),
       },
     ),
