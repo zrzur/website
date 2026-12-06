@@ -119,6 +119,23 @@ export const REVISION_2026_11_30: Revision = {
 };
 
 /**
+ * 6 December 2026: Zrzur Plus and Feathers replace the names Feather and
+ * Wings; the link check is named Zrzur Shield; activity status, accounts
+ * staff link to one person, the one-year Plus plan, Zrzur Voice, and the
+ * Streamable and Apple Music players (terms, privacy, community guidelines,
+ * enforcement and appeals, paid services, server owner rules, Discover
+ * guidelines)
+ */
+export const REVISION_2026_12_06: Revision = {
+  version: "2026-12-06",
+  lastUpdated: {
+    en: "Last updated: 6 December 2026",
+    ar: "آخر تحديث: ٦ ديسمبر ٢٠٢٦",
+    de: "Stand: 6. Dezember 2026",
+  },
+};
+
+/**
  * Section bodies are plain text. Blocks are separated by a blank line.
  * A block whose lines all start with "- " is rendered as a bullet list.
  */

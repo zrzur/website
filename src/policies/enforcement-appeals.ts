@@ -1,10 +1,10 @@
-import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // Text in square brackets is still to be supplied.
 
 // 15 November 2026: report data purposes, CSAM retention, voluntary appeals, transparency report (legal audit);
 // plugins are not offered, the Plugin Policy was withdrawn
-export const enforcementAppeals = revisedOn(REVISION_2026_11_30, doc({
+export const enforcementAppeals = revisedOn(REVISION_2026_12_06, doc({
   slug: "enforcement-appeals",
   group: "everyone",
   title: { en: "Enforcement and Appeals", ar: "الإنفاذ والاعتراض",
@@ -307,9 +307,9 @@ export const enforcementAppeals = revisedOn(REVISION_2026_11_30, doc({
       "changes",
       { en: "Changes to this policy", ar: "التغييرات على هذه السياسة", de: "Änderungen dieser Richtlinie" },
       {
-        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn. Change on 30 November 2026: the automatic checks are listed in full, including the link check in messages, the file checks of designs and effects, and the automatic ban after a third violation.",
-        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات. تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: ذكرنا الفحوص الآلية كلها، ومنها فحص الروابط في الرسائل، وفحوص ملفات التصاميم والمؤثرات، والحظر التلقائي بعد المخالفة الثالثة.",
-        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen. Änderung vom 30. November 2026: Die automatischen Prüfungen sind vollständig aufgeführt, darunter die Link-Prüfung in Nachrichten, die Dateiprüfungen von Designs und Effekten und die automatische Sperre nach einem dritten Verstoß.",
+        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn. Change on 30 November 2026: the automatic checks are listed in full, including the link check in messages, the file checks of designs and effects, and the automatic ban after a third violation. Change on 6 December 2026: the link check is named Zrzur Shield; it is on by default, refuses a message or an edit with a known scam or phishing link, and checks links only.",
+        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات. تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: ذكرنا الفحوص الآلية كلها، ومنها فحص الروابط في الرسائل، وفحوص ملفات التصاميم والمؤثرات، والحظر التلقائي بعد المخالفة الثالثة. تغيير بتاريخ ٦ ديسمبر ٢٠٢٦: سمّينا فحص الروابط «درع زرزور»؛ وهو مفعّل افتراضيًا، ويرفض الرسالة أو التعديل الذي يحتوي رابط احتيال أو تصيّد معروفًا، ويفحص الروابط وحدها.",
+        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen. Änderung vom 30. November 2026: Die automatischen Prüfungen sind vollständig aufgeführt, darunter die Link-Prüfung in Nachrichten, die Dateiprüfungen von Designs und Effekten und die automatische Sperre nach einem dritten Verstoß. Änderung vom 6. Dezember 2026: Die Link-Prüfung heißt Zrzur Shield; sie ist standardmäßig eingeschaltet, lehnt eine Nachricht oder Bearbeitung mit einem bekannten Betrugs- oder Phishing-Link ab und prüft nur Links.",
       },
     ),
   ],

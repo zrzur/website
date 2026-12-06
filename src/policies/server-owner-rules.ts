@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 30 November 2026: screening blocks polls, not direct messages, and has no questions; only channels can be marked as mature
-export const serverOwnerRules = revisedOn(REVISION_2026_11_30, doc({
+export const serverOwnerRules = revisedOn(REVISION_2026_12_06, doc({
   slug: "server-owner-rules",
   group: "servers",
   title: { en: "Server Owner Rules", ar: "قواعد مالكي السيرفرات",

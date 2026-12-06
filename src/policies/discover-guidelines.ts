@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 30 November 2026: the listing rules are what a reviewer checks by hand
-export const discoverGuidelines = revisedOn(REVISION_2026_11_30, doc({
+export const discoverGuidelines = revisedOn(REVISION_2026_12_06, doc({
   slug: "discover-guidelines",
   group: "servers",
   title: { en: "Discover Guidelines", ar: "إرشادات «اكتشف»",

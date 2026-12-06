@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_11_15, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: payments through Stripe or PayPal only, no app stores (legal audit)
-export const paidServices = revisedOn(REVISION_2026_11_15, doc({
+export const paidServices = revisedOn(REVISION_2026_12_06, doc({
   slug: "paid-services",
   group: "everyone",
   title: { en: "Paid Services Terms", ar: "شروط الخدمات المدفوعة",
