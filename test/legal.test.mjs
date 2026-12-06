@@ -246,7 +246,7 @@ test("Enforcement and Appeals names profile effects where items are removed and 
   }
 });
 
-test("Paid Services names only what Feather gives", () => {
+test("Paid Services names only what Zrzur Plus gives", () => {
   assert(!all("paid-services", "en").includes("profile customisation"));
   assert(!all("paid-services", "ar").includes("تخصيص الملف الشخصي"));
   assert(body("paid-services", "what", "en").includes("longer messages"));
@@ -288,8 +288,9 @@ test("privacy names the services that run and none that were removed", () => {
     assert(processors.includes("Datalix"), `${lang} Datalix`);
     for (const left of ["[country]", "owner to confirm", "Transfer safeguard", "[Hosting provider]", "[region]"])
       assert(!text.includes(left), `${lang} ${left}`);
+    // "Shield" was Authifier Shield, an outside service; Zrzur Shield is our own link check
     for (const gone of ["Sentry", "Shield", "easypwned", "Tenor", "Lightspeed", "Zrzur@proton.me"])
-      assert(!text.includes(gone), `${lang} ${gone}`);
+      assert(!text.replaceAll("Zrzur Shield", "").includes(gone), `${lang} ${gone}`);
   }
   assert(privacy.sections.some((s) => s.id === "players"));
 });
