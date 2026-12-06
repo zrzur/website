@@ -140,21 +140,21 @@ export const serverOwnerRules = revisedOn(REVISION_2026_11_30, doc({
     ),
     section(
       "money",
-      { en: "Money, Wings and selling", ar: "المال و«الأجنحة» والبيع", de: "Geld, Flügel und Verkauf" },
+      { en: "Money, Feathers and selling", ar: "المال و«الريش» والبيع", de: "Geld, Federn und Verkauf" },
       {
         en: list(
           "Do not buy, sell or rent Servers, invites, roles or ownership.",
-          "Do not require members to buy Feather or give Wings to take part in normal activity.",
+          "Do not require members to buy Zrzur Plus or give Feathers to take part in normal activity.",
           "If you sell your own goods or services to members, be honest, follow consumer law, and do not run scams or gambling for money.",
         ),
         ar: list(
           "لا تشترِ السيرفرات أو الدعوات أو الأدوار أو الملكية، ولا تبعها، ولا تؤجّرها.",
-          "لا تُلزم الأعضاء بشراء «ريشة» أو منح «أجنحة» للمشاركة في النشاط المعتاد.",
+          "لا تُلزم الأعضاء بشراء «زرزور بلس» أو منح «ريش» للمشاركة في النشاط المعتاد.",
           "إذا كنت تبيع سلعك أو خدماتك الخاصة للأعضاء، فكن صادقًا، والتزم بقوانين حماية المستهلك، ولا تمارس الاحتيال أو القمار على المال.",
         ),
         de: list(
           "Kaufe, verkaufe oder vermiete keine Server, Einladungen, Rollen oder Inhaberschaften.",
-          "Verlange von Mitgliedern nicht, Feather zu kaufen oder Flügel zu geben, um an normalen Aktivitäten teilzunehmen.",
+          "Verlange von Mitgliedern nicht, Zrzur Plus zu kaufen oder Federn zu geben, um an normalen Aktivitäten teilzunehmen.",
           "Wenn du Mitgliedern eigene Waren oder Dienstleistungen verkaufst, sei ehrlich, halte das Verbraucherrecht ein und betreibe keinen Betrug und kein Glücksspiel um Geld.",
         ),
       },

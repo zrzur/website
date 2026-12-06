@@ -122,10 +122,21 @@ test("product names are used exactly", () => {
   const text = JSON.stringify(legalDocuments);
   for (const wrong of ["Zarzur", "Zarzoor", "ZARZOUR", "Zarzour", "Zarzour Plus", "Starling", "Toast"])
     assert(!text.includes(wrong), wrong);
-  for (const name of ["Feather", "Wings", "Promoted", "Spotlight", "Headline", "Top row"])
+  // 6 December 2026: the subscription is Zrzur Plus and server boosts are
+  // Feathers, as in the app (en "Zrzur Plus" / "Feathers", de "Zrzur Plus" /
+  // "Federn", ar "زرزور بلس" / "ريش")
+  for (const name of ["Zrzur Plus", "Feathers", "Federn", "Promoted", "Spotlight", "Headline", "Top row"])
     assert(text.includes(name), name);
-  for (const name of ["ريشة", "أجنحة", "سيرفر", "زرزور"])
+  for (const name of ["زرزور بلس", "«الريش»", "سيرفر", "زرزور"])
     assert(text.includes(name), name);
+  // the old names stay only in change logs, and in the Creator Terms, whose
+  // version is pinned with the backend and the web app
+  for (const doc of legalDocuments.filter((d) => d.slug !== "creator-terms"))
+    for (const lang of ["en", "ar", "de"]) {
+      const current = [doc.intro[lang], ...doc.sections.filter((s) => s.id !== "changes").flatMap((s) => [s.title[lang], s.body[lang]])].join("\n");
+      for (const old of ["Wings", "Flügel", "أجنحة", "«ريشة»", "Feather member", "Feather-", "Feather and", "Feather und"])
+        assert(!current.includes(old), `${doc.slug} ${lang}: ${old}`);
+    }
 });
 
 test("policyVersions covers every slug with the policy date", () => {

@@ -167,9 +167,9 @@ export const terms = revisedOn(REVISION_2026_11_30, doc({
       "paid",
       { en: "Paid services", ar: "الخدمات المدفوعة", de: "Kostenpflichtige Dienste" },
       {
-        en: "Zrzur is free to use. Optional paid features — the Feather member subscription, Wings server boosts and Discover promotion (Promoted, Spotlight, Headline and Top row) — are covered by the Paid Services terms, which form part of these terms. Payments are not open yet; prices will always be shown before you pay.",
-        ar: "استخدام زرزور مجاني. أما الميزات المدفوعة الاختيارية — اشتراك الأعضاء «ريشة»، وتعزيزات السيرفرات «أجنحة»، والترويج في «اكتشف» (مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول) — فتخضع لشروط الخدمات المدفوعة، وهي جزء من هذه الشروط. والدفع غير مفتوح بعد؛ وستُعرض الأسعار دائمًا قبل الدفع.",
-        de: "Die Nutzung von Zrzur ist kostenlos. Optionale kostenpflichtige Funktionen – das Mitgliedsabo Feather, Server-Boosts mit Flügeln und Werbung in Entdecken (Beworben, Im Rampenlicht, Schlagzeile und Oberste Reihe) – unterliegen den Bedingungen für kostenpflichtige Dienste, die Bestandteil dieser Bedingungen sind. Zahlungen sind noch nicht freigeschaltet; Preise werden immer angezeigt, bevor du bezahlst.",
+        en: "Zrzur is free to use. Optional paid features — the Zrzur Plus member subscription, Feathers server boosts and Discover promotion (Promoted, Spotlight, Headline and Top row) — are covered by the Paid Services terms, which form part of these terms. Payments are not open yet; prices will always be shown before you pay.",
+        ar: "استخدام زرزور مجاني. أما الميزات المدفوعة الاختيارية — اشتراك الأعضاء «زرزور بلس»، وتعزيزات السيرفرات «ريش»، والترويج في «اكتشف» (مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول) — فتخضع لشروط الخدمات المدفوعة، وهي جزء من هذه الشروط. والدفع غير مفتوح بعد؛ وستُعرض الأسعار دائمًا قبل الدفع.",
+        de: "Die Nutzung von Zrzur ist kostenlos. Optionale kostenpflichtige Funktionen – das Mitgliedsabo Zrzur Plus, Server-Boosts mit Federn und Werbung in Entdecken (Beworben, Im Rampenlicht, Schlagzeile und Oberste Reihe) – unterliegen den Bedingungen für kostenpflichtige Dienste, die Bestandteil dieser Bedingungen sind. Zahlungen sind noch nicht freigeschaltet; Preise werden immer angezeigt, bevor du bezahlst.",
       },
     ),
     section(

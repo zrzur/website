@@ -7,9 +7,9 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
   title: { en: "Paid Services Terms", ar: "شروط الخدمات المدفوعة",
     de: "Bedingungen für kostenpflichtige Dienste" },
   intro: {
-    en: "The rules for Feather, Wings, gifts and Discover promotion: prices, renewal, cancellation, your right of withdrawal, and refunds.",
-    ar: "قواعد «ريشة» و«أجنحة» والهدايا والترويج في «اكتشف»: الأسعار، والتجديد، والإلغاء، وحقك في الانسحاب، واسترداد المبالغ.",
-    de: "Die Regeln für Feather, Flügel, Geschenke und Werbung in Entdecken: Preise, Verlängerung, Kündigung, dein Widerrufsrecht und Erstattungen.",
+    en: "The rules for Zrzur Plus, Feathers, gifts and Discover promotion: prices, renewal, cancellation, your right of withdrawal, and refunds.",
+    ar: "قواعد «زرزور بلس» و«الريش» والهدايا والترويج في «اكتشف»: الأسعار، والتجديد، والإلغاء، وحقك في الانسحاب، واسترداد المبالغ.",
+    de: "Die Regeln für Zrzur Plus, Federn, Geschenke und Werbung in Entdecken: Preise, Verlängerung, Kündigung, dein Widerrufsrecht und Erstattungen.",
   },
   sections: [
     section(
@@ -37,30 +37,30 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
         en: para(
           "Zrzur is free. Paid services are optional extras:",
           list(
-            "Feather — a member subscription that adds personal perks: longer messages, larger uploads, sharper screen sharing, one free Wing, a Feather badge you can hide, and faster review of what you send to Discover.",
-            "Wings — boosts you give to a Server to unlock Server perks for everyone in it.",
+            "Zrzur Plus — a member subscription that adds personal perks: longer messages, larger uploads, sharper screen sharing, one free Feather, a Zrzur Plus badge you can hide, and faster review of what you send to Discover.",
+            "Feathers — boosts you give to a Server to unlock Server perks for everyone in it.",
             "Discover promotion — paid placement for a Server or bot in Discover: Promoted, Spotlight, Headline and Top row.",
-            "Gifts — Feather time you buy for someone else.",
+            "Gifts — Zrzur Plus time you buy for someone else.",
           ),
           "The current perks of each product are listed in the app before you buy. These terms are part of the Terms of Service.",
         ),
         ar: para(
           "زرزور مجاني. والخدمات المدفوعة إضافات اختيارية:",
           list(
-            "«ريشة» — اشتراك للأعضاء يضيف مزايا شخصية: رسائل أطول، وملفات أكبر حجمًا عند الرفع، ومشاركة شاشة أوضح، وجناح واحد مجاني، وشارة «ريشة» يمكنك إخفاؤها، ومراجعة أسرع لما ترسله إلى «اكتشف».",
-            "«أجنحة» — تعزيزات تمنحها لسيرفر لتفتح مزايا السيرفر لجميع أعضائه.",
+            "«زرزور بلس» — اشتراك للأعضاء يضيف مزايا شخصية: رسائل أطول، وملفات أكبر حجمًا عند الرفع، ومشاركة شاشة أوضح، وريشة واحدة مجانية، وشارة «زرزور بلس» يمكنك إخفاؤها، ومراجعة أسرع لما ترسله إلى «اكتشف».",
+            "«الريش» — تعزيزات تمنحها لسيرفر لتفتح مزايا السيرفر لجميع أعضائه.",
             "الترويج في «اكتشف» — ظهور مدفوع لسيرفر أو بوت في «اكتشف»: مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول.",
-            "الهدايا — مدة «ريشة» تشتريها لشخص آخر.",
+            "الهدايا — مدة «زرزور بلس» تشتريها لشخص آخر.",
           ),
           "تُعرض المزايا الحالية لكل منتج داخل التطبيق قبل الشراء. وهذه الشروط جزء من شروط الخدمة.",
         ),
         de: para(
           "Zrzur ist kostenlos. Kostenpflichtige Dienste sind optionale Extras:",
           list(
-            "Feather – ein Mitgliedsabo mit persönlichen Vorteilen: längere Nachrichten, größere Uploads, schärfere Bildschirmfreigabe, ein kostenloser Flügel, ein Feather-Abzeichen, das du ausblenden kannst, und eine schnellere Prüfung dessen, was du bei Entdecken einreichst.",
-            "Flügel – Boosts, die du einem Server gibst, um Server-Vorteile für alle darin freizuschalten.",
+            "Zrzur Plus – ein Mitgliedsabo mit persönlichen Vorteilen: längere Nachrichten, größere Uploads, schärfere Bildschirmfreigabe, eine kostenlose Feder, ein Zrzur-Plus-Abzeichen, das du ausblenden kannst, und eine schnellere Prüfung dessen, was du bei Entdecken einreichst.",
+            "Federn – Boosts, die du einem Server gibst, um Server-Vorteile für alle darin freizuschalten.",
             "Werbung in Entdecken – bezahlte Platzierung eines Servers oder Bots in Entdecken: Beworben, Im Rampenlicht, Schlagzeile und Oberste Reihe.",
-            "Geschenke – Feather-Zeit, die du für jemand anderen kaufst.",
+            "Geschenke – Zrzur-Plus-Zeit, die du für jemand anderen kaufst.",
           ),
           "Die aktuellen Vorteile jedes Produkts werden in der App angezeigt, bevor du kaufst. Diese Bedingungen sind Bestandteil der Nutzungsbedingungen.",
         ),
@@ -89,7 +89,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
       { en: "Auto-renewal and cancelling", ar: "التجديد التلقائي والإلغاء", de: "Automatische Verlängerung und Kündigung" },
       {
         en: para(
-          "Feather and Wings are subscriptions. They renew automatically every month at the price shown when you subscribed, until you cancel.",
+          "Zrzur Plus and Feathers are subscriptions. They renew automatically every month at the price shown when you subscribed, until you cancel. Zrzur Plus is also sold for one year, paid once; that plan does not renew.",
           list(
             "You can cancel at any time in the app settings, with one click, with no reason needed.",
             "After you cancel, you keep your perks until the end of the period you already paid for. We do not charge you again.",
@@ -98,7 +98,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
           "If we want to raise the price of your subscription, we will tell you at least 30 days before the next renewal. The new price applies only from the next period, and you can cancel before then.",
         ),
         ar: para(
-          "«ريشة» و«أجنحة» اشتراكان يتجدّدان تلقائيًا كل شهر بالسعر المعروض عند اشتراكك، إلى أن تلغيهما.",
+          "«زرزور بلس» و«الريش» اشتراكان يتجدّدان تلقائيًا كل شهر بالسعر المعروض عند اشتراكك، إلى أن تلغيهما. ويُباع «زرزور بلس» أيضًا لسنة واحدة بدفعة واحدة، وهذه الخطة لا تتجدّد.",
           list(
             "يمكنك الإلغاء في أي وقت من إعدادات التطبيق بنقرة واحدة، ودون ذكر سبب.",
             "بعد الإلغاء، تحتفظ بمزاياك حتى نهاية المدة التي دفعت ثمنها، ولا نخصم منك مجددًا.",
@@ -107,7 +107,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
           "إذا أردنا رفع سعر اشتراكك، فسنخبرك قبل ٣٠ يومًا على الأقل من التجديد التالي. ولا يسري السعر الجديد إلا من المدة التالية، ويمكنك الإلغاء قبل ذلك.",
         ),
         de: para(
-          "Feather und Flügel sind Abonnements. Sie verlängern sich automatisch jeden Monat zu dem Preis, der beim Abschluss angezeigt wurde, bis du kündigst.",
+          "Zrzur Plus und Federn sind Abonnements. Sie verlängern sich automatisch jeden Monat zu dem Preis, der beim Abschluss angezeigt wurde, bis du kündigst. Zrzur Plus gibt es außerdem für ein Jahr mit einer einmaligen Zahlung; dieser Tarif verlängert sich nicht.",
           list(
             "Du kannst jederzeit in den App-Einstellungen mit einem Klick und ohne Angabe von Gründen kündigen.",
             "Nach der Kündigung behältst du deine Vorteile bis zum Ende des bereits bezahlten Zeitraums. Wir belasten dich nicht erneut.",
@@ -125,7 +125,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
           "If you are a consumer in the EU, you may withdraw from a purchase within 14 days of the contract, without giving a reason. To withdraw, use the withdrawal option in the app or send a clear statement to support@zrzur.com.",
           "Paid services start right away. At checkout we ask you to confirm that you want the service to begin during the 14-day period. If you then withdraw:",
           list(
-            "Feather and Wings: we refund what you paid, minus a fair amount for the days you already used.",
+            "Zrzur Plus and Feathers: we refund what you paid, minus a fair amount for the days you already used.",
             "Discover promotion: we refund what you paid, minus a fair amount for the time your listing was already promoted.",
             "Your right of withdrawal ends once the service has been fully provided within the 14 days.",
           ),
@@ -135,7 +135,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
           "إذا كنت مستهلكًا في الاتحاد الأوروبي، فيحق لك الانسحاب من الشراء خلال ١٤ يومًا من إبرام العقد، دون ذكر سبب. وللانسحاب، استخدم خيار الانسحاب في التطبيق أو أرسل بيانًا واضحًا إلى support@zrzur.com.",
           "تبدأ الخدمات المدفوعة فورًا. وعند الدفع نطلب منك تأكيد رغبتك في بدء الخدمة خلال مدة الأيام الأربعة عشر. فإذا انسحبت بعد ذلك:",
           list(
-            "«ريشة» و«أجنحة»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن الأيام التي استخدمتها.",
+            "«زرزور بلس» و«الريش»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن الأيام التي استخدمتها.",
             "الترويج في «اكتشف»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن المدة التي رُوّجت فيها قائمتك.",
             "ينتهي حقك في الانسحاب متى قُدّمت الخدمة كاملةً خلال الأيام الأربعة عشر.",
           ),
@@ -145,7 +145,7 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
           "Wenn du Verbraucher in der EU bist, kannst du einen Kauf innerhalb von 14 Tagen ab Vertragsschluss ohne Angabe von Gründen widerrufen. Für den Widerruf nutzt du die Widerrufsoption in der App oder sendest eine eindeutige Erklärung an support@zrzur.com.",
           "Kostenpflichtige Dienste beginnen sofort. Beim Bezahlvorgang bitten wir dich zu bestätigen, dass der Dienst bereits während der 14-tägigen Frist beginnen soll. Wenn du dann widerrufst:",
           list(
-            "Feather und Flügel: Wir erstatten den gezahlten Betrag abzüglich eines angemessenen Betrags für die bereits genutzten Tage.",
+            "Zrzur Plus und Federn: Wir erstatten den gezahlten Betrag abzüglich eines angemessenen Betrags für die bereits genutzten Tage.",
             "Werbung in Entdecken: Wir erstatten den gezahlten Betrag abzüglich eines angemessenen Betrags für die Zeit, in der dein Eintrag bereits beworben wurde.",
             "Dein Widerrufsrecht erlischt, sobald der Dienst innerhalb der 14 Tage vollständig erbracht wurde.",
           ),
@@ -191,28 +191,28 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
     ),
     section(
       "wings",
-      { en: "How Wings work", ar: "كيف تعمل «أجنحة»", de: "So funktionieren Flügel" },
+      { en: "How Feathers work", ar: "كيف يعمل «الريش»", de: "So funktionieren Federn" },
       {
         en: list(
-          "Wings belong to you, not to the Server. You choose which Server to give them to.",
-          "You can move Wings to another Server. A short waiting period may apply; the app shows it before you move them.",
-          "If you leave or are removed from a Server, your Wings stop counting for it.",
-          "If a Server loses Wings, it may lose the perks that needed them. Content created with those perks may be hidden but is not deleted.",
-          "Server owners must not require members to give Wings, or reward them with money for it.",
+          "Feathers belong to you, not to the Server. You choose which Server to give them to.",
+          "You can move Feathers to another Server. A short waiting period may apply; the app shows it before you move them.",
+          "If you leave or are removed from a Server, your Feathers stop counting for it.",
+          "If a Server loses Feathers, it may lose the perks that needed them. Content created with those perks may be hidden but is not deleted.",
+          "Server owners must not require members to give Feathers, or reward them with money for it.",
         ),
         ar: list(
-          "«الأجنحة» ملك لك، لا للسيرفر، وأنت من يختار السيرفر الذي تمنحه إياها.",
-          "يمكنك نقل «أجنحتك» إلى سيرفر آخر، وقد تنطبق مدة انتظار قصيرة يعرضها التطبيق قبل النقل.",
-          "إذا غادرت سيرفرًا أو أُزلت منه، تتوقف «أجنحتك» عن الاحتساب له.",
-          "إذا فقد السيرفر بعض «الأجنحة»، فقد يفقد المزايا التي تتطلّبها. وقد يُخفى المحتوى المُنشأ بتلك المزايا، لكنه لا يُحذف.",
-          "لا يجوز لمالكي السيرفرات إلزام الأعضاء بمنح «أجنحة»، ولا مكافأتهم على ذلك بالمال.",
+          "«الريش» ملك لك، لا للسيرفر، وأنت من يختار السيرفر الذي تمنحه إياه.",
+          "يمكنك نقل «ريشك» إلى سيرفر آخر، وقد تنطبق مدة انتظار قصيرة يعرضها التطبيق قبل النقل.",
+          "إذا غادرت سيرفرًا أو أُزلت منه، يتوقف «ريشك» عن الاحتساب له.",
+          "إذا فقد السيرفر بعض «الريش»، فقد يفقد المزايا التي تتطلّبها. وقد يُخفى المحتوى المُنشأ بتلك المزايا، لكنه لا يُحذف.",
+          "لا يجوز لمالكي السيرفرات إلزام الأعضاء بمنح «ريش»، ولا مكافأتهم على ذلك بالمال.",
         ),
         de: list(
-          "Flügel gehören dir, nicht dem Server. Du entscheidest, welchem Server du sie gibst.",
-          "Du kannst Flügel auf einen anderen Server übertragen. Dabei kann eine kurze Wartezeit gelten; die App zeigt sie an, bevor du sie überträgst.",
-          "Wenn du einen Server verlässt oder daraus entfernt wirst, zählen deine Flügel für ihn nicht mehr.",
-          "Verliert ein Server Flügel, kann er die Vorteile verlieren, für die sie nötig waren. Inhalte, die mit diesen Vorteilen erstellt wurden, können ausgeblendet, werden aber nicht gelöscht.",
-          "Serverinhaber dürfen von Mitgliedern nicht verlangen, Flügel zu geben, und sie dafür nicht mit Geld belohnen.",
+          "Federn gehören dir, nicht dem Server. Du entscheidest, welchem Server du sie gibst.",
+          "Du kannst Federn auf einen anderen Server übertragen. Dabei kann eine kurze Wartezeit gelten; die App zeigt sie an, bevor du sie überträgst.",
+          "Wenn du einen Server verlässt oder daraus entfernt wirst, zählen deine Federn für ihn nicht mehr.",
+          "Verliert ein Server Federn, kann er die Vorteile verlieren, für die sie nötig waren. Inhalte, die mit diesen Vorteilen erstellt wurden, können ausgeblendet, werden aber nicht gelöscht.",
+          "Serverinhaber dürfen von Mitgliedern nicht verlangen, Federn zu geben, und sie dafür nicht mit Geld belohnen.",
         ),
       },
     ),
@@ -239,19 +239,19 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
       { en: "Gifts", ar: "الهدايا", de: "Geschenke" },
       {
         en: list(
-          "You can give Feather for 1, 3 or 12 months to another person on Zrzur.",
+          "You can give Zrzur Plus for 1, 3 or 12 months to another person on Zrzur.",
           "It starts for them as soon as the payment is confirmed, and they see who gave it and your note.",
           "A gift cannot be returned once it has started, except under your right of withdrawal above.",
           "Gifts must not be sold or offered as prizes in exchange for money.",
         ),
         ar: list(
-          "يمكنك إهداء «ريشة» لمدة شهر أو ثلاثة أشهر أو ١٢ شهرًا لشخص آخر على زرزور.",
-          "وتبدأ لديه فور تأكيد الدفع، ويرى من أهداها والملاحظة التي كتبتها.",
+          "يمكنك إهداء «زرزور بلس» لمدة شهر أو ثلاثة أشهر أو ١٢ شهرًا لشخص آخر على زرزور.",
+          "ويبدأ لديه فور تأكيد الدفع، ويرى من أهداها والملاحظة التي كتبتها.",
           "ولا يمكن ردّ الهدية بعد بدئها إلا بموجب حقك في الانسحاب المذكور أعلاه.",
           "ولا يجوز بيع الهدايا ولا تقديمها جوائز مقابل المال.",
         ),
         de: list(
-          "Du kannst einer anderen Person auf Zrzur Feather für 1, 3 oder 12 Monate schenken.",
+          "Du kannst einer anderen Person auf Zrzur das Abo Zrzur Plus für 1, 3 oder 12 Monate schenken.",
           "Es beginnt für sie, sobald die Zahlung bestätigt ist, und sie sieht, von wem es kommt, und deine Notiz.",
           "Ein Geschenk kann nach dem Start nicht zurückgegeben werden, außer über dein Widerrufsrecht oben.",
           "Geschenke dürfen nicht verkauft oder gegen Geld als Preise angeboten werden.",
@@ -262,9 +262,9 @@ export const paidServices = revisedOn(REVISION_2026_11_15, doc({
       "no-cash",
       { en: "No cash value", ar: "لا قيمة نقدية", de: "Kein Geldwert" },
       {
-        en: "Feather time, Wings, gifts and any rewards have no cash value. They cannot be exchanged for money, transferred outside the features the app offers, or sold.",
-        ar: "ليست لمدة «ريشة» ولا لـ«الأجنحة» ولا للهدايا ولا لأي مكافآت قيمة نقدية. ولا يجوز استبدالها بالمال، ولا نقلها خارج الميزات التي يتيحها التطبيق، ولا بيعها.",
-        de: "Feather-Zeit, Flügel, Geschenke und etwaige Prämien haben keinen Geldwert. Sie können nicht in Geld umgetauscht, außerhalb der in der App angebotenen Funktionen übertragen oder verkauft werden.",
+        en: "Zrzur Plus time, Feathers, gifts and any rewards have no cash value. They cannot be exchanged for money, transferred outside the features the app offers, or sold.",
+        ar: "ليست لمدة «زرزور بلس» ولا لـ«الريش» ولا للهدايا ولا لأي مكافآت قيمة نقدية. ولا يجوز استبدالها بالمال، ولا نقلها خارج الميزات التي يتيحها التطبيق، ولا بيعها.",
+        de: "Zrzur-Plus-Zeit, Federn, Geschenke und etwaige Prämien haben keinen Geldwert. Sie können nicht in Geld umgetauscht, außerhalb der in der App angebotenen Funktionen übertragen oder verkauft werden.",
       },
     ),
     section(
