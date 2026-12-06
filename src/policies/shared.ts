@@ -136,6 +136,25 @@ export const REVISION_2026_12_06: Revision = {
 };
 
 /**
+ * 7 December 2026 (release 26.4.0): the privacy policy adds the chat of voice
+ * rooms, polls, Server events, the still preview of screen shares, signing in
+ * to Zrzur Voice from a signed-in app, and the use of the admin panel; the
+ * paid services terms say that the buyer also acknowledges losing the right
+ * of withdrawal once the service has been fully provided. The terms, the
+ * community guidelines and the enforcement and appeals policy stay at their
+ * version of 6 December: the backend records those versions (TERMS_VERSION,
+ * SAFETY_POLICY_VERSION), so changing them would need a backend change.
+ */
+export const REVISION_2026_12_07: Revision = {
+  version: "2026-12-07",
+  lastUpdated: {
+    en: "Last updated: 7 December 2026",
+    ar: "آخر تحديث: ٧ ديسمبر ٢٠٢٦",
+    de: "Stand: 7. Dezember 2026",
+  },
+};
+
+/**
  * Section bodies are plain text. Blocks are separated by a blank line.
  * A block whose lines all start with "- " is rendered as a bullet list.
  */
