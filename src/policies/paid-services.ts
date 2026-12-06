@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_07, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: payments through Stripe or PayPal only, no app stores (legal audit)
-export const paidServices = revisedOn(REVISION_2026_12_06, doc({
+export const paidServices = revisedOn(REVISION_2026_12_07, doc({
   slug: "paid-services",
   group: "everyone",
   title: { en: "Paid Services Terms", ar: "شروط الخدمات المدفوعة",
@@ -123,7 +123,7 @@ export const paidServices = revisedOn(REVISION_2026_12_06, doc({
       {
         en: para(
           "If you are a consumer in the EU, you may withdraw from a purchase within 14 days of the contract, without giving a reason. To withdraw, use the withdrawal option in the app or send a clear statement to support@zrzur.com.",
-          "Paid services start right away. At checkout we ask you to confirm that you want the service to begin during the 14-day period. If you then withdraw:",
+          "Paid services start right away. At checkout we ask you to confirm that you want the service to begin during the 14-day period, and to acknowledge that you lose your right of withdrawal once the service has been fully provided. If you then withdraw:",
           list(
             "Zrzur Plus and Feathers: we refund what you paid, minus a fair amount for the days you already used.",
             "Discover promotion: we refund what you paid, minus a fair amount for the time your listing was already promoted.",
@@ -133,7 +133,7 @@ export const paidServices = revisedOn(REVISION_2026_12_06, doc({
         ),
         ar: para(
           "إذا كنت مستهلكًا في الاتحاد الأوروبي، فيحق لك الانسحاب من الشراء خلال ١٤ يومًا من إبرام العقد، دون ذكر سبب. وللانسحاب، استخدم خيار الانسحاب في التطبيق أو أرسل بيانًا واضحًا إلى support@zrzur.com.",
-          "تبدأ الخدمات المدفوعة فورًا. وعند الدفع نطلب منك تأكيد رغبتك في بدء الخدمة خلال مدة الأيام الأربعة عشر. فإذا انسحبت بعد ذلك:",
+          "تبدأ الخدمات المدفوعة فورًا. وعند الدفع نطلب منك تأكيد رغبتك في بدء الخدمة خلال مدة الأيام الأربعة عشر، والإقرار بأنك تفقد حقك في الانسحاب متى قُدّمت الخدمة كاملةً. فإذا انسحبت بعد ذلك:",
           list(
             "«زرزور بلس» و«الريش»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن الأيام التي استخدمتها.",
             "الترويج في «اكتشف»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن المدة التي رُوّجت فيها قائمتك.",
@@ -143,7 +143,7 @@ export const paidServices = revisedOn(REVISION_2026_12_06, doc({
         ),
         de: para(
           "Wenn du Verbraucher in der EU bist, kannst du einen Kauf innerhalb von 14 Tagen ab Vertragsschluss ohne Angabe von Gründen widerrufen. Für den Widerruf nutzt du die Widerrufsoption in der App oder sendest eine eindeutige Erklärung an support@zrzur.com.",
-          "Kostenpflichtige Dienste beginnen sofort. Beim Bezahlvorgang bitten wir dich zu bestätigen, dass der Dienst bereits während der 14-tägigen Frist beginnen soll. Wenn du dann widerrufst:",
+          "Kostenpflichtige Dienste beginnen sofort. Beim Bezahlvorgang bitten wir dich zu bestätigen, dass der Dienst bereits während der 14-tägigen Frist beginnen soll, und zur Kenntnis zu nehmen, dass du dein Widerrufsrecht verlierst, sobald der Dienst vollständig erbracht wurde. Wenn du dann widerrufst:",
           list(
             "Zrzur Plus und Federn: Wir erstatten den gezahlten Betrag abzüglich eines angemessenen Betrags für die bereits genutzten Tage.",
             "Werbung in Entdecken: Wir erstatten den gezahlten Betrag abzüglich eines angemessenen Betrags für die Zeit, in der dein Eintrag bereits beworben wurde.",

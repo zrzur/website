@@ -58,6 +58,10 @@ test("every policy has Arabic and English title, intro and sections", () => {
 // new date but keep the version people accepted (CREATOR_TERMS_VERSION)
 // 6 December 2026: Zrzur Plus and Feathers, Zrzur Shield, activity status,
 // accounts of one person, the one-year plan, Zrzur Voice, two players
+// 7 December 2026 (26.4.0): the privacy policy (voice room chat, polls, events, screen-share
+// still, Zrzur Voice sign-in, staff admin panel) and the paid services (acknowledged loss of the
+// withdrawal right). Terms, guidelines and enforcement stay at 6 December: the backend records them.
+const REVISED_07 = ["privacy", "paid-services"];
 const REVISED_06 = ["privacy", "terms", "community-guidelines", "enforcement-appeals", "paid-services", "server-owner-rules", "discover-guidelines"];
 const REVISED_30 = ["privacy", "terms", "community-guidelines", "enforcement-appeals", "server-owner-rules", "discover-guidelines", "developer-terms"];
 const DATED_30 = [...REVISED_30, "creator-terms"];
@@ -72,7 +76,11 @@ test("no policy shows a draft banner, a lawyer note or a placeholder (owner, 202
     // paid services, enforcement and appeals, creator terms (legal audit),
     // community guidelines (plugins withdrawn); the rest on 12 November
     const revised13 = REVISED_15.includes(doc.slug);
-    if (REVISED_06.includes(doc.slug)) {
+    if (REVISED_07.includes(doc.slug)) {
+      assert.equal(doc.lastUpdated.en, "Last updated: 7 December 2026", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٧ ديسمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.de, "Stand: 7. Dezember 2026", doc.slug);
+    } else if (REVISED_06.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 6 December 2026", doc.slug);
       assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٦ ديسمبر ٢٠٢٦", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 6. Dezember 2026", doc.slug);
@@ -150,10 +158,10 @@ test("policyVersions covers every slug with the policy date", () => {
   assert.deepEqual(Object.keys(policyVersions).sort(), [...EXPECTED_SLUGS].sort());
   assert.equal(CREATOR_TERMS_VERSION, "2026-11-15");
   for (const slug of EXPECTED_SLUGS)
-    assert.equal(policyVersions[slug], REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
+    assert.equal(policyVersions[slug], REVISED_07.includes(slug) ? "2026-12-07" : REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
   // the date shown matches the version
   const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
-  assert.match(privacy.lastUpdated.en, /6 December 2026/);
+  assert.match(privacy.lastUpdated.en, /7 December 2026/);
   assert.match(JSON.stringify(privacy), /team-volunteers/);
   assert.match(JSON.stringify(privacy), /linked-accounts/);
   assert.match(JSON.stringify(privacy), /ko-fi\.com\/zrzur/);
@@ -410,7 +418,7 @@ test("plugins are not offered: no Plugin Policy and no plugin text in any policy
 
 test("each policy changed for the withdrawal says so in en, ar and de, with the 15 November version or a later one", () => {
   for (const slug of ["terms", "privacy", "community-guidelines", "enforcement-appeals"]) {
-    assert.equal(policyVersions[slug], REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
+    assert.equal(policyVersions[slug], REVISED_07.includes(slug) ? "2026-12-07" : REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
     const changes = policy(slug).sections.find((s) => s.id === "changes");
     assert(changes, `${slug} has a changes section`);
     for (const lang of ["en", "ar", "de"]) assert.match(changes.body[lang], new RegExp(WITHDRAWN[lang].source), `${slug} ${lang}`);
@@ -468,4 +476,23 @@ test("mature channels are closed for now and will open by stated age 18+, and ba
   for (const lang of ["en", "ar", "de"]) assert(badges.body[lang].length > 800, lang);
   assert.match(badges.body.en, /never the code itself/);
   assert.match(badges.body.en, /do not send is deleted after 30 days/);
+});
+
+test("26.4.0: the privacy policy covers voice room chat, polls, events, screen-share stills, Zrzur Voice sign-in and staff access in en, ar and de", () => {
+  const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
+  const staff = privacy.sections.find((s) => s.id === "staff-access");
+  assert(staff, "staff-access section");
+  const retention = privacy.sections.find((s) => s.id === "retention").body;
+  const data = privacy.sections.find((s) => s.id === "data").body;
+  const stays = privacy.sections.find((s) => s.id === "retention").body;
+  for (const lang of ["en", "ar", "de"]) {
+    assert(staff.title[lang] && staff.body[lang], lang);
+    const latin = (text) => text.replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+    assert.match(latin(retention[lang]), /75/, `${lang} still kept 75 seconds`);
+    assert.match(latin(retention[lang]), /5 (minutes|دقائق|Minuten)/, `${lang} handoff 5 minutes`);
+    assert.match(data[lang], /Zrzur Voice/, lang);
+    assert.match(latin(data[lang]), /25/, `${lang} still every 25 seconds`);
+    assert.match(latin(stays[lang]), /12/, lang);
+  }
+  assert.match(staff.body.en, /It never shows your password/);
 });
