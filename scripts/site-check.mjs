@@ -14,7 +14,7 @@
  * the build has an app address (VITE_PUBLIC_APP_URL), and always live.
  * Exit code 1 when anything fails; every failure is listed.
  */
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -49,9 +49,79 @@ export function checkPage(html, route, options = {}) {
   if (!title) problems.push("no title");
   for (const text of [...PLACEHOLDERS, ...(options.banned ?? [])])
     if (html.includes(text)) problems.push(`placeholder text: ${JSON.stringify(text.slice(0, 60))}`);
+  // an indexable page has a description and a share picture
+  if (!/<meta\s+name="robots"\s+content="noindex"/.test(html)) {
+    if (!/<meta\s+name="description"\s+content="[^"]{20,}"/.test(html)) problems.push("no meta description");
+    if (!/<meta\s+property="og:image"\s+content="https:\/\/zrzur\.com\//.test(html)) problems.push("no og:image on zrzur.com");
+  }
+  // a stray control character is a lost punctuation mark (it once replaced the colons of the French texts)
+  const control = html.match(/[\u0000-\u0008\u000b\u000c\u000e-\u001f�]/);
+  if (control) problems.push(`control character U+${control[0].charCodeAt(0).toString(16).padStart(4, "0")} in the page`);
   const backslashLinks = [...html.matchAll(/\shref="([^"]*\\[^"]*)"/g)].map((m) => m[1]);
   if (backslashLinks.length) problems.push(`link with a backslash: ${backslashLinks.slice(0, 3).join(", ")}`);
   return problems;
+}
+
+/** Hosts whose links must never appear: the upstream project's own sites */
+export const FORBIDDEN_HOSTS = ["stoat.chat", "revolt.chat", "revolt.wiki"];
+
+/**
+ * The broken links of one built page: an internal link to a page or file that
+ * is not in the build, an anchor (#id) that the target page does not have, an
+ * empty link or one that runs script, a link to the upstream project's sites,
+ * and a GitHub link outside github.com/zrzur.
+ * @param {string} html
+ * @param {string} pagePath the page's own path, "/de/download"
+ * @param {(pathname: string) => { ids: Set<string> | null } | null} lookup the built target of a path (null: not in the build; ids: its element ids, null for a file that is not a page)
+ * @returns {string[]}
+ */
+export function linkProblems(html, pagePath, lookup) {
+  const problems = [];
+  const seen = new Set();
+  for (const match of html.matchAll(/<(a|img)\b[^>]*?\s(?:href|src)="([^"]*)"/g)) {
+    const [, tag, raw] = match;
+    const url = decode(raw);
+    if (seen.has(tag + url)) continue;
+    seen.add(tag + url);
+    if (tag === "a" && (url === "" || url === "#" || /^javascript:/i.test(url))) {
+      problems.push(`link to nowhere (href="${url}")`);
+      continue;
+    }
+    if (/^(mailto:|tel:|data:)/i.test(url)) continue;
+    if (/^https?:\/\//i.test(url)) {
+      const target = new URL(url);
+      const host = target.hostname.replace(/^www\./, "");
+      if (FORBIDDEN_HOSTS.some((bad) => host === bad || host.endsWith(`.${bad}`))) problems.push(`link to the upstream project: ${url}`);
+      if (host === "github.com" && !/^\/zrzur(\/|$)/.test(target.pathname)) problems.push(`GitHub link outside github.com/zrzur: ${url}`);
+      continue;
+    }
+    const [withoutHash, hash] = url.split("#");
+    const path = withoutHash.split("?")[0];
+    const pathname = path === "" ? pagePath : path.startsWith("/") ? path : new URL(path, `https://zrzur.com${pagePath}`).pathname;
+    const found = lookup(pathname);
+    if (!found) {
+      problems.push(`${url} is not in the build`);
+      continue;
+    }
+    if (hash && found.ids && !found.ids.has(decodeURIComponent(hash))) problems.push(`${url}: the page has no #${hash}`);
+  }
+  return problems;
+}
+
+/** The built target of a site path: a page (with its element ids), a file, or nothing */
+export function distLookup(dist) {
+  const ids = new Map();
+  return (pathname) => {
+    const clean = decodeURIComponent(pathname).replace(/\/+$/, "");
+    for (const candidate of [`${clean}.html`, join(clean, "index.html"), clean === "" ? "index.html" : clean]) {
+      const file = join(dist, candidate);
+      if (!existsSync(file) || statSync(file).isDirectory()) continue;
+      if (!file.endsWith(".html")) return { ids: null };
+      if (!ids.has(file)) ids.set(file, new Set([...readFileSync(file, "utf8").matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])));
+      return { ids: ids.get(file) };
+    }
+    return null;
+  };
 }
 
 /**
@@ -132,6 +202,7 @@ export async function runChecks(target) {
   const banned = target.live || target.appUrlSet ? await dialogTexts() : [];
   const failures = [];
   const fail = (where, problem) => failures.push(`${where}: ${problem}`);
+  const lookup = target.dist ? distLookup(target.dist) : null;
 
   // every page in every language
   await pool(routes, 8, async (route) => {
@@ -146,6 +217,7 @@ export async function runChecks(target) {
       html = page.text;
     }
     for (const problem of checkPage(html, route, { banned })) fail(route.url, problem);
+    if (target.dist) for (const problem of linkProblems(html, new URL(route.url).pathname, lookup)) fail(route.url, problem);
   });
 
   // the sitemap lists exactly the manifest

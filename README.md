@@ -21,7 +21,7 @@ Needs Git and Node.js 24. The preview is at http://127.0.0.1:14826/.
 | `npm run dev` | Development server on port 14826 |
 | `npm test` | Content, translation and legal-page tests |
 | `npm run check` | Type check |
-| `npm run build` | Static site in `dist/` |
+| `npm run build` | Static site in `dist/`, then checks every page, link and anchor in it |
 | `npm run preview` | Serve `dist/` locally |
 
 ## Configuration
