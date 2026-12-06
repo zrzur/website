@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 
-import { checkPage, sitemapUrls } from "../scripts/site-check.mjs";
+import { checkPage, linkProblems, sitemapUrls } from "../scripts/site-check.mjs";
 import { routeManifest } from "../scripts/route-manifest.mjs";
 
 const route = {
@@ -17,6 +17,8 @@ const route = {
   ],
 };
 const good = `<!doctype html><html lang="ar" dir="rtl"><head><title>تنزيل زرزور</title>
+<meta name="description" content="تنزيل تطبيق زرزور لسطح المكتب على ويندوز وماك ولينكس." />
+<meta property="og:image" content="https://zrzur.com/brand/og-image.png" />
 <link rel="canonical" href="https://zrzur.com/ar/download" />
 <link rel="alternate" hreflang="en" href="https://zrzur.com/download" />
 <link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/download" />
@@ -62,4 +64,38 @@ test("the route manifest is the sitemap: same URLs, every language of every page
     assert.equal(of.find((r) => r.code === "ar")?.dir, "rtl");
     assert.equal(of[0].alternates.length, 8, `${path}: 7 languages + x-default`);
   }
+});
+
+test("an indexable page needs a description and a share picture; a stray control character fails", () => {
+  const noDescription = good.replace(/<meta name="description"[^>]*>\n/, "");
+  assert.match(checkPage(noDescription, route).join("\n"), /no meta description/);
+  const noPicture = good.replace(/<meta property="og:image"[^>]*>\n/, "");
+  assert.match(checkPage(noPicture, route).join("\n"), /no og:image/);
+  // a page that asks not to be indexed needs neither
+  const hidden = noPicture.replace(/<meta name="description"[^>]*>\n/, "").replace("<title>", '<meta name="robots" content="noindex" /><title>');
+  assert.deepEqual(checkPage(hidden, route), []);
+  const lost = good.replace("<body>", `<body>Sur Debian${String.fromCharCode(1)} sudo`);
+  assert.match(checkPage(lost, route).join("\n"), /control character U\+0001/);
+});
+
+test("links: a missing page, a missing anchor, an empty link and the upstream project's sites are reported", () => {
+  const pages = { "/de/download": new Set(["main", "windows"]), "/de/legal/terms": new Set(["s1"]), "/brand/og-image.png": null };
+  const lookup = (path) => (path in pages ? { ids: pages[path] } : null);
+  const problems = (body) => linkProblems(`<body>${body}</body>`, "/de/download", lookup);
+  assert.deepEqual(
+    problems(
+      '<a href="/de/legal/terms#s1">a</a><a href="#windows">b</a><a href="/brand/og-image.png">c</a><img src="/brand/og-image.png">' +
+        '<a href="https://github.com/zrzur/web">d</a><a href="mailto:support@zrzur.com">e</a>',
+    ),
+    [],
+  );
+  assert.match(problems('<a href="/de/legal/nope">x</a>').join(), /\/de\/legal\/nope is not in the build/);
+  assert.match(problems('<a href="/de/legal/terms#s9">x</a>').join(), /no #s9/);
+  assert.match(problems('<a href="#nope">x</a>').join(), /no #nope/);
+  assert.match(problems('<a href="#">x</a>').join(), /link to nowhere/);
+  assert.match(problems('<a href="javascript:void(0)">x</a>').join(), /link to nowhere/);
+  assert.match(problems('<a href="https://stoat.chat/">x</a>').join(), /upstream project/);
+  assert.match(problems('<a href="https://app.revolt.chat/">x</a>').join(), /upstream project/);
+  assert.match(problems('<a href="https://github.com/stoatchat/for-web">x</a>').join(), /outside github\.com\/zrzur/);
+  assert.match(problems('<img src="/assets/missing.png">').join(), /not in the build/);
 });
