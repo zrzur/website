@@ -1,6 +1,6 @@
 # Zrzur
 
-> Zrzur (Arabic: زرزور) is an open-source alternative to Discord: a chat app for friends and communities with servers, text and voice channels, screen sharing, files, roles and member management. It runs in the browser at https://app.zrzur.com and as a desktop app for Windows, macOS and Linux. Arabic (right to left), English and German are fully supported.
+> Zrzur (Arabic: زرزور) is an open-source alternative to Discord: a chat app for friends and communities with servers, text and voice channels, screen sharing, files, roles and member management, tournaments with live brackets, teams, server applications and events. It runs in the browser at https://app.zrzur.com and as a desktop app for Windows, macOS and Linux. The app is in seven languages: English, Arabic (right to left), German, French, Spanish, Russian and Simplified Chinese.
 
 Key facts:
 
@@ -20,6 +20,7 @@ Key facts:
 
 ## Blog
 
+- [Zrzur 26.4.0: tournaments, teams, applications and a new look](https://zrzur.com/blog/zrzur-26-4-0)
 - [Looking for a Discord alternative? Here is everything Zrzur does](https://zrzur.com/blog/discord-alternative)
 - [Voice chat and screen sharing for your community](https://zrzur.com/blog/voice-chat-screen-sharing)
 - [How to keep your community server safe: AutoMod, slowmode and emergency pauses](https://zrzur.com/blog/moderate-your-server)

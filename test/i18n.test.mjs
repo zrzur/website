@@ -50,6 +50,16 @@ test("a new language is translated, not English left in place", () => {
   }
 });
 
+test("no text of any language holds a control character or a broken character", () => {
+  // a lost punctuation mark once left U+0001 in 19 French texts
+  const stray = /[\u0000-\u0008\u000b\u000c\u000e-\u001f�]/;
+  const check = (where, value) => {
+    if (typeof value === "string") assert(!stray.test(value), `${where} holds a control character`);
+    else if (value && typeof value === "object") for (const [key, inner] of Object.entries(value)) check(`${where}.${key}`, inner);
+  };
+  for (const code of codes) check(code, packs[code]);
+});
+
 test("placeholders survive translation", () => {
   for (const code of codes)
     for (const [key, value] of Object.entries(packs.en.labels))

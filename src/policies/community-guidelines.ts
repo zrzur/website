@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_11_30, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn
-export const communityGuidelines = revisedOn(REVISION_2026_11_30, doc({
+export const communityGuidelines = revisedOn(REVISION_2026_12_06, doc({
   slug: "community-guidelines",
   group: "everyone",
   title: { en: "Community Guidelines", ar: "إرشادات المجتمع",
@@ -165,25 +165,28 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_30, doc({
       {
         en: list(
           "Do not send unwanted bulk messages, mass friend requests or mass invites.",
-          "Do not run scams, phishing links, fake giveaways or fake \"free Feather\" offers.",
-          "Do not buy, sell or trade accounts, Servers, invites or Wings.",
+          "Do not run scams, phishing links, fake giveaways or fake \"free Zrzur Plus\" offers.",
+          "Do not buy, sell or trade accounts, Servers, invites or Feathers.",
           "Do not use automation to fake members, reactions, views or activity.",
+          "Do not fake an activity status to mislead people.",
           "Do not create new accounts to get around a ban or block.",
           "Do not claim custom invite links in bulk, or take well-known names, brands or other communities' names to hold, resell or mislead people.",
         ),
         ar: list(
           "لا ترسل رسائل جماعية غير مرغوب فيها، ولا طلبات صداقة أو دعوات بالجملة.",
-          "لا تمارس الاحتيال، ولا تنشر روابط التصيّد، ولا السحوبات الوهمية، ولا عروض «ريشة مجانية» الكاذبة.",
-          "لا تشترِ الحسابات أو السيرفرات أو الدعوات أو «الأجنحة» ولا تبعها ولا تتاجر بها.",
+          "لا تمارس الاحتيال، ولا تنشر روابط التصيّد، ولا السحوبات الوهمية، ولا عروض «زرزور بلس مجانًا» الكاذبة.",
+          "لا تشترِ الحسابات أو السيرفرات أو الدعوات أو «الريش» ولا تبعها ولا تتاجر بها.",
           "لا تستخدم الأتمتة لتزييف الأعضاء أو التفاعلات أو المشاهدات أو النشاط.",
+          "لا تزيّف حالة نشاطك لتضليل الناس.",
           "لا تنشئ حسابات جديدة للتحايل على حظر أو حجب.",
           "لا تحجز روابط الدعوة المخصّصة بالجملة، ولا تأخذ أسماء مشهورة أو علامات تجارية أو أسماء مجتمعات أخرى لتحجزها أو تبيعها أو تضلّل بها الناس.",
         ),
         de: list(
           "Sende keine unerwünschten Massennachrichten, massenhaften Freundschaftsanfragen oder Masseneinladungen.",
-          "Betreibe keinen Betrug, kein Phishing, keine gefälschten Gewinnspiele und keine gefälschten Angebote für „kostenloses Feather“.",
-          "Kaufe, verkaufe oder tausche keine Konten, Server, Einladungen oder Flügel.",
+          "Betreibe keinen Betrug, kein Phishing, keine gefälschten Gewinnspiele und keine gefälschten Angebote für „kostenloses Zrzur Plus“.",
+          "Kaufe, verkaufe oder tausche keine Konten, Server, Einladungen oder Federn.",
           "Nutze keine Automatisierung, um Mitglieder, Reaktionen, Aufrufe oder Aktivität vorzutäuschen.",
+          "Täusche keinen Aktivitätsstatus vor, um andere in die Irre zu führen.",
           "Erstelle keine neuen Konten, um eine Sperre oder Blockierung zu umgehen.",
           "Sichere dir keine eigenen Einladungslinks in großer Zahl und belege keine bekannten Namen, Marken oder Namen anderer Communitys, um sie zu horten, weiterzuverkaufen oder andere zu täuschen.",
         ),
@@ -307,9 +310,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_30, doc({
       "changes",
       { en: "Changes to these guidelines", ar: "التغييرات على هذه الإرشادات", de: "Änderungen dieser Richtlinien" },
       {
-        en: "Change on 30 November 2026: mature channels are closed to everyone for now, and only channels, not whole Servers, can be marked as mature; the automatic ban covers the accounts we know belong to the same person. Change on 28 November 2026: the names of Zrzur, its bots and well-known bots may not be used; selling tokens or credits and hoarding invite links are banned; a third violation after two warnings bans all of a person's accounts automatically. Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
-        ar: "تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: القنوات المخصصة للبالغين مغلقة أمام الجميع حاليًا، ويُحدَّد كمحتوى للبالغين القنوات فقط لا السيرفرات كاملة؛ والحظر التلقائي يشمل الحسابات التي نعرف أنها للشخص نفسه. تغيير بتاريخ ٢٨ نوفمبر ٢٠٢٦: يُمنع استخدام اسم زرزور وأسماء بوتاتها والبوتات المشهورة، ويُحظر بيع التوكنات أو الكريديت وحجز روابط الدعوة، والمخالفة الثالثة بعد تحذيرين تحظر كل حسابات الشخص تلقائيًا. تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
-        de: "Änderung vom 30. November 2026: Kanäle nur für Erwachsene sind vorerst für alle geschlossen, und nur Kanäle, nicht ganze Server, können als nur für Erwachsene markiert werden; die automatische Sperre umfasst die Konten, von denen wir wissen, dass sie derselben Person gehören. Änderung vom 28. November 2026: Die Namen von Zrzur, seinen Bots und bekannten Bots dürfen nicht verwendet werden; der Verkauf von Tokens oder Credits und das Horten von Einladungslinks sind verboten; ein dritter Verstoß nach zwei Verwarnungen sperrt alle Konten einer Person automatisch. Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+        en: "Change on 6 December 2026: Zrzur Plus and Feathers replace the names Feather and Wings; faking an activity status to mislead people is not allowed. Change on 30 November 2026: mature channels are closed to everyone for now, and only channels, not whole Servers, can be marked as mature; the automatic ban covers the accounts we know belong to the same person. Change on 28 November 2026: the names of Zrzur, its bots and well-known bots may not be used; selling tokens or credits and hoarding invite links are banned; a third violation after two warnings bans all of a person's accounts automatically. Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+        ar: "تغيير بتاريخ ٦ ديسمبر ٢٠٢٦: حلّ اسما «زرزور بلس» و«الريش» محلّ «ريشة» و«أجنحة»؛ ولا يجوز تزييف حالة النشاط لتضليل الناس. تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: القنوات المخصصة للبالغين مغلقة أمام الجميع حاليًا، ويُحدَّد كمحتوى للبالغين القنوات فقط لا السيرفرات كاملة؛ والحظر التلقائي يشمل الحسابات التي نعرف أنها للشخص نفسه. تغيير بتاريخ ٢٨ نوفمبر ٢٠٢٦: يُمنع استخدام اسم زرزور وأسماء بوتاتها والبوتات المشهورة، ويُحظر بيع التوكنات أو الكريديت وحجز روابط الدعوة، والمخالفة الثالثة بعد تحذيرين تحظر كل حسابات الشخص تلقائيًا. تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+        de: "Änderung vom 6. Dezember 2026: Zrzur Plus und Federn ersetzen die Namen Feather und Flügel; einen Aktivitätsstatus vorzutäuschen, um andere in die Irre zu führen, ist nicht erlaubt. Änderung vom 30. November 2026: Kanäle nur für Erwachsene sind vorerst für alle geschlossen, und nur Kanäle, nicht ganze Server, können als nur für Erwachsene markiert werden; die automatische Sperre umfasst die Konten, von denen wir wissen, dass sie derselben Person gehören. Änderung vom 28. November 2026: Die Namen von Zrzur, seinen Bots und bekannten Bots dürfen nicht verwendet werden; der Verkauf von Tokens oder Credits und das Horten von Einladungslinks sind verboten; ein dritter Verstoß nach zwei Verwarnungen sperrt alle Konten einer Person automatisch. Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
       },
     ),
   ],

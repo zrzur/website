@@ -115,7 +115,7 @@ const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "d
  */
 const GROUPS = [
   { id: "talk", title: "groupTalkTitle", body: "groupTalkBody", items: ["fServers", "fDms", "fVoice"], slot: "d1" },
-  { id: "run", title: "groupRunTitle", body: "groupRunBody", items: ["fRoles", "fEvents", "fBots"], slot: "d8" },
+  { id: "run", title: "groupRunTitle", body: "groupRunBody", items: ["fRoles", "fEvents", "fTournaments", "fTeams", "fApplications", "fBots"], slot: "d8" },
   { id: "find", title: "groupFindTitle", body: "groupFindBody", items: ["fDiscover", "fJoin", "fImport"], slot: "d4" },
   { id: "yours", title: "groupYoursTitle", body: "groupYoursBody", items: ["fDesigns", "fSaved", "fSaveData"], slot: "d5" },
 ] as const satisfies readonly { id: string; title: Label; body: Label; items: readonly Label[]; slot: SlotId }[];
@@ -147,7 +147,7 @@ const GITHUB = "https://github.com/zrzur";
 const REPOS = [
   { name: "backend", what: "hpRepoBackend", lang: "Rust" },
   { name: "web", what: "hpRepoWeb", lang: "Solid.js" },
-  { name: "desktop", what: "hpRepoDesktop", lang: "Electron" },
+  { name: "desktop", what: "hpRepoDesktop", lang: "Tauri" },
   { name: "sdk-js", what: "hpRepoSdk", lang: "TypeScript" },
   { name: "self-hosted", what: "hpRepoSelf", lang: "Docker" },
   { name: "website", what: "hpRepoSite", lang: "Solid.js" },
@@ -824,7 +824,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the facts in numbers */}
         <section class="hp-part" aria-label={t("hpWhyTitle")}>
           <dl class="hp-wrap hp-stats" data-rise>
-            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.3.3", "hpStat4"]] as const}>
+            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.4.0", "hpStat4"]] as const}>
               {([n, key]) => (
                 <div class="hp-box">
                   <dt dir="ltr">{n}</dt>
