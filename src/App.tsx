@@ -115,7 +115,7 @@ const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "d
  */
 const GROUPS = [
   { id: "talk", title: "groupTalkTitle", body: "groupTalkBody", items: ["fServers", "fDms", "fVoice"], slot: "d1" },
-  { id: "run", title: "groupRunTitle", body: "groupRunBody", items: ["fRoles", "fEvents", "fBots"], slot: "d8" },
+  { id: "run", title: "groupRunTitle", body: "groupRunBody", items: ["fRoles", "fEvents", "fTournaments", "fTeams", "fApplications", "fBots"], slot: "d8" },
   { id: "find", title: "groupFindTitle", body: "groupFindBody", items: ["fDiscover", "fJoin", "fImport"], slot: "d4" },
   { id: "yours", title: "groupYoursTitle", body: "groupYoursBody", items: ["fDesigns", "fSaved", "fSaveData"], slot: "d5" },
 ] as const satisfies readonly { id: string; title: Label; body: Label; items: readonly Label[]; slot: SlotId }[];
