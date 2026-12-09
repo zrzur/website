@@ -156,7 +156,8 @@ test("launch copy: only what exists, no prices, no paid extras", async () => {
   // every system the copy names has a real file on the GitHub release
   // (the release manifest the download page reads; checksums: release-manifest test)
   const app = await readFile(new URL("../src/releases.ts", import.meta.url), "utf8");
-  for (const file of [/Zrzur-Setup-[\w.-]+-x64\.exe/, /Zrzur-win32-x64-[\w.-]+\.zip/, /Zrzur-darwin-arm64-[\w.-]+\.zip/, /Zrzur-darwin-x64-[\w.-]+\.zip/, /zrzur-desktop_[\w.-]+_amd64\.deb/, /Zrzur-linux-x64-[\w.-]+\.zip/])
+  // (named as the Tauri build names them since 26.4.0)
+  for (const file of [/Zrzur_[\w.-]+_x64-setup\.exe/, /Zrzur_[\w.-]+_x64_en-US\.msi/, /Zrzur_[\w.-]+_aarch64\.dmg/, /Zrzur_[\w.-]+_x64\.dmg/, /Zrzur_[\w.-]+_amd64\.deb/, /Zrzur_[\w.-]+_amd64\.AppImage/])
     assert.match(app, new RegExp(`url: asset\\("${file.source}"\\)`), file.source);
 });
 

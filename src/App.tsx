@@ -147,7 +147,7 @@ const GITHUB = "https://github.com/zrzur";
 const REPOS = [
   { name: "backend", what: "hpRepoBackend", lang: "Rust" },
   { name: "web", what: "hpRepoWeb", lang: "Solid.js" },
-  { name: "desktop", what: "hpRepoDesktop", lang: "Electron" },
+  { name: "desktop", what: "hpRepoDesktop", lang: "Tauri" },
   { name: "sdk-js", what: "hpRepoSdk", lang: "TypeScript" },
   { name: "self-hosted", what: "hpRepoSelf", lang: "Docker" },
   { name: "website", what: "hpRepoSite", lang: "Solid.js" },
@@ -824,7 +824,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the facts in numbers */}
         <section class="hp-part" aria-label={t("hpWhyTitle")}>
           <dl class="hp-wrap hp-stats" data-rise>
-            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.3.3", "hpStat4"]] as const}>
+            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.4.0", "hpStat4"]] as const}>
               {([n, key]) => (
                 <div class="hp-box">
                   <dt dir="ltr">{n}</dt>
