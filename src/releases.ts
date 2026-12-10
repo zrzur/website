@@ -46,27 +46,27 @@ export interface Component {
  * and the server name the same version. The live check fails when a running
  * part says otherwise.
  */
-export const PRODUCT_VERSION = "26.4.0";
+export const PRODUCT_VERSION = "26.4.1";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
   // page cannot read the running service (no JavaScript, service down)
   web: {
     repo: "web",
-    version: "26.4.0",
-    commit: "7489462a84f9be85f0fe512cd49f0c33014c4e49",
+    version: "26.4.1",
+    commit: "e24d05e3ce31b49a7294196b4cf78f550954b42d",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
-    version: "26.4.0",
-    commit: "7e50c401f8bda129a00dc1708f90a6298c87e836",
+    version: "26.4.1",
+    commit: "b9fdf70ed6e1fdeb51d51d63e9cff7acb35da20e",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   desktop: {
     repo: "desktop",
-    version: "26.4.0",
-    commit: "09535bbd842f7a42e26e3766694dfbff6717e42f",
+    version: "26.4.1",
+    commit: "16ceb418f5a55c58d5d45d1f9a38d350fe7fc32c",
   },
 } as const satisfies Record<ComponentId, Component>;
 
@@ -88,16 +88,16 @@ const asset = (name: string) => `https://github.com/zrzur/desktop/releases/downl
 /** The desktop files on GitHub Releases, per system, named as the release names them */
 export const DESKTOP_DOWNLOADS = {
   windows: [
-    { url: asset("Zrzur_26.4.0_x64-setup.exe"), sha256: "fe353ef2631acb3f2307d31241c907664c511a8db5289b7effca1b810224b129", size: 3, label: "dlWindowsSetup" },
-    { url: asset("Zrzur_26.4.0_x64_en-US.msi"), sha256: "77bd5bfb9503cf40e14cb9dddd854cacfa169303f56198e92c3bf88c38c1433d", size: 4, label: "dlWindowsMsi" },
+    { url: asset("Zrzur_26.4.1_x64-setup.exe"), sha256: "bff9ca0c35d03c07241d95c0f0c8cb0867e40227e6b7f9ac00bb706ca797115e", size: 3, label: "dlWindowsSetup" },
+    { url: asset("Zrzur_26.4.1_x64_en-US.msi"), sha256: "3bc8328bffc90a10df361c72b65dac29082edf65204f2f2f75d650781c5bbf7c", size: 4, label: "dlWindowsMsi" },
   ],
   mac: [
-    { url: asset("Zrzur_26.4.0_aarch64.dmg"), sha256: "e11620b3e68ed810b4060920603ee45343dc2d1a10ca17faabb6a7b7ded906c4", size: 3, label: "dlMacArm" },
-    { url: asset("Zrzur_26.4.0_x64.dmg"), sha256: "8a5a5cf94555397e253e0c578a1f14fdc50f9b4c26e74206825c4502e99f5638", size: 4, label: "dlMacIntel" },
+    { url: asset("Zrzur_26.4.1_aarch64.dmg"), sha256: "703d5a830f589e28193ea094e42180ea11444ad70c90eb56253a001077d9b04e", size: 3, label: "dlMacArm" },
+    { url: asset("Zrzur_26.4.1_x64.dmg"), sha256: "e93d8433d3ff7b00fc471fec4bc5af4a6deb4a45c33a2fa50e41a66733ace69b", size: 4, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset("Zrzur_26.4.0_amd64.deb"), sha256: "347a9a7120d407232865d0131e59c3863e3b511ba21ae2cf0827c23cd74709f2", size: 4, label: "dlLinuxDeb" },
-    { url: asset("Zrzur_26.4.0_amd64.AppImage"), sha256: "b54bf11bdd68688d8e2d21c59bc2ea2a31fa885c46937915e0bb5509809e191d", size: 79, label: "dlLinuxAppImage" },
+    { url: asset("Zrzur_26.4.1_amd64.deb"), sha256: "d9d683e1b2d6cddc2432305f9cd9c24be30d5f151dfef5c6055a2dc5717dfae6", size: 4, label: "dlLinuxDeb" },
+    { url: asset("Zrzur_26.4.1_amd64.AppImage"), sha256: "78d370ff1b74c5afea4a016e23136bb42898da270c97f0341b5e2285ec1a88cf", size: 79, label: "dlLinuxAppImage" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 
