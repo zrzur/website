@@ -824,7 +824,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the facts in numbers */}
         <section class="hp-part" aria-label={t("hpWhyTitle")}>
           <dl class="hp-wrap hp-stats" data-rise>
-            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.4.0", "hpStat4"]] as const}>
+            <For each={[["4", "hpStat1"], ["7", "hpStat2"], ["AGPL", "hpStat3"], ["26.4.1", "hpStat4"]] as const}>
               {([n, key]) => (
                 <div class="hp-box">
                   <dt dir="ltr">{n}</dt>
