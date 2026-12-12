@@ -1588,8 +1588,8 @@
     },
     {
       "path": "public/sitemap.xml",
-      "sha256": "b237606619dd3b2516e28fa6e8282e8894093f453481b5b56eb4b44a9d79ea86",
-      "bytes": 211243,
+      "sha256": "faaa91c470c1e97a701dd604fd0ea5f16630a9be712c065e5be1c06717ddd04c",
+      "bytes": 275655,
       "category": "reviewed-product-asset"
     },
     {
@@ -1618,8 +1618,8 @@
     },
     {
       "path": "scripts/generate-hugeicons.mjs",
-      "sha256": "e0b68e14dc7acf5814bd43c45ca774ad16f65a1bee31bd0a13f4fb8e0bd25533",
-      "bytes": 3519,
+      "sha256": "41f77f8fe4e95c4e965a3a87ffa60db7af12ca1c4fc997eed0a8d65a989e4080",
+      "bytes": 3839,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1666,8 +1666,8 @@
     },
     {
       "path": "scripts/prerender.mjs",
-      "sha256": "76841f64ff3a495bc01bf6519c0451d822b53bc718e1659ec664301bc154280f",
-      "bytes": 20810,
+      "sha256": "a6673655dcd2a8dced9dd53e70ea4d3fe8484968025600c3d0c2ccc9457ff74b",
+      "bytes": 20861,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1756,14 +1756,14 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "b470eaad76dbbee37e222fe6c4f5de6612a4c9ec638ded7e4a7e57667022db70",
-      "bytes": 98806,
+      "sha256": "30f046676bc64ff72dc79682a8717bb088ed73df40becfa03372afa1ae8f760e",
+      "bytes": 98850,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/blog-languages.ts",
-      "sha256": "113f30d0369e8c7f67e617df5921456430381ab4a72f83566c7b8d435b3d2dc2",
-      "bytes": 2279,
+      "sha256": "6287b6b24419202821566676d225cb0d7fc65d51edf26fa4a59ccc5720fe2690",
+      "bytes": 3283,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1822,8 +1822,8 @@
     },
     {
       "path": "src/hugeicons.ts",
-      "sha256": "26c2ee2faf1540a5fe0b49424a9f98abb61d6f06cea460476c7273b63c923d76",
-      "bytes": 52010,
+      "sha256": "0710d3de3d1d189356ebe00d0cf2bb6bd74f427a53ed4cd872dfe891f0b8d3b9",
+      "bytes": 51941,
       "category": "product-source-or-build-manifest"
     },
     {
