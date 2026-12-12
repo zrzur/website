@@ -153,6 +153,12 @@
       "category": "reviewed-product-asset"
     },
     {
+      "path": "public/assets/Alexandria-LICENSE.txt",
+      "sha256": "491200f67c5d48f10cf090b6a86a61abc1e3ab9c496e43e6787ffb5601a43e34",
+      "bytes": 4389,
+      "category": "license-and-attribution"
+    },
+    {
       "path": "public/assets/Hugeicons-LICENSE.md",
       "sha256": "1658d8213209df7b9b86dfc05d724ede48d00dbc27abc15976ec7adec9601cde",
       "bytes": 1066,
@@ -175,6 +181,12 @@
       "sha256": "54b8d5d9b12cd2b52fb190579b677c3f48970ac01d663ccf5d86b17b0425b181",
       "bytes": 34569,
       "category": "license-and-attribution"
+    },
+    {
+      "path": "public/assets/alexandria-arabic-wght.woff2",
+      "sha256": "e8d8ca61d4da1a1a38b9454dbae92be589185efc7af0af6046f6a11c60476e99",
+      "bytes": 31348,
+      "category": "reviewed-product-asset"
     },
     {
       "path": "public/assets/art/selfhost-box.svg",
@@ -1690,8 +1702,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "fe9a1ce3edf4ff53e332f68c6fc034845852aa5b005a24361d3f778775cbab38",
-      "bytes": 86771,
+      "sha256": "15b7f8a4ec643f2f92c9a1ecd3df690358c1b08828bbd44006c336e25b871e2c",
+      "bytes": 86223,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2020,8 +2032,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "971221c0e38d6d40d6137341129fb04026c378cc42a2e433dca63d437bf53978",
-      "bytes": 212659,
+      "sha256": "6bc4bdc3dca8b253d9e1efc736c22af9e25e557a72541876d89f961a35e02bf6",
+      "bytes": 219119,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2038,8 +2050,8 @@
     },
     {
       "path": "test/content.test.mjs",
-      "sha256": "35e80c05919559e52be2ebc97aae7347263e95a63f529ec41a5f7f33ee4dbdb3",
-      "bytes": 20855,
+      "sha256": "84b68783e752e3b41410d4ad601e5e2c520ef3e5cef5a47e96138c93048dc452",
+      "bytes": 20921,
       "category": "synthetic-test-source-or-fixture"
     },
     {
@@ -2110,8 +2122,8 @@
     },
     {
       "path": "vite.config.ts",
-      "sha256": "92eb15ab38a063cddd043c79b11d013fa387dd57c40c63dc2ab6b8975be5d719",
-      "bytes": 3142,
+      "sha256": "d98a69626a7fefa23de5588fdca4fd1debb96b535766dc2a86f59c59b4d2e27b",
+      "bytes": 3310,
       "category": "product-source-or-build-manifest"
     }
   ],
