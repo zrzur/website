@@ -41,7 +41,7 @@ Zrzur runs in any current browser on a computer or a phone, so you need no app s
 
 ## Other languages too
 
-Arabic, English and German are the languages we check line by line, and the app offers many other languages, some of them still being translated. Zrzur picks your device's language on its own, and you can change it at any time in **Settings › Language**. Our website zrzur.com is in seven languages, Arabic among them.
+We check seven languages line by line: Arabic, English, German, French, Spanish, Russian and Chinese. Zrzur picks your device's language on its own, and you can change it at any time in **Settings › Language**. Our website zrzur.com is in seven languages, Arabic among them.
 
 ## Open source, hosted in the EU
 

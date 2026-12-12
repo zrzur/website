@@ -41,7 +41,7 @@ Zrzur läuft in jedem aktuellen Browser auf Computer und Handy, du brauchst also
 
 ## Auch andere Sprachen
 
-Arabisch, Englisch und Deutsch prüfen wir Zeile für Zeile, und die App gibt es in vielen weiteren Sprachen, manche davon noch in Arbeit. Zrzur wählt die Sprache deines Geräts von selbst, und du kannst sie jederzeit unter **Einstellungen › Sprache** ändern. Unsere Website zrzur.com gibt es in sieben Sprachen, darunter Arabisch.
+Sieben Sprachen prüfen wir Zeile für Zeile: Arabisch, Englisch, Deutsch, Französisch, Spanisch, Russisch und Chinesisch. Zrzur wählt die Sprache deines Geräts von selbst, und du kannst sie jederzeit unter **Einstellungen › Sprache** ändern. Unsere Website zrzur.com gibt es in sieben Sprachen, darunter Arabisch.
 
 ## Open Source, gehostet in der EU
 

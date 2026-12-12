@@ -33,7 +33,7 @@ import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./
 import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotFiles, shotFor, type SlotId } from "./shots";
 import { loadReportText } from "./report-text";
 import type { Block, Inline } from "./blog-md";
-import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
+import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, PRODUCT_VERSION, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
 
 /**
  * The desktop app on zrzur.com, for each system: version, files and
@@ -627,7 +627,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <details open={index() === 0} data-rise>
               <summary>
                 <span>{item.question}</span>
-                <Icon name="plus" class="faq-sign" />
+                <Icon name="expand" class="faq-sign" />
               </summary>
               <p>{item.answer}</p>
               <Show when={item.more}>
@@ -891,7 +891,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the facts in numbers */}
         <section class="hp-part" aria-label={t("hpWhyTitle")}>
           <dl class="hp-wrap hp-stats" data-rise>
-            <For each={[["7", "hpStat2"], ["4", "hpStat1"], ["AGPL", "hpStat3"], ["26.4.1", "hpStat4"]] as const}>
+            <For each={[["7", "hpStat2"], ["4", "hpStat1"], ["AGPL", "hpStat3"], [PRODUCT_VERSION, "hpStat4"]] as const}>
               {([n, key], i) => (
                 <div classList={{ "hp-stat": true, "hp-stat-lead": i() === 0 }}>
                   <dt dir="ltr">{n}</dt>
@@ -1168,7 +1168,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <p>{t("projectFeedbackBody")}</p>
           </div>
           <a class="button button-primary" href={SUPPORT_MAIL}>
-            {t("feedback")}
+            {t("writeToUs")}
             <Icon name="arrow" class="directional" />
           </a>
         </section>
@@ -1222,7 +1222,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 </div>
                 {/* a command reads left to right inside any language, so it never mixes with Arabic text */}
                 <p class="download-how">
-                  <For each={t(system.how).replace(/[\u200e\u200f]/g, "").split(/(sudo apt install \S+?\.deb)/)}>
+                  <For each={t(system.how).replace(/[\u200e\u200f]/g, "").split(/(sudo apt install \S+?\.deb|chmod \+x \S+)/)}>
                     {(part, index) => (index() % 2 ? <code dir="ltr">{part}</code> : part)}
                   </For>
                 </p>
@@ -1541,7 +1541,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {...(props.link.href.startsWith("https://") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
       >
         {t(props.link.label)}
-        <Icon name={props.link.external ? "arrowDiagonal" : "arrow"} class="directional" />
+        <Icon name={props.link.external && !props.link.href.startsWith("mailto:") ? "arrowDiagonal" : "arrow"} class="directional" />
       </a>
     );
   }
@@ -1598,8 +1598,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <Part id="help" title="spHelpTitle" body="spHelpBody">
           <Cards
             items={[
-              { title: "spHelp1T", body: "spHelp1B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
-              { title: "spHelp2T", body: "spHelp2B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
+              { title: "spHelp1T", body: "spHelp1B", link: { href: SUPPORT_MAIL, label: "spMailLine", external: true } },
+              { title: "spHelp2T", body: "spHelp2B", link: { href: SUPPORT_MAIL, label: "spMailBug", external: true } },
               { title: "spHelp3T", body: "spHelp3B", link: { href: "/selfhost", label: "navSelfhost" } },
               { title: "spHelp4T", body: "spHelp4B" },
               { title: "spHelp5T", body: "spHelp5B", link: { href: "/developers", label: "navDevelopers" } },
@@ -1624,11 +1624,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <p class="fine-print">{t("spMoneyNote")}</p>
           </div>
         </Part>
-        <Part id="coming" title="spComingTitle">
-          <div class="xp-panel xp-coming" data-rise>
-            <span class="xp-badge">{t("comingLabel")}</span>
-            <p>{t("spComingBody")}</p>
-          </div>
+        <section class="container xp-part xp-part-tight" aria-label={t("spPostLink")}>
           <p class="xp-more" data-rise>
             <a class="text-link" href={href("/blog/support-zrzur")}>
               {t("spPostLink")}
@@ -1639,7 +1635,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <Icon name="arrow" class="directional" />
             </a>
           </p>
-        </Part>
+        </section>
         <CTA />
       </>
     );

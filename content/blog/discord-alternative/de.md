@@ -50,7 +50,7 @@ Hier zeigt sich, ob eine Chat-App für Communitys gemacht ist oder nur für klei
 ## Was an Zrzur anders ist
 
 - **Open Source.** Zrzur ist Open Source unter der AGPL-Lizenz. Es begann mit einem Open-Source-Chatprojekt; wir haben jeden Bildschirm neu gestaltet und vieles ergänzt. Die ursprünglichen Mitwirkenden bleiben genannt.
-- **Arabisch von Anfang an.** Die App läuft richtig von rechts nach links. Arabisch, Englisch und Deutsch prüfen wir Zeile für Zeile, und die App gibt es in vielen weiteren Sprachen.
+- **Arabisch von Anfang an.** Die App läuft richtig von rechts nach links. Alle sieben Sprachen, Arabisch, Englisch, Deutsch, Französisch, Spanisch, Russisch und Chinesisch, prüfen wir Zeile für Zeile.
 - **In der EU gehostet.** Unsere Server stehen in Frankfurt am Main, und Zrzur wird von Österreich aus betrieben. Wir zeigen keine Werbung auf Grundlage von Profiling.
 - **Deine Daten bleiben deine.** Anmeldung in zwei Schritten, eine Liste deiner Sitzungen, ein Datenexport, wann immer du willst, und ein Konto, das du selbst löschen kannst.
 - **Überall, wo du bist.** In jedem aktuellen Browser auf Computer und Handy und als Desktop-App für Windows, macOS und Linux.
@@ -71,4 +71,4 @@ Wir sagen es dir lieber, als dass du es selbst merkst: Zrzur ist jung, und manch
 
 ## Probier es aus
 
-Zrzur steht am Anfang und wird mit jeder Community besser, die es nutzt. [Öffne Zrzur](https://app.zrzur.com), mach einen Server für deine Freunde und sag uns, was dir fehlt. Du kannst auch lesen, [was Zrzur alles kann](/de/blog/zrzur-features), oder [die Desktop-App herunterladen](/de/download).
+Zrzur ist noch jung und wird mit jeder Community besser, die es nutzt. [Öffne Zrzur](https://app.zrzur.com), mach einen Server für deine Freunde und sag uns, was dir fehlt. Du kannst auch lesen, [was Zrzur alles kann](/de/blog/zrzur-features), oder [die Desktop-App herunterladen](/de/download).

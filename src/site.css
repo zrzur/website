@@ -2466,7 +2466,7 @@ p { text-wrap: pretty; }
 .faq-list summary::-webkit-details-marker { display: none; }
 .faq-list summary:focus-visible { outline: 2px solid var(--z-action); outline-offset: 4px; border-radius: 6px; }
 .faq-sign { flex: none; color: var(--z-text-2); transition: transform 200ms var(--ease); }
-.faq-list details[open] .faq-sign { transform: rotate(45deg); color: var(--z-action-text); }
+.faq-list details[open] .faq-sign { transform: rotate(180deg); color: var(--z-action-text); }
 .faq-list details > p { margin: 0 0 24px; max-width: 70ch; line-height: 1.85; color: var(--z-text-2); }
 
 /* closing: a quiet card, a dotted flock word behind the words */
@@ -4421,3 +4421,56 @@ a, button, summary, [role="button"] { touch-action: manipulation; -webkit-tap-hi
 .xp-card:hover { border-color: var(--z-action) !important; }
 .xp-cards-stack .xp-card { padding-block: 18px !important; }
 .hp-why-lead { position: static !important; }
+
+/* 26.5 review fixes (three reviews of every page, 2026-12-12) */
+/* order and alignment */
+.hp-center-title { margin-inline: 0 !important; max-width: 24ch; }
+.hp-feature-note { padding: 18px 20px !important; }
+.hp-feature-words-only { text-align: start !important; justify-items: start !important; padding-block-start: 0 !important; }
+.hp-greet { height: 72px !important; margin-block-end: 16px !important; }
+.hp { overflow-x: clip; }
+.pg-band { overflow: clip; }
+.pg-band .heading-stage { overflow: hidden; contain: paint; }
+[dir="rtl"] .pg-band .heading-stage { max-inline-size: 40%; }
+.pg-band + .project-story, .pg-band + section { padding-block-start: 0; }
+.hp-stat-lead dt { color: var(--z-title) !important; }
+.xp-facts dt { color: var(--z-title) !important; }
+#why-zrzur .xp-card:first-child { grid-column: 1 / -1; max-width: 72ch; }
+#why-zrzur .xp-card:first-child h3 { font-size: 24px; }
+#platforms .xp-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.xp-steps, .xp-links { max-width: 860px; }
+.xp-part-tight { padding-block-start: 24px; }
+
+/* one radius scale: 12px boxes, 8px small pieces */
+.home-card, .download-systems .download-card, .download-browser, .web-only > div,
+.mission-grid article, .guide-aside, .source-card, .gd-step, .license-links a,
+.blog-contents, .blog-post blockquote, .blog-post .blog-cover, .lg-start-card { border-radius: 12px !important; }
+.download-buttons .button, .blog-card-cover, .blog-post pre { border-radius: 8px !important; }
+
+/* numbers are plain figures, not pink tiles */
+.dl-phone-os li::before, .gd-step-n {
+  background: none !important; border: 0 !important; width: auto !important; height: auto !important;
+  place-items: start !important; color: var(--z-action-text) !important; font-size: 15px; font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.lg-start-icon { width: auto !important; height: auto !important; background: none !important; color: var(--z-text-2) !important; justify-content: start; }
+.lg-kicker, [dir="rtl"] .lg-kicker, :lang(zh) .lg-kicker { font-size: 14px !important; letter-spacing: 0 !important; text-transform: none !important; }
+
+/* shadows only on what floats */
+.phone-shot, .phone-shot .product-shot, .gd-step-shot .product-shot { box-shadow: none !important; }
+.site-header.is-scrolled .header-cta .button { box-shadow: 0 4px 16px rgb(0 0 0 / .25) !important; }
+
+/* code: the mono face we have, wrapping on phones, commands kept whole */
+:root { --mono: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+.download-notes code { white-space: nowrap; }
+@media (max-width: 600px) { .xp-code code { white-space: pre-wrap; word-break: break-all; } }
+
+/* blog: the lead post without a picture uses the whole width; dates in fixed figures */
+.blog-list:not(.blog-more) > .blog-card:first-of-type:not(:has(.blog-card-cover)) { grid-template-columns: minmax(0, 1fr); }
+.blog-list:not(.blog-more) > .blog-card:first-of-type:not(:has(.blog-card-cover)) .blog-card-text { max-width: 760px; }
+.blog-post .blog-meta, .blog-post .blog-meta * { font-size: 14px !important; line-height: 1.5; }
+.blog-meta time { font-variant-numeric: tabular-nums; }
+
+/* report form: the good-faith box beside its words; links look like links */
+.report-field > .report-check { display: flex; align-items: flex-start; gap: 12px; margin: 0; font-weight: 400; }
+.report-hint a, .report-section .report-hint a { color: var(--z-action-text); text-decoration: underline; text-underline-offset: 3px; }

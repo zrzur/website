@@ -33,7 +33,7 @@ Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les m
 - **Messages privés et salons épinglés** en haut de ta liste.
 - **Arrière-plans de caméra :** floute ce qu'il y a derrière toi, ou mets une image à la place.
 - **Ligues** pour les serveurs qui jouent : des saisons avec un classement, en plus des tournois de 26.4.
-- **Connexions de jeux et rôles liés :** relie Spotify, Xbox, PlayStation ou Bluesky à ton profil, et les serveurs peuvent donner un rôle à ceux qui ont relié un compte.
+- **Connexions de comptes et rôles liés :** relie Spotify, Xbox, PlayStation ou Bluesky à ton profil, et les serveurs peuvent donner un rôle à ceux qui ont relié un compte.
 - **Invitations de jeu :** demande à rejoindre la partie d'un ami depuis Zrzur.
 - **Pages publiques de serveur** à lire avant de rejoindre.
 - **Des serveurs plus grands :** jusqu'à 250 emoji, 250 rôles et 500 salons.
@@ -42,9 +42,9 @@ Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les m
 
 ## Nouvelles pages sur ce site
 
-- **[Fais tourner ton propre Zrzur](/selfhost) :** ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
-- **[Créer des bots](/developers) :** un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
-- **[Soutenir Zrzur](/support) :** pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
+- [Fais tourner ton propre Zrzur](/selfhost) : ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
+- [Créer des bots](/developers) : un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
+- [Soutenir Zrzur](/support) : pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
 
 Et si tu joues, essaie **Zrzur Voice**, notre petite application rien que pour la voix, qui utilise environ 15 Mo de mémoire : [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest).
 

@@ -35,7 +35,7 @@ Unterstützung hilft uns, mehr zu tragen.
 
 ## Unterstütze Zrzur auf Ko-fi
 
-Wenn Zrzur dir oder deiner Community nützt, kannst du es auf **[Ko-fi](https://ko-fi.com/zrzur)** unterstützen, einmalig oder jeden Monat.
+Wenn Zrzur dir oder deiner Community nützt, kannst du es auf [Ko-fi](https://ko-fi.com/zrzur) unterstützen, einmalig oder jeden Monat.
 
 - **Es ist freiwillig.** Eine Spende schaltet in Zrzur keine Funktionen frei und wird nicht mit deinem Zrzur-Konto verknüpft.
 - **Es geht in den Betrieb von Zrzur**: Server, Sprachserver, Speicher, Domains, E-Mail, Sicherheit und Backups.

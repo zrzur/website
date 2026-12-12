@@ -78,7 +78,7 @@ Developers can build **bots and apps** for Zrzur. A verified bot carries a clear
 - **Streamer mode** hides your personal details while you stream.
 - **Reduce motion** for anyone who prefers less animation.
 - **Save data**: on this device, GIFs and videos wait until you tap them, and animated emoji show still.
-- **Arabic, English and German** are checked line by line, Arabic fully from right to left, and the app offers many other languages.
+- **Seven languages**, Arabic, English, German, French, Spanish, Russian and Chinese, are checked line by line, Arabic fully from right to left.
 
 ## Your account, your data
 
@@ -93,4 +93,4 @@ Zrzur runs in any current browser, on a computer or a phone. For your computer t
 
 ## Open, and staying open
 
-Zrzur is at its beginning, and this blog is where we tell you what we build and why. [Open Zrzur](https://app.zrzur.com), make a server for your friends, and tell us what is missing.
+Zrzur is young, and this blog is where we tell you what we build and why. [Open Zrzur](https://app.zrzur.com), make a server for your friends, and tell us what is missing.

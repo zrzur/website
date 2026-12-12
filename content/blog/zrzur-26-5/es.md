@@ -33,7 +33,7 @@ Los mensajes de los canales de un servidor no están cifrados de extremo a extre
 - **Mensajes directos y canales fijados** arriba de tu lista.
 - **Fondos de cámara:** difumina lo que hay detrás de ti o pon una imagen.
 - **Ligas** para los servidores que juegan: temporadas con clasificación, además de los torneos de 26.4.
-- **Conexiones de juegos y roles vinculados:** vincula Spotify, Xbox, PlayStation o Bluesky a tu perfil, y los servidores pueden dar un rol a quien haya vinculado una cuenta.
+- **Conexiones de cuentas y roles vinculados:** vincula Spotify, Xbox, PlayStation o Bluesky a tu perfil, y los servidores pueden dar un rol a quien haya vinculado una cuenta.
 - **Invitaciones a partidas:** pide unirte a la partida de un amigo desde Zrzur.
 - **Páginas públicas de servidor** que se pueden leer antes de unirse.
 - **Servidores más grandes:** hasta 250 emoji, 250 roles y 500 canales.
@@ -42,9 +42,9 @@ Los mensajes de los canales de un servidor no están cifrados de extremo a extre
 
 ## Páginas nuevas en esta web
 
-- **[Ejecuta tu propio Zrzur](/selfhost):** qué necesitas, los cinco comandos para arrancarlo y cómo se compara tu servidor con zrzur.com.
-- **[Crea bots](/developers):** un bot que funciona en quince líneas con @zrzur/sdk, comandos de barra, botones y formularios.
-- **[Apoya a Zrzur](/support):** por qué no aceptamos anuncios ni inversores, y cómo puedes ayudar, con dinero o sin él.
+- [Ejecuta tu propio Zrzur](/selfhost): qué necesitas, los cinco comandos para arrancarlo y cómo se compara tu servidor con zrzur.com.
+- [Crea bots](/developers): un bot que funciona en quince líneas con @zrzur/sdk, comandos de barra, botones y formularios.
+- [Apoya a Zrzur](/support): por qué no aceptamos anuncios ni inversores, y cómo puedes ayudar, con dinero o sin él.
 
 Y si juegas, prueba **Zrzur Voice**, nuestra pequeña app solo de voz que usa unos 15 MB de memoria: [descárgala en GitHub](https://github.com/zrzur/voice/releases/latest).
 

@@ -33,7 +33,7 @@ Nachrichten in Serverkanälen sind nicht Ende-zu-Ende verschlüsselt: Die Modera
 - **Angeheftete Direktnachrichten und Kanäle** bleiben oben in deiner Liste.
 - **Kamerahintergründe:** Zeichne den Hintergrund weich oder setze ein Bild dorthin.
 - **Ligen** für Server, die spielen: Saisons mit Tabelle, zusätzlich zu den Turnieren aus 26.4.
-- **Spielverbindungen und verknüpfte Rollen:** Verknüpfe Spotify, Xbox, PlayStation oder Bluesky mit deinem Profil, und Server können Leuten mit verknüpftem Konto eine Rolle geben.
+- **Kontoverbindungen und verknüpfte Rollen:** Verknüpfe Spotify, Xbox, PlayStation oder Bluesky mit deinem Profil, und Server können Leuten mit verknüpftem Konto eine Rolle geben.
 - **Spieleinladungen:** Bitte direkt aus Zrzur darum, dem Spiel eines Freundes beizutreten.
 - **Öffentliche Serverseiten**, die man vor dem Beitritt lesen kann.
 - **Größere Server:** bis zu 250 Emoji, 250 Rollen und 500 Kanäle.
@@ -42,9 +42,9 @@ Nachrichten in Serverkanälen sind nicht Ende-zu-Ende verschlüsselt: Die Modera
 
 ## Neue Seiten auf dieser Website
 
-- **[Betreibe dein eigenes Zrzur](/selfhost):** was du brauchst, die fünf Befehle zum Start und wie dein Server im Vergleich zu zrzur.com dasteht.
-- **[Bots bauen](/developers):** ein funktionierender Bot in fünfzehn Zeilen mit @zrzur/sdk, Slash-Befehle, Buttons und Formulare.
-- **[Zrzur unterstützen](/support):** warum wir weder Werbung noch Investoren nehmen und wie du helfen kannst, mit oder ohne Geld.
+- [Betreibe dein eigenes Zrzur](/selfhost): was du brauchst, die fünf Befehle zum Start und wie dein Server im Vergleich zu zrzur.com dasteht.
+- [Bots bauen](/developers): ein funktionierender Bot in fünfzehn Zeilen mit @zrzur/sdk, Slash-Befehle, Buttons und Formulare.
+- [Zrzur unterstützen](/support): warum wir weder Werbung noch Investoren nehmen und wie du helfen kannst, mit oder ohne Geld.
 
 Und wenn du spielst, probier **Zrzur Voice**, unsere kleine App nur für Sprache, die etwa 15 MB Arbeitsspeicher braucht: [auf GitHub herunterladen](https://github.com/zrzur/voice/releases/latest).
 

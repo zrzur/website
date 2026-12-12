@@ -23,4 +23,4 @@ Wir bauen auf Open Source und bleiben dabei: Die AGPL-Lizenz und die Nennung der
 
 ## Wie es weitergeht
 
-Zrzur steht am Anfang. In diesem Blog erklären wir, was wir bauen und warum. Probier es aus und sag uns, was fehlt.
+Zrzur ist noch jung. In diesem Blog erklären wir, was wir bauen und warum. Probier es aus und sag uns, was fehlt.

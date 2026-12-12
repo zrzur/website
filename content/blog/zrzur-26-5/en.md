@@ -20,7 +20,7 @@ Messages in server channels are not end-to-end encrypted: a community's moderato
 - **"This wasn't me":** if your email address or password is changed, the email we send has a link that undoes it.
 - **Changed your mind?** You can cancel the deletion of your account while it is still waiting.
 
-## A calmer inbox
+## A safer inbox
 
 - **Spam filter for direct messages.** Messages that look like spam go to their own folder instead of your inbox.
 - **Sensitive media filter.** Pictures that may be sensitive are blurred until you choose to see them, and a picture removed for breaking the rules cannot simply be uploaded again.
@@ -33,7 +33,7 @@ Messages in server channels are not end-to-end encrypted: a community's moderato
 - **Pinned direct messages and channels** stay at the top of your list.
 - **Camera backgrounds:** blur what is behind you, or put a picture there.
 - **Leagues** for servers that play: seasons with a table, on top of the tournaments from 26.4.
-- **Game connections and linked roles:** link Spotify, Xbox, PlayStation or Bluesky to your profile, and servers can give a role to people who linked an account.
+- **Account connections and linked roles:** link Spotify, Xbox, PlayStation or Bluesky to your profile, and servers can give a role to people who linked an account.
 - **Game invites:** ask to join a friend's game from Zrzur.
 - **Public server pages** that people can read before they join.
 - **Bigger servers:** up to 250 emoji, 250 roles and 500 channels.
@@ -42,9 +42,9 @@ Messages in server channels are not end-to-end encrypted: a community's moderato
 
 ## New pages on this website
 
-- **[Run your own Zrzur](/selfhost):** what you need, the five commands that start it, and how your own server compares with zrzur.com.
-- **[Build bots](/developers):** a working bot in fifteen lines with @zrzur/sdk, slash commands, buttons and forms.
-- **[Support Zrzur](/support):** why we take no ads and no investors, and how you can help, with or without money.
+- [Run your own Zrzur](/selfhost): what you need, the five commands that start it, and how your own server compares with zrzur.com.
+- [Build bots](/developers): a working bot in fifteen lines with @zrzur/sdk, slash commands, buttons and forms.
+- [Support Zrzur](/support): why we take no ads and no investors, and how you can help, with or without money.
 
 And if you play, try **Zrzur Voice**, our small voice-only app that uses about 15 MB of memory: [download it on GitHub](https://github.com/zrzur/voice/releases/latest).
 

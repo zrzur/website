@@ -23,4 +23,4 @@ We build on open source and we keep it that way: the AGPL licence and the credit
 
 ## What comes next
 
-Zrzur is at its beginning. This blog is where we explain what we build and why. Try it, and tell us what it is missing.
+Zrzur is young. This blog is where we explain what we build and why. Try it, and tell us what it is missing.
