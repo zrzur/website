@@ -4662,3 +4662,85 @@ html body .hp #talk h2, html body .hp #talk p { color: #fff !important; }
 .zx-step .zx-icon { width: 36px; height: 36px; }
 .zx-fill { height: 5px; }
 .faq-list details:hover, .hp-repos a:hover, .hp-box:hover, .xp-card:hover, .blog-card:hover { background: var(--tile-2) !important; }
+
+/* ==== 26.5 home, third pass (Maher, 2026-12-12) ==== */
+/* Arabic headings in Alexandria (OFL, public/assets/Alexandria-LICENSE.txt): modern,
+   a little long; the running text stays in IBM Plex Sans Arabic */
+@font-face {
+  font-family: "Alexandria";
+  src: url("/assets/alexandria-arabic-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+:root { --display-ar: "Alexandria", "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif; }
+[dir="rtl"] :is(h1, h2, h3, .hp-band, .hp-marquee-run, .footer-word, .hp-final-name, .zx-seven span) {
+  font-family: var(--display-ar) !important; letter-spacing: 0 !important;
+}
+[dir="rtl"] h1 { font-weight: 800 !important; line-height: 1.3 !important; }
+[dir="rtl"] h2 { font-weight: 700 !important; line-height: 1.35 !important; }
+[dir="rtl"] h3 { font-weight: 600 !important; line-height: 1.45 !important; }
+
+/* three steps on one track: the line runs under the icons and fills in pink, one step after another */
+.zx-track { position: relative; list-style: none; margin: clamp(40px, 5vw, 72px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 64px); }
+.zx-track::before, .zx-track::after { content: ""; position: absolute; inset-inline: 0; top: 20px; height: 3px; border-radius: 3px; background: var(--tile-2); }
+.zx-track::after { background: var(--z-action); transform-origin: left; transform: scaleX(1); }
+[dir="rtl"] .zx-track::after { transform-origin: right; }
+.rise-ready .zx-track::after { transform: scaleX(0); }
+.rise-ready .zx-track.is-in::after { transform: scaleX(1); transition: transform 2.2s cubic-bezier(.45, 0, .2, 1) 200ms; }
+.zx-node { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 12px; }
+.zx-node .zx-icon { width: 42px; height: 42px; padding-inline-end: 14px; box-sizing: content-box; background: var(--z-frame); color: var(--z-text-2); transition: color 300ms; }
+.zx-track.is-in .zx-node .zx-icon, html:not(.rise-ready) .zx-node .zx-icon { color: var(--z-action-text); }
+.rise-ready .zx-track.is-in .zx-node:nth-child(2) .zx-icon { transition-delay: 1.1s; }
+.rise-ready .zx-track.is-in .zx-node:nth-child(3) .zx-icon { transition-delay: 2.1s; }
+.zx-node h3 { margin: 18px 0 0; font-size: clamp(24px, 2.4vw, 32px) !important; font-weight: 800; letter-spacing: -.02em; color: var(--z-title); }
+.hp .zx-node p { margin: 0; max-width: 34ch; font-size: 17px; line-height: 1.75; color: var(--z-text-2); }
+.rise-ready .zx-track > * { opacity: 0; translate: 0 20px; }
+.rise-ready .zx-track.is-in > * { opacity: 1; translate: 0 0; transition: opacity 600ms ease, translate 700ms cubic-bezier(.22, 1, .36, 1); }
+.rise-ready .zx-track.is-in > :nth-child(2) { transition-delay: 900ms; }
+.rise-ready .zx-track.is-in > :nth-child(3) { transition-delay: 1.8s; }
+
+/* why people move: the lead reason large in pink, four beside it, the last one across */
+.zx-why { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(220px, auto); gap: 12px; margin-block-start: clamp(32px, 4vw, 56px); }
+.zx-why > * { display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 20px; background: var(--tile); box-shadow: var(--tile-edge); }
+.zx-why-lead { grid-column: span 2; grid-row: span 2; justify-content: flex-end; padding: clamp(32px, 4vw, 48px); background: var(--z-action) !important; box-shadow: none !important; }
+.zx-why-lead h3 { margin: 0; font-size: clamp(40px, 4.6vw, 64px) !important; font-weight: 800; line-height: 1.1; letter-spacing: -.03em; color: #fff !important; }
+[dir="rtl"] .zx-why-lead h3 { line-height: 1.3 !important; }
+.hp .zx-why-lead p { margin: 6px 0 0; max-width: 36ch; font-size: 19px; line-height: 1.7; color: rgb(255 255 255 / .88); }
+.zx-why-item .zx-icon { margin-block-end: auto; width: 32px; height: 32px; }
+.zx-why-item h3 { margin: 24px 0 0; font-size: 20px !important; font-weight: 700; color: var(--z-title); }
+.hp .zx-why-item p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--z-text-2); }
+.zx-why-item:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: auto auto minmax(0, 1fr); align-items: center; gap: 24px; min-height: 0; }
+.zx-why-item:last-child .zx-icon { margin: 0; }
+.zx-why-item:last-child h3 { margin: 0; }
+.rise-ready .zx-why > * { opacity: 0; translate: 0 24px; }
+.rise-ready .zx-why.is-in > * { opacity: 1; translate: 0 0; transition: opacity 600ms ease, translate 700ms cubic-bezier(.22, 1, .36, 1); }
+.rise-ready .zx-why.is-in > :nth-child(2) { transition-delay: 90ms; } .rise-ready .zx-why.is-in > :nth-child(3) { transition-delay: 160ms; }
+.rise-ready .zx-why.is-in > :nth-child(4) { transition-delay: 230ms; } .rise-ready .zx-why.is-in > :nth-child(5) { transition-delay: 300ms; }
+.rise-ready .zx-why.is-in > :nth-child(6) { transition-delay: 370ms; }
+
+/* the seven languages, as one large number above the languages part */
+.zx-seven { display: flex; align-items: baseline; gap: 16px; margin: 0 0 12px; }
+.zx-seven strong { font-size: clamp(96px, 11vw, 160px); font-weight: 800; line-height: .9; letter-spacing: -.05em; color: var(--z-action-text); font-variant-numeric: tabular-nums; }
+.zx-seven span { font-size: 20px; font-weight: 600; color: var(--z-title); }
+
+@media (max-width: 900px) {
+  .zx-track { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-inline-start: 0; }
+  .zx-track::before, .zx-track::after { inset-inline: auto; inset-inline-start: 20px; top: 0; bottom: 0; width: 3px; height: auto; }
+  .zx-track::after { transform-origin: top; }
+  .rise-ready .zx-track::after { transform: scaleY(0); }
+  .rise-ready .zx-track.is-in::after { transform: scaleY(1); }
+  .zx-node { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; }
+  .zx-node .zx-icon { grid-row: span 2; padding: 0 0 12px; }
+  .zx-node h3 { margin: 4px 0 0; }
+  .zx-why { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
+  .zx-why-lead, .zx-why-item:last-child { grid-column: auto; grid-row: auto; }
+  .zx-why-lead { min-height: 300px; }
+  .zx-why-item:last-child { display: flex; }
+  .zx-why-item .zx-icon { margin-block-end: 8px; }
+  .zx-why-item h3 { margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise-ready :is(.zx-track, .zx-why) > * { opacity: 1; translate: 0 0; }
+  .rise-ready .zx-track::after { transform: none; }
+}

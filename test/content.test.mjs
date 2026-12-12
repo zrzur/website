@@ -209,6 +209,8 @@ test("all bundled fonts and approved marks exist", async () => {
     "plex-latin-wght.woff2",
     "plex-cyrillic-wght.woff2",
     "Plex-Arabic-LICENSE.txt",
+    "alexandria-arabic-wght.woff2",
+    "Alexandria-LICENSE.txt",
     "Plex-Latin-LICENSE.txt",
     "Upstream-AGPL-LICENSE.txt",
   ])

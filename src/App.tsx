@@ -33,7 +33,7 @@ import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./
 import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotFiles, shotFor, type SlotId } from "./shots";
 import { loadReportText } from "./report-text";
 import type { Block, Inline } from "./blog-md";
-import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, PRODUCT_VERSION, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
+import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
 
 /**
  * The desktop app on zrzur.com, for each system: version, files and
@@ -847,14 +847,13 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-part zx-how" id="how" aria-labelledby="how-title">
           <div class="hp-wrap">
             <h2 id="how-title" class="hp-center-title">{t("hpHowTitle")}</h2>
-            <ol class="zx-steps" data-rise>
+            <ol class="zx-track" data-rise>
               <For each={[[1, "globe"], [2, "users"], [3, "headphones"]] as const}>
                 {([n, icon]) => (
-                  <li class="zx-step">
+                  <li class="zx-node">
                     <Icon name={icon} class="zx-icon" />
                     <h3>{t(`hpHow${n}T` as Label)}</h3>
                     <p>{t(`hpHow${n}B` as Label)}</p>
-                    <span class="zx-fill" aria-hidden="true" />
                   </li>
                 )}
               </For>
@@ -895,21 +894,20 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-part hp-why" id="why" aria-labelledby="why-title">
           <div class="hp-wrap">
             <h2 id="why-title" class="hp-center-title">{t("hpWhyTitle")}</h2>
-            <div class="hp-why-split" data-rise>
-              <div class="hp-why-lead">
+            <div class="zx-why" data-rise>
+              <article class="zx-why-lead">
                 <h3>{t("hpWhy1T")}</h3>
                 <p>{t("hpWhy1B")}</p>
-              </div>
-              <ul class="hp-why-list">
-                <For each={[2, 3, 4, 5, 6] as const}>
-                  {(n) => (
-                    <li>
-                      <h3>{t(`hpWhy${n}T` as Label)}</h3>
-                      <p>{t(`hpWhy${n}B` as Label)}</p>
-                    </li>
-                  )}
-                </For>
-              </ul>
+              </article>
+              <For each={[[2, "languages"], [3, "shield"], [4, "code"], [5, "users"], [6, "monitor"]] as const}>
+                {([n, icon]) => (
+                  <article class="zx-why-item">
+                    <Icon name={icon} class="zx-icon" />
+                    <h3>{t(`hpWhy${n}T` as Label)}</h3>
+                    <p>{t(`hpWhy${n}B` as Label)}</p>
+                  </article>
+                )}
+              </For>
             </div>
             <p class="hp-why-more">
               <span>{t("hpFamiliar")}</span>
@@ -919,21 +917,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               </a>
             </p>
           </div>
-        </section>
-
-        {/* the facts in numbers */}
-        <section class="hp-part" aria-label={t("hpWhyTitle")}>
-          <ul class="hp-wrap zx-stats" data-rise>
-            <For each={[["7", "hpStat2", "languages"], ["4", "hpStat1", "monitor"], ["AGPL", "hpStat3", "seal"], [PRODUCT_VERSION, "hpStat4", "sparkle"]] as const}>
-              {([n, key, icon], i) => (
-                <li classList={{ "zx-stat": true, "zx-stat-lead": i() === 0 }}>
-                  <Icon name={icon} class="zx-icon" />
-                  <strong dir="ltr" data-count={/^\d+$/.test(n) ? n : undefined}>{n}</strong>
-                  <span>{t(key)}</span>
-                </li>
-              )}
-            </For>
-          </ul>
         </section>
 
         {/* every feature in one moving row, as the chips of the list below; still when motion is reduced */}
@@ -987,6 +970,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-part hp-lang" id="languages" aria-labelledby="languages-title">
           <div class="hp-wrap hp-lang-grid">
             <div class="hp-lang-words">
+              <p class="zx-seven" data-rise>
+                <strong dir="ltr" data-count="7">7</strong>
+                <span>{t("hpStat2")}</span>
+              </p>
               <h2 id="languages-title">{t("hpLangTitle")}</h2>
               <p>{t("hpLangBody")}</p>
               <div class="flock-stage hp-greet" data-flock="word" data-words="أهلًا|Hello|Hallo" aria-hidden="true" />
