@@ -1084,6 +1084,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <p>{t("projectP3")}</p>
           </div>
         </section>
+        {/* the app itself, large, between the story and the reasons */}
+        <section class="container project-shot" data-rise>
+          <Slot id="d2" />
+        </section>
         {/* why Zrzur and not another chat app: each point leads to its own page (26.5) */}
         <Part id="why-zrzur" title="abWhyTitle" body="abWhyBody">
           <Cards

@@ -4564,3 +4564,8 @@ a, button, summary, [role="button"] { touch-action: manipulation; -webkit-tap-hi
 .hp-box:hover, .xp-card:hover, .blog-card:hover { border-color: transparent !important; background: var(--tile-2) !important; }
 html body .hp .hp-stage.hp-feature, html body .hp .hp-why-list, html body .hp .hp-why-list li { border: 0 !important; }
 html body .hp-repo-name { font-family: inherit !important; }
+.project-shot { margin-block: clamp(48px, 6vw, 96px); }
+html body .pg-band { border-block-end: 0 !important; }
+html body .license-links a, html body .license-links li { border: 0 !important; background: var(--tile) !important; border-radius: 12px !important; }
+html body .license-links a:hover { background: var(--tile-2) !important; }
+html body .hp .hp-ix-grid .hp-ix-item { border: 0 !important; }
