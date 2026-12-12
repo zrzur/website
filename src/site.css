@@ -3840,12 +3840,12 @@ html { scrollbar-width: none; }
 }
 
 /* blog: the newest post as a large featured card, the rest as panels */
-.blog-list:not(.blog-more) > .blog-card:first-of-type { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(20px, 3vw, 40px); align-items: center; padding: clamp(14px, 1.6vw, 20px); border: 1px solid var(--z-border); border-radius: 28px; background: var(--z-nav); position: relative; isolation: isolate; overflow: hidden; }
-.blog-list:not(.blog-more) > .blog-card:first-of-type::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 90% at 100% 0%, color-mix(in srgb, var(--z-action) 18%, transparent), transparent 70%); }
-.blog-list:not(.blog-more) > .blog-card:first-of-type h2 { font-size: clamp(26px, 2.8vw, 40px); line-height: 1.2; }
-.blog-list:not(.blog-more) > .blog-card:first-of-type .blog-card-text { padding-inline-end: clamp(8px, 2vw, 24px); }
-.blog-card:not(:first-of-type), .blog-more .blog-card { padding: 12px; border: 1px solid var(--z-border); border-radius: 22px; background: var(--z-nav); transition: border-color 160ms, transform 160ms var(--ease); }
-.blog-card:not(:first-of-type):hover, .blog-more .blog-card:hover { border-color: var(--z-border-strong); transform: translateY(-3px); }
+.blog-list:not(.blog-more):not(.blog-shelf-list) > .blog-card:first-of-type { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(20px, 3vw, 40px); align-items: center; padding: clamp(14px, 1.6vw, 20px); border: 1px solid var(--z-border); border-radius: 28px; background: var(--z-nav); position: relative; isolation: isolate; overflow: hidden; }
+.blog-list:not(.blog-more):not(.blog-shelf-list) > .blog-card:first-of-type::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 90% at 100% 0%, color-mix(in srgb, var(--z-action) 18%, transparent), transparent 70%); }
+.blog-list:not(.blog-more):not(.blog-shelf-list) > .blog-card:first-of-type h2 { font-size: clamp(26px, 2.8vw, 40px); line-height: 1.2; }
+.blog-list:not(.blog-more):not(.blog-shelf-list) > .blog-card:first-of-type .blog-card-text { padding-inline-end: clamp(8px, 2vw, 24px); }
+.blog-card:not(.blog-card-lead), .blog-more .blog-card { padding: 12px; border: 1px solid var(--z-border); border-radius: 22px; background: var(--z-nav); transition: border-color 160ms, transform 160ms var(--ease); }
+.blog-card:not(.blog-card-lead):hover, .blog-more .blog-card:hover { border-color: var(--z-border-strong); transform: translateY(-3px); }
 .blog-card:not(:first-of-type) .blog-card-text, .blog-more .blog-card .blog-card-text { padding: 0 8px 8px; }
 .blog-card-cover { border-radius: 16px; }
 @media (max-width: 900px) {
@@ -4981,3 +4981,106 @@ html body .report-section .report-check { border-color: transparent !important; 
 .rise-ready .lg-start-grid.is-in > :nth-child(2) { transition-delay: 90ms; }
 .rise-ready .lg-start-grid.is-in > :nth-child(3) { transition-delay: 170ms; }
 @media (prefers-reduced-motion: reduce) { .rise-ready .lg-start-grid > * { opacity: 1 !important; translate: 0 0 !important; } }
+
+/* ==== Arabic header, download page (Maher, 2026-12-12) ==== */
+/* in Arabic the header shows the mark alone; the word stays for every other language */
+html[lang="ar"] body .site-header .brand > span:not(.brand-symbol) { display: none; }
+html[lang="ar"] body .site-header .brand { padding-inline: 14px !important; gap: 0 !important; }
+
+/* the three systems: tiles, the first-run notes folded away */
+html body .download-systems .download-card { border: 0 !important; border-radius: 24px !important; background: var(--tile) !important; box-shadow: var(--tile-edge) !important; }
+html body .download-systems .download-card.is-yours { background: linear-gradient(180deg, color-mix(in srgb, var(--z-action) 16%, var(--tile)), var(--tile) 60%) !important; }
+html body .download-systems .download-card .download-os { font-family: var(--display); font-size: clamp(26px, 2.4vw, 32px) !important; }
+html body .download-systems .download-card .download-os svg { width: 28px; height: 28px; }
+.download-first { margin-block-start: 4px; }
+.download-first > summary, .download-check > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; font-size: 14.5px; font-weight: 600; color: var(--z-text-2); }
+.download-first > summary::-webkit-details-marker { display: none; }
+.download-first > summary::after { content: ""; width: 7px; height: 7px; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; rotate: 45deg; translate: 0 -2px; transition: rotate 200ms ease; }
+.download-first[open] > summary::after { rotate: 225deg; translate: 0 2px; }
+.download-first > summary:hover { color: var(--z-title); }
+.download-first .download-how { margin-block-start: 8px; padding: 14px 16px; border-radius: 14px; background: var(--tile-2); }
+html body .download-notes { padding: clamp(24px, 3vw, 40px) !important; border: 0 !important; border-radius: 24px; background: var(--tile); box-shadow: var(--tile-edge); }
+html body .download-notes h2 { font-family: var(--display); }
+html body .download-browser { border: 0 !important; background: var(--tile-2) !important; box-shadow: var(--tile-edge) !important; border-radius: 24px !important; }
+
+/* phones: two tiles with three short steps each, large pink numbers, the phone beside */
+html body .dl-phone-head h2 { font-family: var(--display); }
+html body .dl-phone-body { align-items: stretch !important; }
+html body .dl-phone-os { padding: clamp(24px, 2.6vw, 36px); border-radius: 24px; background: var(--tile); box-shadow: var(--tile-edge); }
+html body .dl-phone-os h3 { font-family: var(--display); font-size: 24px !important; margin-block-end: 22px !important; }
+html body .dl-phone-os h3 svg { width: 24px; height: 24px; }
+html body .dl-phone-os ol { gap: 18px !important; }
+html body .dl-phone-os li { grid-template-columns: 44px minmax(0, 1fr) !important; gap: 14px !important; align-items: center !important; font-size: 16.5px !important; }
+html body .dl-phone-os li::before { width: auto !important; height: auto !important; background: none !important; font-family: var(--display); font-size: 38px !important; line-height: 1 !important; color: var(--z-action-text) !important; justify-content: start; }
+html body .dl-phone-os:first-child { background: var(--z-action); box-shadow: none; }
+html body .dl-phone-os:first-child :is(h3, li, li::before, svg) { color: #fff !important; }
+html body .dl-phone-os:first-child li::before { color: rgb(255 255 255 / .6) !important; }
+html body .download-web { margin-block-start: 16px !important; }
+@media (min-width: 1101px) { html body .dl-phone-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 250px !important; } }
+html body .dl-phone-os { display: flex; flex-direction: column; justify-content: center; }
+
+/* ==== blog: the newest post, then shelves that explain Zrzur in order (Maher, 2026-12-12) ==== */
+html body .blog-list:not(.blog-shelf-list):not(.blog-more) { padding-block-end: clamp(28px, 3vw, 40px) !important; }
+html body .blog-card-lead { padding: clamp(16px, 2vw, 24px); border-radius: 28px; background: var(--tile); box-shadow: var(--tile-edge); }
+html body .blog-card-lead h2 { font-family: var(--display); font-size: clamp(30px, 3.4vw, 46px) !important; line-height: 1.2 !important; }
+.blog-shelf-nav { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 8px clamp(36px, 4vw, 56px); }
+.blog-shelf-nav a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--tile); box-shadow: var(--tile-edge); color: var(--z-title); font-weight: 700; text-decoration: none; transition: background-color 160ms ease, color 160ms ease; }
+.blog-shelf-nav a span { min-width: 24px; padding: 1px 7px; border-radius: 999px; background: var(--tile-2); color: var(--z-action-text); font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
+.blog-shelf-nav a:hover { background: var(--z-action); color: #fff; }
+.blog-shelf-nav a:hover span { background: rgb(255 255 255 / .2); color: #fff; }
+.blog-shelf { scroll-margin-top: calc(var(--header) + 24px); padding-block-end: clamp(48px, 6vw, 88px); }
+.blog-shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; margin-block-end: 24px; }
+.blog-shelf-head h2 { margin: 0; padding: 0; font-family: var(--display); font-size: clamp(28px, 3vw, 40px); line-height: 1.2; color: var(--z-title); }
+.blog-shelf-head p { margin: 0; color: var(--z-text-2); font-size: 16px; }
+html body .blog-shelf-list { padding-block-end: 0 !important; gap: clamp(16px, 1.8vw, 24px) !important; align-items: stretch !important; }
+/* a shelf card is one tile, the whole of it a link, the cover on top */
+html body :is(.blog-shelf-list, .blog-more) .blog-card { position: relative; gap: 0; border-radius: 22px; overflow: hidden; background: var(--tile); box-shadow: var(--tile-edge); transition: translate 260ms cubic-bezier(.22, 1, .36, 1), background-color 200ms ease; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card:hover { translate: 0 -4px; background: var(--tile-2); }
+html body :is(.blog-shelf-list, .blog-more) .blog-card-cover { border-radius: 0; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card-image { transition: scale 500ms cubic-bezier(.22, 1, .36, 1); }
+html body :is(.blog-shelf-list, .blog-more) .blog-card:hover .blog-card-image { scale: 1.04; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card-text { padding: 20px 22px 24px; gap: 10px; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card h2 { font-size: clamp(18px, 1.5vw, 21px) !important; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card h2 a:focus-visible { outline: none; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card:has(h2 a:focus-visible) { outline: 2px solid var(--z-action); outline-offset: 3px; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card-text > p:not(.blog-meta) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin: 0; font-size: 15px; }
+html body :is(.blog-shelf-list, .blog-more) .blog-card-text > .text-link { display: none; }
+.blog-feed-row { padding-block-end: clamp(48px, 6vw, 96px); }
+@media (max-width: 900px) { html body .blog-shelf-list { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
+@media (max-width: 600px) { html body .blog-shelf-list { grid-template-columns: minmax(0, 1fr) !important; } }
+@media (prefers-reduced-motion: reduce) { html body :is(.blog-shelf-list, .blog-more) .blog-card, html body :is(.blog-shelf-list, .blog-more) .blog-card-image { transition: none; } html body :is(.blog-shelf-list, .blog-more) .blog-card:hover { translate: none; } html body :is(.blog-shelf-list, .blog-more) .blog-card:hover .blog-card-image { scale: 1; } }
+/* six columns, cards three to a row; a shelf that does not divide by three opens wider so no card stands alone */
+@media (min-width: 901px) {
+  html body .blog-shelf-list { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+  html body .blog-shelf-list > .blog-card { grid-column: span 2; padding: 0 !important; border: 0 !important; }
+  html body .blog-shelf-list > .blog-card:first-child:nth-last-child(3n+2),
+  html body .blog-shelf-list > .blog-card:first-child:nth-last-child(3n+2) + .blog-card { grid-column: span 3; }
+  html body .blog-shelf-list > .blog-card:first-child:nth-last-child(3n+1) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; }
+  html body .blog-shelf-list > .blog-card:first-child:nth-last-child(3n+1) .blog-card-text { padding: 28px 32px; }
+  html body .blog-shelf-list > .blog-card:first-child:nth-last-child(3n+1) h2 { font-size: clamp(24px, 2.4vw, 32px) !important; }
+}
+html body :is(.blog-shelf-list, .blog-more) > .blog-card { padding: 0 !important; border: 0 !important; transform: none !important; }
+
+/* ==== a post: contents in two columns, a reading bar, code like the terminals ==== */
+html body .blog-contents { padding: 24px 28px !important; border-radius: 20px !important; background: var(--tile) !important; box-shadow: var(--tile-edge); }
+html body .blog-contents > p { font-family: var(--display); font-size: 16px !important; color: var(--z-title) !important; margin-block-end: 14px !important; }
+html body .blog-contents ol { counter-reset: toc; list-style: none; padding: 0 !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 24px !important; }
+html body .blog-contents li { counter-increment: toc; }
+html body .blog-contents a { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; font-size: 15.5px; line-height: 1.5; }
+html body .blog-contents a::before { content: counter(toc); min-width: 1.4em; font-family: var(--display); font-weight: 800; color: var(--z-action-text); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { html body .blog-contents ol { grid-template-columns: minmax(0, 1fr); } }
+html body .blog-post h2 { font-family: var(--display); scroll-margin-top: calc(var(--header) + 24px); }
+html body .blog-post pre { background: #0a0b11 !important; box-shadow: var(--tile-edge); border-radius: 16px !important; }
+html body .blog-post pre code { color: #e6e8f2; }
+html body .blog-post .blog-tags span { background: var(--tile) !important; border: 0 !important; }
+/* how far you have read, drawn by the scroll itself (no script); browsers without it simply show nothing */
+@supports (animation-timeline: scroll()) {
+  .blog-post::before { content: ""; position: fixed; inset-block-start: 0; inset-inline: 0; z-index: 60; height: 3px; background: var(--z-action); transform-origin: 0 50%; scale: 0 1; animation: blog-read linear both; animation-timeline: scroll(root); pointer-events: none; }
+  [dir="rtl"] .blog-post::before { transform-origin: 100% 50%; }
+  @keyframes blog-read { to { scale: 1 1; } }
+}
+@media (prefers-reduced-motion: reduce) { .blog-post::before { display: none; } }
+html body .blog-contents ol { display: block !important; columns: 2; column-gap: 32px; }
+html body .blog-contents li { break-inside: avoid; }
+@media (max-width: 600px) { html body .blog-contents ol { columns: 1; } }

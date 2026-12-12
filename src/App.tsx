@@ -1311,11 +1311,14 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                   </For>
                 </div>
                 {/* a command reads left to right inside any language, so it never mixes with Arabic text */}
+                <details class="download-first">
+                  <summary>{t("dlFirstRun")}</summary>
                 <p class="download-how">
                   <For each={t(system.how).replace(/[\u200e\u200f]/g, "").split(/(sudo apt install \S+?\.deb|chmod \+x \S+)/)}>
                     {(part, index) => (index() % 2 ? <code dir="ltr">{part}</code> : part)}
                   </For>
                 </p>
+                </details>
                 {/* each file's checksum, once the release has them */}
                 <Show when={DESKTOP_DOWNLOADS[system.id].every((file) => file.sha256)}>
                   <details class="download-check">
@@ -1373,10 +1376,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="container dl-phone" id="phone" aria-labelledby="dl-phone-title">
           <div class="dl-phone-head" data-rise>
             <h2 id="dl-phone-title">{t("dlPhoneTitle")}</h2>
-            <p>{t("dlPhoneBody")}</p>
+            <p>{t("dlPhoneLead")}</p>
           </div>
           <div class="dl-phone-body">
-            <For each={[["dlPhoneIosTitle", "dlPhoneIos"], ["dlPhoneAndroidTitle", "dlPhoneAndroid"]] as const}>
+            <For each={[["dlPhoneIosTitle", "dlPhoneIosShort"], ["dlPhoneAndroidTitle", "dlPhoneAndroidShort"]] as const}>
               {([title, steps]) => (
                 <div class="dl-phone-os" data-rise>
                   <h3 class="download-os">
@@ -1393,7 +1396,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <Slot id="m3" />
             </div>
           </div>
-          <p class="dl-phone-after">{t("dlPhoneAfter")}</p>
         </section>
         <section class="container web-only">
           <div>
@@ -1461,6 +1463,15 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           return <img class="blog-image" src={block.src} alt={block.alt} loading="lazy" decoding="async" />;
       }
     };
+    /** the blog's shelves, in reading order; a post not named here sits with the guides */
+    const SHELVES = [
+      { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative"] },
+      { id: "guides", title: "blogShelfGuides", body: "blogShelfGuidesBody", slugs: [] as string[] },
+      { id: "story", title: "blogShelfStory", body: "blogShelfStoryBody", slugs: ["why-zrzur", "why-it-looks-familiar", "arabic-chat-app", "private-chat-eu", "support-zrzur"] },
+      { id: "releases", title: "blogShelfReleases", body: "blogShelfReleasesBody", slugs: ["zrzur-26-5", "zrzur-26-4-0", "zrzur-26-3-3"] },
+    ] as const;
+    const shelfOf = (slug: string) => SHELVES.find((shelf) => (shelf.slugs as readonly string[]).includes(slug))?.id ?? "guides";
+    const shelved = (id: string) => posts().slice(1).filter((entry) => shelfOf(entry.slug) === id);
     /** A post in the list: its picture, then date, title and summary; the first one is shown large */
     const Card = (props: { entry: Post; lead?: boolean }) => (
       <article
@@ -1500,17 +1511,48 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <PageHeading title="blogTitle" body="blogBody" words={t("flockName")} />
             <section class="container blog-list" aria-label={t("blog")}>
               <Show when={posts().length} fallback={<p>{t("blogEmpty")}</p>}>
-                <For each={posts()}>{(entry, index) => <Card entry={entry} lead={index() === 0} />}</For>
+                <Card entry={posts()[0]} lead />
               </Show>
-              <a class="text-link blog-feed" href={feed()}>{t("blogFeed")}</a>
             </section>
+            {/* the shelves, one jump link each, so the whole blog reads as one explanation of Zrzur */}
+            <nav class="container blog-shelf-nav" aria-label={t("blog")}>
+              <For each={SHELVES.filter((shelf) => shelved(shelf.id).length)}>
+                {(shelf) => (
+                  <a href={`#${shelf.id}`}>
+                    {t(shelf.title)}
+                    <span>{shelved(shelf.id).length}</span>
+                  </a>
+                )}
+              </For>
+            </nav>
+            <For each={SHELVES.filter((shelf) => shelved(shelf.id).length)}>
+              {(shelf) => (
+                <section class="container blog-shelf" id={shelf.id} aria-labelledby={`shelf-${shelf.id}`}>
+                  <header class="blog-shelf-head" data-rise>
+                    <h2 id={`shelf-${shelf.id}`}>{t(shelf.title)}</h2>
+                    <p>{t(shelf.body)}</p>
+                  </header>
+                  <div class="blog-list blog-shelf-list">
+                    <For each={shelved(shelf.id)}>{(entry) => <Card entry={entry} />}</For>
+                  </div>
+                </section>
+              )}
+            </For>
+            <p class="container blog-feed-row">
+              <a class="text-link blog-feed" href={feed()}>{t("blogFeed")}</a>
+            </p>
           </>
         }
       >
         {(entry) => {
           const text = () => entry().text;
           const sections = () => text().blocks.flatMap((block) => (block.kind === "h2" ? [block] : []));
-          const others = () => posts().filter((other) => other.slug !== entry().slug).slice(0, 3);
+          // more from the same shelf first, so a reader keeps going on the same subject
+          const others = () => {
+            const rest = posts().filter((other) => other.slug !== entry().slug);
+            const near = rest.filter((other) => shelfOf(other.slug) === shelfOf(entry().slug));
+            return [...near, ...rest.filter((other) => !near.includes(other))].slice(0, 3);
+          };
           return (
             <>
               <article class="container blog-post" lang={entry().language !== language() ? tagOf(entry().language) : undefined}>

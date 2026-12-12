@@ -1,6 +1,33 @@
 // Written by scripts/generate-sitemap.mjs from content/blog; do not edit by hand.
 /** The languages each blog post is written in */
 export const postLanguages: Record<string, readonly string[]> = {
+  "build-a-zrzur-bot": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "self-host-zrzur": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "tournaments-and-teams": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
   "what-is-zrzur": [
     "en",
     "de",
@@ -20,6 +47,15 @@ export const postLanguages: Record<string, readonly string[]> = {
     "zh"
   ],
   "zrzur-getting-started": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "zrzur-on-every-device": [
     "en",
     "de",
     "ar",

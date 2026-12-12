@@ -172,7 +172,7 @@ function structured(path, code, words) {
         headline: textOf(entry, code).title,
         datePublished: entry.date,
         url: url(`/blog/${entry.slug}`, canonicalLanguage(`/blog/${entry.slug}`, code)),
-        image: `${SITE}${entry.cover ?? "/brand/og-image.png"}`,
+        image: `${SITE}${textOf(entry, code).cover ?? entry.cover ?? "/brand/og-image.png"}`,
       })),
     });
   if (words.post)
@@ -188,7 +188,7 @@ function structured(path, code, words) {
       mainEntityOfPage: url(path, code),
       author: { "@id": `${SITE}/#org` },
       publisher: { "@id": `${SITE}/#org` },
-      image: `${SITE}${words.post.cover ?? "/brand/og-image.png"}`,
+      image: `${SITE}${textOf(words.post, code).cover ?? words.post.cover ?? "/brand/og-image.png"}`,
     });
   // where the page sits: the policies under the legal hub, a post under the blog
   const doc = legalDocuments.find((entry) => path === `/legal/${entry.slug}`);
@@ -253,7 +253,7 @@ async function page(path, code) {
     .replace(/\s*<meta\s+property="og:url"\s+content="[^"]*"\s*\/>/, (tag) => (notFound ? "" : tag.replace(/content="[^"]*"/, `content="${esc(url(path, canonicalLanguage(path, code)))}"`)))
     .replace(/(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/, `$1${esc(words.post ? textOf(words.post, code).title : LOGO_ALT[code])}$2`)
     .replace(/(<meta\s+property="og:type"\s+content=")[^"]*(")/, `$1${words.post ? "article" : "website"}$2`)
-    .replace(/(<meta\s+(?:property="og:image"|name="twitter:image")\s+content=")[^"]*(")/g, `$1${SITE}${words.post?.cover ?? "/brand/og-image.png"}$2`)
+    .replace(/(<meta\s+(?:property="og:image"|name="twitter:image")\s+content=")[^"]*(")/g, `$1${SITE}${(words.post && textOf(words.post, code).cover) ?? words.post?.cover ?? "/brand/og-image.png"}$2`)
     .replace("</head>", `    ${head}\n  </head>`)
     .replace('<div id="root"></div>', () => {
       const root = `<div id="root" data-prerendered="${notFound ? "404" : esc(localizedPath(path, code))}">${app}</div>`;
