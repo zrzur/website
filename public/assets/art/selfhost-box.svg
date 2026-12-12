@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img">
+<title>A server box with the Zrzur logo, saying chat.example.com</title>
+<defs>
+  <linearGradient id="atop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4e6a"/><stop offset="1" stop-color="#303348"/></linearGradient>
+  <linearGradient id="aright" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2f45"/><stop offset="1" stop-color="#1c1e2c"/></linearGradient>
+  <linearGradient id="aleft" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#202233"/><stop offset="1" stop-color="#13141f"/></linearGradient>
+  <linearGradient id="apink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa8"/><stop offset="1" stop-color="#e0195f"/></linearGradient>
+  <linearGradient id="abubble" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f8e"/><stop offset="1" stop-color="#c8155a"/></linearGradient>
+  <linearGradient id="adevice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303348"/><stop offset="1" stop-color="#1f2130"/></linearGradient>
+  <linearGradient id="acable" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7aa8"/><stop offset="1" stop-color="#79e0bd"/></linearGradient>
+  <radialGradient id="aglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e0195f" stop-opacity="0.32"/><stop offset="1" stop-color="#e0195f" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ashade" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <filter id="asoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="alift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity="0.45"/></filter>
+</defs>
+<circle cx="330" cy="270" r="250" fill="url(#aglow)"/>
+<circle cx="92" cy="118" r="4" fill="#ffadd4" opacity="0.7"/>
+<circle cx="560" cy="300" r="5" fill="#79e0bd" opacity="0.6"/>
+<circle cx="118" cy="330" r="3" fill="#f0f1f8" opacity="0.35"/>
+<circle cx="590" cy="420" r="3" fill="#ffadd4" opacity="0.5"/>
+<circle cx="70" cy="230" r="2.5" fill="#79e0bd" opacity="0.6"/>
+<polygon points="150.0,149.0 153.1,155.7 160.5,156.6 155.0,161.6 156.5,168.9 150.0,165.3 143.5,168.9 145.0,161.6 139.5,156.6 146.9,155.7" fill="#ffadd4" stroke="#ffadd4" stroke-width="2.8" stroke-linejoin="round" opacity="0.75"/>
+<polygon points="545.0,202.0 547.3,206.9 552.6,207.5 548.7,211.2 549.7,216.5 545.0,213.8 540.3,216.5 541.3,211.2 537.4,207.5 542.7,206.9" fill="#79e0bd" stroke="#79e0bd" stroke-width="2.0" stroke-linejoin="round" opacity="0.7"/>
+<ellipse cx="320.0" cy="386.0" rx="218.9" ry="73.0" fill="url(#ashade)"/>
+<g stroke-linejoin="round" stroke-width="12">
+<polygon points="300.0,452.0 168.0,386.0 168.0,234.0 300.0,300.0" fill="url(#aleft)" stroke="url(#aleft)"/>
+<polygon points="300.0,452.0 472.0,366.0 472.0,214.0 300.0,300.0" fill="url(#aright)" stroke="url(#aright)"/>
+<polygon points="300.0,300.0 472.0,214.0 340.0,148.0 168.0,234.0" fill="url(#atop)" stroke="url(#atop)"/>
+</g>
+<polyline points="168.0,234.0 300.0,300.0 472.0,214.0" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="300" y1="306" x2="300" y2="446" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="386.0" cy="333.0" rx="72.2" ry="54.7" fill="url(#aglow)" transform="matrix(1 -0.5 0 1 0 193.0)"/>
+<path d="M 84 78 L 172 78 C 181 78 187 81 193 88 L 226 124 C 237 136 237 148 226 159 L 210 175 C 199 186 185 186 175 176 L 166 167 C 162 163 157 161 150 161 L 106 161 C 99 161 94 163 90 167 L 81 176 C 71 186 57 186 46 175 L 30 159 C 19 148 19 136 30 124 L 63 88 C 69 81 75 78 84 78 Z M 68 126 C 70 113 78 104 89 104 C 102 103 112 112 115 125 C 117 132 112 135 107 131 C 101 126 96 122 91 122 C 85 122 80 126 75 131 C 70 135 67 132 68 126 Z M 188 126 C 186 113 178 104 167 104 C 154 103 144 112 141 125 C 139 132 144 135 149 131 C 155 126 160 122 165 122 C 171 122 176 126 181 131 C 186 135 189 132 188 126 Z" fill="url(#apink)" fill-rule="evenodd" transform="matrix(0.500 -0.250 0 0.500 322.0 299.0)"/>
+<line x1="284.2" y1="337.7" x2="205.0" y2="298.1" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
+<line x1="284.2" y1="340.7" x2="205.0" y2="301.1" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
+<circle cx="189.1" cy="290.2" r="7" fill="#79e0bd" opacity="0.35" filter="url(#asoft)"/>
+<circle cx="189.1" cy="290.2" r="3.6" fill="#79e0bd"/>
+<line x1="284.2" y1="375.7" x2="205.0" y2="336.1" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
+<line x1="284.2" y1="378.7" x2="205.0" y2="339.1" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
+<circle cx="189.1" cy="328.2" r="7" fill="#ff7aa8" opacity="0.35" filter="url(#asoft)"/>
+<circle cx="189.1" cy="328.2" r="3.6" fill="#ff7aa8"/>
+<g filter="url(#alift)"><path d="M 375.0 44 H 585.0 A 31.0 31.0 0 0 1 585.0 106 H 433.84000000000003 Q 421.84000000000003 106 380 142.0 Q 407.84000000000003 110 403.84000000000003 106 H 375.0 A 31.0 31.0 0 0 1 375.0 44 Z" fill="url(#abubble)"/></g>
+<path d="M 375.0 45.5 H 585.0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+<path d="M 366 80 V 75 A 6 6 0 0 1 378 75 V 80" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/><rect x="363" y="79" width="18" height="14" rx="4" fill="#ffffff"/><text x="392" y="91" font-family="'IBM Plex Sans','Segoe UI',Roboto,Arial,sans-serif" font-size="25" font-weight="600" fill="#ffffff" letter-spacing="0.2">chat.example.com</text>
+</svg>
