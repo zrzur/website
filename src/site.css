@@ -5118,3 +5118,6 @@ html[lang="ar"] body .brand > span:not(.brand-symbol) { font-size: 23px; transla
 @media (max-width: 900px) { .ft-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .ft-tiles-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .rise-ready .ft-tiles-grid > li { opacity: 1 !important; translate: none !important; transition: none !important; } }
+/* Maher: icons stand alone, no square behind them */
+html body .ft-tile-icon, html body .ft-tiles-grid li:first-child .ft-tile-icon { display: block; width: auto; height: auto; border-radius: 0; background: none !important; }
+html body .ft-tile-icon svg { display: block; width: 28px; height: 28px; }
