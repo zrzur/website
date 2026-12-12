@@ -1706,7 +1706,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <Part id="fonts" title="brTypeTitle" body="brTypeBody">
           <div class="br-type" data-rise>
             <figure class="br-font br-font-head">
-              <p lang="ar" dir="rtl">زرزور</p>
+              <p dir="auto">Zrzur زرزور</p>
               <figcaption><strong dir="ltr">Alexandria</strong><span>{t("brTypeHead")}</span></figcaption>
             </figure>
             <figure class="br-font">
