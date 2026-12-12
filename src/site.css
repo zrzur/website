@@ -5125,3 +5125,10 @@ html body .ft-tile-icon svg { display: block; width: 28px; height: 28px; }
 html body .ft-tile-icon { align-self: flex-start; text-align: start; }
 html body .ft-tile-icon svg { margin-inline: 0 auto; }
 html body .ft-tiles-grid li { align-items: flex-start; text-align: start; }
+/* Maher: the icon sits on the title line, right before its first word */
+html body .ft-tiles-grid h3 { display: flex; align-items: center; gap: 10px; }
+html body .ft-tiles-grid h3 .ft-tile-icon { flex: none; align-self: center; display: inline-flex; color: var(--z-action-text); }
+html body .ft-tiles-grid li:first-child h3 .ft-tile-icon { color: #fff; }
+html body .ft-tiles-grid h3 .ft-tile-icon svg { width: 24px; height: 24px; margin: 0; }
+html body .ft-tiles-grid h3 { align-items: flex-start; }
+html body .ft-tiles-grid h3 .ft-tile-icon { align-self: flex-start; margin-block-start: 1px; }

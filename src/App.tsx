@@ -807,8 +807,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   }
   /** Groups without a screen: a grid of tiles, each with its icon, title and one line */
   const TILE_GROUPS = [
-    { id: "more", title: "grpMoreTitle", body: "grpMoreBody", items: [["fForums", "hash"], ["fStickers", "sparkle"], ["fScheduled", "bolt"], ["fSoundboard", "music"], ["fStage", "headphones"], ["fBackgrounds", "image"]] },
-    { id: "safe", title: "grpSafeTitle", body: "grpSafeBody", items: [["fE2ee", "shield"], ["fAtRest", "seal"], ["fPasskeys", "check"], ["fInbox", "users"], ["fPrivate", "moon"], ["fNoAds", "globe"]] },
+    { id: "more", title: "grpMoreTitle", body: "grpMoreBody", items: [["fForums", "threads"], ["fStickers", "sticker"], ["fScheduled", "schedule"], ["fSoundboard", "volume"], ["fStage", "mic"], ["fBackgrounds", "camera"]] },
+    { id: "safe", title: "grpSafeTitle", body: "grpSafeBody", items: [["fE2ee", "lock"], ["fAtRest", "dbLock"], ["fPasskeys", "fingerprint"], ["fInbox", "inbox"], ["fPrivate", "userLock"], ["fNoAds", "viewOff"]] },
   ] as const;
   function TileGroups() {
     return (
@@ -823,8 +823,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <For each={group.items}>
                 {([key, icon]) => (
                   <li>
-                    <span class="ft-tile-icon"><Icon name={icon} /></span>
-                    <h3>{t(key)}</h3>
+                    <h3><span class="ft-tile-icon"><Icon name={icon} /></span>{t(key)}</h3>
                     <p>{t(`${key}Body` as Label)}</p>
                   </li>
                 )}
