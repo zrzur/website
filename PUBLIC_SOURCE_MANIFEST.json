@@ -178,20 +178,20 @@
     },
     {
       "path": "public/assets/art/selfhost-box.svg",
-      "sha256": "08749ba653f1a786f3e2cce967051549f303f09db6fe994d7f011f0dbb79e285",
-      "bytes": 7487,
+      "sha256": "67cf69106507393d281126e34dd4238cd38ff7358d4026f13da85b908ec0e75e",
+      "bytes": 11729,
       "category": "reviewed-product-asset"
     },
     {
       "path": "public/assets/art/selfhost-devices.svg",
-      "sha256": "3f63240fb23f225b4a8af5d6aa541bd074aac4dd317379e8588f1be0e6a293e0",
-      "bytes": 10249,
+      "sha256": "fbfe515948d86ad76c100f36f3106742f77cc203df5230f2d623b2008457d2d1",
+      "bytes": 14475,
       "category": "reviewed-product-asset"
     },
     {
       "path": "public/assets/art/support-heart.svg",
-      "sha256": "e9050073ad9ccd6506efc73daa966e76561362918ee0027a0a395f4ad6a47286",
-      "bytes": 7455,
+      "sha256": "84369edddcae0514750f6d9a055bb4cf10e333033ea28d94a57d005ba2f7a38b",
+      "bytes": 11698,
       "category": "reviewed-product-asset"
     },
     {
@@ -1690,8 +1690,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "675e0f23d1768e62414028b5b34da149f4a943e8b2e3082f4f943bb66ccfb149",
-      "bytes": 83816,
+      "sha256": "e9623fb3c969e3007c7659ddd19d09e7a9d752f913171fee43a4d247f8dc2fbf",
+      "bytes": 85812,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2020,8 +2020,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "c90cc42cc9e42234959c62e9e5b840cdf418423784e7011b1eda0555d65966b6",
-      "bytes": 186385,
+      "sha256": "0b94765ddb6297e2126576585e26ca4bafdba16dd4b1330ab24ad47d1068915d",
+      "bytes": 191489,
       "category": "product-source-or-build-manifest"
     },
     {
