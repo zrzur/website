@@ -2,7 +2,7 @@
 title: Voice chat and screen sharing for your community
 summary: Voice channels you drop into, screen sharing with sound, stage channels, a soundboard with 115 sounds and clear microphone settings.
 date: 2026-11-13
-cover: /blog/voice-chat-screen-sharing/cover.jpg
+cover: /blog/voice-chat-screen-sharing/cover-en.jpg
 tags: voice chat, screen sharing, soundboard, community
 ---
 Text is good for keeping things. Voice is where a community comes alive: a late game night, a study group, a friend who wants to show you something on their screen. In Zrzur, all of this is open to everyone. This post explains how voice works, what you can set up, and what each setting does.

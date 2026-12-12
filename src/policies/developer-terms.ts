@@ -108,7 +108,7 @@ export const developerTerms = revisedOn(REVISION_2026_11_30, doc({
             "حافظ على أمان البيانات، وأخبر المستخدمين المتأثرين وأخبرنا سريعًا بأي اختراق.",
           ),
           "أنت مسؤول عن الالتزام بقوانين حماية البيانات فيما يخص البيانات التي يعالجها تطبيقك، وتكون في الغالب متحكّمًا مستقلًا فيها، لا زرزور.",
-          "الصلاحيات المميّزة (محتوى الرسائل وقائمة الأعضاء وحالة الاتصال) مخصّصة للبوتات التي تحتاجها لميزة يستخدمها الناس. ولا يحتفظ بها البوت الموجود في أكثر من ١٠٠ سيرفر إلا بعد موافقتنا. وإذا كان بوتك يتلقّى التفاعلات عبر HTTP، فيجب أن يستخدم العنوان HTTPS، وأن يتحقق من توقيعنا في كل طلب، وأن تحفظ سرّ التوقيع كما تحفظ الرمز؛ وأخبرنا فورًا على security@zrzur.com إذا تسرّب.",
+          "الصلاحيات المميّزة (محتوى الرسائل وقائمة الأعضاء وحالة الاتصال) مخصّصة للبوتات التي تحتاجها لميزة يستخدمها الناس. ولا يحتفظ بها البوت الموجود في أكثر من 100 سيرفر إلا بعد موافقتنا. وإذا كان بوتك يتلقّى التفاعلات عبر HTTP، فيجب أن يستخدم العنوان HTTPS، وأن يتحقق من توقيعنا في كل طلب، وأن تحفظ سرّ التوقيع كما تحفظ الرمز؛ وأخبرنا فورًا على security@zrzur.com إذا تسرّب.",
         ),
         de: para(
           list(
@@ -209,7 +209,7 @@ export const developerTerms = revisedOn(REVISION_2026_11_30, doc({
       { en: "Verification", ar: "التحقّق", de: "Verifizierung" },
       {
         en: "Bots in more than 100 Servers must be verified. We may also ask a bot listed in Discover, or an app that requests sensitive scopes, to be verified. Verification means confirming who is responsible for the app, turning on two-factor authentication, and passing a short review of the app's purpose, permissions and privacy notice. We may ask for more information at any time.",
-        ar: "يجب توثيق البوتات الموجودة في أكثر من ١٠٠ سيرفر. وقد نطلب أيضًا توثيق البوت المُدرج في «اكتشف»، أو التطبيق الذي يطلب نطاقات حساسة. ويعني التوثيق تأكيد الجهة المسؤولة عن التطبيق، وتفعيل التحقق بخطوتين، واجتياز مراجعة قصيرة لغرض التطبيق وصلاحياته وإشعار الخصوصية الخاص به. وقد نطلب مزيدًا من المعلومات في أي وقت.",
+        ar: "يجب توثيق البوتات الموجودة في أكثر من 100 سيرفر. وقد نطلب أيضًا توثيق البوت المُدرج في «اكتشف»، أو التطبيق الذي يطلب نطاقات حساسة. ويعني التوثيق تأكيد الجهة المسؤولة عن التطبيق، وتفعيل التحقق بخطوتين، واجتياز مراجعة قصيرة لغرض التطبيق وصلاحياته وإشعار الخصوصية الخاص به. وقد نطلب مزيدًا من المعلومات في أي وقت.",
         de: "Bots in mehr als 100 Servern müssen verifiziert sein. Wir können auch einen in Entdecken gelisteten Bot oder eine App, die sensible Scopes anfordert, um eine Verifizierung bitten. Verifizierung bedeutet, zu bestätigen, wer für die App verantwortlich ist, die Zwei-Faktor-Authentifizierung zu aktivieren und eine kurze Prüfung von Zweck, Berechtigungen und Datenschutzerklärung der App zu bestehen. Wir können jederzeit weitere Informationen anfordern.",
       },
     ),

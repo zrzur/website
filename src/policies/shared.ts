@@ -37,7 +37,7 @@ export const POLICY_DATE = "2026-11-12";
 
 export const lastUpdated: Localized = {
   en: "Last updated: 12 November 2026",
-  ar: "آخر تحديث: ١٢ نوفمبر ٢٠٢٦",
+  ar: "آخر تحديث: 12 نوفمبر 2026",
   de: "Stand: 12. November 2026",
 };
 
@@ -59,7 +59,7 @@ export const REVISION_2026_11_13: Revision = {
   version: "2026-11-13",
   lastUpdated: {
     en: "Last updated: 13 November 2026",
-    ar: "آخر تحديث: ١٣ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 13 نوفمبر 2026",
     de: "Stand: 13. November 2026",
   },
 };
@@ -73,7 +73,7 @@ export const REVISION_2026_11_15: Revision = {
   version: "2026-11-15",
   lastUpdated: {
     en: "Last updated: 15 November 2026",
-    ar: "آخر تحديث: ١٥ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 15 نوفمبر 2026",
     de: "Stand: 15. November 2026",
   },
 };
@@ -83,7 +83,7 @@ export const REVISION_2026_11_21: Revision = {
   version: "2026-11-21",
   lastUpdated: {
     en: "Last updated: 21 November 2026",
-    ar: "آخر تحديث: ٢١ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 21 نوفمبر 2026",
     de: "Stand: 21. November 2026",
   },
 };
@@ -97,7 +97,7 @@ export const REVISION_2026_11_28: Revision = {
   version: "2026-11-28",
   lastUpdated: {
     en: "Last updated: 28 November 2026",
-    ar: "آخر تحديث: ٢٨ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 28 نوفمبر 2026",
     de: "Stand: 28. November 2026",
   },
 };
@@ -113,7 +113,7 @@ export const REVISION_2026_11_30: Revision = {
   version: "2026-11-30",
   lastUpdated: {
     en: "Last updated: 30 November 2026",
-    ar: "آخر تحديث: ٣٠ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 30 نوفمبر 2026",
     de: "Stand: 30. November 2026",
   },
 };
@@ -130,7 +130,7 @@ export const REVISION_2026_12_06: Revision = {
   version: "2026-12-06",
   lastUpdated: {
     en: "Last updated: 6 December 2026",
-    ar: "آخر تحديث: ٦ ديسمبر ٢٠٢٦",
+    ar: "آخر تحديث: 6 ديسمبر 2026",
     de: "Stand: 6. Dezember 2026",
   },
 };
@@ -149,7 +149,7 @@ export const REVISION_2026_12_07: Revision = {
   version: "2026-12-07",
   lastUpdated: {
     en: "Last updated: 7 December 2026",
-    ar: "آخر تحديث: ٧ ديسمبر ٢٠٢٦",
+    ar: "آخر تحديث: 7 ديسمبر 2026",
     de: "Stand: 7. Dezember 2026",
   },
 };

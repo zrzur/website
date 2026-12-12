@@ -22,7 +22,7 @@ export const paidServices = revisedOn(REVISION_2026_12_07, doc({
         ),
         ar: para(
           "استخدام زرزور مجاني ولا يمكن شراء أي شيء حاليًا. ويصف باقي هذه الصفحة كيف ستعمل الخدمات المدفوعة حين يُفتح الدفع؛ وسنحدّثها ونخبرك قبل أول عملية بيع.",
-          "الشراء متاح فقط لمن صرّح بأن عمره ١٨ عامًا فأكثر.",
+          "الشراء متاح فقط لمن صرّح بأن عمره 18 عامًا فأكثر.",
         ),
         de: para(
           "Zrzur ist kostenlos nutzbar, und es kann noch nichts gekauft werden. Der Rest dieser Seite beschreibt, wie kostenpflichtige Dienste funktionieren werden, sobald Zahlungen geöffnet sind; wir aktualisieren ihn und informieren dich vor dem ersten Verkauf.",
@@ -104,7 +104,7 @@ export const paidServices = revisedOn(REVISION_2026_12_07, doc({
             "بعد الإلغاء، تحتفظ بمزاياك حتى نهاية المدة التي دفعت ثمنها، ولا نخصم منك مجددًا.",
             "إذا فشل الدفع، نعيد المحاولة مدةً قصيرة، فإن استمر الفشل تنتهي المزايا.",
           ),
-          "إذا أردنا رفع سعر اشتراكك، فسنخبرك قبل ٣٠ يومًا على الأقل من التجديد التالي. ولا يسري السعر الجديد إلا من المدة التالية، ويمكنك الإلغاء قبل ذلك.",
+          "إذا أردنا رفع سعر اشتراكك، فسنخبرك قبل 30 يومًا على الأقل من التجديد التالي. ولا يسري السعر الجديد إلا من المدة التالية، ويمكنك الإلغاء قبل ذلك.",
         ),
         de: para(
           "Zrzur Plus und Federn sind Abonnements. Sie verlängern sich automatisch jeden Monat zu dem Preis, der beim Abschluss angezeigt wurde, bis du kündigst. Zrzur Plus gibt es außerdem für ein Jahr mit einer einmaligen Zahlung; dieser Tarif verlängert sich nicht.",
@@ -119,7 +119,7 @@ export const paidServices = revisedOn(REVISION_2026_12_07, doc({
     ),
     section(
       "withdrawal",
-      { en: "EU right of withdrawal (14 days)", ar: "حق الانسحاب في الاتحاد الأوروبي (١٤ يومًا)", de: "EU-Widerrufsrecht (14 Tage)" },
+      { en: "EU right of withdrawal (14 days)", ar: "حق الانسحاب في الاتحاد الأوروبي (14 يومًا)", de: "EU-Widerrufsrecht (14 Tage)" },
       {
         en: para(
           "If you are a consumer in the EU, you may withdraw from a purchase within 14 days of the contract, without giving a reason. To withdraw, use the withdrawal option in the app or send a clear statement to support@zrzur.com.",
@@ -132,14 +132,14 @@ export const paidServices = revisedOn(REVISION_2026_12_07, doc({
           "We refund within 14 days using the same payment method you used, at no cost to you.",
         ),
         ar: para(
-          "إذا كنت مستهلكًا في الاتحاد الأوروبي، فيحق لك الانسحاب من الشراء خلال ١٤ يومًا من إبرام العقد، دون ذكر سبب. وللانسحاب، استخدم خيار الانسحاب في التطبيق أو أرسل بيانًا واضحًا إلى support@zrzur.com.",
+          "إذا كنت مستهلكًا في الاتحاد الأوروبي، فيحق لك الانسحاب من الشراء خلال 14 يومًا من إبرام العقد، دون ذكر سبب. وللانسحاب، استخدم خيار الانسحاب في التطبيق أو أرسل بيانًا واضحًا إلى support@zrzur.com.",
           "تبدأ الخدمات المدفوعة فورًا. وعند الدفع نطلب منك تأكيد رغبتك في بدء الخدمة خلال مدة الأيام الأربعة عشر، والإقرار بأنك تفقد حقك في الانسحاب متى قُدّمت الخدمة كاملةً. فإذا انسحبت بعد ذلك:",
           list(
             "«زرزور بلس» و«الريش»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن الأيام التي استخدمتها.",
             "الترويج في «اكتشف»: نردّ ما دفعته مخصومًا منه مبلغ منصف عن المدة التي رُوّجت فيها قائمتك.",
             "ينتهي حقك في الانسحاب متى قُدّمت الخدمة كاملةً خلال الأيام الأربعة عشر.",
           ),
-          "نردّ المبلغ خلال ١٤ يومًا بوسيلة الدفع نفسها التي استخدمتها، ودون أي تكلفة عليك.",
+          "نردّ المبلغ خلال 14 يومًا بوسيلة الدفع نفسها التي استخدمتها، ودون أي تكلفة عليك.",
         ),
         de: para(
           "Wenn du Verbraucher in der EU bist, kannst du einen Kauf innerhalb von 14 Tagen ab Vertragsschluss ohne Angabe von Gründen widerrufen. Für den Widerruf nutzt du die Widerrufsoption in der App oder sendest eine eindeutige Erklärung an support@zrzur.com.",
@@ -245,7 +245,7 @@ export const paidServices = revisedOn(REVISION_2026_12_07, doc({
           "Gifts must not be sold or offered as prizes in exchange for money.",
         ),
         ar: list(
-          "يمكنك إهداء «زرزور بلس» لمدة شهر أو ثلاثة أشهر أو ١٢ شهرًا لشخص آخر على زرزور.",
+          "يمكنك إهداء «زرزور بلس» لمدة شهر أو ثلاثة أشهر أو 12 شهرًا لشخص آخر على زرزور.",
           "ويبدأ لديه فور تأكيد الدفع، ويرى من أهداها والملاحظة التي كتبتها.",
           "ولا يمكن ردّ الهدية بعد بدئها إلا بموجب حقك في الانسحاب المذكور أعلاه.",
           "ولا يجوز بيع الهدايا ولا تقديمها جوائز مقابل المال.",

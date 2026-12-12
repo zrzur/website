@@ -2,14 +2,14 @@
 title: Keep your server safe: AutoMod, slow mode and pauses
 summary: Roles, AutoMod filters, slow mode, timeouts, bans, the audit log and pauses for raids. A practical guide to moderating a community on Zrzur.
 date: 2026-11-13
-cover: /blog/moderate-your-server/cover.jpg
+cover: /blog/moderate-your-server/cover-en.jpg
 tags: moderation, AutoMod, community safety, server moderation, anti-spam
 ---
 A community grows best when people feel safe in it. That does not need a large moderation team: it needs good tools, set up once, that do the boring part for you. This guide walks through the moderation tools in Zrzur, from roles to emergency pauses, and how to set each one up.
 
 ## Start with roles and permissions
 
-Every safe server starts with **roles**. A role is a group of permissions: who can read a channel, who can write, who can delete messages, who can time out or ban. A server can have up to **200 roles**, and permissions can be set for the whole server or changed for **each channel** on its own.
+Every safe server starts with **roles**. A role is a group of permissions: who can read a channel, who can write, who can delete messages, who can time out or ban. A server can have up to **250 roles**, and permissions can be set for the whole server or changed for **each channel** on its own.
 
 A simple setup that works for most communities:
 

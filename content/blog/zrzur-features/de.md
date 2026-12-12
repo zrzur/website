@@ -2,7 +2,7 @@
 title: Zrzur: warum wir es bauen und was es alles kann
 summary: Wir haben ein Open-Source-Chatprojekt neu gestaltet und viel ergänzt. Hier steht, warum wir Zrzur bauen und was es heute alles kann.
 date: 2026-11-12
-cover: /blog/zrzur-features/cover.jpg
+cover: /blog/zrzur-features/cover-de.jpg
 tags: Discord-Alternative, Open Source, Server, Sprachchat
 ---
 Zrzur ist ein Ort, an dem sich Freunde und Communitys treffen: Server mit Text- und Sprachkanälen, Bildschirmfreigabe, Rollen und Berechtigungen, im Browser und unter Windows, macOS und Linux. In diesem Beitrag erklären wir, warum wir es bauen, und zeigen dir alles, was es heute kann.
@@ -78,7 +78,7 @@ Entwicklerinnen und Entwickler können **Bots und Apps** für Zrzur bauen. Ein v
 - Der **Streamer-Modus** verbirgt deine persönlichen Daten, während du streamst.
 - **Bewegung reduzieren** für alle, die weniger Animation mögen.
 - **Daten sparen**: Auf diesem Gerät laden GIFs und Videos erst, wenn du sie antippst, und animierte Emoji bleiben still.
-- **Arabisch, Englisch und Deutsch** prüfen wir Zeile für Zeile, Arabisch vollständig von rechts nach links, und die App gibt es in vielen weiteren Sprachen.
+- **Sieben Sprachen**, Arabisch, Englisch, Deutsch, Französisch, Spanisch, Russisch und Chinesisch, prüfen wir Zeile für Zeile, Arabisch vollständig von rechts nach links.
 
 ## Dein Konto, deine Daten
 
@@ -93,4 +93,4 @@ Zrzur läuft in jedem aktuellen Browser, am Computer oder auf dem Handy. Für de
 
 ## Offen, und es bleibt offen
 
-Zrzur steht am Anfang, und in diesem Blog erzählen wir dir, was wir bauen und warum. [Öffne Zrzur](https://app.zrzur.com), erstelle einen Server für deine Freunde und sag uns, was fehlt.
+Zrzur ist noch jung, und in diesem Blog erzählen wir dir, was wir bauen und warum. [Öffne Zrzur](https://app.zrzur.com), erstelle einen Server für deine Freunde und sag uns, was fehlt.

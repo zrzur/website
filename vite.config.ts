@@ -25,6 +25,8 @@ export const releaseInfo = readReleaseInfo({ dir: here, releaseFile: `${here}pac
 export const noticeExtras = [
   { name: 'Hugeicons (free, stroke rounded)', dir: assets, files: ['Hugeicons-LICENSE.md'], license: 'MIT', source: 'https://hugeicons.com' },
   { name: 'IBM Plex Sans Arabic (font)', dir: assets, files: ['Plex-Arabic-LICENSE.txt'], license: 'OFL-1.1', source: 'https://github.com/IBM/plex' },
+  { name: 'Simple Icons (Apple, Android, Linux marks)', dir: assets, files: ['SimpleIcons-LICENSE.md'], license: 'CC0-1.0', source: 'https://simpleicons.org' },
+  { name: 'Alexandria (font, headings)', dir: assets, files: ['Alexandria-LICENSE.txt'], license: 'OFL-1.1', source: 'https://github.com/Gue3bara/Alexandria' },
   { name: 'IBM Plex Sans (font, Latin and Cyrillic)', dir: assets, files: ['Plex-Latin-LICENSE.txt'], license: 'OFL-1.1', source: 'https://github.com/IBM/plex' },
 ];
 

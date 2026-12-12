@@ -75,7 +75,7 @@ export function parsePost(source: string, where = "post"): PostFile {
   const meta: Record<string, string> = {};
   for (const line of head[1].split("\n")) {
     const at = line.indexOf(":");
-    if (at > 0) meta[line.slice(0, at).trim()] = line.slice(at + 1).trim();
+    if (at > 0) meta[line.slice(0, at).trim()] = line.slice(at + 1).trim().replace(/^"(.*)"$/, "$1");
   }
   for (const field of FIELDS) if (!meta[field]) throw new Error(`${where}: "${field}" is missing in the header`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${where}: date must look like 2026-11-08`);

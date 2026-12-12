@@ -1,122 +1,124 @@
 ---
-title: Zrzur from A to Z: the idea and every feature
-summary: What Zrzur is, why it looks familiar, and every feature of Zrzur 26.3.3, from servers and voice to events, moderation, bots and the Arabic experience.
-date: 2026-11-20
-cover: /blog/everything-in-zrzur/cover.jpg
-tags: Zrzur 26.3.3, features, guide, Discord alternative, open source
+title: "Zrzur from A to Z: what it is and every feature, explained"
+summary: What Zrzur is, why it exists and every feature of Zrzur 26.5, from servers, voice and tournaments to encrypted messages, bots and self-hosting, each with its own guide.
+date: 2026-12-12
+cover: /blog/everything-in-zrzur/cover-en.jpg
+tags: Zrzur features, what is Zrzur, Zrzur guide, Discord alternative, open source chat app
 ---
-Zrzur (زرزور, Arabic for starling) is a place where friends and communities talk: in text, by voice and on a shared screen. This guide explains the idea behind it and then walks through everything you can do in it, one part at a time.
+Zrzur (زرزور, Arabic for starling) is an open-source group chat app where friends and communities talk in text, by voice and on a shared screen. This page explains every feature of Zrzur as of version 26.5, a few sentences each, with a link to the guide that covers it in depth. Read it top to bottom, or jump to the part you need.
 
-## The idea
+## What Zrzur is, and why it exists
 
-A starling never lives alone. It flies in huge flocks and talks to the others in many voices. Zrzur is built on the same idea: a home for groups of people, from three friends who play together to a large community with its own rules and events.
+A starling never lives alone: it flies in huge flocks and talks to the others in many voices. Zrzur is built on the same idea, a home for groups of people, from three friends who play together to a large community with its own rules and events.
 
 Three things guide how we build it:
 
-- **Familiar on purpose.** If you have used Discord, you already know your way around: servers along the side, channels next to them, the conversation in the middle. We kept that layout so that moving over does not mean learning a new app. We explain why in [our post about it](/blog/why-it-looks-familiar).
-- **Arabic from the ground up.** Every screen reads right to left in Arabic, in Modern Standard Arabic that we check line by line. English and German get the same care.
-- **Open source.** The code is public, so anyone can read it and check how Zrzur works.
+- **Familiar on purpose.** Servers along the side, channels next to them, the conversation in the middle. If you know Discord, you already know your way around; we explain why in [why it looks familiar](/blog/why-it-looks-familiar).
+- **Arabic first, among seven languages.** Every screen reads right to left in Arabic, checked line by line.
+- **Open and independent.** The code is public, there are no ads and no investors, and volunteers build it.
+
+The longer story is in [why Zrzur exists](/blog/why-zrzur), and a short introduction is in [what is Zrzur](/blog/what-is-zrzur). If a word like "server" or "role" is new to you, keep [Zrzur's words explained](/blog/zrzur-words-explained) open beside this page.
 
 ## Getting started
 
-Open [app.zrzur.com](https://app.zrzur.com/) in any current browser, on a computer or a phone, and create an account with your email address. If you prefer an app, the [download page](/download) has Zrzur for Windows, macOS and Linux. The same account works everywhere, and the app follows your device's language; you can change it at any time in the settings.
+Open [Zrzur in your browser](https://app.zrzur.com), create an account with your email address, and you are in. An invite link is all a new person needs: they open it, pick a name and join the server, then confirm their email afterwards. [Getting started with Zrzur](/blog/zrzur-getting-started) walks through the first steps.
 
-## Servers and channels
+Coming from Discord? Make a server template there, paste it into Zrzur, and you get a new server with the same channels, categories and roles. Zrzur never asks for your Discord password and copies no messages. [Moving from Discord](/blog/move-from-discord) explains each step.
 
-A server is the home of a group. Inside it, **channels** keep each topic in its place: one for announcements, one for chat, one for pictures. **Categories** group channels together, and you decide which roles can see each one.
+## Servers, channels and roles
 
-Every server can have a **lobby**: its front page, with the server's banner, a short welcome and the channels that matter most, so a newcomer knows where to start.
+A **server** is the home of a group. **Channels** keep each topic in its place, **categories** group them, and a **lobby** greets newcomers with the server's banner and its most important channels. Besides text and voice channels there are stage channels, forum channels and **tickets**, where a member opens a private conversation with the server's team. Servers can have up to 500 channels, 250 roles and 250 emoji.
 
-Besides text channels there are voice channels, stage channels for talks in front of an audience, and channels for **tickets**, where a member opens a private conversation with the server's team.
+**Roles** decide who reads, who writes and who manages, for the whole server or channel by channel. Newcomers can answer a few questions about their interests and get the matching roles at once. Read [how to set up a community server](/blog/set-up-community-server) and [roles and permissions](/blog/roles-and-permissions).
 
-## Messages
+A server can also take **applications**, for example to join its staff: managers build a form, reviewers vote and leave private notes, then accept or refuse. Accepted people get the roles the server chose. See [server applications](/blog/server-applications).
 
-Messages support formatting (bold, lists, code and more), replies, reactions and emoji, GIFs, pictures and files. You can **pin** important messages, **forward** a message to another channel or conversation, start a **thread** to discuss one message without filling the channel, and create **polls**.
+## Messages, forums and threads
 
-Search finds messages by their words, and "Jump to message" takes you straight to an old message and back to the present.
+Messages have formatting, replies, reactions, emoji, GIFs, **stickers**, polls and up to ten attachments. You can pin a message, forward it, save it for later, or ask Zrzur to **remind you** of it at a time you pick.
 
-## Saved messages and reminders
+- **Scheduled messages:** write now and send later.
+- **Silent messages:** send without waking anyone up.
+- **Forum channels:** longer topics as posts with their own replies, sorted by tags.
+- **Threads:** discuss one message without filling the channel. On a computer, threads, pins and search open beside the conversation.
 
-**Save** a message to come back to it later: saved messages stay in one list that only you see. Or choose **"Remind me"** in a message's menu, pick a time, and Zrzur brings the message back to you then.
-
-## Direct messages and friends
-
-Talk to one person, or to a small group, outside any server. Add people as **friends** to find them again quickly. Everything that works in channels, from files to reactions, works here too.
+**Direct messages** work with one person or a small group, outside any server, and you can pin the ones you use most. [Messages in Zrzur](/blog/messages-in-zrzur) covers all of it.
 
 ## Voice, screen sharing and stages
 
-**Voice channels are always open.** Click one to join, talk, and leave when you are done; nobody has to call anyone. From the call you can **share your screen** or a single window, to play together, show a design or explain a problem. Calls also work in direct messages.
+**Voice channels are always open:** click one to join, talk, and leave when you are done. From a call you can share your screen or a single window, or turn on your camera and **blur your background** or put a picture behind you. Every voice room has its own chat beside the call.
 
-For a clear voice there are **noise suppression** and **push to talk**, and on a server with a **soundboard** members can play short sounds into the call. If your connection gets weak, the call tells you, so you know why the sound is breaking up.
+For a clear voice there are noise suppression and push to talk. The **soundboard** plays short sounds into a call, your own or from a library of 115. A **stage** is for talks with an audience: a few people speak, and listeners ask to speak. Servers can also let members open a voice room of their own with one click.
 
-A **stage** is for talks with an audience: a few people speak, everyone else listens, and listeners can **ask to speak**.
+If you play, **Zrzur Voice** is a small voice-only app with your voice rooms, the room's chat and screen sharing, in about 15 MB of memory; [get it on GitHub](https://github.com/zrzur/voice/releases/latest). The full guide is [voice chat and screen sharing](/blog/voice-chat-screen-sharing).
 
-Server owners can also let members open a **voice room of their own** with one click, named after them, with its own controls for who may join.
+## Events and your calendar
 
-## Roles and permissions
+Plan a game night, a stream or a meeting as an **event** with a time, a place and a description. Members see what is coming in a list and a calendar and say whether they will be there. Home opens with **Your calendar**: your events, your tournaments and private entries only you can see. Read [events and the calendar](/blog/events-and-calendar).
 
-**Roles** decide who can do what: who reads a channel, who writes in it, who manages the server. Give a role its own colour, and set rules for a single channel when it needs them.
+## Tournaments, leagues and teams
 
-When newcomers join, they can answer a few questions about their **interests** and get the matching roles right away. They can skip it and change their answers later.
+Servers that play can run **tournaments** inside Zrzur: single or double elimination, leagues, or groups followed by a knockout. There are sign-ups, check-in, a live bracket, map bans, score reports with screenshots and referees, and results are posted in the server's channel. Since 26.5, **leagues** run in seasons with a table.
 
-## Moderation and safety
+Players form **teams** with a crest, a name and a tag that shows beside their name. Discover has tabs for tournaments and for teams that are recruiting. Everything is in [tournaments and teams](/blog/tournaments-and-teams).
 
-A community needs tools to stay pleasant, and Zrzur has them built in:
+## Moderation and safety for communities
 
-- **AutoMod** checks messages against the rules you set and stops the ones that break them.
-- **Slowmode** limits how often each member can post in a busy channel.
-- **Timeouts** silence a member for a while; bans remove them for good.
-- The **audit log** records who changed what in the server.
-- During a raid, **pause invites** or messages with one click.
+A community needs tools to stay pleasant, and they are built in: **AutoMod** stops messages that break your rules, **slowmode** calms a busy channel, **timeouts** silence a member for a while, bans remove them, and the **audit log** records who changed what. During a raid you can pause invites or messages with one click.
 
-Anyone can report a message or a member to the server's team, and illegal content to us through the [report form](/report).
+Anyone can report a message or a member to the server's team, and illegal content to us through the [report form](/report). Read [moderate your server](/blog/moderate-your-server).
 
-## Events
+## Discover: grow your community
 
-Plan something in your server: a game night, a stream or a meeting. An **event** has a time, a place (a voice channel or somewhere else) and a description. Members see what is coming in a list and a calendar, and can say whether they will be there.
+**Discover** lists public servers by topic, with search by name and tag. Server owners can ask to be listed, and every listing is reviewed first. Since 26.5, a server can have a **public page** that people read before they join. See [grow on Discover](/blog/grow-on-discover).
 
-## Discover
+## Privacy and security
 
-**Discover** lists public servers. Browse by topic, or search by name and tag, look at a server's page and join with one click. Server owners can ask for their server to be listed, and every listing is reviewed before it appears.
+Zrzur's privacy features, in short:
 
-## Bringing people in
+- **End-to-end encrypted direct messages and group chats.** Turn it on and only the people in the conversation can read it, not us. It uses MLS, an open standard. Messages in **server channels are not end-to-end encrypted**, so a community's moderators can read their own channels.
+- **Encryption at rest:** email addresses and uploaded files are stored encrypted, on servers in Frankfurt.
+- **Passkeys and two-step sign-in.** If your email or password is changed, the email we send has a "This wasn't me" link that undoes it.
+- **A quiet inbox:** likely spam goes to its own folder, message requests stay quiet until you accept them, and limits stop mass messages and spam friend requests.
+- **Sensitive media filter:** pictures that may be sensitive stay blurred until you choose to see them.
+- **Private profile:** others see only your plain picture, your name and your username.
 
-**Join by link:** an invite link is all a new person needs. They open it, choose a name and are in the server without leaving the page; they confirm their email afterwards.
+You can see where you are signed in, export your data or delete your account in the settings, and we don't show advertising based on profiling. The details are in [privacy and security in Zrzur](/blog/zrzur-privacy-security) and [private chat in the EU](/blog/private-chat-eu).
 
-**Import from Discord:** moving a community should not mean rebuilding it by hand. In Discord, make a server template; in Zrzur, paste its link or its text, and Zrzur creates a new server with the same channels, categories and roles. Zrzur never asks for your Discord password, nothing changes in Discord, and messages are not copied. Zrzur is not affiliated with Discord.
+## Make it yours
 
-## Your profile and your look
+Your **profile** has a banner, badges, your team tag and the accounts you link, such as Steam, Spotify, Xbox, PlayStation or Bluesky. Servers can give a role to people who linked an account (**linked roles**), and you can ask to join a friend's game from Zrzur. **Zrzur Designs** adds profile designs and frames for your picture.
 
-Your **profile** has a banner, your badges and the accounts you choose to link, such as Steam. **Zrzur Designs** offers profile designs and decorations, such as frames around your picture, and they show on your profile and next to your name.
+Pick one of eight dark themes or a light one, an accent colour, and keyboard shortcuts for almost everything. There is an **accessibility** page in the settings, **Save data** for slow connections, notes that follow you to every device, and tabs inside the app if you like them. See [make Zrzur yours](/blog/make-zrzur-yours).
 
-In the settings you choose a **dark or light theme** and an **accent colour**. Almost every action has a **keyboard shortcut**; press Ctrl+/ (Cmd+/ on a Mac) to see them all.
+## On every device
 
-## Save data
+Zrzur runs in any recent browser. The desktop app for Windows, macOS and Linux is a small download, and on Windows it has a game overlay that shows who is in your call. There is no phone app in the stores yet: you open Zrzur in your phone's browser and add it to your home screen, where it opens like an app. Get it from the [download page](/download), and read [Zrzur on every device](/blog/zrzur-on-every-device).
 
-On a slow or expensive connection, turn on **Save data** in the settings. Zrzur then loads smaller previews of pictures and uses less data for voice, so busy channels open with a fraction of the data. If your device asks apps to use less data, Zrzur offers to turn it on.
+## Seven languages, Arabic first
 
-## Bots and developers
+Zrzur speaks English, Arabic, German, French, Spanish, Russian and Simplified Chinese, and the app's texts are translated into all of them. Arabic is not an afterthought: layouts, tournament brackets and nameplates mirror right to left, and Arabic names read in their own direction. Read [an Arabic chat app](/blog/arabic-chat-app).
 
-Bots can welcome members, answer questions or post updates. **Webhooks** let another service post into a channel.
+## Bots, webhooks and the API
 
-To build your own bot, the developer portal at [developers.zrzur.com](https://developers.zrzur.com/) has guides, the full API reference and examples, and the official JavaScript SDK is on npm as `@zrzur/sdk`.
+Bots can welcome members, answer questions or post updates, with slash commands, buttons and forms. **Webhooks** let another service post into a channel. The [developer page](/developers) shows a working bot in fifteen lines with the [@zrzur/sdk package](https://www.npmjs.com/package/@zrzur/sdk). Start with [build a Zrzur bot](/blog/build-a-zrzur-bot), then read [the API and webhooks](/blog/zrzur-api-webhooks).
 
-## On your computer and your phone
+## Run your own Zrzur
 
-Zrzur runs in any current browser at [app.zrzur.com](https://app.zrzur.com/), laid out for a large screen or a phone. The desktop app for Windows, macOS and Linux is on the [download page](/download). It is not signed with a paid certificate yet, so your system shows a warning the first time you open it; the download page explains what to click and how to check the file.
+Zrzur is open source, so you can run it on your own Linux server with Docker Compose. The [self-hosting page](/selfhost) lists what you need and compares your own server with zrzur.com, and [self-host Zrzur](/blog/self-host-zrzur) is the step-by-step guide.
 
-## Privacy
+## Open source, and how to help
 
-Our [privacy policy](/legal/privacy) says exactly what Zrzur stores, where it is kept and for how long. You can **export your data** or delete your account from the settings.
+Zrzur is open source under the AGPL-3.0, with its code on [GitHub](https://github.com/zrzur). It is built on Stoat (formerly Revolt), and we keep its licences and the credit to its contributors. The [source page](/source) shows which version of each part is running.
 
-## Open source
+You can help by translating, reporting bugs, building bots or telling friends. Read [contribute to Zrzur](/blog/contribute-to-zrzur) and [support Zrzur](/blog/support-zrzur).
 
-Zrzur is open source under the AGPL-3.0, and its code is public on [GitHub](https://github.com/zrzur). It is built on Stoat (formerly Revolt), and we keep its licences and the credit to its contributors. The [source page](/source) shows exactly which version of each part is running.
+## What's new, and where to start
 
-## Where to start
+The newest release is described in [Zrzur 26.5](/blog/zrzur-26-5), and the [features page](/features) shows everything at a glance.
 
-1. Open [app.zrzur.com](https://app.zrzur.com/), or [download the app](/download).
+1. [Open Zrzur](https://app.zrzur.com), or [download the app](/download).
 2. Create your account and choose your language.
 3. Join a server through an invite link, find one in Discover, or create your own and invite your friends.
 
-If you have a question or an idea, write to us at [support@zrzur.com](mailto:support@zrzur.com).
+If something does not work as it should, [tell us](/legal/contact). Zrzur is built by volunteers, and every report helps.

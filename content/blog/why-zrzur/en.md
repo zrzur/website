@@ -2,7 +2,7 @@
 title: Why we are building Zrzur
 summary: We liked an open-source chat project, but not its design, and it lacked a lot. So we set out to build a real, professional alternative to Discord.
 date: 2026-11-08
-cover: /blog/why-zrzur/cover.jpg
+cover: /blog/why-zrzur/cover-en.jpg
 tags: open source, design, Discord alternative
 ---
 Zrzur is a place where friends and communities meet: servers with text and voice channels, screen sharing, roles and permissions, in your browser and on Windows, macOS and Linux. We want it to be a professional alternative to Discord that is open source.
@@ -23,4 +23,4 @@ We build on open source and we keep it that way: the AGPL licence and the credit
 
 ## What comes next
 
-Zrzur is at its beginning. This blog is where we explain what we build and why. Try it, and tell us what it is missing.
+Zrzur is young. This blog is where we explain what we build and why. Try it, and tell us what it is missing.

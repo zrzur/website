@@ -8,16 +8,25 @@ import { legalDocuments, legalGroups } from "./legal";
 import type { LegalDocument } from "./policies/shared";
 import { Murmur } from "./murmur";
 
-const MAIL = /([a-z]+@zrzur.com|zrzur@proton.me)/g;
+const MAIL = /^([a-z]+@zrzur\.com|zrzur@proton\.me)$/;
+/** addresses inside a policy: mail, a page of this site (zrzur.com/…), or an outside https link */
+const LINKS = /([a-z]+@zrzur\.com|zrzur@proton\.me|https:\/\/[^\s]+?(?=[.,;:)]?(?:\s|$))|(?<![\w.@/])zrzur\.com\/[a-z][a-z0-9\-\/]*[a-z0-9])/g;
 
-function ContactText(props: { text: string }) {
-  return <For each={props.text.split(MAIL)}>{(part) =>
-    /^([a-z]+@zrzur.com|zrzur@proton.me)$/.test(part) ? <a href={`mailto:${part}`} dir="ltr">{part}</a> : part
-  }</For>;
+function ContactText(props: { text: string; language?: Language }) {
+  return <For each={props.text.split(LINKS)}>{(part) => {
+    if (MAIL.test(part)) return <a href={`mailto:${part}`} dir="ltr">{part}</a>;
+    // a page of this site opens in the reader's language
+    if (part.startsWith("zrzur.com/"))
+      return <a href={localizedPath(part.slice(9), props.language ?? "en")} dir="ltr">{part}</a>;
+    // a long outside address shows only its site, never the whole string
+    if (part.startsWith("https://"))
+      return <a href={part} dir="ltr" target="_blank" rel="noopener noreferrer">{new URL(part).hostname}</a>;
+    return part;
+  }}</For>;
 }
 
 /** Renders a policy body: blank lines split blocks, "- " lines form a list. */
-function LegalBody(props: { text: string }) {
+function LegalBody(props: { text: string; language?: Language }) {
   const blocks = () =>
     props.text.split(/\n{2,}/).map((block) => {
       const lines = block.split("\n");
@@ -30,10 +39,10 @@ function LegalBody(props: { text: string }) {
       {(block) =>
         block.list ? (
           <ul>
-            <For each={block.list}>{(item) => <li><ContactText text={item} /></li>}</For>
+            <For each={block.list}>{(item) => <li><ContactText text={item} language={props.language} /></li>}</For>
           </ul>
         ) : (
-          <p><ContactText text={block.text!} /></p>
+          <p><ContactText text={block.text!} language={props.language} /></p>
         )
       }
     </For>
@@ -58,8 +67,8 @@ function arabicMinutes(n: number): string {
   if (n === 1) return "دقيقة واحدة";
   if (n === 2) return "دقيقتان";
   const rest = n % 100;
-  // the same Arabic-Indic digits as the date beside it
-  const shown = n.toLocaleString("ar-EG");
+  // Western digits, as everywhere on the site (Maher, 2026-12-12)
+  const shown = String(n);
   return rest >= 3 && rest <= 10 ? `${shown} دقائق` : `${shown} دقيقة`;
 }
 
@@ -236,7 +245,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
                     <span>{body(section.title)}</span>
                   </h2>
                   <div class="lg-text">
-                    <LegalBody text={body(section.body)} />
+                    <LegalBody text={body(section.body)} language={language()} />
                   </div>
                 </section>
               )}
@@ -287,7 +296,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
       <div class="lg-wrap lg-hub">
         <section class="lg-start" aria-labelledby="lg-start-title">
           <h2 id="lg-start-title" class="lg-kicker">{t("legalStartHere")}</h2>
-          <div class="lg-start-grid">
+          <div class="lg-start-grid" data-rise>
             <For each={start}>
               {(doc) => (
                 <a class="lg-start-card" href={href(`/legal/${doc.slug}`)}>
@@ -310,7 +319,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
             const docs = legalDocuments.filter((doc) => doc.group === group.id && !START_HERE.includes(doc.slug as never));
             return (
               <Show when={docs.length}>
-                <section class="lg-group">
+                <section class="lg-group" data-rise>
                   <h2 class="lg-kicker">{t(group.title)}</h2>
                   <ul class="lg-rows">
                     <For each={docs}>
@@ -330,7 +339,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
             );
           }}
         </For>
-        <section class="lg-help" aria-labelledby="lg-help-title">
+        <section class="lg-help" aria-labelledby="lg-help-title" data-rise>
           <h2 id="lg-help-title">{t("legalHelpTitle")}</h2>
           <div class="lg-help-grid">
             <a href={href("/report")}>

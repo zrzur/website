@@ -2,6 +2,7 @@
 title: "Zrzur 26.4.0: torneos, equipos, solicitudes y un nuevo aspecto"
 summary: Torneos con cuadros en directo, equipos con escudo y etiqueta, solicitudes, un calendario en Inicio, chat en cada sala de voz y una app de escritorio 50 veces más ligera.
 date: 2026-12-09
+cover: /blog/zrzur-26-4-0/cover-es.jpg
 tags: Zrzur 26.4.0, novedades, nuevas funciones, torneos, alternativa a Discord
 ---
 Zrzur 26.4.0 ya está aquí: en [app.zrzur.com](https://app.zrzur.com/), en la app de escritorio desde la [página de descarga](/download) y en el móvil desde el navegador. Es la versión más grande hasta ahora. Los servidores ya pueden organizar torneos, los jugadores pueden formar equipos, las comunidades pueden recibir solicitudes y toda la app tiene un aspecto más tranquilo y claro. Aquí tienes todo lo que ha cambiado y cómo funciona cada parte.

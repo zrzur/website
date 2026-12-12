@@ -2,7 +2,7 @@
 title: Zrzur: por qué lo creamos y todo lo que puede hacer
 summary: Tomamos un proyecto de chat de código abierto, rediseñamos cada pantalla y añadimos mucho más. Aquí está por qué creamos Zrzur, y todo lo que hace hoy.
 date: 2026-11-12
-cover: /blog/zrzur-features/cover.jpg
+cover: /blog/zrzur-features/cover-es.jpg
 tags: alternativa a Discord, código abierto, servidores, chat de voz
 ---
 Zrzur es un lugar donde se reúnen amigos y comunidades: servidores con canales de texto y de voz, pantalla compartida, roles y permisos, en tu navegador y en Windows, macOS y Linux. En este artículo te contamos por qué lo creamos y repasamos todo lo que puede hacer hoy.

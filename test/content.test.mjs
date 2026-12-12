@@ -75,7 +75,16 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   const app = await readFile(new URL("../src/App.tsx", import.meta.url), "utf8");
   assert(!app.includes("ScreenshotGallery"), "Image gallery must not return");
   // the only product <img> is the Slot component; blog posts show their own pictures
-  assert.equal((app.match(/<img\b(?![^>]*class="blog-)/g) ?? []).length, 1, "one product <img>, inside Slot");
+  // Our drawings of devices (owner, 2026-12-12: the support and self-hosting
+  // pages) are no app screens: one <img>, inside Art, from public/assets/art
+  // the brand page shows the logo itself (class br-mark), no app screen either
+  assert.equal((app.match(/<img\b(?![^>]*class="(?:blog-|art-figure"|br-mark"))/g) ?? []).length, 1, "one product <img>, inside Slot");
+  assert.equal((app.match(/<img class="art-figure" src=\{`\/assets\/art\//g) ?? []).length, 1, "one drawing <img>, inside Art");
+  for (const name of ["selfhost-box", "selfhost-devices", "support-heart"]) {
+    const art = await readFile(new URL(`../public/assets/art/${name}.svg`, import.meta.url), "utf8");
+    assert.match(art, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/, name);
+    assert.doesNotMatch(art, /<script|<image|href="http|\son[a-z]+=/i, `${name}: a drawing is plain vector, nothing loaded or run`);
+  }
   // the drawn call (owner, 2026-11-20) frames a real shot; no other drawn screens
   assert.doesNotMatch(app, /VoiceChannels|<Shot\b/, "no drawn app screens on the page");
   // the drawn call is gone (owner, 2026-11-30); voice waits for the owner's own call screenshots
@@ -201,6 +210,8 @@ test("all bundled fonts and approved marks exist", async () => {
     "plex-latin-wght.woff2",
     "plex-cyrillic-wght.woff2",
     "Plex-Arabic-LICENSE.txt",
+    "alexandria-arabic-wght.woff2",
+    "Alexandria-LICENSE.txt",
     "Plex-Latin-LICENSE.txt",
     "Upstream-AGPL-LICENSE.txt",
   ])
@@ -318,4 +329,38 @@ test("the IndexNow key file serves the key the publish step sends", async () => 
   for (const code of Object.values(SEARCH_VERIFICATION)) assert.match(code, /^[\w-]*$/);
   const workflow = await readFile(new URL("../.github/workflows/publish.yml", import.meta.url), "utf8");
   assert.match(workflow, /scripts\/indexnow\.mjs https:\/\/zrzur\.com/);
+});
+
+// 26.5 (owner, 2026-12-12): support, self-hosting and developer pages, in
+// every language, in the sitemap; money support by links only (K20)
+test("the support, self-hosting and developer pages exist in every language", async () => {
+  const { sitePaths } = await import("../scripts/route-manifest.mjs");
+  const paths = sitePaths();
+  const sitemap = await readFile(new URL("../public/sitemap.xml", import.meta.url), "utf8");
+  for (const path of ["/support", "/selfhost", "/developers"]) {
+    assert(paths.includes(path), path);
+    for (const { code } of LOCALES) assert(sitemap.includes(`<loc>https://zrzur.com${code === "en" ? "" : `/${code}`}${path}</loc>`), `${code} ${path}`);
+  }
+  const prerender = await readFile(new URL("../scripts/prerender.mjs", import.meta.url), "utf8");
+  for (const key of ["seoSupportTitle", "seoSelfhostTitle", "seoDevelopersTitle"]) assert(prerender.includes(`t.${key}`), key);
+  const app = await readFile(new URL("../src/App.tsx", import.meta.url), "utf8");
+  for (const path of ["/support", "/selfhost", "/developers"]) assert(app.includes(`"${path}": "${path.slice(1)}"`), `route ${path}`);
+  // the self-hosting page names only what the self-hosted repository has: no one-line installer
+  const copy = JSON.stringify(packs);
+  assert.doesNotMatch(copy, /curl [^"]*\| *(ba)?sh|one-click install|single command/i);
+  // the support copy sells nothing yet
+  for (const { code } of LOCALES) assert.doesNotMatch(labels[code].spComingBody, /\d+ ?(€|\$|EUR|USD)/, code);
+});
+
+test("money support links: owner-set https addresses only, Ko-fi otherwise", async () => {
+  const { validateSupportUrl } = await import("../src/config.ts");
+  for (const value of [undefined, "", "  ", "http://ko-fi.com/zrzur", "https://user:pw@ko-fi.com/zrzur", "javascript:alert(1)", "https://127.0.0.1/give", "https://localhost/give", "https://stoat.chat/donate", "https://opencollective.revolt.chat", "not a url"])
+    assert.equal(validateSupportUrl(value), null, String(value));
+  assert.equal(validateSupportUrl("https://ko-fi.com/zrzur"), "https://ko-fi.com/zrzur");
+  assert.equal(validateSupportUrl(" https://github.com/sponsors/zrzur "), "https://github.com/sponsors/zrzur");
+  const app = await readFile(new URL("../src/App.tsx", import.meta.url), "utf8");
+  assert.match(app, /validateSupportUrl\(import\.meta\.env\.VITE_SUPPORT_URL\) \?\? KOFI_URL/);
+  const example = await readFile(new URL("../.env.example", import.meta.url), "utf8");
+  assert.match(example, /^VITE_SUPPORT_URL=$/m);
+  assert.match(example, /^VITE_SUPPORT_SPONSORS_URL=$/m);
 });

@@ -17,9 +17,13 @@ Key facts:
 - [Download](https://zrzur.com/download): the desktop app for Windows, macOS and Linux, or use it in the browser
 - [Guide](https://zrzur.com/guide): a short guide to finding your way around
 - [About the project](https://zrzur.com/project): where Zrzur comes from and how it is built
+- [Self-hosting](https://zrzur.com/selfhost): run your own Zrzur server with Docker Compose on Linux: requirements, ports, quick start, updates and backups, and how it compares with zrzur.com
+- [Developers](https://zrzur.com/developers): build bots with @zrzur/sdk (TypeScript, follows discord.js): slash commands, buttons, menus, forms, events and interactions over HTTP
+- [Support Zrzur](https://zrzur.com/support): why Zrzur has no ads and no investors, ways to help without money, and voluntary support by links
 
 ## Blog
 
+- [Zrzur 26.5: private messages, safer inboxes, stickers and more](https://zrzur.com/blog/zrzur-26-5)
 - [Zrzur 26.4.0: tournaments, teams, applications and a new look](https://zrzur.com/blog/zrzur-26-4-0)
 - [Looking for a Discord alternative? Here is everything Zrzur does](https://zrzur.com/blog/discord-alternative)
 - [Voice chat and screen sharing for your community](https://zrzur.com/blog/voice-chat-screen-sharing)
@@ -32,8 +36,9 @@ Key facts:
 
 ## Support
 
-Zrzur is an independent, non-commercial project with no investors and no advertising; its costs are paid by the team. Voluntary support is possible on Ko-fi (https://ko-fi.com/zrzur), once or monthly; it unlocks no features.
+Zrzur is an independent, non-commercial project with no investors and no advertising; its costs are paid by the team. Voluntary support is possible on Ko-fi (https://ko-fi.com/zrzur), once or monthly; it unlocks no features. A supporter wall and a numbered supporter pass are planned but not available yet.
 
+- [Ways to support Zrzur](https://zrzur.com/support)
 - [Who keeps Zrzur running, and how you can help](https://zrzur.com/blog/support-zrzur)
 
 ## Policies

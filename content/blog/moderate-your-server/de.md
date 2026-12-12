@@ -2,14 +2,14 @@
 title: Schütze deinen Server: AutoMod, Slowmode und Notfall-Pausen
 summary: Rollen, AutoMod-Filter, Slowmode, Timeouts, Sperren, das Protokoll und Pausen bei Raids. Ein praktischer Leitfaden für die Moderation auf Zrzur.
 date: 2026-11-13
-cover: /blog/moderate-your-server/cover.jpg
+cover: /blog/moderate-your-server/cover-de.jpg
 tags: Moderation, AutoMod, Community-Sicherheit, Server-Moderation, Anti-Spam
 ---
 Eine Community wächst am besten, wenn sich die Leute darin sicher fühlen. Dafür braucht es kein großes Moderationsteam, sondern gute Werkzeuge, die du einmal einrichtest und die dir den langweiligen Teil abnehmen. Dieser Leitfaden geht die Moderationswerkzeuge in Zrzur durch, von Rollen bis zu Notfall-Pausen, und zeigt, wie du jedes einrichtest.
 
 ## Fang mit Rollen und Berechtigungen an
 
-Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **200 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
+Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **250 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
 
 Eine einfache Aufteilung, die für die meisten Communitys passt:
 

@@ -2,7 +2,7 @@
 title: Warum wir Zrzur gebaut haben – und warum es wie Discord aussieht
 summary: Zrzur sieht mit Absicht vertraut aus, damit niemand eine neue App von Grund auf lernen muss. Hier erklären wir, warum, was wir bauen und für wen.
 date: 2026-11-20
-cover: /blog/why-it-looks-familiar/cover.jpg
+cover: /blog/why-it-looks-familiar/cover-de.jpg
 tags: warum Zrzur, Design, Arabisch, Open Source
 ---
 Seit wir mit der Arbeit an Zrzur begonnen haben, begleitet uns eine Frage: Warum muss man sich so anstrengen, nur um eine neue App auszuprobieren?
@@ -34,6 +34,15 @@ Gutes Design ist für uns nicht das, das fünf Minuten lang beeindruckt und dann
 Deshalb haben wir eine vertraute Bedienung beibehalten und unsere Kraft in das Erlebnis selbst gesteckt.
 
 Das heißt nicht, dass wir eine Kopie einer anderen Plattform bleiben wollen. Im Gegenteil: Zrzur soll seinen eigenen Charakter und seine eigene Identität haben. Wir wollen nur nicht das Einfache ändern, bloß um etwas zu ändern.
+
+## Wo liegt dann der Unterschied?
+
+Der erste Grund in einem Satz: Viele kennen diese Aufteilung schon, also gibt es bei Zrzur nichts Neues zu lernen. Der Unterschied liegt nicht darin, wo die Knöpfe sind. Er liegt darin, wer die App betreibt und was sie mit deinen Daten macht.
+
+- Zrzur ist Open Source. Der Code ist öffentlich auf [GitHub](https://github.com/zrzur), jeder kann ihn lesen und prüfen.
+- Freiwillige bauen es, ohne Werbung und ohne Investoren. Wir zeigen keine Werbung und verkaufen keine Daten über dich.
+- Direktnachrichten und Gruppenchats können Ende-zu-Ende-verschlüsselt sein, sodass nur die Menschen darin sie lesen können.
+- Wenn du gar nicht von uns abhängen willst, kannst du [Zrzur selbst betreiben](/de/selfhost), auf einem eigenen Rechner.
 
 ## Und was ist Zrzur eigentlich?
 

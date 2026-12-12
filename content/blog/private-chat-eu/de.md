@@ -2,7 +2,7 @@
 title: Chat aus der EU: was Zrzur speichert und wie lange
 summary: Wo die Server von Zrzur stehen, welche Firmen helfen, was verschlüsselt ist und was nicht, wie lange wir Daten speichern und wie du sie löschst.
 date: 2026-11-13
-cover: /blog/private-chat-eu/cover.jpg
+cover: /blog/private-chat-eu/cover-de.jpg
 tags: Datenschutz, DSGVO, Chat-App EU, Datensicherheit
 ---
 Wenn du eine Chat-App für deine Freunde oder deine Community auswählst, wählst du auch, wer deine Nachrichten aufbewahrt. Wir finden, das solltest du in einer Minute beantworten können, nicht nach vierzig Seiten. Dieser Beitrag gibt die kurzen Antworten: wo Zrzur läuft, wer uns hilft, was wir speichern, wie lange und was du tun kannst. Alle Einzelheiten stehen in unserer [Datenschutzerklärung](/de/legal/privacy).
@@ -31,7 +31,7 @@ Zahlungen sind in Zrzur nicht freigeschaltet, deshalb erhält kein Zahlungsdiens
 - Passwörter werden nur als **Hash** gespeichert, nie im Klartext.
 - Die **Anmeldung in zwei Schritten** steht allen offen, die sie möchten.
 
-In einem Punkt wollen wir deutlich sein: Nachrichten sind **nicht Ende-zu-Ende-verschlüsselt**. Sie liegen auf unseren Servern, damit du sie auf jedem Gerät lesen kannst.
+Wir wollen deutlich sagen, was wie geschützt ist. Nachrichten in **Server-Kanälen sind nicht Ende-zu-Ende-verschlüsselt**: Sie liegen auf unseren Servern, damit du sie auf jedem Gerät lesen kannst und die Moderation einer Community ihre eigenen Kanäle lesen kann. **Direktnachrichten und Gruppenchats können seit Zrzur 26.5 Ende-zu-Ende-verschlüsselt sein**: Schalte es ein, dann können nur die Menschen im Gespräch sie lesen, nicht wir. E-Mail-Adressen und hochgeladene Dateien speichern wir auf unseren Servern außerdem verschlüsselt.
 
 ## Was wir über dich speichern und wie lange
 

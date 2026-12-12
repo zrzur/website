@@ -23,7 +23,7 @@ const terms = doc({
       { en: "What these terms cover", ar: "ما تشمله هذه الشروط", de: "Was diese Bedingungen umfassen" },
       {
         en: "These terms apply when you submit a community item to Zrzur or take part in the Creator Program. They add to the Terms of Service and the Community Guidelines. You must accept them in the app before your first submission. Creator access is for adults: you must have declared an age of 18 or over, otherwise you cannot get access or publish.",
-        ar: "تسري هذه الشروط عندما تقدّم عنصرًا من عناصر المجتمع إلى زرزور أو تشارك في برنامج المبدعين. وهي إضافة إلى شروط الخدمة وإرشادات المجتمع، ويجب أن تقبلها داخل التطبيق قبل تقديمك الأول. وصفة المبدع للبالغين فقط: يجب أن تكون قد صرّحت بأن عمرك ١٨ عامًا أو أكثر، وإلا فلا يمكنك الحصول عليها ولا النشر.",
+        ar: "تسري هذه الشروط عندما تقدّم عنصرًا من عناصر المجتمع إلى زرزور أو تشارك في برنامج المبدعين. وهي إضافة إلى شروط الخدمة وإرشادات المجتمع، ويجب أن تقبلها داخل التطبيق قبل تقديمك الأول. وصفة المبدع للبالغين فقط: يجب أن تكون قد صرّحت بأن عمرك 18 عامًا أو أكثر، وإلا فلا يمكنك الحصول عليها ولا النشر.",
         de: "Diese Bedingungen gelten, wenn du ein Community-Element bei Zrzur einreichst oder am Creator-Programm teilnimmst. Sie ergänzen die Nutzungsbedingungen und die Community-Richtlinien. Du musst sie in der App annehmen, bevor du zum ersten Mal etwas einreichst. Der Creator-Zugang ist Erwachsenen vorbehalten: Du musst ein Alter von mindestens 18 Jahren angegeben haben, sonst kannst du keinen Zugang erhalten und nichts veröffentlichen.",
       },
     ),
@@ -71,7 +71,7 @@ const terms = doc({
       { en: "Content rules", ar: "قواعد المحتوى", de: "Inhaltsregeln" },
       {
         en: "Community items are visible to everyone, so they must be suitable for everyone who uses Zrzur, including people aged 16 and 17. No sexual content, gore, hate symbols, election or campaign material (nothing that promotes or attacks a political party, candidate, government or side in a vote, including party names, logos, slogans and symbols), scams, hidden messages or anything else that breaks the Community Guidelines. Items must not imitate Zrzur badges, staff marks, verification marks or safety labels.",
-        ar: "عناصر المجتمع ظاهرة للجميع، لذا يجب أن تناسب كل من يستخدم زرزور، ومنهم من تبلغ أعمارهم ١٦ أو ١٧ عامًا. فلا محتوى جنسيًا، ولا مشاهد دموية، ولا رموز كراهية، ولا مواد انتخابية أو دعائية لحملة (أي شيء يروّج لحزب سياسي أو مرشح أو حكومة أو طرف في تصويت أو يهاجمه، ومن ذلك أسماء الأحزاب وشعاراتها المرسومة وعباراتها ورموزها)، ولا احتيال، ولا رسائل مخفية، ولا أي شيء يخالف إرشادات المجتمع. ولا يجوز أن تقلّد العناصرُ شاراتِ زرزور أو علامات فريقه أو علامات التوثيق أو وسوم السلامة.",
+        ar: "عناصر المجتمع ظاهرة للجميع، لذا يجب أن تناسب كل من يستخدم زرزور، ومنهم من تبلغ أعمارهم 16 أو 17 عامًا. فلا محتوى جنسيًا، ولا مشاهد دموية، ولا رموز كراهية، ولا مواد انتخابية أو دعائية لحملة (أي شيء يروّج لحزب سياسي أو مرشح أو حكومة أو طرف في تصويت أو يهاجمه، ومن ذلك أسماء الأحزاب وشعاراتها المرسومة وعباراتها ورموزها)، ولا احتيال، ولا رسائل مخفية، ولا أي شيء يخالف إرشادات المجتمع. ولا يجوز أن تقلّد العناصرُ شاراتِ زرزور أو علامات فريقه أو علامات التوثيق أو وسوم السلامة.",
         de: "Community-Elemente sind für alle sichtbar und müssen daher für alle geeignet sein, die Zrzur nutzen, auch für Personen von 16 und 17 Jahren. Keine sexuellen Inhalte, keine Gewaltdarstellungen, keine Hasssymbole, kein Wahl- oder Wahlkampfmaterial (nichts, was für oder gegen eine politische Partei, eine Kandidatin oder einen Kandidaten, eine Regierung oder eine Seite in einer Abstimmung wirbt, einschließlich Parteinamen, Logos, Slogans und Symbolen), kein Betrug, keine versteckten Botschaften und nichts anderes, das gegen die Community-Richtlinien verstößt. Elemente dürfen keine Zrzur-Abzeichen, Team-Kennzeichen, Verifizierungszeichen oder Sicherheitshinweise nachahmen.",
       },
     ),
@@ -90,7 +90,7 @@ const terms = doc({
         ar: list(
           "يُمنع الوميض والتذبذب الضوئي في جميع العناصر.",
           "يُرفض المؤثر، أو الزينة أو لوحة الاسم المتحركة، إذا ومض أكثر من ثلاث مرات في الثانية، أو لم يجتز فحصنا الآلي.",
-          "تُعرض المؤثرات مرة واحدة. وتعتمد أطول مدة للمؤثر على رتبتك: حتى ٨ ثوانٍ لرتبة «مصمم»، وحتى ١٥ ثانية لرتبة «مصمم متميز». وتُرفض الملفات المضبوطة على التكرار.",
+          "تُعرض المؤثرات مرة واحدة. وتعتمد أطول مدة للمؤثر على رتبتك: حتى 8 ثوانٍ لرتبة «مصمم»، وحتى 15 ثانية لرتبة «مصمم متميز». وتُرفض الملفات المضبوطة على التكرار.",
           "لا صوت في المؤثرات، وخلفيتها شفافة، ويجب أن يبقى الملف الشخصي تحتها مقروءًا.",
           "يُمنع ظهور أشخاص حقيقيين في المؤثرات، ولو بموافقتهم.",
           "يمكنك رفع زينة أو لوحة اسم أو مؤثر بصيغة WebM، فنحوّله إلى صورة متحركة ونزيل منه الصوت. ولا نحتفظ بملف WebM، وتجري الفحوص على الصورة الناتجة.",
@@ -118,7 +118,7 @@ const terms = doc({
         ar: para(
           "تحتفظ بحقوق النشر في عملك. وبتقديمك عنصرًا، تمنح زرزور ترخيصًا عالميًا وغير حصري ودون مقابل لاستضافته ونسخه وعرضه وتوزيعه في تطبيقات زرزور وموقعه، وتكييفه تقنيًا (مثل تغيير الحجم أو الضغط أو تحويل الصيغة)، وعرضه في ترويج زرزور للعنصر أو لبرنامج المبدعين، مع ذكر اسمك كمبدع حيثما أمكن.",
           "يجوز للمستخدمين الذين يحصلون على عنصرك استخدامه في زرزور ما دام متاحًا لهم.",
-          "يمكنك سحب عنصرك في أي وقت، فيختفي فورًا من التصاميم وممن يستخدمونه. ونحتفظ بالملف مع حسابك لتتمكّن من نشره مجددًا، إلى أن تحذف العنصر أو يُمحى حسابك؛ وقد تبقى نسخ منه في النسخ الاحتياطية مدة تصل إلى ٣٠ يومًا.",
+          "يمكنك سحب عنصرك في أي وقت، فيختفي فورًا من التصاميم وممن يستخدمونه. ونحتفظ بالملف مع حسابك لتتمكّن من نشره مجددًا، إلى أن تحذف العنصر أو يُمحى حسابك؛ وقد تبقى نسخ منه في النسخ الاحتياطية مدة تصل إلى 30 يومًا.",
           "عند محو حسابك تُحذف معه جميع عناصرك، ومنها المنشورة، وتُزال ممن يستخدمونها.",
         ),
         de: para(

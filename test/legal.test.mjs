@@ -78,27 +78,27 @@ test("no policy shows a draft banner, a lawyer note or a placeholder (owner, 202
     const revised13 = REVISED_15.includes(doc.slug);
     if (REVISED_07.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 7 December 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٧ ديسمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 7 ديسمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 7. Dezember 2026", doc.slug);
     } else if (REVISED_06.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 6 December 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٦ ديسمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 6 ديسمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 6. Dezember 2026", doc.slug);
     } else if (DATED_30.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 30 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٣٠ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 30 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 30. November 2026", doc.slug);
     } else if (REVISED_28.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 28 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٢٨ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 28 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 28. November 2026", doc.slug);
     } else if (REVISED_21.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 21 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٢١ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 21 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 21. November 2026", doc.slug);
     } else {
       assert.equal(doc.lastUpdated.en, revised13 ? "Last updated: 15 November 2026" : "Last updated: 12 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, revised13 ? "آخر تحديث: ١٥ نوفمبر ٢٠٢٦" : "آخر تحديث: ١٢ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, revised13 ? "آخر تحديث: 15 نوفمبر 2026" : "آخر تحديث: 12 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, revised13 ? "Stand: 15. November 2026" : "Stand: 12. November 2026", doc.slug);
     }
     assert.deepEqual(doc.sources, []);
@@ -184,7 +184,7 @@ test("the Creator Terms say what the code does", () => {
   // the backend and the web app pin the same version (CREATOR_TERMS_VERSION)
   assert.equal(CREATOR_TERMS_VERSION, "2026-11-15");
   for (const lang of ["en", "ar"]) {
-    assert(!all("creator-terms", lang).includes(lang === "en" ? "aged 13" : "١٣"), lang);
+    assert(!all("creator-terms", lang).includes(lang === "en" ? "aged 13" : "13"), lang);
     assert(!all("creator-terms", lang).includes("[7]"), lang);
     for (const id of ["animated", "repeat", "public"])
       assert(body("creator-terms", id, lang)?.trim(), `${id} ${lang}`);
@@ -192,13 +192,13 @@ test("the Creator Terms say what the code does", () => {
   }
   assert(!all("creator-terms", "en").includes("Every item is reviewed before it is published"));
   assert(body("creator-terms", "content", "en").includes("aged 16 and 17"));
-  assert(body("creator-terms", "content", "ar").includes("١٦"));
+  assert(body("creator-terms", "content", "ar").includes("16"));
   assert(body("creator-terms", "review", "en").includes("automatic checks"));
   // 26.3.3: effects go live without a review; their length depends on the creator's rank
   // (backend DesignTier::limits: Creator 8 s, Super Creator 15 s), never one fixed "4 seconds"
   assert(!all("creator-terms", "en").includes("a reviewer must approve"));
   assert(body("creator-terms", "review", "en").includes("go live as soon as you publish them"));
-  for (const lang of ["en", "ar", "de"]) assert(!/\b4 (seconds|Sekunden)|٤ ثوان/.test(all("creator-terms", lang)), lang);
+  for (const lang of ["en", "ar", "de"]) assert(!/\b4 (seconds|Sekunden)|4 ثوان/.test(all("creator-terms", lang)), lang);
   assert.match(body("creator-terms", "animated", "en"), /8 seconds as a Creator and up to 15 seconds as a Super Creator/);
   assert(body("creator-terms", "public", "en").includes("Show my name on the public Designs site"));
 });
@@ -220,7 +220,7 @@ test("the Creator Terms are complete in German and match the English", () => {
 });
 
 test("the Creator Terms state the age of a creator and what erasure does", () => {
-  const scope = { en: "18", ar: "١٨", de: "18" };
+  const scope = { en: "18", ar: "18", de: "18" };
   const erased = { en: "account is erased", ar: "محو حسابك", de: "Konto gelöscht wird" };
   for (const lang of ["en", "ar", "de"]) {
     assert(body("creator-terms", "scope", lang).includes(scope[lang]), lang);
@@ -468,7 +468,7 @@ test("mature channels are closed for now and will open by stated age 18+, and ba
   for (const slug of ["terms", "privacy", "community-guidelines"]) {
     const text = JSON.stringify(policy(slug));
     assert.match(text, /18 or over/, slug);
-    assert.match(text, /١٨ عامًا فأكثر/, slug);
+    assert.match(text, /18 عامًا فأكثر/, slug);
     assert.match(text, /18 Jahre/, slug);
   }
   const badges = policy("privacy").sections.find((s) => s.id === "badge-applications");
@@ -487,7 +487,7 @@ test("26.4.0: the privacy policy covers voice room chat, polls, events, screen-s
   const stays = privacy.sections.find((s) => s.id === "retention").body;
   for (const lang of ["en", "ar", "de"]) {
     assert(staff.title[lang] && staff.body[lang], lang);
-    const latin = (text) => text.replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d));
+    const latin = (text) => text.replace(/[0-9]/g, (d) => "0123456789".indexOf(d));
     assert.match(latin(retention[lang]), /75/, `${lang} still kept 75 seconds`);
     assert.match(latin(retention[lang]), /5 (minutes|دقائق|Minuten)/, `${lang} handoff 5 minutes`);
     assert.match(data[lang], /Zrzur Voice/, lang);
@@ -495,4 +495,19 @@ test("26.4.0: the privacy policy covers voice room chat, polls, events, screen-s
     assert.match(latin(stays[lang]), /12/, lang);
   }
   assert.match(staff.body.en, /It never shows your password/);
+});
+
+test("Arabic uses Western digits on every page, legal texts included (Maher, 2026-12-12)", async () => {
+  const { readdirSync } = await import("node:fs");
+  const files = [
+    ...readdirSync(new URL("../src/policies/", import.meta.url)).map((f) => `../src/policies/${f}`),
+    "../src/legal-page.tsx",
+    "../src/locales/ar.ts",
+    ...readdirSync(new URL("../content/blog/", import.meta.url)).map((d) => `../content/blog/${d}/ar.md`),
+  ];
+  for (const file of files) {
+    const text = await readFile(new URL(file, import.meta.url), "utf8").catch(() => "");
+    assert(!/[٠-٩]/.test(text), file);
+  }
+  assert(!(await readFile(new URL("../src/legal-page.tsx", import.meta.url), "utf8")).includes("ar-EG"));
 });

@@ -2,7 +2,7 @@
 title: Chat hosted in the EU: what Zrzur keeps, and for how long
 summary: Where Zrzur's servers are, which companies help us, what is encrypted and what is not, how long we keep data, and how to download or delete it.
 date: 2026-11-13
-cover: /blog/private-chat-eu/cover.jpg
+cover: /blog/private-chat-eu/cover-en.jpg
 tags: privacy, GDPR, chat app EU, data protection
 ---
 When you pick a chat app for your friends or your community, you are also picking who holds your messages. We think you should be able to answer that in one minute, not after reading forty pages. This post gives the short answers: where Zrzur runs, who helps us, what we keep, for how long, and what you can do about it. The full details are in our [privacy policy](/legal/privacy).
@@ -31,7 +31,7 @@ Payments are not switched on in Zrzur, so no payment company receives anything f
 - Passwords are stored only as a **hash**, never in plain text.
 - **Two-step sign-in** is there for anyone who wants it.
 
-We want to be clear about one thing: messages are **not end-to-end encrypted**. They are stored on our servers so you can read them on every device.
+We want to be clear about what is protected how. Messages in **server channels are not end-to-end encrypted**: they are stored on our servers so you can read them on every device, and so a community's moderators can read their own channels. **Direct messages and group chats can be end-to-end encrypted** since Zrzur 26.5: turn it on and only the people in the conversation can read it, not us. On our servers, email addresses and uploaded files are also stored encrypted.
 
 ## What we keep about you, and for how long
 
