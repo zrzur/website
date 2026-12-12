@@ -4294,3 +4294,87 @@ html { scrollbar-width: none; }
 /* the header holds one more link (Support) since 26.5: between the phone
    menu and a wide screen, the links sit closer so every language fits */
 @media (max-width: 1040px) and (min-width: 901px) { .main-nav { gap: 16px; } }
+
+/* 26.5 boxes: one card style for the home page and the explainer pages.
+   A raised card with a soft top light, an icon chip in the app's pink, and a
+   lift on hover; tables became two cards side by side, code sits in a window. */
+.xp-card, .hp-ix-item, .xp-cmp, .xp-steps > li, .xp-panel {
+  position: relative;
+  border: 1px solid var(--z-border);
+  border-radius: 18px;
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.035), transparent 42%),
+    var(--z-nav);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 10px 30px rgb(0 0 0 / 0.18);
+}
+:root[data-theme="light"] .xp-card, :root[data-theme="light"] .hp-ix-item, :root[data-theme="light"] .xp-cmp,
+:root[data-theme="light"] .xp-steps > li, :root[data-theme="light"] .xp-panel {
+  background: var(--z-raised);
+  box-shadow: 0 1px 2px rgb(23 25 37 / 0.06), 0 10px 28px rgb(23 25 37 / 0.06);
+}
+.xp-card, .hp-ix-item { transition: border-color 160ms, transform 200ms var(--ease), box-shadow 200ms var(--ease); }
+.xp-card:hover, .hp-ix-item:hover { border-color: var(--z-border-strong); transform: translateY(-3px); }
+.xp-card { gap: 10px; padding: 26px; }
+.xp-card h3 { font-size: 18px; line-height: 1.35; }
+.xp-card p { font-size: 15.5px; line-height: 1.7; }
+.xp-card-icon {
+  display: inline-grid; place-items: center; flex: none;
+  width: 44px; height: 44px; margin-block-end: 6px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, var(--z-action) 30%, transparent);
+  background: var(--z-action-soft);
+  color: var(--z-action-text);
+}
+.xp-card-icon svg { width: 22px; height: 22px; }
+
+/* the home page: six parts as six equal cards */
+.hp-ix-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px !important; border: 0 !important; }
+.hp-ix-item { display: flex; flex-direction: column; align-items: flex-start; padding: 26px !important; border-block-end: 1px solid var(--z-border) !important; }
+.hp-ix-item h3 { margin-block-end: 6px; font-size: 18px !important; }
+.hp .hp-ix-item p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--z-text-2); }
+@media (max-width: 1000px) { .hp-ix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* code in a small window: three dots, then the commands */
+.xp-term { width: 100%; max-width: 100%; overflow: hidden; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-frame); box-shadow: 0 10px 30px rgb(0 0 0 / 0.2); }
+.xp-term-bar { display: flex; gap: 7px; padding: 12px 16px; border-block-end: 1px solid var(--z-border); background: var(--z-nav); }
+.xp-term-bar i { width: 11px; height: 11px; border-radius: 999px; background: var(--z-border-strong); }
+.xp-term-bar i:first-child { background: var(--z-action); }
+.xp-term .xp-code { border: 0; border-radius: 0; background: transparent; padding: 18px 20px 20px; }
+
+/* your own server next to zrzur.com: two cards, the same rows in the same order */
+.xp-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.xp-cmp { display: flex; flex-direction: column; padding: 26px 26px 10px; }
+.xp-cmp header { display: flex; align-items: center; gap: 14px; padding-block-end: 18px; border-block-end: 1px solid var(--z-border); }
+.xp-cmp header .xp-card-icon { margin: 0; }
+.xp-cmp h3 { margin: 0; font-size: 20px; color: var(--z-title); }
+.xp-cmp-zrzur { border-color: color-mix(in srgb, var(--z-action) 40%, var(--z-border)); }
+.xp-cmp dl { display: grid; margin: 0; }
+.xp-cmp dl > div { display: grid; gap: 4px; padding-block: 16px; border-block-end: 1px solid var(--z-border); }
+.xp-cmp dl > div:last-child { border-block-end: 0; }
+.xp-cmp dt { font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--z-muted); }
+[dir="rtl"] .xp-cmp dt { letter-spacing: 0; }
+.xp-cmp dd { margin: 0; color: var(--z-text); line-height: 1.6; }
+
+/* what you need: a checked list next to the drawing */
+.xp-check { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.xp-check li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 14px; align-items: start; color: var(--z-text-2); line-height: 1.7; }
+.xp-check-mark { display: grid; place-items: center; width: 28px; height: 28px; margin-block-start: 1px; border-radius: 999px; background: var(--z-action-soft); color: var(--z-action-text); }
+.xp-check-mark svg { width: 16px; height: 16px; }
+
+/* money: the one panel with the pink edge */
+.xp-panel { padding: 30px; }
+.xp-panel-feature { border-color: color-mix(in srgb, var(--z-action) 40%, var(--z-border)); background: linear-gradient(135deg, var(--z-action-soft), transparent 60%), var(--z-nav); }
+
+.xp-steps > li { padding: 26px; }
+.xp-step-n { border: 0; background: var(--z-action); color: var(--z-on-action); }
+
+@media (max-width: 760px) {
+  .xp-compare { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .xp-card, .hp-ix-item, .xp-cmp, .xp-panel, .xp-steps > li { padding: 20px !important; }
+  .hp-ix-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xp-card:hover, .hp-ix-item:hover { transform: none; }
+}

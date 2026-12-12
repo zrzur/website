@@ -179,6 +179,8 @@ const SELFHOST_FACTS = [
   { value: "LiveKit", body: "shFact4" },
 ] as const satisfies readonly { value: string; body: Label }[];
 /** Your own server next to zrzur.com, row by row (self-hosted compose.yml and guide, 2026-12) */
+/** The icons of the six parts of the app on the home page, in their order */
+const HOME_PART_ICONS = ["hash", "headphones", "community", "shield", "palette", "code"] as const;
 const SELFHOST_ROWS = ["shCmpAddress", "shCmpRuns", "shCmpData", "shCmpJoin", "shCmpUpdates", "shCmpExtras"] as const satisfies readonly Label[];
 /** The bot SDK (github.com/zrzur/sdk-js, README on main) */
 const SDK = `${GITHUB}/sdk-js`;
@@ -927,6 +929,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <For each={[1, 2, 3, 4, 5, 6] as const}>
                 {(n) => (
                   <section class="hp-ix-item">
+                    <span class="xp-card-icon" aria-hidden="true">
+                      <Icon name={HOME_PART_ICONS[n - 1]} />
+                    </span>
                     <h3>{t(`hpIx${n}T` as Label)}</h3>
                     <p>{t(`hpIx${n}S` as Label)}</p>
                   </section>
@@ -1505,9 +1510,16 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   /** A command or a piece of code: left to right in every language */
   function Code(props: { text: string; label: string }) {
     return (
-      <pre class="xp-code" dir="ltr" tabindex="0" aria-label={props.label}>
-        <code>{props.text}</code>
-      </pre>
+      <div class="xp-term" dir="ltr">
+        <div class="xp-term-bar" aria-hidden="true">
+          <i />
+          <i />
+          <i />
+        </div>
+        <pre class="xp-code" tabindex="0" aria-label={props.label}>
+          <code>{props.text}</code>
+        </pre>
+      </div>
     );
   }
   /** A drawing of ours (public/assets/art): the device pictures, never an app screen */
@@ -1533,12 +1545,19 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     );
   }
   /** Cards of one title and one line each, an optional link under the line */
-  function Cards(props: { items: readonly { title: Label; body: Label; link?: CardLink }[]; class?: string }) {
+  function Cards(props: { items: readonly { title: Label; body: Label; link?: CardLink; icon?: string }[]; class?: string }) {
     return (
       <ul class={`xp-cards ${props.class ?? ""}`} data-rise>
         <For each={props.items}>
           {(item) => (
             <li class="xp-card">
+              <Show when={item.icon}>
+                {(icon) => (
+                  <span class="xp-card-icon" aria-hidden="true">
+                    <Icon name={icon()} />
+                  </span>
+                )}
+              </Show>
               <h3>{t(item.title)}</h3>
               <p>{t(item.body)}</p>
               <Show when={item.link}>{(link) => <CardLinkView link={link()} />}</Show>
@@ -1585,17 +1604,17 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <Part id="help" title="spHelpTitle" body="spHelpBody">
           <Cards
             items={[
-              { title: "spHelp1T", body: "spHelp1B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
-              { title: "spHelp2T", body: "spHelp2B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
-              { title: "spHelp3T", body: "spHelp3B", link: { href: "/selfhost", label: "navSelfhost" } },
-              { title: "spHelp4T", body: "spHelp4B" },
-              { title: "spHelp5T", body: "spHelp5B", link: { href: "/developers", label: "navDevelopers" } },
-              { title: "spHelp6T", body: "spHelp6B", link: { href: GITHUB, label: "openGithub", external: true } },
+              { icon: "languages", title: "spHelp1T", body: "spHelp1B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
+              { icon: "check", title: "spHelp2T", body: "spHelp2B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
+              { icon: "monitor", title: "spHelp3T", body: "spHelp3B", link: { href: "/selfhost", label: "navSelfhost" } },
+              { icon: "users", title: "spHelp4T", body: "spHelp4B" },
+              { icon: "bot", title: "spHelp5T", body: "spHelp5B", link: { href: "/developers", label: "navDevelopers" } },
+              { icon: "code", title: "spHelp6T", body: "spHelp6B", link: { href: GITHUB, label: "openGithub", external: true } },
             ]}
           />
         </Part>
         <Part id="give" title="spMoneyTitle" body="spMoneyBody">
-          <div class="xp-panel" data-rise>
+          <div class="xp-panel xp-panel-feature" data-rise>
             <Show when={links.length} fallback={<p class="xp-panel-lead">{t("spMoneyNone")}</p>}>
               <div class="button-row">
                 <For each={links}>
@@ -1653,46 +1672,91 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           <Art name="selfhost-box" alt="artSelfhostAlt" width={640} height={520} />
         </section>
         <Part id="who" title="shWhoTitle">
-          <div class="xp-split xp-split-flip">
-            <Cards
-              class="xp-cards-stack"
-              items={[
-                { title: "shWho1T", body: "shWho1B" },
-                { title: "shWho2T", body: "shWho2B" },
-                { title: "shWho3T", body: "shWho3B" },
-              ]}
-            />
-            <Art name="selfhost-devices" alt="artDevicesAlt" width={640} height={520} />
-          </div>
+          <Cards
+            items={[
+              { icon: "users", title: "shWho1T", body: "shWho1B" },
+              { icon: "community", title: "shWho2T", body: "shWho2B" },
+              { icon: "technology", title: "shWho3T", body: "shWho3B" },
+            ]}
+          />
         </Part>
         <Part id="compare" title="shCompareTitle" body="shCompareBody">
-          <div class="xp-table-wrap" data-rise tabindex="0" role="group" aria-labelledby="compare-title">
-            <table class="xp-table">
-              <thead>
-                <tr>
-                  <th scope="col"><span class="visually-hidden">{t("shCmpAspect")}</span></th>
-                  <th scope="col">{t("shColYours")}</th>
-                  <th scope="col" dir="ltr">zrzur.com</th>
-                </tr>
-              </thead>
-              <tbody>
+          <div class="xp-compare" data-rise>
+            <article class="xp-cmp" aria-labelledby="cmp-yours">
+              <header>
+                <span class="xp-card-icon" aria-hidden="true">
+                  <Icon name="monitor" />
+                </span>
+                <h3 id="cmp-yours">{t("shColYours")}</h3>
+              </header>
+              <dl>
                 <For each={SELFHOST_ROWS}>
                   {(row) => (
-                    <tr>
-                      <th scope="row">{t(row)}</th>
-                      <td>{t(`${row}Yours` as Label)}</td>
-                      <td>{t(`${row}Zrzur` as Label)}</td>
-                    </tr>
+                    <div>
+                      <dt>{t(row)}</dt>
+                      <dd>{t(`${row}Yours` as Label)}</dd>
+                    </div>
                   )}
                 </For>
-              </tbody>
-            </table>
+              </dl>
+            </article>
+            <article class="xp-cmp xp-cmp-zrzur" aria-labelledby="cmp-zrzur">
+              <header>
+                <span class="xp-card-icon" aria-hidden="true">
+                  <Icon name="globe" />
+                </span>
+                <h3 id="cmp-zrzur" dir="ltr">zrzur.com</h3>
+              </header>
+              <dl>
+                <For each={SELFHOST_ROWS}>
+                  {(row) => (
+                    <div>
+                      <dt>{t(row)}</dt>
+                      <dd>{t(`${row}Zrzur` as Label)}</dd>
+                    </div>
+                  )}
+                </For>
+              </dl>
+            </article>
           </div>
         </Part>
-        <Part id="requirements" title="shReqTitle">
-          <ul class="xp-list" data-rise>
-            <For each={[1, 2, 3, 4, 5] as const}>{(n) => <li>{t(`shReq${n}` as Label)}</li>}</For>
-          </ul>
+        <section class="container xp-part" id="requirements" aria-labelledby="requirements-title">
+          <div class="xp-split xp-split-flip">
+            <div data-rise>
+              <div class="xp-head">
+                <h2 id="requirements-title">{t("shReqTitle")}</h2>
+              </div>
+              <ul class="xp-check">
+                <For each={[1, 2, 3, 4, 5] as const}>
+                  {(n) => (
+                    <li>
+                      <span class="xp-check-mark" aria-hidden="true">
+                        <Icon name="check" />
+                      </span>
+                      <span>{t(`shReq${n}` as Label)}</span>
+                    </li>
+                  )}
+                </For>
+              </ul>
+            </div>
+            <Art name="selfhost-devices" alt="artDevicesAlt" width={640} height={520} />
+          </div>
+        </section>
+        <Part id="platforms" title="shPlatTitle">
+          <Cards
+            items={[
+              { icon: "technology", title: "shPlat1T", body: "shPlat1B" },
+              { icon: "monitor", title: "shPlat2T", body: "shPlat2B" },
+              { icon: "grid", title: "shPlat3T", body: "shPlat3B" },
+              { icon: "link", title: "shPlat4T", body: "shPlat4B" },
+            ]}
+          />
+          <p class="xp-more" data-rise>
+            <a class="text-link" href={SELF_HOSTED} target="_blank" rel="noopener noreferrer">
+              {t("shRepoLink")}
+              <Icon name="arrowDiagonal" class="directional" />
+            </a>
+          </p>
         </Part>
         <Part id="quick-start" title="shStartTitle" body="shStartBody">
           <div class="xp-steps-code" data-rise>
@@ -1708,22 +1772,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           <div class="xp-steps-code" data-rise>
             <Code text={SELFHOST_UPDATE} label={t("shUpdateTitle")} />
           </div>
-        </Part>
-        <Part id="platforms" title="shPlatTitle">
-          <Cards
-            items={[
-              { title: "shPlat1T", body: "shPlat1B" },
-              { title: "shPlat2T", body: "shPlat2B" },
-              { title: "shPlat3T", body: "shPlat3B" },
-              { title: "shPlat4T", body: "shPlat4B" },
-            ]}
-          />
-          <p class="xp-more" data-rise>
-            <a class="text-link" href={SELF_HOSTED} target="_blank" rel="noopener noreferrer">
-              {t("shRepoLink")}
-              <Icon name="arrowDiagonal" class="directional" />
-            </a>
-          </p>
         </Part>
         <CTA />
       </>
@@ -1761,12 +1809,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <Part id="features" title="dvCanTitle">
           <Cards
             items={[
-              { title: "dvCan1T", body: "dvCan1B" },
-              { title: "dvCan2T", body: "dvCan2B" },
-              { title: "dvCan3T", body: "dvCan3B" },
-              { title: "dvCan4T", body: "dvCan4B" },
-              { title: "dvCan5T", body: "dvCan5B" },
-              { title: "dvCan6T", body: "dvCan6B" },
+              { icon: "hash", title: "dvCan1T", body: "dvCan1B" },
+              { icon: "grid", title: "dvCan2T", body: "dvCan2B" },
+              { icon: "check", title: "dvCan3T", body: "dvCan3B" },
+              { icon: "sparkle", title: "dvCan4T", body: "dvCan4B" },
+              { icon: "bolt", title: "dvCan5T", body: "dvCan5B" },
+              { icon: "link", title: "dvCan6T", body: "dvCan6B" },
             ]}
           />
         </Part>
