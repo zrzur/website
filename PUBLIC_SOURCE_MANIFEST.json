@@ -2020,8 +2020,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "cc42507ec115e0f2ca4b9c8e98770a1925a67e36754131fa79094e0649bb6e21",
-      "bytes": 197098,
+      "sha256": "9ee9ff44b261e94c75dc5653cea8cb979fd9c790dcd9c65163e299f8e89edfa9",
+      "bytes": 196370,
       "category": "product-source-or-build-manifest"
     },
     {
