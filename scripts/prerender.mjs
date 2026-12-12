@@ -117,6 +117,9 @@ function pageWords(path, code) {
   if (path === "/project") return of(t.seoProjectTitle, t.seoProjectBody);
   if (path === "/download") return of(t.seoDownloadTitle, t.seoDownloadBody);
   if (path === "/guide") return of(t.seoGuideTitle, t.seoGuideBody);
+  if (path === "/support") return of(t.seoSupportTitle, t.seoSupportBody);
+  if (path === "/selfhost") return of(t.seoSelfhostTitle, t.seoSelfhostBody);
+  if (path === "/developers") return of(t.seoDevelopersTitle, t.seoDevelopersBody);
   if (path === "/blog") return of(t.seoBlogTitle, t.seoBlogBody);
   if (post) return { ...of(textOf(post, code).title, textOf(post, code).summary), post };
   if (path === "/report") return of(t.reportTitle, t.reportIntro);
@@ -264,7 +267,7 @@ async function page(path, code) {
   return html;
 }
 
-const paths = ["/", "/features", "/project", "/download", "/guide", "/blog", ...posts.map((p) => `/blog/${p.slug}`), "/report", "/legal", ...legalDocuments.map((doc) => `/legal/${doc.slug}`)];
+const paths = ["/", "/features", "/project", "/download", "/guide", "/support", "/selfhost", "/developers", "/blog", ...posts.map((p) => `/blog/${p.slug}`), "/report", "/legal", ...legalDocuments.map((doc) => `/legal/${doc.slug}`)];
 let written = 0;
 for (const path of paths)
   for (const { code } of LOCALES) {

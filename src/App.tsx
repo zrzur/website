@@ -16,7 +16,7 @@ import { Portal } from "solid-js/web";
 import type { Label, Pack } from "./content";
 import type { Flock } from "./flock";
 import { loadPack } from "./strings";
-import { canonicalUrl, resolveAppUrl, resolvePreviewUrl } from "./config";
+import { canonicalUrl, resolveAppUrl, resolvePreviewUrl, validateSupportUrl } from "./config";
 import {
   LOCALES,
   directionOf,
@@ -57,6 +57,9 @@ export type Page =
   | "project"
   | "download"
   | "guide"
+  | "support"
+  | "selfhost"
+  | "developers"
   | "blog"
   | "legal"
   | "report"
@@ -85,6 +88,9 @@ export const pageForPath = (path: string): Page => {
         "/about": "project",
         "/download": "download",
         "/guide": "guide",
+        "/support": "support",
+        "/selfhost": "selfhost",
+        "/developers": "developers",
         "/report": "report",
       } as Record<string, Page>
     )[clean] || "404"
@@ -107,7 +113,7 @@ export const preparePage = (page: Page, language: Language): Promise<unknown> =>
       : Promise.resolve();
 
 /** The pages where the flock flies; legal and report pages stay quiet */
-const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "download", "blog", "404"];
+const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "download", "support", "selfhost", "developers", "blog", "404"];
 
 /**
  * What you can do in Zrzur, in four groups of three: each group is one panel
@@ -152,6 +158,62 @@ const REPOS = [
   { name: "self-hosted", what: "hpRepoSelf", lang: "Docker" },
   { name: "website", what: "hpRepoSite", lang: "Solid.js" },
 ] as const satisfies readonly { name: string; what: Label; lang: string }[];
+
+/** The self-hosting stack (github.com/zrzur/self-hosted, docs/self-hosting.md on main) */
+const SELF_HOSTED = `${GITHUB}/self-hosted`;
+const SELF_HOSTED_GUIDE = `${SELF_HOSTED}/blob/main/docs/self-hosting.md`;
+/** The commands as the self-hosting guide gives them; a command reads the same in every language */
+const SELFHOST_START = `git clone https://github.com/zrzur/self-hosted.git
+cd self-hosted
+./generate_config.sh chat.example.com
+docker compose pull
+docker compose up -d`;
+const SELFHOST_UPDATE = `git pull
+docker compose pull
+docker compose up -d`;
+/** What a self-hosted server shows at a glance: a fact that needs no translation, and its line */
+const SELFHOST_FACTS = [
+  { value: "AGPL-3.0", body: "shFact1" },
+  { value: "Docker", body: "shFact2" },
+  { value: "HTTPS", body: "shFact3" },
+  { value: "LiveKit", body: "shFact4" },
+] as const satisfies readonly { value: string; body: Label }[];
+/** Your own server next to zrzur.com, row by row (self-hosted compose.yml and guide, 2026-12) */
+const SELFHOST_ROWS = ["shCmpAddress", "shCmpRuns", "shCmpData", "shCmpJoin", "shCmpUpdates", "shCmpExtras"] as const satisfies readonly Label[];
+/** The bot SDK (github.com/zrzur/sdk-js, README on main) */
+const SDK = `${GITHUB}/sdk-js`;
+const DEVELOPER_PORTAL = "https://developers.zrzur.com";
+const SDK_INSTALL = "npm install @zrzur/sdk";
+/** The README's first bot: /ping answers Pong! */
+const SDK_EXAMPLE = `import { Client, Events, GatewayIntentBits } from "@zrzur/sdk/bot";
+
+const client = new Client({ intents: [GatewayIntentBits.Guilds] });
+
+client.on(Events.ClientReady, (readyClient) => {
+  console.log(\`Logged in as \${readyClient.user.tag}!\`);
+});
+
+client.on(Events.InteractionCreate, async (interaction) => {
+  if (!interaction.isChatInputCommand()) return;
+  if (interaction.commandName === "ping") {
+    await interaction.reply("Pong!");
+  }
+});
+
+client.login(process.env.ZRZUR_BOT_TOKEN);`;
+/** Zrzur Voice, the light voice app (github.com/zrzur/voice) */
+const VOICE_RELEASES = `${GITHUB}/voice/releases/latest`;
+/** Zrzur's own Ko-fi page (the GitHub organization's profile, the privacy policy) */
+const KOFI_URL = "https://ko-fi.com/zrzur";
+/**
+ * Where money support goes (owner decision K20: links only, no payment
+ * provider yet): Ko-fi unless the build sets another address
+ * (.env.example); the sponsor button only when its address is set
+ */
+const SUPPORT_LINKS = [
+  { url: validateSupportUrl(import.meta.env.VITE_SUPPORT_URL) ?? KOFI_URL, label: "spMoneyOnce" },
+  { url: validateSupportUrl(import.meta.env.VITE_SUPPORT_SPONSORS_URL), label: "spMoneySponsors" },
+] as const satisfies readonly { url: string | null; label: Label }[];
 
 /**
  * The site. main.tsx hands it the words of the first language (already
@@ -215,8 +277,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   const appUrl = () => links().app;
   const discoverUrl = () => links().discover;
   const SUPPORT_MAIL = "mailto:support@zrzur.com";
-  // voluntary support; it unlocks nothing (privacy policy, Ko-fi)
-  const KOFI_URL = "https://ko-fi.com/zrzur";
 
   async function setLanguage(next: Language) {
     if (next === language()) return;
@@ -231,6 +291,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     { page: "guide", href: "/guide", label: "help" },
     { page: "download", href: "/download", label: "navDownload" },
     { page: "blog", href: "/blog", label: "blog" },
+    { page: "support", href: "/support", label: "navSupport" },
   ] as const;
 
   // language, direction, titles, canonical and alternates for every page
@@ -247,7 +308,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           ? t("reportTitle")
         : page === "blog"
           ? (post()?.text.title ?? t("seoBlogTitle"))
-          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", "404": "notFound" } as const)[page as "features"]);
+          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", support: "seoSupportTitle", selfhost: "seoSelfhostTitle", developers: "seoDevelopersTitle", "404": "notFound" } as const)[page as "features"]);
     // the same title and description as the prerendered page (src/seo.ts)
     document.title = page === "home" ? t("seoHomeTitle") : metaTitle(title, t("brand"), code);
     const description = metaDescription(
@@ -255,7 +316,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         ? t("reportIntro")
         : page === "blog"
           ? (post()?.text.summary ?? t("seoBlogBody"))
-          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
+          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", support: "seoSupportBody", selfhost: "seoSelfhostBody", developers: "seoDevelopersBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
       code,
     );
     const meta = (selector: string, value: string) =>
@@ -912,9 +973,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <p>{`${t("hpWhoLead")} ${t("hpWhoCost")} ${t("hpWhoPromise")}`}</p>
               <p class="hp-who-small">{t("hpWhoBody2")}</p>
               <p class="hp-links">
-                <a class="text-link" href={KOFI_URL} target="_blank" rel="noopener noreferrer">
+                <a class="text-link" href={href("/support")}>
                   {t("hpKofi")}
-                  <Icon name="arrowDiagonal" class="directional" />
+                  <Icon name="arrow" class="directional" />
                 </a>
                 <a class="text-link" href={href("/source")}>
                   {t("homeOpenSource")}
@@ -1017,6 +1078,20 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <p>{t("projectP3")}</p>
           </div>
         </section>
+        {/* why Zrzur and not another chat app: each point leads to its own page (26.5) */}
+        <Part id="why-zrzur" title="abWhyTitle" body="abWhyBody">
+          <Cards
+            items={[
+              { title: "ab1T", body: "ab1B", link: { href: "/blog/zrzur-26-5", label: "ab1L" } },
+              { title: "ab2T", body: "ab2B", link: { href: "/source", label: "homeOpenSource" } },
+              { title: "ab3T", body: "ab3B" },
+              { title: "ab4T", body: "ab4B", link: { href: VOICE_RELEASES, label: "ab4L", external: true } },
+              { title: "ab5T", body: "ab5B", link: { href: "/selfhost", label: "navSelfhost" } },
+              { title: "ab6T", body: "ab6B", link: { href: "/developers", label: "navDevelopers" } },
+              { title: "ab7T", body: "ab7B", link: { href: "/support", label: "supportUs" } },
+            ]}
+          />
+        </Part>
         <section class="container">
           <Mission />
         </section>
@@ -1427,6 +1502,303 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </>
     );
   }
+  /** A command or a piece of code: left to right in every language */
+  function Code(props: { text: string; label: string }) {
+    return (
+      <pre class="xp-code" dir="ltr" tabindex="0" aria-label={props.label}>
+        <code>{props.text}</code>
+      </pre>
+    );
+  }
+  /** A drawing of ours (public/assets/art): the device pictures, never an app screen */
+  function Art(props: { name: string; alt: Label; width: number; height: number }) {
+    return (
+      <figure class="xp-art">
+        <img class="art-figure" src={`/assets/art/${props.name}.svg`} alt={t(props.alt)} width={props.width} height={props.height} loading="lazy" decoding="async" />
+      </figure>
+    );
+  }
+  /** A link inside an explainer card: to a page of this site, or out (with the diagonal arrow) */
+  type CardLink = { href: string; label: Label; external?: boolean };
+  function CardLinkView(props: { link: CardLink }) {
+    return (
+      <a
+        class="text-link"
+        href={props.link.external ? props.link.href : href(props.link.href)}
+        {...(props.link.href.startsWith("https://") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      >
+        {t(props.link.label)}
+        <Icon name={props.link.external ? "arrowDiagonal" : "arrow"} class="directional" />
+      </a>
+    );
+  }
+  /** Cards of one title and one line each, an optional link under the line */
+  function Cards(props: { items: readonly { title: Label; body: Label; link?: CardLink }[]; class?: string }) {
+    return (
+      <ul class={`xp-cards ${props.class ?? ""}`} data-rise>
+        <For each={props.items}>
+          {(item) => (
+            <li class="xp-card">
+              <h3>{t(item.title)}</h3>
+              <p>{t(item.body)}</p>
+              <Show when={item.link}>{(link) => <CardLinkView link={link()} />}</Show>
+            </li>
+          )}
+        </For>
+      </ul>
+    );
+  }
+  /** A section of an explainer page: its heading, an optional line, then its content */
+  function Part(props: { id: string; title: Label; body?: Label; children: JSX.Element }) {
+    return (
+      <section class="container xp-part" id={props.id} aria-labelledby={`${props.id}-title`}>
+        <div class="xp-head" data-rise>
+          <h2 id={`${props.id}-title`}>{t(props.title)}</h2>
+          <Show when={props.body}>{(body) => <p>{t(body())}</p>}</Show>
+        </div>
+        {props.children}
+      </section>
+    );
+  }
+  /** Why the project needs help, the ways that cost nothing, then money as plain links */
+  function Support() {
+    const links = SUPPORT_LINKS.filter((link) => link.url);
+    return (
+      <>
+        <PageHeading title="spTitle" body="spBody" words={t("flockName")} />
+        <section class="container xp-split" aria-labelledby="why-support-title">
+          <div class="xp-split-words" data-rise>
+            <h2 id="why-support-title">{t("spWhyTitle")}</h2>
+            <dl class="xp-points">
+              <For each={[1, 2, 3] as const}>
+                {(n) => (
+                  <div>
+                    <dt>{t(`spWhy${n}T` as Label)}</dt>
+                    <dd>{t(`spWhy${n}B` as Label)}</dd>
+                  </div>
+                )}
+              </For>
+            </dl>
+          </div>
+          <Art name="support-heart" alt="artSupportAlt" width={640} height={520} />
+        </section>
+        <Part id="help" title="spHelpTitle" body="spHelpBody">
+          <Cards
+            items={[
+              { title: "spHelp1T", body: "spHelp1B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
+              { title: "spHelp2T", body: "spHelp2B", link: { href: SUPPORT_MAIL, label: "feedback", external: true } },
+              { title: "spHelp3T", body: "spHelp3B", link: { href: "/selfhost", label: "navSelfhost" } },
+              { title: "spHelp4T", body: "spHelp4B" },
+              { title: "spHelp5T", body: "spHelp5B", link: { href: "/developers", label: "navDevelopers" } },
+              { title: "spHelp6T", body: "spHelp6B", link: { href: GITHUB, label: "openGithub", external: true } },
+            ]}
+          />
+        </Part>
+        <Part id="give" title="spMoneyTitle" body="spMoneyBody">
+          <div class="xp-panel" data-rise>
+            <Show when={links.length} fallback={<p class="xp-panel-lead">{t("spMoneyNone")}</p>}>
+              <div class="button-row">
+                <For each={links}>
+                  {(link, index) => (
+                    <a classList={{ button: true, "button-primary": index() === 0, "button-soft": index() > 0 }} href={link.url!} target="_blank" rel="noopener noreferrer">
+                      {t(link.label)}
+                      <Icon name="arrowDiagonal" class="directional" />
+                    </a>
+                  )}
+                </For>
+              </div>
+            </Show>
+            <p class="fine-print">{t("spMoneyNote")}</p>
+          </div>
+        </Part>
+        <Part id="coming" title="spComingTitle">
+          <div class="xp-panel xp-coming" data-rise>
+            <span class="xp-badge">{t("comingLabel")}</span>
+            <p>{t("spComingBody")}</p>
+          </div>
+          <p class="xp-more" data-rise>
+            <a class="text-link" href={href("/blog/support-zrzur")}>
+              {t("spPostLink")}
+              <Icon name="arrow" class="directional" />
+            </a>
+            <a class="text-link" href={href("/project#volunteers")}>
+              {t("volunteerMore")}
+              <Icon name="arrow" class="directional" />
+            </a>
+          </p>
+        </Part>
+        <CTA />
+      </>
+    );
+  }
+  /** Running your own Zrzur: only what the self-hosted repository really does */
+  function SelfHost() {
+    return (
+      <>
+        <PageHeading title="shTitle" body="shBody" words={t("flockName")} />
+        <section class="container xp-split" aria-labelledby="facts-title">
+          <div class="xp-split-words" data-rise>
+            <h2 id="facts-title">{t("shFactsTitle")}</h2>
+            <dl class="xp-facts">
+              <For each={SELFHOST_FACTS}>
+                {(fact) => (
+                  <div>
+                    <dt dir="ltr">{fact.value}</dt>
+                    <dd>{t(fact.body)}</dd>
+                  </div>
+                )}
+              </For>
+            </dl>
+          </div>
+          <Art name="selfhost-box" alt="artSelfhostAlt" width={640} height={520} />
+        </section>
+        <Part id="who" title="shWhoTitle">
+          <div class="xp-split xp-split-flip">
+            <Cards
+              class="xp-cards-stack"
+              items={[
+                { title: "shWho1T", body: "shWho1B" },
+                { title: "shWho2T", body: "shWho2B" },
+                { title: "shWho3T", body: "shWho3B" },
+              ]}
+            />
+            <Art name="selfhost-devices" alt="artDevicesAlt" width={640} height={520} />
+          </div>
+        </Part>
+        <Part id="compare" title="shCompareTitle" body="shCompareBody">
+          <div class="xp-table-wrap" data-rise tabindex="0" role="group" aria-labelledby="compare-title">
+            <table class="xp-table">
+              <thead>
+                <tr>
+                  <th scope="col"><span class="visually-hidden">{t("shCmpAspect")}</span></th>
+                  <th scope="col">{t("shColYours")}</th>
+                  <th scope="col" dir="ltr">zrzur.com</th>
+                </tr>
+              </thead>
+              <tbody>
+                <For each={SELFHOST_ROWS}>
+                  {(row) => (
+                    <tr>
+                      <th scope="row">{t(row)}</th>
+                      <td>{t(`${row}Yours` as Label)}</td>
+                      <td>{t(`${row}Zrzur` as Label)}</td>
+                    </tr>
+                  )}
+                </For>
+              </tbody>
+            </table>
+          </div>
+        </Part>
+        <Part id="requirements" title="shReqTitle">
+          <ul class="xp-list" data-rise>
+            <For each={[1, 2, 3, 4, 5] as const}>{(n) => <li>{t(`shReq${n}` as Label)}</li>}</For>
+          </ul>
+        </Part>
+        <Part id="quick-start" title="shStartTitle" body="shStartBody">
+          <div class="xp-steps-code" data-rise>
+            <Code text={SELFHOST_START} label={t("shStartTitle")} />
+            <p>{t("shStartAfter")}</p>
+            <a class="text-link" href={SELF_HOSTED_GUIDE} target="_blank" rel="noopener noreferrer">
+              {t("shGuideLink")}
+              <Icon name="arrowDiagonal" class="directional" />
+            </a>
+          </div>
+        </Part>
+        <Part id="updates" title="shUpdateTitle" body="shUpdateBody">
+          <div class="xp-steps-code" data-rise>
+            <Code text={SELFHOST_UPDATE} label={t("shUpdateTitle")} />
+          </div>
+        </Part>
+        <Part id="platforms" title="shPlatTitle">
+          <Cards
+            items={[
+              { title: "shPlat1T", body: "shPlat1B" },
+              { title: "shPlat2T", body: "shPlat2B" },
+              { title: "shPlat3T", body: "shPlat3B" },
+              { title: "shPlat4T", body: "shPlat4B" },
+            ]}
+          />
+          <p class="xp-more" data-rise>
+            <a class="text-link" href={SELF_HOSTED} target="_blank" rel="noopener noreferrer">
+              {t("shRepoLink")}
+              <Icon name="arrowDiagonal" class="directional" />
+            </a>
+          </p>
+        </Part>
+        <CTA />
+      </>
+    );
+  }
+  /** Bots with @zrzur/sdk: the names and calls of its README, nothing it lacks */
+  function Developers() {
+    return (
+      <>
+        <PageHeading title="dvTitle" body="dvBody" words="/ping" />
+        <Part id="start" title="dvStepsTitle">
+          <ol class="xp-steps" data-rise>
+            <For each={[1, 2, 3] as const}>
+              {(n) => (
+                <li>
+                  <span class="xp-step-n" aria-hidden="true">{n}</span>
+                  <div>
+                    <h3>{t(`dvStep${n}T` as Label)}</h3>
+                    <p>{t(`dvStep${n}B` as Label)}</p>
+                    <Show when={n === 2}>
+                      <Code text={SDK_INSTALL} label={t(`dvStep${n}T` as Label)} />
+                    </Show>
+                  </div>
+                </li>
+              )}
+            </For>
+          </ol>
+        </Part>
+        <Part id="example" title="dvExampleTitle" body="dvExampleBody">
+          <div class="xp-steps-code" data-rise>
+            <Code text={SDK_EXAMPLE} label={t("dvExampleTitle")} />
+            <p>{t("dvExampleAfter")}</p>
+          </div>
+        </Part>
+        <Part id="features" title="dvCanTitle">
+          <Cards
+            items={[
+              { title: "dvCan1T", body: "dvCan1B" },
+              { title: "dvCan2T", body: "dvCan2B" },
+              { title: "dvCan3T", body: "dvCan3B" },
+              { title: "dvCan4T", body: "dvCan4B" },
+              { title: "dvCan5T", body: "dvCan5B" },
+              { title: "dvCan6T", body: "dvCan6B" },
+            ]}
+          />
+        </Part>
+        <Part id="examples" title="dvExamplesTitle" body="dvExamplesBody">
+          <div class="xp-panel" data-rise>
+            <p>{t("dvSelfhost")}</p>
+          </div>
+        </Part>
+        <Part id="links" title="dvLinksTitle">
+          <nav class="license-links xp-links" aria-labelledby="links-title" data-rise>
+            <For
+              each={[
+                { href: DEVELOPER_PORTAL, label: "dvLinkPortal", external: true },
+                { href: SDK, label: "dvLinkGithub", external: true },
+                { href: `${SDK}/tree/main/examples`, label: "dvLinkExamples", external: true },
+                { href: "https://www.npmjs.com/package/@zrzur/sdk", label: "dvLinkNpm", external: true },
+                { href: href("/legal/developer-terms"), label: "legalLinkDeveloper", external: false },
+              ] as const}
+            >
+              {(link) => (
+                <a href={link.href} {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
+                  {t(link.label)}
+                  <Icon name={link.external ? "arrowDiagonal" : "arrow"} class="directional" />
+                </a>
+              )}
+            </For>
+          </nav>
+        </Part>
+        <CTA />
+      </>
+    );
+  }
   function NotFound() {
     return (
       <section class="container not-found">
@@ -1499,7 +1871,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               {column("footerProject", [
                 { href: href("/project"), label: t("project") },
                 { href: href("/source"), label: t("source") },
-                { href: KOFI_URL, label: t("supportUs"), external: true },
+                { href: href("/support"), label: t("supportUs") },
+                { href: href("/selfhost"), label: t("navSelfhost") },
+                { href: href("/developers"), label: t("navDevelopers") },
                 { href: href("/project#source"), label: t("licences") },
                 { href: href("/third-party-notices"), label: t("thirdParty") },
               ])}
@@ -1601,6 +1975,15 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         </Show>
         <Show when={page === "guide"}>
           <Guide />
+        </Show>
+        <Show when={page === "support"}>
+          <Support />
+        </Show>
+        <Show when={page === "selfhost"}>
+          <SelfHost />
+        </Show>
+        <Show when={page === "developers"}>
+          <Developers />
         </Show>
         <Suspense>
           <Show when={page === "legal"}>

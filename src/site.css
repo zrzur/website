@@ -4226,3 +4226,71 @@ html { scrollbar-width: none; }
   .lg-side-tools a:hover, .lg-side-tools button:hover { color: var(--z-title); }
 }
 @media (min-width: 1001px) { .lg-side { top: calc(var(--header) + 48px) !important; } }
+
+/* ==== 26.5: support, self-hosting, developers, and About's "why Zrzur" ====
+   Explainer pages in the site's own parts: flat cards with a thin border,
+   one accent colour, code left to right in every language. Our drawings
+   (public/assets/art) are the only pictures that are not app screens. */
+.xp-part { padding-block-start: clamp(56px, 7vw, 104px); scroll-margin-block-start: calc(var(--header) + 24px); }
+.xp-head { display: grid; gap: 10px; max-width: 64ch; margin-block-end: 28px; }
+.xp-head h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -.02em; color: var(--z-title); }
+.xp-head p { margin: 0; color: var(--z-text-2); line-height: 1.8; }
+.xp-split { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 32px 64px; align-items: center; }
+.xp-split-flip > :first-child { order: 0; }
+.xp-split-words h2 { margin: 0 0 20px; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -.02em; color: var(--z-title); }
+.xp-art { margin: 0; display: grid; place-items: center; }
+.xp-art img { display: block; width: 100%; max-width: 560px; height: auto; }
+.xp-points, .xp-facts { display: grid; gap: 0; margin: 0; }
+.xp-points > div, .xp-facts > div { display: grid; grid-template-columns: minmax(120px, 3fr) minmax(0, 7fr); gap: 4px 24px; padding-block: 16px; border-block-start: 1px solid var(--z-border); }
+.xp-points > div:last-child, .xp-facts > div:last-child { border-block-end: 1px solid var(--z-border); }
+.xp-points dt { font-weight: 650; color: var(--z-title); }
+.xp-facts dt { font-weight: 650; color: var(--z-action-text); font-variant-numeric: tabular-nums; }
+.xp-points dd, .xp-facts dd { margin: 0; color: var(--z-text-2); line-height: 1.7; }
+.xp-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.xp-cards-stack { grid-template-columns: minmax(0, 1fr); }
+.xp-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 24px; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-nav); }
+.xp-card h3 { margin: 0; font-size: 19px; color: var(--z-title); }
+.xp-card p { margin: 0; color: var(--z-text-2); line-height: 1.75; }
+.xp-card .text-link { margin-block-start: auto; padding-block-start: 6px; }
+.xp-panel { display: grid; gap: 16px; justify-items: start; max-width: 72ch; padding: 28px; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-nav); }
+.xp-panel p { margin: 0; color: var(--z-text-2); line-height: 1.8; }
+.xp-panel .xp-panel-lead { color: var(--z-text); }
+.xp-coming { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 12px 16px; }
+.xp-badge { display: inline-flex; align-items: center; min-height: 26px; padding-inline: 10px; border: 1px solid color-mix(in srgb, var(--z-action) 45%, var(--z-border)); border-radius: 999px; color: var(--z-action-text); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.xp-more { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 24px 0 0; }
+.xp-list { display: grid; gap: 10px; max-width: 76ch; margin: 0; padding-inline-start: 22px; color: var(--z-text-2); line-height: 1.75; }
+.xp-list li::marker { color: var(--z-action-text); }
+.xp-steps-code { display: grid; gap: 16px; justify-items: start; max-width: 860px; }
+.xp-steps-code > p { margin: 0; color: var(--z-text-2); line-height: 1.8; max-width: 72ch; }
+.xp-code { box-sizing: border-box; width: 100%; max-width: 100%; margin: 0; padding: 18px 20px; overflow-x: auto; border: 1px solid var(--z-border); border-radius: 10px; background: var(--z-frame); color: var(--z-text); font-family: var(--mono); font-size: 14px; line-height: 1.7; text-align: left; tab-size: 2; }
+.xp-code:focus-visible { outline: 2px solid var(--z-action); outline-offset: 2px; }
+.xp-code code { font-family: inherit; white-space: pre; }
+.xp-table-wrap { overflow-x: auto; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-nav); }
+.xp-table-wrap:focus-visible { outline: 2px solid var(--z-action); outline-offset: 2px; }
+.xp-table { width: 100%; min-width: 560px; border-collapse: collapse; }
+.xp-table th, .xp-table td { padding: 16px 20px; text-align: start; vertical-align: top; line-height: 1.6; border-block-end: 1px solid var(--z-border); }
+.xp-table tbody tr:last-child > * { border-block-end: 0; }
+.xp-table thead th { font-size: 14px; color: var(--z-muted); font-weight: 600; }
+.xp-table tbody th { width: 24%; color: var(--z-title); font-weight: 600; }
+.xp-table td { color: var(--z-text-2); }
+.xp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; max-width: 860px; }
+.xp-steps > li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 16px; padding: 24px; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-nav); }
+.xp-steps > li > div { display: grid; gap: 10px; min-width: 0; }
+.xp-step-n { display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--z-border-strong); border-radius: 999px; color: var(--z-title); font-weight: 650; font-variant-numeric: tabular-nums; }
+.xp-steps h3 { margin: 0; font-size: 19px; color: var(--z-title); }
+.xp-steps p { margin: 0; color: var(--z-text-2); line-height: 1.75; }
+.xp-links { max-width: 640px; }
+@media (max-width: 900px) {
+  .xp-split { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .xp-art img { max-width: 440px; }
+}
+@media (max-width: 600px) {
+  .xp-points > div, .xp-facts > div { grid-template-columns: minmax(0, 1fr); }
+  .xp-card, .xp-panel, .xp-steps > li { padding: 20px; }
+  .xp-steps > li { grid-template-columns: minmax(0, 1fr); }
+  .xp-coming { grid-template-columns: minmax(0, 1fr); }
+  .xp-code { font-size: 13px; padding: 14px 16px; }
+}
+/* the header holds one more link (Support) since 26.5: between the phone
+   menu and a wide screen, the links sit closer so every language fits */
+@media (max-width: 1040px) and (min-width: 901px) { .main-nav { gap: 16px; } }
