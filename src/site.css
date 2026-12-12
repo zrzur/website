@@ -2499,10 +2499,7 @@ p { text-wrap: pretty; }
   line-height: 0.9;
   white-space: nowrap;
   opacity: 0.12;
-  color: transparent;
-  background: radial-gradient(circle, var(--z-bird) 1.3px, transparent 1.8px) 0 0 / 8px 8px;
-  -webkit-background-clip: text;
-  background-clip: text;
+  color: var(--z-bird);
   pointer-events: none;
 }
 
@@ -3930,10 +3927,7 @@ html { scrollbar-width: none; }
   line-height: 1;
   letter-spacing: -.05em;
   white-space: nowrap;
-  color: transparent;
-  background: linear-gradient(180deg, #ff7aa8 0%, var(--z-action) 45%, color-mix(in srgb, var(--z-action) 25%, transparent) 85%);
-  -webkit-background-clip: text;
-  background-clip: text;
+  color: var(--z-action);
   user-select: none;
   pointer-events: none;
 }
@@ -3957,10 +3951,7 @@ html { scrollbar-width: none; }
   font-weight: 800 !important;
   line-height: .95 !important;
   letter-spacing: -.055em !important;
-  color: transparent !important;
-  background: linear-gradient(180deg, var(--z-title) 0%, #ff7aa8 38%, var(--z-action) 62%, color-mix(in srgb, var(--z-action) 0%, transparent) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
+  color: var(--z-action) !important;
 }
 [dir="rtl"] .footer-word { letter-spacing: 0 !important; line-height: 1.2 !important; margin-block-end: calc(-0.3 * clamp(120px, 27vw, 460px)) !important; }
 .footer-word { margin-block-start: clamp(8px, 2vw, 24px) !important; margin-block-end: -.14em !important; }
@@ -4311,11 +4302,6 @@ html { scrollbar-width: none; }
 .hp { --dz-glow: none; }
 .hp-tone-mint, .hp-tone-pink, .hp-tone-blue, .hp-tone-violet { --acc: var(--z-border-strong); }
 .hp-feature-media { background: var(--z-nav) !important; border: 1px solid var(--z-border); border-radius: 14px !important; }
-.hp-final-name, .footer-word {
-  background: none !important;
-  -webkit-background-clip: border-box !important; background-clip: border-box !important;
-  color: var(--z-action) !important;
-}
 
 /* 4. one box style: flat, a hairline, 12px; small pieces 8px; no lift */
 .hp-box, .hp-feature, .hp-feature-note, .story-card, .xp-card, .xp-panel, .xp-cmp,
