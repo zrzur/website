@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img">
 <title>A server box connected by cables to a laptop and two phones</title>
 <defs>
-  <linearGradient id="btop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4e6a"/><stop offset="1" stop-color="#303348"/></linearGradient>
-  <linearGradient id="bright" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2f45"/><stop offset="1" stop-color="#1c1e2c"/></linearGradient>
-  <linearGradient id="bleft" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#202233"/><stop offset="1" stop-color="#13141f"/></linearGradient>
+  <linearGradient id="btop" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5b6082"/><stop offset="1" stop-color="#40445f"/></linearGradient>
+  <linearGradient id="bleft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3e58"/><stop offset="1" stop-color="#2a2d42"/></linearGradient>
+  <linearGradient id="bright" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d42"/><stop offset="1" stop-color="#1c1e2e"/></linearGradient>
+  <linearGradient id="bbaseL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2858"/><stop offset="1" stop-color="#1c1838"/></linearGradient>
+  <linearGradient id="bbaseR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#221d44"/><stop offset="1" stop-color="#15122b"/></linearGradient>
+  <linearGradient id="bbay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6f93"/><stop offset="1" stop-color="#4a4e6a"/></linearGradient>
   <linearGradient id="bpink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa8"/><stop offset="1" stop-color="#e0195f"/></linearGradient>
   <linearGradient id="bbubble" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f8e"/><stop offset="1" stop-color="#c8155a"/></linearGradient>
   <linearGradient id="bdevice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303348"/><stop offset="1" stop-color="#1f2130"/></linearGradient>
@@ -18,27 +21,27 @@
 <circle cx="80" cy="120" r="3" fill="#79e0bd" opacity="0.6"/>
 <circle cx="610" cy="220" r="2.5" fill="#f0f1f8" opacity="0.35"/>
 <polygon points="520.0,141.0 522.5,146.5 528.6,147.2 524.1,151.3 525.3,157.3 520.0,154.3 514.7,157.3 515.9,151.3 511.4,147.2 517.5,146.5" fill="#ffadd4" stroke="#ffadd4" stroke-width="2.2" stroke-linejoin="round" opacity="0.7"/>
-<path d="M 362.0 252.0 C 412.0 258.0 380 372 426 386" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 362.0 252.0 C 412.0 258.0 380 372 426 386" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="426" cy="386" r="6.5" fill="#f0f1f8"/><circle cx="426" cy="386" r="3" fill="#e0195f"/>
-<path d="M 300.0 289.0 C 306.0 335.0 296 360 296 392" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 300.0 289.0 C 306.0 335.0 296 360 296 392" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="296" cy="392" r="6.5" fill="#f0f1f8"/><circle cx="296" cy="392" r="3" fill="#e0195f"/>
-<path d="M 216.0 279.0 C 186.0 319.0 110 330 110 372" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 216.0 279.0 C 186.0 319.0 110 330 110 372" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="372" r="6.5" fill="#f0f1f8"/><circle cx="110" cy="372" r="3" fill="#e0195f"/>
-<ellipse cx="278.0" cy="268.0" rx="172.8" ry="57.6" fill="url(#bshade)"/>
-<g stroke-linejoin="round" stroke-width="12">
-<polygon points="262.0,318.0 158.0,266.0 158.0,146.0 262.0,198.0" fill="url(#bleft)" stroke="url(#bleft)"/>
-<polygon points="262.0,318.0 398.0,250.0 398.0,130.0 262.0,198.0" fill="url(#bright)" stroke="url(#bright)"/>
-<polygon points="262.0,198.0 398.0,130.0 294.0,78.0 158.0,146.0" fill="url(#btop)" stroke="url(#btop)"/>
+<path d="M 411.6 209.9 C 461.6 215.9 380 372 426 386" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 411.6 209.9 C 461.6 215.9 380 372 426 386" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="426" cy="386" r="6.5" fill="#f0f1f8"/><circle cx="426" cy="386" r="3" fill="#e0195f"/>
+<path d="M 378.0 233.4 C 384.0 279.4 296 360 296 392" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 378.0 233.4 C 384.0 279.4 296 360 296 392" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="296" cy="392" r="6.5" fill="#f0f1f8"/><circle cx="296" cy="392" r="3" fill="#e0195f"/>
+<path d="M 210.0 216.0 C 180.0 256.0 110 330 110 372" fill="none" stroke="#0d0e16" stroke-width="9" stroke-linecap="round"/><path d="M 210.0 216.0 C 180.0 256.0 110 330 110 372" fill="none" stroke="url(#bcable)" stroke-width="5" stroke-linecap="round"/><circle cx="110" cy="372" r="6.5" fill="#f0f1f8"/><circle cx="110" cy="372" r="3" fill="#e0195f"/>
+<ellipse cx="286.0" cy="244.8" rx="210.8" ry="68.0" fill="url(#bshade)"/>
+<g stroke-linejoin="round" stroke-width="10">
+<polygon points="356.8,273.0 152.8,232.2 152.8,216.2 356.8,257.0" fill="url(#bbaseL)" stroke="url(#bbaseL)"/>
+<polygon points="356.8,273.0 419.2,229.4 419.2,213.4 356.8,257.0" fill="url(#bbaseR)" stroke="url(#bbaseR)"/>
 </g>
-<polyline points="158.0,146.0 262.0,198.0 398.0,130.0" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="262" y1="204" x2="262" y2="312" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2" stroke-linecap="round"/>
-<ellipse cx="330.0" cy="224.0" rx="57.1" ry="43.2" fill="url(#bglow)" transform="matrix(1 -0.5 0 1 0 165.0)"/>
-<path d="M 84 78 L 172 78 C 181 78 187 81 193 88 L 226 124 C 237 136 237 148 226 159 L 210 175 C 199 186 185 186 175 176 L 166 167 C 162 163 157 161 150 161 L 106 161 C 99 161 94 163 90 167 L 81 176 C 71 186 57 186 46 175 L 30 159 C 19 148 19 136 30 124 L 63 88 C 69 81 75 78 84 78 Z M 68 126 C 70 113 78 104 89 104 C 102 103 112 112 115 125 C 117 132 112 135 107 131 C 101 126 96 122 91 122 C 85 122 80 126 75 131 C 70 135 67 132 68 126 Z M 188 126 C 186 113 178 104 167 104 C 154 103 144 112 141 125 C 139 132 144 135 149 131 C 155 126 160 122 165 122 C 171 122 176 126 181 131 C 186 135 189 132 188 126 Z" fill="url(#bpink)" fill-rule="evenodd" transform="matrix(0.400 -0.200 0 0.400 278.8 196.8)"/>
-<line x1="249.5" y1="227.8" x2="187.1" y2="196.6" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
-<line x1="249.5" y1="230.8" x2="187.1" y2="199.6" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
-<circle cx="174.6" cy="190.3" r="7" fill="#79e0bd" opacity="0.35" filter="url(#bsoft)"/>
-<circle cx="174.6" cy="190.3" r="3.6" fill="#79e0bd"/>
-<line x1="249.5" y1="257.8" x2="187.1" y2="226.6" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
-<line x1="249.5" y1="260.8" x2="187.1" y2="229.6" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
-<circle cx="174.6" cy="220.3" r="7" fill="#ff7aa8" opacity="0.35" filter="url(#bsoft)"/>
-<circle cx="174.6" cy="220.3" r="3.6" fill="#ff7aa8"/>
+<g stroke-linejoin="round" stroke-width="14">
+<polygon points="360.0,262.0 140.0,218.0 140.0,158.0 360.0,202.0" fill="url(#bleft)" stroke="url(#bleft)"/>
+<polygon points="360.0,262.0 432.0,211.6 432.0,151.6 360.0,202.0" fill="url(#bright)" stroke="url(#bright)"/>
+<polygon points="360.0,202.0 432.0,151.6 212.0,107.6 140.0,158.0" fill="url(#btop)" stroke="url(#btop)"/>
+</g>
+<polyline points="140.0,158.0 360.0,202.0 432.0,151.6" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360.0" y1="208.0" x2="360.0" y2="256.0" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" stroke-linecap="round"/>
+<g transform="matrix(1.0 0.2 0 1 140.0 158.0)"><rect x="17.6" y="24.2" width="35.2" height="11.7" rx="5.8" fill="#0f1019"/><rect x="19.6" y="26.2" width="31.2" height="7.7" rx="4.2" fill="url(#bbay)"/><rect x="60.8" y="24.2" width="35.2" height="11.7" rx="5.8" fill="#0f1019"/><rect x="62.8" y="26.2" width="31.2" height="7.7" rx="4.2" fill="url(#bbay)"/><circle cx="114.0" cy="30.0" r="6.7" fill="#0f1019"/><circle cx="114.0" cy="30.0" r="4.6" fill="url(#bbay)"/><circle cx="201.7" cy="30.0" r="7.5" fill="#57e389" opacity="0.4" filter="url(#bsoft)"/><circle cx="201.7" cy="30.0" r="3.3" fill="#57e389"/></g>
+<g transform="matrix(0.6 -0.42 0 1 360.0 202.0)"><rect x="18.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/><rect x="34.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/><rect x="50.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/><rect x="66.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/><rect x="82.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/><rect x="98.0" y="18.0" width="4" height="24.0" rx="2" fill="#0f1019" opacity="0.75"/></g>
+<circle cx="0" cy="0" r="50.4" fill="#9e0f44" transform="matrix(1.0 0.2 -0.6 0.42 286.0 159.8)"/>
+<circle cx="0" cy="0" r="50.4" fill="url(#bpink)" transform="matrix(1.0 0.2 -0.6 0.42 286.0 154.8)"/>
+<circle cx="0" cy="0" r="46.4" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5" transform="matrix(1.0 0.2 -0.6 0.42 286.0 154.8)"/>
+<path d="M 84 78 L 172 78 C 181 78 187 81 193 88 L 226 124 C 237 136 237 148 226 159 L 210 175 C 199 186 185 186 175 176 L 166 167 C 162 163 157 161 150 161 L 106 161 C 99 161 94 163 90 167 L 81 176 C 71 186 57 186 46 175 L 30 159 C 19 148 19 136 30 124 L 63 88 C 69 81 75 78 84 78 Z M 68 126 C 70 113 78 104 89 104 C 102 103 112 112 115 125 C 117 132 112 135 107 131 C 101 126 96 122 91 122 C 85 122 80 126 75 131 C 70 135 67 132 68 126 Z M 188 126 C 186 113 178 104 167 104 C 154 103 144 112 141 125 C 139 132 144 135 149 131 C 155 126 160 122 165 122 C 171 122 176 126 181 131 C 186 135 189 132 188 126 Z" fill="#ffffff" fill-rule="evenodd" transform="matrix(1.0 0.2 -0.6 0.42 286.0 154.8) scale(0.394) translate(-128 -132)"/>
 <g filter="url(#blift)"><rect x="436" y="290" width="178" height="112" rx="12" fill="url(#bdevice)"/></g>
 <rect x="436" y="290" width="178" height="112" rx="12" fill="none" stroke="#4a4e6a" stroke-width="1.5"/>
 <rect x="444" y="298" width="162" height="96" rx="6" fill="#0d0e16"/>

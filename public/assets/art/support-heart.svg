@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img">
 <title>A server box with the Zrzur logo and a speech bubble holding a heart</title>
 <defs>
-  <linearGradient id="ctop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4e6a"/><stop offset="1" stop-color="#303348"/></linearGradient>
-  <linearGradient id="cright" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2f45"/><stop offset="1" stop-color="#1c1e2c"/></linearGradient>
-  <linearGradient id="cleft" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#202233"/><stop offset="1" stop-color="#13141f"/></linearGradient>
+  <linearGradient id="ctop" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5b6082"/><stop offset="1" stop-color="#40445f"/></linearGradient>
+  <linearGradient id="cleft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3e58"/><stop offset="1" stop-color="#2a2d42"/></linearGradient>
+  <linearGradient id="cright" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d42"/><stop offset="1" stop-color="#1c1e2e"/></linearGradient>
+  <linearGradient id="cbaseL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e2858"/><stop offset="1" stop-color="#1c1838"/></linearGradient>
+  <linearGradient id="cbaseR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#221d44"/><stop offset="1" stop-color="#15122b"/></linearGradient>
+  <linearGradient id="cbay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a6f93"/><stop offset="1" stop-color="#4a4e6a"/></linearGradient>
   <linearGradient id="cpink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7aa8"/><stop offset="1" stop-color="#e0195f"/></linearGradient>
   <linearGradient id="cbubble" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4f8e"/><stop offset="1" stop-color="#c8155a"/></linearGradient>
   <linearGradient id="cdevice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303348"/><stop offset="1" stop-color="#1f2130"/></linearGradient>
@@ -21,25 +24,25 @@
 <polygon points="160.0,200.0 162.8,206.1 169.5,206.9 164.6,211.5 165.9,218.1 160.0,214.8 154.1,218.1 155.4,211.5 150.5,206.9 157.2,206.1" fill="#79e0bd" stroke="#79e0bd" stroke-width="2.5" stroke-linejoin="round" opacity="0.7"/>
 <polygon points="560.0,238.0 563.4,245.3 571.4,246.3 565.5,251.8 567.1,259.7 560.0,255.8 552.9,259.7 554.5,251.8 548.6,246.3 556.6,245.3" fill="#ffadd4" stroke="#ffadd4" stroke-width="3.0" stroke-linejoin="round" opacity="0.75"/>
 <polygon points="95.0,283.0 97.0,287.3 101.7,287.8 98.2,291.0 99.1,295.7 95.0,293.4 90.9,295.7 91.8,291.0 88.3,287.8 93.0,287.3" fill="#ffadd4" stroke="#ffadd4" stroke-width="1.8" stroke-linejoin="round" opacity="0.55"/>
-<ellipse cx="320.0" cy="386.0" rx="218.9" ry="73.0" fill="url(#cshade)"/>
-<g stroke-linejoin="round" stroke-width="12">
-<polygon points="300.0,452.0 168.0,386.0 168.0,234.0 300.0,300.0" fill="url(#cleft)" stroke="url(#cleft)"/>
-<polygon points="300.0,452.0 472.0,366.0 472.0,214.0 300.0,300.0" fill="url(#cright)" stroke="url(#cright)"/>
-<polygon points="300.0,300.0 472.0,214.0 340.0,148.0 168.0,234.0" fill="url(#ctop)" stroke="url(#ctop)"/>
+<ellipse cx="330.0" cy="363.5" rx="260.4" ry="84.0" fill="url(#cshade)"/>
+<g stroke-linejoin="round" stroke-width="10">
+<polygon points="416.8,403.0 162.8,352.2 162.8,336.2 416.8,387.0" fill="url(#cbaseL)" stroke="url(#cbaseL)"/>
+<polygon points="416.8,403.0 497.2,346.8 497.2,330.8 416.8,387.0" fill="url(#cbaseR)" stroke="url(#cbaseR)"/>
 </g>
-<polyline points="168.0,234.0 300.0,300.0 472.0,214.0" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="300" y1="306" x2="300" y2="446" stroke="#ffffff" stroke-opacity="0.07" stroke-width="2" stroke-linecap="round"/>
-<ellipse cx="386.0" cy="333.0" rx="72.2" ry="54.7" fill="url(#cglow)" transform="matrix(1 -0.5 0 1 0 193.0)"/>
-<path d="M 84 78 L 172 78 C 181 78 187 81 193 88 L 226 124 C 237 136 237 148 226 159 L 210 175 C 199 186 185 186 175 176 L 166 167 C 162 163 157 161 150 161 L 106 161 C 99 161 94 163 90 167 L 81 176 C 71 186 57 186 46 175 L 30 159 C 19 148 19 136 30 124 L 63 88 C 69 81 75 78 84 78 Z M 68 126 C 70 113 78 104 89 104 C 102 103 112 112 115 125 C 117 132 112 135 107 131 C 101 126 96 122 91 122 C 85 122 80 126 75 131 C 70 135 67 132 68 126 Z M 188 126 C 186 113 178 104 167 104 C 154 103 144 112 141 125 C 139 132 144 135 149 131 C 155 126 160 122 165 122 C 171 122 176 126 181 131 C 186 135 189 132 188 126 Z" fill="url(#cpink)" fill-rule="evenodd" transform="matrix(0.500 -0.250 0 0.500 322.0 299.0)"/>
-<line x1="284.2" y1="337.7" x2="205.0" y2="298.1" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
-<line x1="284.2" y1="340.7" x2="205.0" y2="301.1" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
-<circle cx="189.1" cy="290.2" r="7" fill="#79e0bd" opacity="0.35" filter="url(#csoft)"/>
-<circle cx="189.1" cy="290.2" r="3.6" fill="#79e0bd"/>
-<line x1="284.2" y1="375.7" x2="205.0" y2="336.1" stroke="#0d0e16" stroke-width="7" stroke-linecap="round"/>
-<line x1="284.2" y1="378.7" x2="205.0" y2="339.1" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-linecap="round"/>
-<circle cx="189.1" cy="328.2" r="7" fill="#ff7aa8" opacity="0.35" filter="url(#csoft)"/>
-<circle cx="189.1" cy="328.2" r="3.6" fill="#ff7aa8"/>
-<g filter="url(#clift)"><path d="M 424.0 50 H 456.0 A 40.0 40.0 0 0 1 456.0 130 H 438.64 Q 426.64 130 370 142.0 Q 412.64 134 408.64 130 H 424.0 A 40.0 40.0 0 0 1 424.0 50 Z" fill="url(#cbubble)"/></g>
-<path d="M 424.0 51.5 H 456.0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
-<path d="M 0 12 C -15 1 -24 -7 -24 -16 C -24 -25 -17 -31 -10 -31 C -5 -31 -1.5 -28 0 -24 C 1.5 -28 5 -31 10 -31 C 17 -31 24 -25 24 -16 C 24 -7 15 1 0 12 Z" fill="#ffffff" transform="translate(440 100) scale(1.25)"/>
+<g stroke-linejoin="round" stroke-width="14">
+<polygon points="420.0,392.0 150.0,338.0 150.0,260.0 420.0,314.0" fill="url(#cleft)" stroke="url(#cleft)"/>
+<polygon points="420.0,392.0 510.0,329.0 510.0,251.0 420.0,314.0" fill="url(#cright)" stroke="url(#cright)"/>
+<polygon points="420.0,314.0 510.0,251.0 240.0,197.0 150.0,260.0" fill="url(#ctop)" stroke="url(#ctop)"/>
+</g>
+<polyline points="150.0,260.0 420.0,314.0 510.0,251.0" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="420.0" y1="320.0" x2="420.0" y2="386.0" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" stroke-linecap="round"/>
+<g transform="matrix(1.0 0.2 0 1 150.0 260.0)"><rect x="21.6" y="31.4" width="43.2" height="15.2" rx="7.6" fill="#0f1019"/><rect x="23.6" y="33.4" width="39.2" height="11.2" rx="5.4" fill="url(#cbay)"/><rect x="72.8" y="31.4" width="43.2" height="15.2" rx="7.6" fill="#0f1019"/><rect x="74.8" y="33.4" width="39.2" height="11.2" rx="5.4" fill="url(#cbay)"/><circle cx="137.0" cy="39.0" r="8.7" fill="#0f1019"/><circle cx="137.0" cy="39.0" r="6.0" fill="url(#cbay)"/><circle cx="246.2" cy="39.0" r="9.8" fill="#57e389" opacity="0.4" filter="url(#csoft)"/><circle cx="246.2" cy="39.0" r="4.3" fill="#57e389"/></g>
+<g transform="matrix(0.6 -0.42 0 1 420.0 314.0)"><rect x="18.0" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="31.8" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="45.5" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="59.2" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="73.0" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="86.8" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="100.5" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="114.2" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/><rect x="128.0" y="23.4" width="4" height="31.2" rx="2" fill="#0f1019" opacity="0.75"/></g>
+<circle cx="0" cy="0" r="63.0" fill="#9e0f44" transform="matrix(1.0 0.2 -0.6 0.42 330.0 260.5)"/>
+<circle cx="0" cy="0" r="63.0" fill="url(#cpink)" transform="matrix(1.0 0.2 -0.6 0.42 330.0 255.5)"/>
+<circle cx="0" cy="0" r="58.0" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5" transform="matrix(1.0 0.2 -0.6 0.42 330.0 255.5)"/>
+<path d="M 84 78 L 172 78 C 181 78 187 81 193 88 L 226 124 C 237 136 237 148 226 159 L 210 175 C 199 186 185 186 175 176 L 166 167 C 162 163 157 161 150 161 L 106 161 C 99 161 94 163 90 167 L 81 176 C 71 186 57 186 46 175 L 30 159 C 19 148 19 136 30 124 L 63 88 C 69 81 75 78 84 78 Z M 68 126 C 70 113 78 104 89 104 C 102 103 112 112 115 125 C 117 132 112 135 107 131 C 101 126 96 122 91 122 C 85 122 80 126 75 131 C 70 135 67 132 68 126 Z M 188 126 C 186 113 178 104 167 104 C 154 103 144 112 141 125 C 139 132 144 135 149 131 C 155 126 160 122 165 122 C 171 122 176 126 181 131 C 186 135 189 132 188 126 Z" fill="#ffffff" fill-rule="evenodd" transform="matrix(1.0 0.2 -0.6 0.42 330.0 255.5) scale(0.492) translate(-128 -132)"/>
+<g filter="url(#clift)"><path d="M 424.0 90 H 456.0 A 40.0 40.0 0 0 1 456.0 170 H 438.64 Q 426.64 170 360.0 193.0 Q 412.64 174 408.64 170 H 424.0 A 40.0 40.0 0 0 1 424.0 90 Z" fill="url(#cbubble)"/></g>
+<path d="M 424.0 91.5 H 456.0" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+<path d="M 0 12 C -15 1 -24 -7 -24 -16 C -24 -25 -17 -31 -10 -31 C -5 -31 -1.5 -28 0 -24 C 1.5 -28 5 -31 10 -31 C 17 -31 24 -25 24 -16 C 24 -7 15 1 0 12 Z" fill="#ffffff" transform="translate(440 140) scale(1.25)"/>
 </svg>
