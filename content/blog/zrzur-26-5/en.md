@@ -2,6 +2,7 @@
 title: "Zrzur 26.5: private messages, safer inboxes, stickers and more"
 summary: End-to-end encrypted direct messages, passkeys, spam filters, stickers, scheduled messages, camera backgrounds and leagues. What is new in Zrzur 26.5, explained simply.
 date: 2026-12-12
+cover: /blog/zrzur-26-5/cover.jpg
 tags: Zrzur 26.5, updates, privacy, end-to-end encryption, Discord alternative
 ---
 Zrzur 26.5 is the biggest step so far towards a chat app you can trust with everything. It brings encryption that keeps your private conversations private, better protection for your account and your inbox, and many small things people asked for. Here is what changed, in plain words.

@@ -2,6 +2,7 @@
 title: Zrzur 26.3.3: alles Neue in dieser Version
 summary: Profile in Bannerfarben, sanfte Bewegung, zuverlässigere Anrufe und Benachrichtigungen und Dutzende behobene Probleme. Alles Neue und alles Behobene in Zrzur 26.3.3.
 date: 2026-11-29
+cover: /blog/zrzur-26-3-3/cover.jpg
 tags: Zrzur 26.3.3, Updates, neue Funktionen, Discord-Alternative
 ---
 Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/) und in der Desktop-App auf der [Download-Seite](/download). In dieser Version ging es darum, Zrzur schneller, ruhiger und klarer zu machen und Dutzende Probleme zu beheben, die ihr uns gemeldet habt. Hier ist alles, was sich geändert hat, und danach alles, was wir behoben haben.

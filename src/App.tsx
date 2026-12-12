@@ -627,7 +627,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <details open={index() === 0} data-rise>
               <summary>
                 <span>{item.question}</span>
-                <Icon name="expand" class="faq-sign" />
+                <Icon name="chevron" class="faq-sign" />
               </summary>
               <p>{item.answer}</p>
               <Show when={item.more}>

@@ -2,6 +2,7 @@
 title: "Zrzur 26.4.0: Turniere, Teams, Bewerbungen und ein neuer Look"
 summary: Turniere mit Live-Turnierbaum, Teams mit Wappen und Tags, Bewerbungen, ein Kalender auf der Startseite, Chat in jedem Sprachkanal und ein 50-mal kleinerer Desktop-Download.
 date: 2026-12-09
+cover: /blog/zrzur-26-4-0/cover.jpg
 tags: Zrzur 26.4.0, Updates, neue Funktionen, Turniere, Discord-Alternative
 ---
 Zrzur 26.4.0 ist da: auf [app.zrzur.com](https://app.zrzur.com/), in der Desktop-App von der [Download-Seite](/download) und auf dem Handy im Browser. Es ist die bisher größte Version. Server können jetzt Turniere veranstalten, Spieler können Teams bilden, Communities können Bewerbungen annehmen, und die ganze App sieht ruhiger und klarer aus. Hier ist alles, was sich geändert hat, und wie jeder Teil funktioniert.

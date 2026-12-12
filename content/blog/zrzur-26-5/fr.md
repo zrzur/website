@@ -2,6 +2,7 @@
 title: "Zrzur 26.5 : messages privés chiffrés, boîte de réception plus sûre, stickers et plus"
 summary: Messages privés chiffrés de bout en bout, passkeys, filtres anti-spam, stickers, messages programmés, arrière-plans de caméra et ligues. Les nouveautés de Zrzur 26.5, expliquées simplement.
 date: 2026-12-12
+cover: /blog/zrzur-26-5/cover.jpg
 tags: Zrzur 26.5, mises à jour, vie privée, chiffrement de bout en bout, alternative à Discord
 ---
 Zrzur 26.5 est le plus grand pas fait jusqu'ici vers une application de chat à qui tu peux tout confier. Elle apporte un chiffrement qui garde tes conversations privées vraiment privées, une meilleure protection pour ton compte et ta boîte de réception, et beaucoup de petites choses demandées par les gens. Voici ce qui change, en mots simples.

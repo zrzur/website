@@ -30,6 +30,7 @@ const map = {
   monitor: "ComputerIcon",
   check: "Tick02Icon",
   expand: "FullScreenIcon",
+  chevron: "ArrowDown01Icon",
   plus: "Add01Icon",
   spark: "SparklesIcon",
   // Discover site

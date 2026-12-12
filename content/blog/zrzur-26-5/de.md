@@ -2,6 +2,7 @@
 title: "Zrzur 26.5: private Nachrichten, ein sichereres Postfach, Sticker und mehr"
 summary: Ende-zu-Ende-verschlüsselte Direktnachrichten, Passkeys, Spamfilter, Sticker, geplante Nachrichten, Kamerahintergründe und Ligen. Was in Zrzur 26.5 neu ist, einfach erklärt.
 date: 2026-12-12
+cover: /blog/zrzur-26-5/cover.jpg
 tags: Zrzur 26.5, Updates, Datenschutz, Ende-zu-Ende-Verschlüsselung, Discord-Alternative
 ---
 Zrzur 26.5 ist der bisher größte Schritt zu einer Chat-App, der du alles anvertrauen kannst. Es bringt Verschlüsselung, die private Gespräche privat hält, besseren Schutz für dein Konto und dein Postfach und viele kleine Dinge, die sich Leute gewünscht haben. Hier ist, was sich geändert hat, in einfachen Worten.

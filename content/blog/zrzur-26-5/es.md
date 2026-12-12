@@ -2,6 +2,7 @@
 title: "Zrzur 26.5: mensajes privados cifrados, una bandeja más segura, stickers y más"
 summary: Mensajes directos cifrados de extremo a extremo, passkeys, filtros de spam, stickers, mensajes programados, fondos de cámara y ligas. Las novedades de Zrzur 26.5, explicadas de forma sencilla.
 date: 2026-12-12
+cover: /blog/zrzur-26-5/cover.jpg
 tags: Zrzur 26.5, actualizaciones, privacidad, cifrado de extremo a extremo, alternativa a Discord
 ---
 Zrzur 26.5 es el mayor paso hasta ahora hacia una app de chat a la que puedas confiarle todo. Trae cifrado que mantiene privadas tus conversaciones privadas, más protección para tu cuenta y tu bandeja de entrada, y muchas cosas pequeñas que la gente pidió. Esto es lo que ha cambiado, en palabras sencillas.

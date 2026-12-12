@@ -4474,3 +4474,93 @@ a, button, summary, [role="button"] { touch-action: manipulation; -webkit-tap-hi
 /* report form: the good-faith box beside its words; links look like links */
 .report-field > .report-check { display: flex; align-items: flex-start; gap: 12px; margin: 0; font-weight: 400; }
 .report-hint a, .report-section .report-hint a { color: var(--z-action-text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==== 26.5 surfaces: tone steps instead of lines (Maher, 2026-12-12) ====
+   Boxes are a filled step in tone (#171925 on the #0d0e16 page), 12px corners,
+   no outline and no shadow. Lines between parts are gone: space separates them. */
+:root { --tile: var(--z-nav); --tile-2: var(--z-raised); }
+:root[data-theme="light"] { --tile: var(--z-nav); --tile-2: var(--z-raised); }
+
+/* the header keeps to the page width, also once it floats */
+@media (min-width: 901px) {
+  .header-inner { width: var(--page) !important; margin-inline: auto !important; }
+}
+
+/* sections: no rules between them */
+.hp-part, .hp-feature, .hp-features > *, .hp-who, .hp-faq, .hp-ix, .hp-lang, .hp-stats, .hp-stat,
+.hp-who-inner, .hp-faq-grid, .hp-why-list li, .hp-why-list li + li {
+  border-block-start: 0 !important; border-block-end: 0 !important;
+}
+.hp-feature, .hp-feature-words, .hp-feature-media { border-inline: 0 !important; }
+.hp-why-lead { border-block-start: 0 !important; padding-block-start: 0 !important; }
+
+/* the note beside a feature: one quiet tile */
+.hp-feature-note {
+  margin-block-start: 24px !important; padding: 20px 24px !important;
+  border: 0 !important; border-radius: 12px !important; background: var(--tile) !important;
+}
+.hp-feature-note h3 { margin-block-end: 8px !important; font-size: 17px !important; }
+.hp .hp-feature-note p { font-size: 16px !important; line-height: 1.7 !important; color: var(--z-text-2) !important; }
+
+/* why people move: the lead promise on a tile, the five beside it as a plain list */
+.hp-why-lead { padding: 32px !important; border-radius: 12px !important; background: var(--tile) !important; }
+.hp-why-list { display: grid !important; gap: 28px !important; padding: 0 !important; }
+.hp-why-list li { padding: 0 !important; background: none !important; }
+.hp-why-list h3 { margin-block-end: 6px !important; }
+
+/* numbers: on one band of tone, the first larger */
+.hp-stats { padding: clamp(24px, 3vw, 40px) !important; border: 0 !important; border-radius: 12px !important; background: var(--tile) !important; }
+.hp-stat { padding: 0 !important; background: none !important; }
+
+/* everything inside: six tiles, the first one leads */
+.hp-ix-grid { gap: 12px !important; border: 0 !important; background: none !important; }
+.hp-ix-item {
+  padding: 24px !important; border: 0 !important; border-radius: 12px !important; background: var(--tile) !important;
+  transition: background-color 160ms var(--ease) !important;
+}
+.hp-ix-item:first-child { background: var(--z-action) !important; }
+.hp-ix-item:first-child h3, .hp-ix-item:first-child p { color: #fff !important; }
+.hp-ix-item h3 { font-size: 18px !important; margin-block-end: 8px !important; }
+
+/* the feature names that move along: filled, not outlined */
+.hp-marquee-run span { border: 0 !important; background: var(--tile) !important; }
+
+/* FAQ: each question is its own tile; the chevron turns when it opens */
+.faq-list { display: grid !important; gap: 8px !important; border: 0 !important; }
+.faq-list details {
+  border: 0 !important; border-radius: 12px !important; background: var(--tile) !important;
+  transition: background-color 160ms var(--ease) !important;
+}
+.faq-list details:hover { background: var(--tile-2) !important; }
+.faq-list summary { padding: 20px 24px !important; }
+.faq-list details > :not(summary) { padding-inline: 24px !important; padding-block-end: 20px !important; }
+.faq-sign { width: 20px !important; height: 20px !important; }
+
+/* repositories: tiles in a grid, the language as plain words */
+.hp-repos ul {
+  display: grid !important; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)) !important; gap: 12px !important;
+  padding: 0 !important; border: 0 !important; background: none !important;
+}
+.hp-repos li + li { border: 0 !important; }
+.hp-repos a, .project-repos .hp-repos a {
+  display: grid !important; grid-template-columns: minmax(0, 1fr) auto !important; grid-template-rows: auto auto !important;
+  gap: 6px 16px !important; align-items: baseline !important; height: 100% !important; padding: 20px 24px !important;
+  border-radius: 12px !important; background: var(--tile) !important;
+}
+.hp-repos a:hover { background: var(--tile-2) !important; }
+.hp-repo-name { grid-column: 1 !important; font-size: 17px !important; font-weight: 700 !important; color: var(--z-title) !important; }
+.hp-repo-lang {
+  grid-column: 2 !important; grid-row: 1 !important; padding: 0 !important; border: 0 !important; background: none !important;
+  font-size: 14px !important; color: var(--z-muted) !important;
+}
+.hp-repo-what { grid-column: 1 / -1 !important; grid-row: 2 !important; font-size: 15px !important; color: var(--z-text-2) !important; }
+
+/* the general boxes: a tone step, no outline */
+.hp-box, .hp-feature-media, .story-card, .xp-card, .xp-panel, .xp-cmp,
+.xp-steps > li, .xp-table-wrap, .xp-term, .blog-card, .gd-step, .mission, .lg-start-card,
+.dl-card, .download-card, .home-card {
+  border-color: transparent !important; box-shadow: none !important;
+}
+.hp-box:hover, .xp-card:hover, .blog-card:hover { border-color: transparent !important; background: var(--tile-2) !important; }
+html body .hp .hp-stage.hp-feature, html body .hp .hp-why-list, html body .hp .hp-why-list li { border: 0 !important; }
+html body .hp-repo-name { font-family: inherit !important; }
