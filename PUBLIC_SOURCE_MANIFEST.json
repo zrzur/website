@@ -1618,8 +1618,8 @@
     },
     {
       "path": "scripts/generate-hugeicons.mjs",
-      "sha256": "897830327b5e60341ec005d557277f8680c0eb25c57b80f6884df7385415736d",
-      "bytes": 3174,
+      "sha256": "e0b68e14dc7acf5814bd43c45ca774ad16f65a1bee31bd0a13f4fb8e0bd25533",
+      "bytes": 3519,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1756,8 +1756,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "495192d5e1a393b0ffefe8311d8718f3a2eb3f2d303e3236e367ffd2e6cda96e",
-      "bytes": 98876,
+      "sha256": "24e70e21563091a5d2d42a881233342c1246af404ab3b77ce42c9a91ca100f44",
+      "bytes": 98869,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1822,8 +1822,8 @@
     },
     {
       "path": "src/hugeicons.ts",
-      "sha256": "cc7e9af456f341c3cc7093bea8fd86263f44b83aa85f50d635169245a83b31ab",
-      "bytes": 40038,
+      "sha256": "26c2ee2faf1540a5fe0b49424a9f98abb61d6f06cea460476c7273b63c923d76",
+      "bytes": 52010,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2092,8 +2092,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "6747d7590863907341e6327544ccc9bbc4caba97cd89c3aeec9e22ef682c45e8",
-      "bytes": 257061,
+      "sha256": "4d62f09eaad43c996c31fc5cad1951b487362b6401ec23c2037d47bb569c825e",
+      "bytes": 257657,
       "category": "product-source-or-build-manifest"
     },
     {
