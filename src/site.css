@@ -4744,3 +4744,60 @@ html body .hp #talk h2, html body .hp #talk p { color: #fff !important; }
   .rise-ready :is(.zx-track, .zx-why) > * { opacity: 1; translate: 0 0; }
   .rise-ready .zx-track::after { transform: none; }
 }
+
+/* ==== 26.5 home, fourth pass (Maher, 2026-12-12) ==== */
+/* a note inside a panel: no second colour, it reads as part of the panel */
+html body .hp .hp-features .hp-feature-note { background: transparent !important; box-shadow: none !important; padding: 0 !important; margin-block-start: 32px !important; }
+html body .hp .hp-feature-note h3 { font-size: 19px !important; color: var(--z-title) !important; margin: 0 0 6px !important; }
+/* the last reason: as tall as its words, with the platforms beside them */
+.zx-why { grid-auto-rows: auto; }
+.zx-why > :not(:last-child) { min-height: 220px; }
+.zx-why-item:last-child { grid-template-columns: auto auto minmax(0, 1fr) auto; padding-block: 22px; }
+.zx-why-item:last-child p:not(.zx-platforms) { margin: 0; }
+.zx-platforms { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 !important; }
+.zx-platforms span { padding: 6px 12px; border-radius: 999px; background: var(--tile-2); color: var(--z-text); font-size: 14px; font-weight: 600; }
+.zx-platforms .text-link { margin-inline-start: 8px; font-weight: 700; }
+
+/* who builds it: one tile, the story beside the title, his day drawn under them */
+html body .hp .hp-who-inner {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) !important; grid-template-areas: "title text" "day day";
+  padding: clamp(28px, 5vw, 64px) !important; border: 0 !important; border-radius: 24px; background: var(--tile); box-shadow: var(--tile-edge);
+}
+.hp-who-inner > h2 { grid-area: title; align-self: start; }
+.hp-who-text { grid-area: text; }
+.zx-day { grid-area: day; margin: 24px 0 0; }
+.zx-day figcaption { margin-block-end: 14px; color: var(--z-muted); font-size: 14px; font-weight: 600; }
+.zx-day-bar { position: relative; height: 64px; border-radius: 14px; background: var(--tile-2); overflow: hidden; }
+.zx-day-seg { position: absolute; inset-block: 0; inset-inline-start: calc((var(--from) - 6) / 18 * 100%); width: calc((var(--to) - var(--from)) / 18 * 100%); display: flex; align-items: center; padding-inline: 16px; box-sizing: border-box; }
+.zx-day-seg b { font-size: 15px; font-weight: 700; white-space: nowrap; }
+.zx-day-work { background: rgb(255 255 255 / .05); color: var(--z-text-2); }
+.zx-day-school { background: rgb(255 255 255 / .1); color: var(--z-text); border-inline-start: 2px solid var(--z-frame); }
+.zx-day-zrzur { background: var(--z-action); color: #fff; border-inline-start: 2px solid var(--z-frame); }
+:root[data-theme="light"] .zx-day-work { background: rgb(13 14 22 / .05); }
+:root[data-theme="light"] .zx-day-school { background: rgb(13 14 22 / .1); border-color: #fff; }
+.zx-day-hours { position: relative; list-style: none; margin: 10px 0 0; padding: 0; height: 20px; }
+.zx-day-hours li { position: absolute; inset-inline-start: calc((var(--at) - 6) / 18 * 100%); color: var(--z-muted); font-size: 13px; font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
+.zx-day-hours li:last-child { inset-inline-start: auto; inset-inline-end: 0; }
+.rise-ready .zx-day .zx-day-seg { clip-path: inset(0 100% 0 0); }
+[dir="rtl"] .rise-ready .zx-day .zx-day-seg { clip-path: inset(0 0 0 100%); }
+.rise-ready .zx-day.is-in .zx-day-seg { clip-path: inset(0 0 0 0); transition: clip-path 900ms cubic-bezier(.45, 0, .2, 1); }
+.rise-ready .zx-day.is-in .zx-day-school { transition-delay: 700ms; }
+.rise-ready .zx-day.is-in .zx-day-zrzur { transition-delay: 1.3s; }
+@media (max-width: 900px) {
+  html body .hp .hp-who-inner { grid-template-columns: minmax(0, 1fr) !important; grid-template-areas: "title" "day" "text"; }
+  .zx-day { margin: 0; }
+  .zx-day-bar { height: 52px; }
+  .zx-day-seg { padding-inline: 10px; }
+  .zx-day-seg b { font-size: 13px; }
+  .zx-why-item:last-child { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) { .rise-ready .zx-day .zx-day-seg { clip-path: none; } }
+@media (max-width: 900px) {
+  .zx-day-bar { overflow: visible; }
+  .zx-day-work { border-start-start-radius: 14px; border-end-start-radius: 14px; }
+  .zx-day-zrzur { border-start-end-radius: 14px; border-end-end-radius: 14px; padding: 0; }
+  .zx-day-zrzur b { position: absolute; inset-block-start: calc(100% + 10px); inset-inline-end: 0; color: var(--z-action-text); }
+  .zx-day-hours li:nth-child(n+3) { display: none; }
+  .zx-day-hours { margin-block-start: 12px; }
+}
+@media (max-width: 900px) { html body .zx-day .zx-day-zrzur { clip-path: none !important; } }

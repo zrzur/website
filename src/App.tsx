@@ -905,6 +905,15 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                     <Icon name={icon} class="zx-icon" />
                     <h3>{t(`hpWhy${n}T` as Label)}</h3>
                     <p>{t(`hpWhy${n}B` as Label)}</p>
+                    <Show when={n === 6}>
+                      <p class="zx-platforms" dir="ltr">
+                        <For each={["Web", "Android", "Windows", "macOS", "Linux"]}>{(name) => <span>{name}</span>}</For>
+                        <a class="text-link" href={href("/download")} dir="auto">
+                          {t("navDownload")}
+                          <Icon name="arrow" class="directional" />
+                        </a>
+                      </p>
+                    </Show>
                   </article>
                 )}
               </For>
@@ -996,6 +1005,18 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-part hp-who" id="open-source" aria-labelledby="open-title">
           <div class="hp-wrap hp-who-inner">
             <h2 id="open-title">{t("hpWhoTitle")}</h2>
+            {/* his day on one line: work, school, and what is left is Zrzur's */}
+            <figure class="zx-day" data-rise aria-label={t("hpDayLabel")}>
+              <figcaption>{t("hpDayLabel")}</figcaption>
+              <div class="zx-day-bar">
+                <span class="zx-day-seg zx-day-work" style={{ "--from": 6, "--to": 17 }}><b>{t("hpDayWork")}</b></span>
+                <span class="zx-day-seg zx-day-school" style={{ "--from": 17, "--to": 22 }}><b>{t("hpDaySchool")}</b></span>
+                <span class="zx-day-seg zx-day-zrzur" style={{ "--from": 22, "--to": 24 }}><b>{t("hpDayZrzur")}</b></span>
+              </div>
+              <ol class="zx-day-hours" aria-hidden="true">
+                <For each={[6, 17, 22, 24]}>{(h) => <li style={{ "--at": h }}>{`${String(h % 24).padStart(2, "0")}:00`}</li>}</For>
+              </ol>
+            </figure>
             <div class="hp-who-text">
               {/* one story, one paragraph, like a page of a book */}
               <p>{`${t("hpWhoLead")} ${t("hpWhoCost")} ${t("hpWhoPromise")}`}</p>
