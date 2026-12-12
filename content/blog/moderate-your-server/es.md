@@ -9,7 +9,7 @@ Una comunidad crece mejor cuando la gente se siente segura en ella. Para eso no 
 
 ## Empieza por los roles y los permisos
 
-Todo servidor seguro empieza por los **roles**. Un rol es un conjunto de permisos: quién puede leer un canal, quién puede escribir, quién puede borrar mensajes, quién puede aislar o banear. Un servidor puede tener hasta **200 roles**, y los permisos se pueden fijar para todo el servidor o cambiar para **cada canal** por separado.
+Todo servidor seguro empieza por los **roles**. Un rol es un conjunto de permisos: quién puede leer un canal, quién puede escribir, quién puede borrar mensajes, quién puede aislar o banear. Un servidor puede tener hasta **250 roles**, y los permisos se pueden fijar para todo el servidor o cambiar para **cada canal** por separado.
 
 Una configuración sencilla que funciona para la mayoría de las comunidades:
 

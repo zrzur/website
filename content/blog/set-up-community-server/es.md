@@ -13,7 +13,7 @@ Un buen servidor de comunidad no es solo una lista de canales. Es un lugar donde
 
 ## 2. Planifica tus canales
 
-Empieza con poco. Cinco buenos canales son mejores que treinta vacíos. Un servidor puede tener hasta **200 canales**, agrupados en **categorías**:
+Empieza con poco. Cinco buenos canales son mejores que treinta vacíos. Un servidor puede tener hasta **500 canales**, agrupados en **categorías**:
 
 - **Información**: un canal de anuncios en el que solo escribe tu equipo, y un canal para las normas.
 - **Comunidad**: charla general, un canal para presentarse y uno o dos canales para tus temas principales.
@@ -23,7 +23,7 @@ Usa un **canal de foro** para preguntas y temas más largos: cada publicación c
 
 ## 3. Configura los roles
 
-Los **roles** deciden quién puede leer, escribir y moderar. Un servidor puede tener hasta 200. Empieza con tres:
+Los **roles** deciden quién puede leer, escribir y moderar. Un servidor puede tener hasta 250. Empieza con tres:
 
 - **Todos**: leer y escribir en los canales de la comunidad.
 - **Moderadores**: borrar mensajes, aislar y expulsar, ver el registro de auditoría.

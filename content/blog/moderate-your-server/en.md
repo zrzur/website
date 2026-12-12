@@ -9,7 +9,7 @@ A community grows best when people feel safe in it. That does not need a large m
 
 ## Start with roles and permissions
 
-Every safe server starts with **roles**. A role is a group of permissions: who can read a channel, who can write, who can delete messages, who can time out or ban. A server can have up to **200 roles**, and permissions can be set for the whole server or changed for **each channel** on its own.
+Every safe server starts with **roles**. A role is a group of permissions: who can read a channel, who can write, who can delete messages, who can time out or ban. A server can have up to **250 roles**, and permissions can be set for the whole server or changed for **each channel** on its own.
 
 A simple setup that works for most communities:
 

@@ -13,7 +13,7 @@ A good community server is not just a list of channels. It is a place where a ne
 
 ## 2. Plan your channels
 
-Start small. Five good channels are better than thirty empty ones. A server can hold up to **200 channels**, grouped in **categories**:
+Start small. Five good channels are better than thirty empty ones. A server can hold up to **500 channels**, grouped in **categories**:
 
 - **Information**: an announcements channel only your team writes in, and a channel for the rules.
 - **Community**: general chat, a channel to introduce yourself, and one or two channels for your main topics.
@@ -23,7 +23,7 @@ Use a **forum channel** for questions and longer topics: each post keeps its own
 
 ## 3. Set up roles
 
-**Roles** decide who can read, write and moderate. A server can have up to 200. Start with three:
+**Roles** decide who can read, write and moderate. A server can have up to 250. Start with three:
 
 - **Everyone**: read and write in the community channels.
 - **Moderators**: delete messages, time out and kick, see the audit log.
@@ -62,7 +62,7 @@ Create an **invite link** from the server menu. It looks like `zrzur.cc/your-cod
 
 ## 9. Get found on Discover
 
-**Discover** lists public servers by topic, and people join in a click after reading your server's page. As the owner, you ask to be listed in **Server settings › Discovery**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
+**Discover** lists public servers by topic, and people join in a click after reading your server's page. As the owner, you ask to be listed in **Server settings › Discover**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
 
 ## 10. Watch how it grows
 

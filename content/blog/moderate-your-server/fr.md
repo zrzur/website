@@ -9,7 +9,7 @@ Une communauté grandit mieux quand les gens s'y sentent en sécurité. Pour cel
 
 ## Commence par les rôles et les permissions
 
-Tout serveur sûr commence par des **rôles**. Un rôle est un ensemble de permissions : qui peut lire un salon, qui peut écrire, qui peut supprimer des messages, qui peut exclure temporairement ou bannir. Un serveur peut avoir jusqu'à **200 rôles**, et les permissions peuvent être réglées pour tout le serveur ou modifiées pour **chaque salon** séparément.
+Tout serveur sûr commence par des **rôles**. Un rôle est un ensemble de permissions : qui peut lire un salon, qui peut écrire, qui peut supprimer des messages, qui peut exclure temporairement ou bannir. Un serveur peut avoir jusqu'à **250 rôles**, et les permissions peuvent être réglées pour tout le serveur ou modifiées pour **chaque salon** séparément.
 
 Une configuration simple qui convient à la plupart des communautés :
 

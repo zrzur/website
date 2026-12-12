@@ -10,7 +10,88 @@ export const postLanguages: Record<string, readonly string[]> = {
     "ru",
     "zh"
   ],
+  "contribute-to-zrzur": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "events-and-calendar": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "everything-in-zrzur": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "grow-on-discover": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "make-zrzur-yours": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "messages-in-zrzur": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "move-from-discord": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "roles-and-permissions": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
   "self-host-zrzur": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "server-applications": [
     "en",
     "de",
     "ar",
@@ -46,6 +127,15 @@ export const postLanguages: Record<string, readonly string[]> = {
     "ru",
     "zh"
   ],
+  "zrzur-api-webhooks": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
   "zrzur-getting-started": [
     "en",
     "de",
@@ -56,6 +146,15 @@ export const postLanguages: Record<string, readonly string[]> = {
     "zh"
   ],
   "zrzur-on-every-device": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "zrzur-privacy-security": [
     "en",
     "de",
     "ar",
@@ -83,15 +182,6 @@ export const postLanguages: Record<string, readonly string[]> = {
     "zh"
   ],
   "zrzur-26-3-3": [
-    "en",
-    "de",
-    "ar",
-    "fr",
-    "es",
-    "ru",
-    "zh"
-  ],
-  "everything-in-zrzur": [
     "en",
     "de",
     "ar",

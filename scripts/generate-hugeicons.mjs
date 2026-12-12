@@ -77,6 +77,11 @@ const map = {
   other: "DashboardSquare01Icon",
 };
 
+/** Maher (2026-12-12): the controller without its cable and dash, with two round buttons */
+const trim = {
+  gaming: (markup) => markup.split("/>").slice(2).join("/>") + '<circle cx="7.5" cy="13" r="1" stroke="currentColor"/><circle cx="16.5" cy="13" r="1" stroke="currentColor"/>',
+};
+
 const pkg = process.argv[2];
 if (!pkg) {
   console.error("usage: node scripts/generate-hugeicons.mjs <package dir>");
@@ -96,7 +101,7 @@ const lines = Object.entries(map).map(([key, name]) => {
     })
     .join("");
   if (!markup) throw new Error(`no elements in ${name}`);
-  return `  ${key}: ${JSON.stringify(markup)},`;
+  return `  ${key}: ${JSON.stringify(trim[key] ? trim[key](markup) : markup)},`;
 });
 
 writeFileSync(

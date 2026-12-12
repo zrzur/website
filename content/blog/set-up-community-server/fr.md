@@ -13,7 +13,7 @@ Un bon serveur communautaire n'est pas qu'une liste de salons. C'est un endroit 
 
 ## 2. Prévois tes salons
 
-Commence petit. Cinq bons salons valent mieux que trente salons vides. Un serveur peut contenir jusqu'à **200 salons**, regroupés en **catégories** :
+Commence petit. Cinq bons salons valent mieux que trente salons vides. Un serveur peut contenir jusqu'à **500 salons**, regroupés en **catégories** :
 
 - **Informations** : un salon d'annonces où seule ton équipe écrit, et un salon pour les règles.
 - **Communauté** : la discussion générale, un salon pour se présenter, et un ou deux salons pour tes sujets principaux.
@@ -23,7 +23,7 @@ Utilise un **salon forum** pour les questions et les sujets plus longs : chaque 
 
 ## 3. Mets en place les rôles
 
-Les **rôles** décident qui peut lire, écrire et modérer. Un serveur peut en avoir jusqu'à 200. Commence par trois :
+Les **rôles** décident qui peut lire, écrire et modérer. Un serveur peut en avoir jusqu'à 250. Commence par trois :
 
 - **Tout le monde** : lire et écrire dans les salons de la communauté.
 - **Modérateurs** : supprimer des messages, exclure temporairement et expulser, voir le journal d'audit.

@@ -1501,9 +1501,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     };
     /** the blog's shelves, in reading order; a post not named here sits with the guides */
     const SHELVES = [
-      { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative"] },
+      { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative", "move-from-discord"] },
       { id: "guides", title: "blogShelfGuides", body: "blogShelfGuidesBody", slugs: [] as string[] },
-      { id: "story", title: "blogShelfStory", body: "blogShelfStoryBody", slugs: ["why-zrzur", "why-it-looks-familiar", "arabic-chat-app", "private-chat-eu", "support-zrzur"] },
+      { id: "story", title: "blogShelfStory", body: "blogShelfStoryBody", slugs: ["why-zrzur", "why-it-looks-familiar", "arabic-chat-app", "private-chat-eu", "support-zrzur", "contribute-to-zrzur"] },
       { id: "releases", title: "blogShelfReleases", body: "blogShelfReleasesBody", slugs: ["zrzur-26-5", "zrzur-26-4-0", "zrzur-26-3-3"] },
     ] as const;
     const shelfOf = (slug: string) => SHELVES.find((shelf) => (shelf.slugs as readonly string[]).includes(slug))?.id ?? "guides";

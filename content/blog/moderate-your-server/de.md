@@ -9,7 +9,7 @@ Eine Community wächst am besten, wenn sich die Leute darin sicher fühlen. Daf�
 
 ## Fang mit Rollen und Berechtigungen an
 
-Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **200 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
+Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **250 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
 
 Eine einfache Aufteilung, die für die meisten Communitys passt:
 

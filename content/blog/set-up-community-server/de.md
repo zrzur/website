@@ -13,7 +13,7 @@ Ein guter Community-Server ist mehr als eine Liste von Kanälen. Er ist ein Ort,
 
 ## 2. Plane deine Kanäle
 
-Fang klein an. Fünf gute Kanäle sind besser als dreißig leere. Ein Server fasst bis zu **200 Kanäle**, sortiert in **Kategorien**:
+Fang klein an. Fünf gute Kanäle sind besser als dreißig leere. Ein Server fasst bis zu **500 Kanäle**, sortiert in **Kategorien**:
 
 - **Infos**: ein Ankündigungskanal, in dem nur dein Team schreibt, und ein Kanal für die Regeln.
 - **Community**: allgemeiner Chat, ein Kanal zum Vorstellen und ein oder zwei Kanäle für eure Hauptthemen.
@@ -23,7 +23,7 @@ Nutze einen **Forenkanal** für Fragen und längere Themen: Jeder Beitrag behäl
 
 ## 3. Richte Rollen ein
 
-**Rollen** legen fest, wer lesen, schreiben und moderieren darf; ein Server kann bis zu 200 haben. Fang mit drei an:
+**Rollen** legen fest, wer lesen, schreiben und moderieren darf; ein Server kann bis zu 250 haben. Fang mit drei an:
 
 - **Alle**: lesen und schreiben in den Community-Kanälen.
 - **Moderation**: Nachrichten löschen, Timeouts geben, kicken, das Protokoll sehen.

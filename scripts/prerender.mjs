@@ -133,20 +133,20 @@ function pageWords(path, code) {
 /** structured data: who we are, what the app is, and what the page holds */
 function structured(path, code, words) {
   const t = labels[code];
-  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: "زرزور", url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur"] };
-  const graph = [org, { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Zrzur", alternateName: "زرزور", url: SITE, inLanguage: LOCALES.map((l) => l.tag), publisher: { "@id": `${SITE}/#org` } }];
+  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur"] };
+  const graph = [org, { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, inLanguage: LOCALES.map((l) => l.tag), publisher: { "@id": `${SITE}/#org` } }];
   if (path === "/" || path === "/download")
     graph.push({
       "@type": "SoftwareApplication",
       name: "Zrzur",
-      alternateName: "زرزور",
+      alternateName: ["زرزور", "Zarzour", "Zarzur"],
       applicationCategory: "CommunicationApplication",
       operatingSystem: "Windows, macOS, Linux, Web",
       softwareVersion: PRODUCT_VERSION,
       url: url("/", code),
       downloadUrl: RELEASE_PAGE,
       installUrl: url("/download", code),
-      releaseNotes: url("/blog/everything-in-zrzur", canonicalLanguage("/blog/everything-in-zrzur", code)),
+      releaseNotes: url("/blog/zrzur-26-5", canonicalLanguage("/blog/zrzur-26-5", code)),
       description: t.seoHomeBody,
       inLanguage: tagOf(code),
       license: "https://www.gnu.org/licenses/agpl-3.0.html",
