@@ -565,7 +565,7 @@ const labels: Labels = {
   spComingTitle: "Plus tard",
   spComingBody: "Un mur qui remercie les soutiens par leur nom, et un pass de soutien numéroté. Les deux attendent que Zrzur ait un prestataire de paiement : il n'y a donc rien à acheter pour l'instant.",
   spPostLink: "Qui fait tourner Zrzur",
-  artSupportAlt: "Dessin : un boîtier serveur avec le logo de Zrzur et une bulle contenant un cœur",
+  artSupportAlt: "Dessin : un serveur à trois unités avec le logo de Zrzur, d’où s’envole une petite nuée d’étourneaux",
   shTitle: "Fais tourner ton propre Zrzur.",
   shBody: "Le même serveur open source que celui de zrzur.com, sur une machine que tu contrôles et à ta propre adresse. Pour tes amis, ta communauté ou ton organisation.",
   shFactsTitle: "L'essentiel",

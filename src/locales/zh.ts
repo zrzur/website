@@ -566,7 +566,7 @@ const labels: Labels = {
   spComingTitle: "以后会有",
   spComingBody: "一面按名字感谢支持者的墙，以及带编号的支持者通行证。两者都要等 Zrzur 有了支付服务商才会推出，所以现在没有可以购买的东西。",
   spPostLink: "谁在维持 Zrzur 运行",
-  artSupportAlt: "插图：带有 Zrzur 标志的服务器盒子，以及一个装着爱心的对话气泡",
+  artSupportAlt: "插图：带有 Zrzur 标志的三层服务器，一小群椋鸟从它上方飞起",
   shTitle: "运行你自己的 Zrzur。",
   shBody: "和 zrzur.com 相同的开源服务器，运行在你掌控的机器上，使用你自己的地址。适合朋友、社区或组织。",
   shFactsTitle: "基本情况",

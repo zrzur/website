@@ -566,7 +566,7 @@ const labels = {
   spComingTitle: "Coming later",
   spComingBody: "A wall that thanks supporters by name, and a numbered supporter pass. Both wait until Zrzur has a payment provider, so there is nothing to buy yet.",
   spPostLink: "Who keeps Zrzur running",
-  artSupportAlt: "Drawing: a server box with the Zrzur logo and a speech bubble holding a heart",
+  artSupportAlt: "Drawing: a three-unit server with the Zrzur logo, and a small flock of starlings rising from it",
   shTitle: "Run your own Zrzur.",
   shBody: "The same open-source server that runs zrzur.com, on a machine you control and at your own address. For your friends, your community or your organisation.",
   shFactsTitle: "At a glance",
