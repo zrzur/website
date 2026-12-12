@@ -58,8 +58,8 @@ function arabicMinutes(n: number): string {
   if (n === 1) return "دقيقة واحدة";
   if (n === 2) return "دقيقتان";
   const rest = n % 100;
-  // the same Arabic-Indic digits as the date beside it
-  const shown = n.toLocaleString("ar-EG");
+  // Western digits, as everywhere on the site (Maher, 2026-12-12)
+  const shown = String(n);
   return rest >= 3 && rest <= 10 ? `${shown} دقائق` : `${shown} دقيقة`;
 }
 

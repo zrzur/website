@@ -145,7 +145,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_12_06, doc({
             "يمكنك الاعتراض مدة ستة أشهر على الأقل بعد القرار.",
             "اشرح باختصار لماذا ترى أن القرار خاطئ، ويمكنك إضافة سياق ربما فاتنا.",
             "يراجع إنسان كل اعتراض، فيعيد النظر في الوقائع وفي شرحك. ولا يُبتّ في الاعتراضات بوسائل آلية وحدها أبدًا.",
-            "نسعى إلى الرد خلال ١٤ يومًا. وإذا أخطأنا، نُلغي الإجراء ونستعيد ما يمكن استعادته.",
+            "نسعى إلى الرد خلال 14 يومًا. وإذا أخطأنا، نُلغي الإجراء ونستعيد ما يمكن استعادته.",
           ),
           "وإذا أبلغت عن محتوى ولم توافق على قرارنا، فاكتب إلى support@zrzur.com مع رقم المرجع خلال ستة أشهر من قرارنا، وسيراجعه إنسان ويردّ عليك. أما قرارات فريق إدارة السيرفر داخل سيرفره فيُعترض عليها لدى ذلك الفريق لا لدينا، إلا إذا خالف فريق السيرفر قواعدنا.",
         ),
@@ -179,10 +179,10 @@ export const enforcementAppeals = revisedOn(REVISION_2026_12_06, doc({
         ar: para(
           "هذه أهدافنا لا ضمانات:",
           list(
-            "سلامة الأطفال، والتهديدات الجدية للحياة، وحالات إيذاء النفس الطارئة: تُراجع أولًا وبأسرع ما يمكن، وعادةً خلال ٢٤ ساعة.",
-            "إشعارات المحتوى غير القانوني: يُبتّ فيها دون تأخير غير مبرّر، وعادةً خلال ٧ أيام.",
-            "البلاغات الأخرى: عادةً خلال ٧ أيام.",
-            "الاعتراضات: عادةً خلال ١٤ يومًا.",
+            "سلامة الأطفال، والتهديدات الجدية للحياة، وحالات إيذاء النفس الطارئة: تُراجع أولًا وبأسرع ما يمكن، وعادةً خلال 24 ساعة.",
+            "إشعارات المحتوى غير القانوني: يُبتّ فيها دون تأخير غير مبرّر، وعادةً خلال 7 أيام.",
+            "البلاغات الأخرى: عادةً خلال 7 أيام.",
+            "الاعتراضات: عادةً خلال 14 يومًا.",
           ),
           "عندما تبلّغ عن شيء نؤكد لك استلامه (بالبريد الإلكتروني إن أعطيتنا عنوانك، ومعه رقم مرجع على الشاشة). وعندما نقرر نخبرك بالنتيجة، حتى حين نقرر عدم اتخاذ إجراء، وبكيفية الطعن فيها.",
         ),
@@ -290,7 +290,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_12_06, doc({
       { en: "Reports and your data", ar: "البلاغات وبياناتك", de: "Meldungen und deine Daten" },
       {
         en: "If you report content without an account, we keep your name, email address and what you wrote only to handle the report, answer you, stop misuse of reporting and meet legal duties where they apply. Our safety reviewers see them; the person you reported does not. We delete your name and email address 12 months after the case is closed. Reports of child sexual abuse material are kept longer while we clarify our legal duties to preserve evidence.",
-        ar: "إذا أبلغت عن محتوى دون حساب، فنحتفظ باسمك وبريدك الإلكتروني وما كتبته فقط لمعالجة البلاغ والرد عليك ومنع إساءة استخدام البلاغات والوفاء بالتزاماتنا القانونية حيث تسري. ويراها مراجعو السلامة لدينا، ولا يراها الشخص الذي أبلغت عنه. ونحذف اسمك وبريدك الإلكتروني بعد ١٢ شهرًا من إغلاق الحالة. أما بلاغات مواد الاعتداء الجنسي على الأطفال فتُحفظ مدة أطول إلى أن نوضّح التزاماتنا القانونية في حفظ الأدلة.",
+        ar: "إذا أبلغت عن محتوى دون حساب، فنحتفظ باسمك وبريدك الإلكتروني وما كتبته فقط لمعالجة البلاغ والرد عليك ومنع إساءة استخدام البلاغات والوفاء بالتزاماتنا القانونية حيث تسري. ويراها مراجعو السلامة لدينا، ولا يراها الشخص الذي أبلغت عنه. ونحذف اسمك وبريدك الإلكتروني بعد 12 شهرًا من إغلاق الحالة. أما بلاغات مواد الاعتداء الجنسي على الأطفال فتُحفظ مدة أطول إلى أن نوضّح التزاماتنا القانونية في حفظ الأدلة.",
         de: "Wenn du Inhalte ohne Konto meldest, speichern wir deinen Namen, deine E-Mail-Adresse und das, was du geschrieben hast, nur, um die Meldung zu bearbeiten, dir zu antworten, Missbrauch von Meldungen zu verhindern und, wo sie gelten, gesetzliche Pflichten zu erfüllen. Unsere Sicherheitsprüfer sehen sie; die gemeldete Person nicht. Deinen Namen und deine E-Mail-Adresse löschen wir 12 Monate nach Abschluss des Falls. Meldungen zu Material über sexuellen Kindesmissbrauch bewahren wir länger auf, während wir unsere gesetzlichen Pflichten zur Beweissicherung klären.",
       },
     ),
@@ -308,7 +308,7 @@ export const enforcementAppeals = revisedOn(REVISION_2026_12_06, doc({
       { en: "Changes to this policy", ar: "التغييرات على هذه السياسة", de: "Änderungen dieser Richtlinie" },
       {
         en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn. Change on 30 November 2026: the automatic checks are listed in full, including the link check in messages, the file checks of designs and effects, and the automatic ban after a third violation. Change on 6 December 2026: the link check is named Zrzur Shield; it is on by default, refuses a message or an edit with a known scam or phishing link, and checks links only.",
-        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات. تغيير بتاريخ ٣٠ نوفمبر ٢٠٢٦: ذكرنا الفحوص الآلية كلها، ومنها فحص الروابط في الرسائل، وفحوص ملفات التصاميم والمؤثرات، والحظر التلقائي بعد المخالفة الثالثة. تغيير بتاريخ ٦ ديسمبر ٢٠٢٦: سمّينا فحص الروابط «درع زرزور»؛ وهو مفعّل افتراضيًا، ويرفض الرسالة أو التعديل الذي يحتوي رابط احتيال أو تصيّد معروفًا، ويفحص الروابط وحدها.",
+        ar: "تغيير بتاريخ 15 نوفمبر 2026: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات. تغيير بتاريخ 30 نوفمبر 2026: ذكرنا الفحوص الآلية كلها، ومنها فحص الروابط في الرسائل، وفحوص ملفات التصاميم والمؤثرات، والحظر التلقائي بعد المخالفة الثالثة. تغيير بتاريخ 6 ديسمبر 2026: سمّينا فحص الروابط «درع زرزور»؛ وهو مفعّل افتراضيًا، ويرفض الرسالة أو التعديل الذي يحتوي رابط احتيال أو تصيّد معروفًا، ويفحص الروابط وحدها.",
         de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen. Änderung vom 30. November 2026: Die automatischen Prüfungen sind vollständig aufgeführt, darunter die Link-Prüfung in Nachrichten, die Dateiprüfungen von Designs und Effekten und die automatische Sperre nach einem dritten Verstoß. Änderung vom 6. Dezember 2026: Die Link-Prüfung heißt Zrzur Shield; sie ist standardmäßig eingeschaltet, lehnt eine Nachricht oder Bearbeitung mit einem bekannten Betrugs- oder Phishing-Link ab und prüft nur Links.",
       },
     ),
