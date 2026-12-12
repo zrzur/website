@@ -177,6 +177,12 @@
       "category": "license-and-attribution"
     },
     {
+      "path": "public/assets/SimpleIcons-LICENSE.md",
+      "sha256": "9046848b63a5c92bff14e4accca80bd987e0623b74adf9226ce5198d312b79d5",
+      "bytes": 6569,
+      "category": "license-and-attribution"
+    },
+    {
       "path": "public/assets/Upstream-AGPL-LICENSE.txt",
       "sha256": "54b8d5d9b12cd2b52fb190579b677c3f48970ac01d663ccf5d86b17b0425b181",
       "bytes": 34569,
@@ -1702,8 +1708,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "8856497580c6e664de49f5d73bc949443df2cd87ba69325de7380cb335bdda6b",
-      "bytes": 87599,
+      "sha256": "4f4492d189075d73efb050cf526fbbca61fa2c3d21d6059b9680d123de627e91",
+      "bytes": 89132,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1728,6 +1734,12 @@
       "path": "src/blog.ts",
       "sha256": "6b0db8d008d667cb7c9d946fcf9b5763f9900762c33e5157d05f435856defbdc",
       "bytes": 1925,
+      "category": "product-source-or-build-manifest"
+    },
+    {
+      "path": "src/brand-icons.ts",
+      "sha256": "2eac7ee6a706b937e55de554ef02a660ad2835571cd2ef512e1374c4f4ad6d30",
+      "bytes": 7325,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1774,8 +1786,8 @@
     },
     {
       "path": "src/icon.tsx",
-      "sha256": "591f2acba3fc09959b84a8f466c63c4130c8a4e6f8abb9ede95fa357d3f20983",
-      "bytes": 441,
+      "sha256": "1658eaa9611d8e12761f65526d59e08f5661298431219a31d450656183dd3a98",
+      "bytes": 837,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1804,44 +1816,44 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "954e8a56348baf0a3063006b5696a837167d3beaeebb70ff6541d5e06c782fd7",
-      "bytes": 64233,
+      "sha256": "9740c981444231ca0f8459e32728e8fe0a20c59efdcd2e97656a5ec31fc77a2e",
+      "bytes": 64595,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "2c0a7927312d4b431fc6c5ce4df604415f1f1ce391c62ed234724d7afad0f56a",
-      "bytes": 50103,
+      "sha256": "38f301364445c2faa64a829675c2f5b7dc92ba280a3cbe9317515cc32bc4c74d",
+      "bytes": 50394,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "0d13f9fae23d941b0d0ee8f505b6cbe5864ce76b5d0fd375bc206f14a22b0923",
-      "bytes": 46107,
+      "sha256": "d9e2264a83705a350bf1feb3ac4516c4acc87f951a7d245c0056f0eac4f46d43",
+      "bytes": 46353,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "96ae7c91c22db82cee76ad527ceb687e3fe0a1b5b03d94fafa5b96b22a94da76",
-      "bytes": 49783,
+      "sha256": "c7b13d6a3cedc19304a0efd671ce22b996406fa5779e02f8bf63623d8e2a3b04",
+      "bytes": 50072,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "4d0eec72999b84722462d6e5ce696c428ab5380cfdd32c5de35ce3a2c355c3aa",
-      "bytes": 52178,
+      "sha256": "2fa5ccd26e77a81bc79ab6e5b600797c23f34ec34780378a821c5d3618e1b060",
+      "bytes": 52516,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "54c6c309fd53db987750d0aba66bf9197e475c68d90f9e2d739a3c934fd00230",
-      "bytes": 73162,
+      "sha256": "7b4e7720b3f9b7a77b3e987c4f2f2845b878aac9b137341fc4d0daeba5e5d9b6",
+      "bytes": 73551,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "9069a52a017a4fafe17f89a7e9afd436f2dada1cc74dfb11835ffefca232ccaa",
-      "bytes": 45534,
+      "sha256": "b465b53fe3ba4419e4db4d71ba8c1d6ad82eac8d8f6ed1e6d23d94204a7de564",
+      "bytes": 45800,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2032,8 +2044,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "cf25d13ede6acb408fc5e0181b19ca8f0b8cd038fcede80b516e14e02e24904f",
-      "bytes": 228291,
+      "sha256": "9be3774923167ad0ae0b4750ba5c547ed57457c3997fa93a2810427b4be56c9b",
+      "bytes": 231567,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2122,8 +2134,8 @@
     },
     {
       "path": "vite.config.ts",
-      "sha256": "d98a69626a7fefa23de5588fdca4fd1debb96b535766dc2a86f59c59b4d2e27b",
-      "bytes": 3310,
+      "sha256": "924e3e8fdd8e3d0af1e66b5b3212c51ceb1a36d85ce24a950bfab9734bcd8ebe",
+      "bytes": 3471,
       "category": "product-source-or-build-manifest"
     }
   ],
