@@ -1756,8 +1756,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "24e70e21563091a5d2d42a881233342c1246af404ab3b77ce42c9a91ca100f44",
-      "bytes": 98869,
+      "sha256": "b470eaad76dbbee37e222fe6c4f5de6612a4c9ec638ded7e4a7e57667022db70",
+      "bytes": 98806,
       "category": "product-source-or-build-manifest"
     },
     {
