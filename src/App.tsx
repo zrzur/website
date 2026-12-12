@@ -27,7 +27,7 @@ import {
   type Language,
 } from "./i18n";
 import { legalFooterLinks, legalSlugs } from "./legal-nav";
-import { Icon } from "./icon";
+import { Icon, Brand as SystemMark } from "./icon";
 import { hasPost, loadPosts, type Post } from "./blog";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./seo";
 import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotFiles, shotFor, type SlotId } from "./shots";
@@ -907,7 +907,14 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                     <p>{t(`hpWhy${n}B` as Label)}</p>
                     <Show when={n === 6}>
                       <p class="zx-platforms" dir="ltr">
-                        <For each={["Web", "Android", "Windows", "macOS", "Linux"]}>{(name) => <span>{name}</span>}</For>
+                        <For each={[["Web", null], ["Windows", "windows"], ["macOS", "apple"], ["Linux", "linux"], ["iPhone", "apple"], ["Android", "android"]] as const}>
+                          {([name, mark]) => (
+                            <span>
+                              {mark ? <SystemMark name={mark} /> : <Icon name="globe" />}
+                              {name}
+                            </span>
+                          )}
+                        </For>
                         <a class="text-link" href={href("/download")} dir="auto">
                           {t("navDownload")}
                           <Icon name="arrow" class="directional" />
@@ -1011,11 +1018,13 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <div class="zx-day-bar">
                 <span class="zx-day-seg zx-day-work" style={{ "--from": 6, "--to": 17 }}><b>{t("hpDayWork")}</b></span>
                 <span class="zx-day-seg zx-day-school" style={{ "--from": 17, "--to": 22 }}><b>{t("hpDaySchool")}</b></span>
-                <span class="zx-day-seg zx-day-zrzur" style={{ "--from": 22, "--to": 24 }}><b>{t("hpDayZrzur")}</b></span>
+                <span class="zx-day-seg zx-day-zrzur" style={{ "--from": 22, "--to": 22.5 }}><b>{t("hpDayZrzur")}</b></span>
+                <span class="zx-day-seg zx-day-sleep" style={{ "--from": 23, "--to": 24 }}><b>{t("hpDaySleep")}</b></span>
               </div>
               <ol class="zx-day-hours" aria-hidden="true">
-                <For each={[6, 17, 22, 24]}>{(h) => <li style={{ "--at": h }}>{`${String(h % 24).padStart(2, "0")}:00`}</li>}</For>
+                <For each={[6, 17, 22, 23]}>{(h) => <li style={{ "--at": h }}>{`${String(h).padStart(2, "0")}:00`}</li>}</For>
               </ol>
+              <p class="zx-day-off">{t("hpDayOff")}</p>
             </figure>
             <div class="hp-who-text">
               {/* one story, one paragraph, like a page of a book */}
@@ -1250,7 +1259,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 <Show when={system.id === yours()}>
                   <p class="download-yours">{t("dlYours")}</p>
                 </Show>
-                <h2 dir="ltr">{system.name}</h2>
+                <h2 dir="ltr" class="download-os">
+                  <SystemMark name={system.id === "mac" ? "apple" : system.id} />
+                  {system.name}
+                </h2>
                 <p class="download-meta">{t(system.meta)}</p>
                 <div class="download-buttons">
                   <For each={DESKTOP_DOWNLOADS[system.id]}>
@@ -1316,7 +1328,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="container download-web">
           <div class="download-browser" data-rise>
             <div>
-              <h2 dir="ltr">app.zrzur.com</h2>
+              <h2 dir="ltr" class="download-os">
+                <Icon name="globe" />
+                app.zrzur.com
+              </h2>
               <p>{t("heroFacts")}</p>
             </div>
             <AppAction class="button-soft" label="downloadOpenWeb" arrow={false} />
@@ -1333,7 +1348,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <For each={[["dlPhoneIosTitle", "dlPhoneIos"], ["dlPhoneAndroidTitle", "dlPhoneAndroid"]] as const}>
               {([title, steps]) => (
                 <div class="dl-phone-os" data-rise>
-                  <h3>{t(title)}</h3>
+                  <h3 class="download-os">
+                    <SystemMark name={title === "dlPhoneIosTitle" ? "apple" : "android"} />
+                    {t(title)}
+                  </h3>
                   <ol>
                     <For each={t(steps).split("|")}>{(step) => <li>{step}</li>}</For>
                   </ol>
@@ -1557,12 +1575,26 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
   }
   /** A command or a piece of code: left to right in every language */
   function Code(props: { text: string; label: string }) {
+    const [copied, setCopied] = createSignal(false);
+    const copy = () => {
+      void navigator.clipboard?.writeText(props.text).then(() => {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 1600);
+      });
+    };
     return (
       <div class="xp-term" dir="ltr">
-        <div class="xp-term-bar" aria-hidden="true">
-          <i />
-          <i />
-          <i />
+        <div class="xp-term-bar">
+          <span class="xp-term-dots" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </span>
+          <span class="xp-term-name">{props.label}</span>
+          <button type="button" class="xp-term-copy" onClick={copy} dir="auto">
+            <Icon name={copied() ? "check" : "link"} />
+            <span aria-live="polite">{copied() ? t("codeCopied") : t("codeCopy")}</span>
+          </button>
         </div>
         <pre class="xp-code" tabindex="0" aria-label={props.label}>
           <code>{props.text}</code>

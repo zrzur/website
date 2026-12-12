@@ -4852,3 +4852,39 @@ html body :is(.dl-phone, .web-only-note) { border-block-start: 0 !important; }
 html body .xp-points { display: grid !important; gap: 8px !important; }
 html body .xp-points > div, html body .xp-points > div:last-child { border: 0 !important; padding: 18px 20px !important; border-radius: 14px; background: var(--tile); box-shadow: var(--tile-edge); }
 html body .xp-points dt { color: var(--z-action-text) !important; font-weight: 800 !important; }
+/* his day, true to the clock (Maher, 2026-12-12): Zrzur gets half an hour after school,
+   sleep at 11; most of Zrzur is built on days off, the second bar, all pink */
+html body .zx-day-bar { overflow: visible; margin-block-end: 34px; }
+.zx-day-work { border-start-start-radius: 14px; border-end-start-radius: 14px; }
+.zx-day-sleep { background: transparent; color: var(--z-muted); border-start-end-radius: 14px; border-end-end-radius: 14px; justify-content: center; }
+html body .zx-day .zx-day-zrzur { padding: 0; clip-path: none !important; border-inline-start: 2px solid var(--z-frame); }
+html body .zx-day .zx-day-zrzur b { position: absolute; inset-block-start: calc(100% + 10px); inset-inline-start: 0; color: var(--z-action-text); font-size: 14px; }
+.zx-day-hours { margin-block-start: -24px !important; }
+.zx-day-hours li:last-child { inset-inline-start: calc((var(--at) - 6) / 18 * 100%) !important; inset-inline-end: auto !important; }
+.zx-day-hours li:nth-child(3) { display: none; }
+.zx-day-off { display: flex; align-items: center; min-height: 64px; margin: 20px 0 0; padding-inline: 20px; border-radius: 14px; background: var(--z-action); color: #fff; font-weight: 700; font-size: 16px; }
+@media (max-width: 900px) {
+  .zx-day-sleep b { font-size: 12px; }
+  .zx-day-hours li:nth-child(n+3) { display: none; }
+  .zx-day-off { min-height: 52px; font-size: 14px; padding-block: 10px; }
+}
+html body .hp .zx-day-off { max-width: none !important; width: 100%; box-sizing: border-box; color: #fff !important; }
+
+/* the systems' own marks beside their names, and a terminal that looks like one */
+.download-os { display: inline-flex; align-items: center; gap: 12px; }
+.download-os svg { width: .9em; height: .9em; flex: none; color: var(--z-title); }
+.zx-platforms span { display: inline-flex; align-items: center; gap: 7px; }
+.zx-platforms span svg { width: 15px; height: 15px; color: var(--z-title); }
+html body .xp-term { border-radius: 16px !important; background: #0a0b11 !important; box-shadow: var(--tile-edge) !important; }
+:root[data-theme="light"] html body .xp-term, :root[data-theme="light"] .xp-term { background: #171925 !important; }
+html body .xp-term-bar { display: flex; align-items: center; gap: 14px; padding: 10px 12px 10px 16px !important; border: 0 !important; background: #12131c; }
+.xp-term-dots { display: flex; gap: 7px; }
+.xp-term-dots i { width: 11px; height: 11px; border-radius: 999px; background: #2b2e42; }
+.xp-term-dots i:first-child { background: var(--z-action); }
+.xp-term-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #979bb1; font-size: 13px; font-weight: 600; }
+.xp-term-copy { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 0; border-radius: 8px; background: #1f2130; color: #f0f1f8; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.xp-term-copy:hover { background: #2b2e42; }
+.xp-term-copy:focus-visible { outline: 2px solid var(--z-action); outline-offset: 2px; }
+.xp-term-copy svg { width: 15px; height: 15px; }
+html body .xp-term .xp-code { color: #f0f1f8 !important; padding: 20px 22px 22px !important; }
+html body .xp-cards > .xp-card:first-child:hover { background: var(--z-action) !important; }
