@@ -4640,3 +4640,25 @@ html body .hp .hp-ix-grid .hp-ix-item { border: 0 !important; }
   html body .hp .hp-features > .hp-feature.hp-feature-words-only { min-height: 0; padding-block: clamp(56px, 6vw, 88px) !important; display: grid; align-content: center; }
   html body .hp .hp-features > .hp-feature.hp-feature-words-only .hp-feature-words { max-width: 720px; }
 }
+
+/* ==== 26.5 home, colour pass (Maher, 2026-12-12): one family from top to bottom ====
+   Only the app's own colours: the page #0d0e16, every box #171925, a piece inside a box
+   #1f2130, and the pink for what leads. The grey-violet #242638 is gone from the page.
+   A box catches the light along its top edge: a faint inner line, not an outline. */
+:root { --tile: #171925; --tile-2: #1f2130; --tile-edge: inset 0 1px 0 rgb(255 255 255 / .05); }
+:root[data-theme="light"] { --tile: #ffffff; --tile-2: #f1f2f8; --tile-edge: inset 0 0 0 1px rgb(13 14 22 / .06); }
+html body :is(.zx-step, .zx-stat, .hp-ix-item, .faq-list details, .hp-why-lead, .hp-feature-note, .hp-repos a) { box-shadow: var(--tile-edge) !important; }
+html body .zx-stat-lead, html body .hp-ix-item:first-child { box-shadow: none !important; }
+@media (min-width: 901px) {
+  html body .hp .hp-features > .hp-feature,
+  html body .hp .hp-features > .hp-feature:nth-child(even) { background: var(--tile) !important; box-shadow: var(--tile-edge) !important; }
+  html body .hp .hp-features .hp-feature-note { background: var(--tile-2) !important; box-shadow: none !important; }
+  /* the voice rooms lead the features: the one panel in pink */
+  html body .hp .hp-features > .hp-feature#talk { background: var(--z-action) !important; box-shadow: none !important; }
+}
+html body .hp #talk h2, html body .hp #talk p { color: #fff !important; }
+@media (max-width: 900px) { html body .hp .hp-features > .hp-feature#talk { background: var(--z-action) !important; } }
+/* the steps: the icon larger, on its own, the pink line a little stronger */
+.zx-step .zx-icon { width: 36px; height: 36px; }
+.zx-fill { height: 5px; }
+.faq-list details:hover, .hp-repos a:hover, .hp-box:hover, .xp-card:hover, .blog-card:hover { background: var(--tile-2) !important; }
