@@ -31,7 +31,7 @@ Les paiements ne sont pas activés dans Zrzur, donc aucune entreprise de paiemen
 - Les mots de passe ne sont stockés que sous forme de **hash**, jamais en clair.
 - La **connexion en deux étapes** est disponible pour qui la veut.
 
-Nous voulons être clairs sur un point : les messages ne sont **pas chiffrés de bout en bout**. Ils sont stockés sur nos serveurs pour que tu puisses les lire sur tous tes appareils.
+Nous voulons être clairs sur ce qui est protégé, et comment. Les messages des **salons de serveur ne sont pas chiffrés de bout en bout** : ils sont stockés sur nos serveurs pour que tu puisses les lire sur tous tes appareils, et pour que les modérateurs d'une communauté puissent lire leurs propres salons. **Les messages privés et les discussions de groupe peuvent être chiffrés de bout en bout** depuis Zrzur 26.5 : active-le et seules les personnes de la conversation peuvent la lire, pas nous. Sur nos serveurs, les adresses e-mail et les fichiers envoyés sont aussi stockés chiffrés.
 
 ## Ce que nous gardons sur toi, et combien de temps
 

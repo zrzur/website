@@ -31,7 +31,7 @@ Los pagos no están activados en Zrzur, así que ninguna empresa de pagos recibe
 - Las contraseñas se guardan solo como **hash**, nunca en texto plano.
 - El **inicio de sesión en dos pasos** está disponible para quien lo quiera.
 
-Queremos ser claros en una cosa: los mensajes **no tienen cifrado de extremo a extremo**. Se guardan en nuestros servidores para que puedas leerlos en todos tus dispositivos.
+Queremos ser claros sobre qué está protegido y cómo. Los mensajes de los **canales de servidor no tienen cifrado de extremo a extremo**: se guardan en nuestros servidores para que puedas leerlos en todos tus dispositivos y para que los moderadores de una comunidad puedan leer sus propios canales. **Los mensajes directos y los chats de grupo pueden tener cifrado de extremo a extremo** desde Zrzur 26.5: actívalo y solo las personas de la conversación podrán leerla, no nosotros. En nuestros servidores, las direcciones de correo y los archivos subidos también se guardan cifrados.
 
 ## Qué guardamos sobre ti y durante cuánto tiempo
 

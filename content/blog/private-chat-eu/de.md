@@ -31,7 +31,7 @@ Zahlungen sind in Zrzur nicht freigeschaltet, deshalb erhält kein Zahlungsdiens
 - Passwörter werden nur als **Hash** gespeichert, nie im Klartext.
 - Die **Anmeldung in zwei Schritten** steht allen offen, die sie möchten.
 
-In einem Punkt wollen wir deutlich sein: Nachrichten sind **nicht Ende-zu-Ende-verschlüsselt**. Sie liegen auf unseren Servern, damit du sie auf jedem Gerät lesen kannst.
+Wir wollen deutlich sagen, was wie geschützt ist. Nachrichten in **Server-Kanälen sind nicht Ende-zu-Ende-verschlüsselt**: Sie liegen auf unseren Servern, damit du sie auf jedem Gerät lesen kannst und die Moderation einer Community ihre eigenen Kanäle lesen kann. **Direktnachrichten und Gruppenchats können seit Zrzur 26.5 Ende-zu-Ende-verschlüsselt sein**: Schalte es ein, dann können nur die Menschen im Gespräch sie lesen, nicht wir. E-Mail-Adressen und hochgeladene Dateien speichern wir auf unseren Servern außerdem verschlüsselt.
 
 ## Was wir über dich speichern und wie lange
 

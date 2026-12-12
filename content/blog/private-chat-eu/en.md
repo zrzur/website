@@ -31,7 +31,7 @@ Payments are not switched on in Zrzur, so no payment company receives anything f
 - Passwords are stored only as a **hash**, never in plain text.
 - **Two-step sign-in** is there for anyone who wants it.
 
-We want to be clear about one thing: messages are **not end-to-end encrypted**. They are stored on our servers so you can read them on every device.
+We want to be clear about what is protected how. Messages in **server channels are not end-to-end encrypted**: they are stored on our servers so you can read them on every device, and so a community's moderators can read their own channels. **Direct messages and group chats can be end-to-end encrypted** since Zrzur 26.5: turn it on and only the people in the conversation can read it, not us. On our servers, email addresses and uploaded files are also stored encrypted.
 
 ## What we keep about you, and for how long
 

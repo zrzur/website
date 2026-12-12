@@ -805,6 +805,36 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </For>
     );
   }
+  /** Groups without a screen: a grid of tiles, each with its icon, title and one line */
+  const TILE_GROUPS = [
+    { id: "more", title: "grpMoreTitle", body: "grpMoreBody", items: [["fForums", "hash"], ["fStickers", "sparkle"], ["fScheduled", "bolt"], ["fSoundboard", "music"], ["fStage", "headphones"], ["fBackgrounds", "image"]] },
+    { id: "safe", title: "grpSafeTitle", body: "grpSafeBody", items: [["fE2ee", "shield"], ["fAtRest", "seal"], ["fPasskeys", "check"], ["fInbox", "users"], ["fPrivate", "moon"], ["fNoAds", "globe"]] },
+  ] as const;
+  function TileGroups() {
+    return (
+      <For each={TILE_GROUPS}>
+        {(group) => (
+          <section class="container ft-tiles" id={group.id} aria-labelledby={`${group.id}-title`}>
+            <header class="ft-tiles-head" data-rise>
+              <h2 id={`${group.id}-title`}>{t(group.title)}</h2>
+              <p>{t(group.body)}</p>
+            </header>
+            <ul class="ft-tiles-grid" data-rise>
+              <For each={group.items}>
+                {([key, icon]) => (
+                  <li>
+                    <span class="ft-tile-icon"><Icon name={icon} /></span>
+                    <h3>{t(key)}</h3>
+                    <p>{t(`${key}Body` as Label)}</p>
+                  </li>
+                )}
+              </For>
+            </ul>
+          </section>
+        )}
+      </For>
+    );
+  }
   /** A figure's caption: its number in the page, then what it shows */
   function Caption(props: { n: number; text: Label }) {
     return (
@@ -837,7 +867,11 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <div class="hp-hero-top">
               {/* on a computer the flock writes the name on the end side; on a phone it stays home */}
               <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
-              <h1 id="hero-title">{t("hpTitle")}</h1>
+              {/* the name opens the main heading, so search engines read "Zrzur" (and "زرزور") in it */}
+              <h1 id="hero-title">
+                <span class="hp-hero-name">{t("brand")}</span>
+                {t("hpTitle")}
+              </h1>
               <p class="hp-lede">{t("hpBody")}</p>
               <div class="hp-actions">
                 <AppAction arrow={false} />
@@ -1059,8 +1093,11 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             </figure>
             <div class="hp-who-text">
               {/* one story, one paragraph, like a page of a book */}
-              <p>{`${t("hpWhoLead")} ${t("hpWhoCost")} ${t("hpWhoPromise")}`}</p>
-              <p class="hp-who-small">{t("hpWhoBody2")}</p>
+              {/* one idea a paragraph, so the story reads easily; the licence and the
+                  upstream credit live on the project and source pages */}
+              <p>{t("hpWhoLead")}</p>
+              <p>{t("hpWhoCost")}</p>
+              <p>{t("hpWhoPromise")}</p>
               <p class="hp-links">
                 <a class="text-link" href={href("/support")}>
                   {t("hpKofi")}
@@ -1128,6 +1165,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       <>
         <PageHeading title="featuresTitle" body="featuresBody" words="#" />
         <Groups />
+        <TileGroups />
         <Chapter id="profile" title={t("profileTitle")} body={t("profileBody")}>
           <div class="shot-pair">
             <Slot id="d6" />

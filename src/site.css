@@ -4984,8 +4984,6 @@ html body .report-section .report-check { border-color: transparent !important; 
 
 /* ==== Arabic header, download page (Maher, 2026-12-12) ==== */
 /* in Arabic the header shows the mark alone; the word stays for every other language */
-html[lang="ar"] body .site-header .brand > span:not(.brand-symbol) { display: none; }
-html[lang="ar"] body .site-header .brand { padding-inline: 14px !important; gap: 0 !important; }
 
 /* the three systems: tiles, the first-run notes folded away */
 html body .download-systems .download-card { border: 0 !important; border-radius: 24px !important; background: var(--tile) !important; box-shadow: var(--tile-edge) !important; }
@@ -5084,3 +5082,39 @@ html body .blog-post .blog-tags span { background: var(--tile) !important; borde
 html body .blog-contents ol { display: block !important; columns: 2; column-gap: 32px; }
 html body .blog-contents li { break-inside: avoid; }
 @media (max-width: 600px) { html body .blog-contents ol { columns: 1; } }
+
+/* ==== legal contents: no inner scrollbar; the list scrolls by itself, quietly ==== */
+html body .lg-toc nav { scrollbar-width: none; -ms-overflow-style: none; }
+html body .lg-toc nav::-webkit-scrollbar { display: none; }
+html body .lg-toc { border: 0 !important; background: var(--tile) !important; box-shadow: var(--tile-edge); }
+
+/* the word beside the mark, in the brand's face; Arabic sits on the mark's middle, not below it */
+html body .brand > span:not(.brand-symbol) { font-family: var(--display); font-weight: 700; line-height: 1; }
+html[lang="ar"] body .brand > span:not(.brand-symbol) { font-size: 23px; translate: 0 -0.06em; letter-spacing: 0; }
+/* the name above the home headline: a small pink label that is part of the heading */
+.hp-hero-name { display: block; width: fit-content; margin-inline: 0; margin-block-end: 18px; padding: 6px 16px 7px; border-radius: 999px; background: color-mix(in srgb, var(--z-action) 16%, transparent); color: var(--z-action-text); font-family: var(--display); font-size: 16px; font-weight: 700; line-height: 1.2; letter-spacing: 0; }
+
+/* ==== features: the groups without a screen, as a grid of tiles ==== */
+.ft-tiles { padding-block: clamp(48px, 6vw, 88px) 0; }
+.ft-tiles-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; margin-block-end: 28px; }
+.ft-tiles-head h2 { margin: 0; padding: 0; font-family: var(--display); font-size: clamp(30px, 3.4vw, 46px); line-height: 1.2; color: var(--z-title); }
+.ft-tiles-head p { margin: 0; color: var(--z-text-2); font-size: 17px; }
+.ft-tiles-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 20px); margin: 0; padding: 0; list-style: none; }
+.ft-tiles-grid li { display: flex; flex-direction: column; gap: 10px; padding: clamp(22px, 2.4vw, 30px); border-radius: 22px; background: var(--tile); box-shadow: var(--tile-edge); transition: background-color 200ms ease, translate 260ms cubic-bezier(.22, 1, .36, 1); }
+.ft-tiles-grid li:hover { background: var(--tile-2); translate: 0 -3px; }
+.ft-tiles-grid li:first-child { background: var(--z-action); box-shadow: none; }
+.ft-tiles-grid li:first-child :is(h3, p) { color: #fff; }
+.ft-tiles-grid li:first-child .ft-tile-icon { background: rgb(255 255 255 / .18); color: #fff; }
+.ft-tile-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: color-mix(in srgb, var(--z-action) 16%, transparent); color: var(--z-action-text); }
+.ft-tile-icon svg { width: 22px; height: 22px; }
+.ft-tiles-grid h3 { margin: 6px 0 0; padding: 0; font-family: var(--display); font-size: 19px; line-height: 1.35; color: var(--z-title); }
+.ft-tiles-grid p { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--z-text-2); }
+.rise-ready .ft-tiles-grid > li { opacity: 0; translate: 0 18px; }
+.rise-ready .ft-tiles-grid.is-in > li { opacity: 1; translate: 0 0; transition: opacity 600ms ease, translate 700ms cubic-bezier(.22, 1, .36, 1), background-color 200ms ease; }
+.rise-ready .ft-tiles-grid.is-in > li:nth-child(2) { transition-delay: 60ms; }
+.rise-ready .ft-tiles-grid.is-in > li:nth-child(3) { transition-delay: 120ms; }
+.rise-ready .ft-tiles-grid.is-in > li:nth-child(4) { transition-delay: 180ms; }
+.rise-ready .ft-tiles-grid.is-in > li:nth-child(n+5) { transition-delay: 240ms; }
+@media (max-width: 900px) { .ft-tiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ft-tiles-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .rise-ready .ft-tiles-grid > li { opacity: 1 !important; translate: none !important; transition: none !important; } }

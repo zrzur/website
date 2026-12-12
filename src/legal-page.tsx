@@ -8,16 +8,25 @@ import { legalDocuments, legalGroups } from "./legal";
 import type { LegalDocument } from "./policies/shared";
 import { Murmur } from "./murmur";
 
-const MAIL = /([a-z]+@zrzur.com|zrzur@proton.me)/g;
+const MAIL = /^([a-z]+@zrzur\.com|zrzur@proton\.me)$/;
+/** addresses inside a policy: mail, a page of this site (zrzur.com/…), or an outside https link */
+const LINKS = /([a-z]+@zrzur\.com|zrzur@proton\.me|https:\/\/[^\s]+?(?=[.,;:)]?(?:\s|$))|(?<![\w.@/])zrzur\.com\/[a-z][a-z0-9\-\/]*[a-z0-9])/g;
 
-function ContactText(props: { text: string }) {
-  return <For each={props.text.split(MAIL)}>{(part) =>
-    /^([a-z]+@zrzur.com|zrzur@proton.me)$/.test(part) ? <a href={`mailto:${part}`} dir="ltr">{part}</a> : part
-  }</For>;
+function ContactText(props: { text: string; language?: Language }) {
+  return <For each={props.text.split(LINKS)}>{(part) => {
+    if (MAIL.test(part)) return <a href={`mailto:${part}`} dir="ltr">{part}</a>;
+    // a page of this site opens in the reader's language
+    if (part.startsWith("zrzur.com/"))
+      return <a href={localizedPath(part.slice(9), props.language ?? "en")} dir="ltr">{part}</a>;
+    // a long outside address shows only its site, never the whole string
+    if (part.startsWith("https://"))
+      return <a href={part} dir="ltr" target="_blank" rel="noopener noreferrer">{new URL(part).hostname}</a>;
+    return part;
+  }}</For>;
 }
 
 /** Renders a policy body: blank lines split blocks, "- " lines form a list. */
-function LegalBody(props: { text: string }) {
+function LegalBody(props: { text: string; language?: Language }) {
   const blocks = () =>
     props.text.split(/\n{2,}/).map((block) => {
       const lines = block.split("\n");
@@ -30,10 +39,10 @@ function LegalBody(props: { text: string }) {
       {(block) =>
         block.list ? (
           <ul>
-            <For each={block.list}>{(item) => <li><ContactText text={item} /></li>}</For>
+            <For each={block.list}>{(item) => <li><ContactText text={item} language={props.language} /></li>}</For>
           </ul>
         ) : (
-          <p><ContactText text={block.text!} /></p>
+          <p><ContactText text={block.text!} language={props.language} /></p>
         )
       }
     </For>
@@ -236,7 +245,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
                     <span>{body(section.title)}</span>
                   </h2>
                   <div class="lg-text">
-                    <LegalBody text={body(section.body)} />
+                    <LegalBody text={body(section.body)} language={language()} />
                   </div>
                 </section>
               )}
