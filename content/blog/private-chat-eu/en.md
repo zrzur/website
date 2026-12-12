@@ -2,7 +2,7 @@
 title: Chat hosted in the EU: what Zrzur keeps, and for how long
 summary: Where Zrzur's servers are, which companies help us, what is encrypted and what is not, how long we keep data, and how to download or delete it.
 date: 2026-11-13
-cover: /blog/private-chat-eu/cover.jpg
+cover: /blog/private-chat-eu/cover-en.jpg
 tags: privacy, GDPR, chat app EU, data protection
 ---
 When you pick a chat app for your friends or your community, you are also picking who holds your messages. We think you should be able to answer that in one minute, not after reading forty pages. This post gives the short answers: where Zrzur runs, who helps us, what we keep, for how long, and what you can do about it. The full details are in our [privacy policy](/legal/privacy).

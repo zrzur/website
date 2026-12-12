@@ -2,7 +2,7 @@
 title: Zrzur from A to Z: the idea and every feature
 summary: What Zrzur is, why it looks familiar, and every feature of Zrzur 26.3.3, from servers and voice to events, moderation, bots and the Arabic experience.
 date: 2026-11-20
-cover: /blog/everything-in-zrzur/cover.jpg
+cover: /blog/everything-in-zrzur/cover-en.jpg
 tags: Zrzur 26.3.3, features, guide, Discord alternative, open source
 ---
 Zrzur (زرزور, Arabic for starling) is a place where friends and communities talk: in text, by voice and on a shared screen. This guide explains the idea behind it and then walks through everything you can do in it, one part at a time.

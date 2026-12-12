@@ -2,7 +2,7 @@
 title: "Zrzur 26.4.0 : tournois, équipes, candidatures et un nouveau look"
 summary: Tournois avec arbre en direct, équipes avec blason et tag, candidatures, un calendrier sur l'Accueil, un chat dans chaque salon vocal et une app de bureau 50 fois plus légère.
 date: 2026-12-09
-cover: /blog/zrzur-26-4-0/cover.jpg
+cover: /blog/zrzur-26-4-0/cover-fr.jpg
 tags: Zrzur 26.4.0, mises à jour, nouveautés, tournois, alternative à Discord
 ---
 Zrzur 26.4.0 est sorti : sur [app.zrzur.com](https://app.zrzur.com/), dans l'app de bureau depuis la [page de téléchargement](/download), et sur téléphone dans le navigateur. C'est la plus grande version à ce jour. Les serveurs peuvent maintenant organiser des tournois, les joueurs peuvent former des équipes, les communautés peuvent recevoir des candidatures, et toute l'app a un look plus calme et plus clair. Voici tout ce qui a changé et comment chaque partie fonctionne.

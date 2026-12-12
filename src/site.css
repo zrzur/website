@@ -4569,3 +4569,74 @@ html body .pg-band { border-block-end: 0 !important; }
 html body .license-links a, html body .license-links li { border: 0 !important; background: var(--tile) !important; border-radius: 12px !important; }
 html body .license-links a:hover { background: var(--tile-2) !important; }
 html body .hp .hp-ix-grid .hp-ix-item { border: 0 !important; }
+
+/* ==== 26.5 home, second pass: plain icons, steps, numbers, stacked panels (Maher, 2026-12-12) ==== */
+/* icons stand on their own, in the action colour: no square behind them */
+.zx-icon { width: 28px; height: 28px; flex: none; color: var(--z-action-text); stroke-width: 1.5; }
+
+/* three steps: each a tile, a line along its foot fills in turn */
+.zx-steps { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.zx-step { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 32px 28px 40px; border-radius: 16px; background: var(--tile); overflow: hidden; }
+.zx-step .zx-icon { width: 32px; height: 32px; margin-block-end: 20px; }
+.zx-step h3 { margin: 0; font-size: clamp(22px, 2vw, 28px) !important; font-weight: 800; letter-spacing: -.02em; color: var(--z-title); }
+[dir="rtl"] .zx-step h3 { letter-spacing: 0; }
+.hp .zx-step p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--z-text-2); }
+.zx-fill { position: absolute; inset-inline: 0; inset-block-end: 0; height: 4px; background: var(--z-action); transform-origin: left; transform: scaleX(1); }
+[dir="rtl"] .zx-fill { transform-origin: right; }
+.rise-ready .zx-steps .zx-fill { transform: scaleX(0); }
+.rise-ready .zx-steps.is-in .zx-fill { transform: scaleX(1); transition: transform 900ms cubic-bezier(.22, 1, .36, 1); }
+.rise-ready .zx-steps.is-in .zx-step:nth-child(2) .zx-fill { transition-delay: 700ms; }
+.rise-ready .zx-steps.is-in .zx-step:nth-child(3) .zx-fill { transition-delay: 1400ms; }
+
+/* the parts inside a group rise one after another */
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid) > * { opacity: 0; translate: 0 24px; }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > * { opacity: 1; translate: 0 0; transition: opacity 600ms ease, translate 700ms cubic-bezier(.22, 1, .36, 1); }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > :nth-child(2) { transition-delay: 80ms; }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > :nth-child(3) { transition-delay: 160ms; }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > :nth-child(4) { transition-delay: 240ms; }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > :nth-child(5) { transition-delay: 320ms; }
+.rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid).is-in > :nth-child(6) { transition-delay: 400ms; }
+
+/* the numbers: four tiles, the first in pink and largest; no lines between them */
+.zx-stats { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 12px; }
+.zx-stat { display: flex; flex-direction: column; padding: 28px; min-height: 240px; border-radius: 16px; background: var(--tile); }
+.zx-stat strong { display: block; margin-block-start: auto; font-size: clamp(40px, 4vw, 56px); font-weight: 800; line-height: 1; letter-spacing: -.03em; color: var(--z-title); font-variant-numeric: tabular-nums lining-nums; }
+[dir="rtl"] .zx-stat strong { text-align: right; }
+.zx-stat span { display: block; margin-block-start: 12px; font-size: 15px; line-height: 1.5; color: var(--z-text-2); }
+.zx-stat-lead { background: var(--z-action); }
+.zx-stat-lead strong { font-size: clamp(96px, 10vw, 144px); letter-spacing: -.05em; }
+.zx-stat-lead strong, .zx-stat-lead span, .zx-stat-lead .zx-icon { color: #fff; }
+.zx-stat-lead span { font-size: 18px; font-weight: 600; }
+
+/* the six parts of the app: the icon above the name */
+.hp-ix-item .zx-icon { margin-block-end: 18px; }
+.hp-ix-item:first-child .zx-icon { color: #fff; }
+
+/* the features: large panels that stay and are covered by the next one as you scroll */
+@media (min-width: 901px) {
+  html body .hp .hp-features { display: grid; gap: 24px; }
+  html body .hp .hp-features > .hp-feature {
+    position: sticky; inset-block-start: calc(var(--header) + 16px);
+    min-height: min(600px, calc(100vh - var(--header) - 48px)); align-items: center;
+    margin: 0 auto !important; padding: clamp(32px, 4vw, 56px) !important;
+    border-radius: 24px !important; background: var(--tile) !important; overflow: hidden;
+  }
+  html body .hp .hp-features > .hp-feature:nth-child(even) { background: var(--z-raised) !important; }
+  html body .hp .hp-features .hp-feature-note { background: var(--z-frame) !important; }
+}
+@media (max-width: 900px) {
+  .zx-steps { grid-template-columns: minmax(0, 1fr); }
+  .zx-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zx-stat { min-height: 170px; padding: 22px; }
+  .zx-stat-lead { grid-column: 1 / -1; }
+  .zx-stat-lead strong { font-size: 96px; }
+  html body .hp .hp-features > .hp-feature { padding: 24px !important; border-radius: 20px !important; background: var(--tile) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise-ready :is(.zx-steps, .zx-stats, .hp-ix-grid) > * { opacity: 1; translate: 0 0; }
+  .rise-ready .zx-steps .zx-fill { transform: scaleX(1); }
+}
+@media (min-width: 901px) {
+  html body .hp .hp-features > .hp-feature.hp-feature-words-only { min-height: 0; padding-block: clamp(56px, 6vw, 88px) !important; display: grid; align-content: center; }
+  html body .hp .hp-features > .hp-feature.hp-feature-words-only .hp-feature-words { max-width: 720px; }
+}

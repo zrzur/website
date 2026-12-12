@@ -2,7 +2,7 @@
 title: "Zrzur 26.4.0: tournaments, teams, applications and a new look"
 summary: Tournaments with live brackets, teams with crests and tags, server applications, a calendar on Home, a chat in every voice room and a desktop download 50 times smaller. Everything new in Zrzur 26.4.0.
 date: 2026-12-09
-cover: /blog/zrzur-26-4-0/cover.jpg
+cover: /blog/zrzur-26-4-0/cover-en.jpg
 tags: Zrzur 26.4.0, updates, new features, tournaments, Discord alternative
 ---
 Zrzur 26.4.0 is out: on [app.zrzur.com](https://app.zrzur.com/), in the desktop app from the [download page](/download), and on phones in the browser. It is the biggest release so far. Servers can now run tournaments, players can form teams, communities can take applications, and the whole app has a calmer, clearer look. Here is everything that changed and how each part works.

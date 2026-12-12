@@ -2,7 +2,7 @@
 title: Zrzur: why we built it, and everything it can do
 summary: We took an open-source chat project, redesigned every screen and added much more. Here is why we built Zrzur, and everything it can do today.
 date: 2026-11-12
-cover: /blog/zrzur-features/cover.jpg
+cover: /blog/zrzur-features/cover-en.jpg
 tags: Discord alternative, open source, servers, voice chat
 ---
 Zrzur is a place where friends and communities meet: servers with text and voice channels, screen sharing, roles and permissions, in your browser and on Windows, macOS and Linux. This post explains why we built it and walks through everything it can do today.

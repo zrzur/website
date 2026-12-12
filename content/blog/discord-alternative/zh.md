@@ -2,7 +2,7 @@
 title: 在找 Discord 替代品？这是 Zrzur 能做的一切
 summary: 服务器、语音频道、屏幕共享、角色、活动和机器人，开源。你在 Discord 上熟悉的功能、它们在 Zrzur 中如何运作，以及如何把社区搬过来。
 date: 2026-11-13
-cover: /blog/discord-alternative/cover.jpg
+cover: /blog/discord-alternative/cover-zh.jpg
 tags: Discord 替代品, 开源, 语音聊天, 社区
 ---
 如果你在 Discord 上运营社区，或者只是在那里和朋友聊天，你已经知道一款好的聊天应用是什么样子：一个属于你们的服务器，每个话题一个频道，还有一个随时可以进入的语音频道。Zrzur 的用法完全一样。它开源，托管在欧盟，并且从一开始就为阿拉伯语而设计。本文会介绍你已经熟悉的功能，说明它们在 Zrzur 中如何使用，并讲解如何把你的社区搬过来。Zrzur 是一个独立项目，与 Discord 没有任何关联。

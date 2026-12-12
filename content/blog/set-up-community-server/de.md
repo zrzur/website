@@ -2,7 +2,7 @@
 title: So richtest du einen Community-Server auf Zrzur ein
 summary: Schritt für Schritt zum Community-Server auf Zrzur: Kanäle, Rollen, Lobby, Willkommensfragen, Regeln, Events, Einladungen und Entdecken.
 date: 2026-11-13
-cover: /blog/set-up-community-server/cover.jpg
+cover: /blog/set-up-community-server/cover-de.jpg
 tags: Community-Server, Server einrichten, Server-Setup, Onboarding, Discord-Alternative
 ---
 Ein guter Community-Server ist mehr als eine Liste von Kanälen. Er ist ein Ort, an dem Neue in zehn Sekunden verstehen, worum es geht, die richtigen Kanäle finden und sich willkommen fühlen. Diese Anleitung führt dich Schritt für Schritt durch die Einrichtung eines Servers auf Zrzur, vom ersten Kanal bis zu deinen ersten Mitgliedern.

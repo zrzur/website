@@ -2,7 +2,7 @@
 title: Wer Zrzur am Laufen hält, und wie du helfen kannst
 summary: Hinter Zrzur stehen keine Investoren: ein unabhängiges Projekt, aus eigener Tasche bezahlt. Was es kostet, wo seine Grenzen sind und wie du hilfst.
 date: 2026-11-13
-cover: /blog/support-zrzur/cover.jpg
+cover: /blog/support-zrzur/cover-de.jpg
 tags: Zrzur unterstützen, Ko-fi, Open Source, unabhängiges Projekt, Community
 ---
 Eine Chat-Plattform zu betreiben kostet Geld, jeden Tag. Dieser Beitrag sagt ehrlich, wer Zrzur bezahlt, was es kostet, wo heute unsere Grenzen sind und wie du helfen kannst, mit oder ohne Geld.

@@ -2,7 +2,7 @@
 title: Looking for a Discord alternative? Here is what Zrzur does
 summary: Servers, voice channels, screen sharing, roles, events and bots, open source. What you know from Discord, and how to bring your community over.
 date: 2026-11-13
-cover: /blog/discord-alternative/cover.jpg
+cover: /blog/discord-alternative/cover-en.jpg
 tags: Discord alternative, open source chat, voice chat, community
 ---
 If you run a community on Discord, or you just hang out there with friends, you already know how a good chat app feels: a server for your group, channels for every topic, a voice channel you can drop into at any time. Zrzur works the same way. It is open source, hosted in the European Union, and built with Arabic from the ground up. Zrzur is an independent project and is not affiliated with Discord. This post goes through what you already know, shows how it works in Zrzur, and explains how to move your community.

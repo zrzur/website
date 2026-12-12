@@ -2,7 +2,7 @@
 title: Zrzur von A bis Z: die Idee und alle Funktionen
 summary: Was Zrzur ist, warum es vertraut aussieht, und jede Funktion von Zrzur 26.3.3, von Servern und Sprache bis zu Events, Moderation, Bots und Arabisch.
 date: 2026-11-20
-cover: /blog/everything-in-zrzur/cover.jpg
+cover: /blog/everything-in-zrzur/cover-de.jpg
 tags: Zrzur 26.3.3, Funktionen, Anleitung, Discord-Alternative, Open Source
 ---
 Zrzur (زرزور, arabisch für Star, den Vogel) ist ein Ort, an dem Freunde und Communities reden: im Text, per Sprache und auf einem geteilten Bildschirm. Diese Anleitung erklärt die Idee dahinter und geht dann Schritt für Schritt durch alles, was du damit machen kannst.

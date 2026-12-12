@@ -2,7 +2,7 @@
 title: Who keeps Zrzur running, and how you can help
 summary: Zrzur has no investors: it is an independent project, paid for out of our own pocket. What it costs, where its limits are, and how you can help.
 date: 2026-11-13
-cover: /blog/support-zrzur/cover.jpg
+cover: /blog/support-zrzur/cover-en.jpg
 tags: support Zrzur, Ko-fi, open source, independent project, community
 ---
 Running a chat platform costs money, every day. This post is honest about who pays for Zrzur, what it costs, where our limits are today, and how you can help, with or without money.

@@ -390,11 +390,25 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     )
       return;
     const parts = document.querySelectorAll<HTMLElement>("[data-rise]");
+    // whole numbers count up from zero once, as their part comes in; the page
+    // itself holds the final number, so without script it simply shows it
+    const countUp = (part: HTMLElement) =>
+      part.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => {
+        const end = Number(el.dataset.count);
+        const start = performance.now();
+        const step = (now: number) => {
+          const k = Math.min(1, (now - start) / 900);
+          el.textContent = String(Math.round(end * (1 - Math.pow(1 - k, 3))));
+          if (k < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries)
           if (entry.isIntersecting) {
             entry.target.classList.add("is-in");
+            countUp(entry.target as HTMLElement);
             observer.unobserve(entry.target);
           }
       },
@@ -829,33 +843,22 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </div>
         </div>
 
-        {/* why people move: six short promises */}
-        <section class="hp-part hp-why" id="why" aria-labelledby="why-title">
+        {/* how it works, in three steps; the line under each fills in turn as the part comes in */}
+        <section class="hp-part zx-how" id="how" aria-labelledby="how-title">
           <div class="hp-wrap">
-            <h2 id="why-title" class="hp-center-title">{t("hpWhyTitle")}</h2>
-            <div class="hp-why-split" data-rise>
-              <div class="hp-why-lead">
-                <h3>{t("hpWhy1T")}</h3>
-                <p>{t("hpWhy1B")}</p>
-              </div>
-              <ul class="hp-why-list">
-                <For each={[2, 3, 4, 5, 6] as const}>
-                  {(n) => (
-                    <li>
-                      <h3>{t(`hpWhy${n}T` as Label)}</h3>
-                      <p>{t(`hpWhy${n}B` as Label)}</p>
-                    </li>
-                  )}
-                </For>
-              </ul>
-            </div>
-            <p class="hp-why-more">
-              <span>{t("hpFamiliar")}</span>
-              <a class="text-link" href={href(FAMILIAR_POST)}>
-                {t("familiarLink")}
-                <Icon name="arrow" class="directional" />
-              </a>
-            </p>
+            <h2 id="how-title" class="hp-center-title">{t("hpHowTitle")}</h2>
+            <ol class="zx-steps" data-rise>
+              <For each={[[1, "globe"], [2, "users"], [3, "headphones"]] as const}>
+                {([n, icon]) => (
+                  <li class="zx-step">
+                    <Icon name={icon} class="zx-icon" />
+                    <h3>{t(`hpHow${n}T` as Label)}</h3>
+                    <p>{t(`hpHow${n}B` as Label)}</p>
+                    <span class="zx-fill" aria-hidden="true" />
+                  </li>
+                )}
+              </For>
+            </ol>
           </div>
         </section>
 
@@ -888,18 +891,49 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </Stage>
         </div>
 
+        {/* why people move: six short promises */}
+        <section class="hp-part hp-why" id="why" aria-labelledby="why-title">
+          <div class="hp-wrap">
+            <h2 id="why-title" class="hp-center-title">{t("hpWhyTitle")}</h2>
+            <div class="hp-why-split" data-rise>
+              <div class="hp-why-lead">
+                <h3>{t("hpWhy1T")}</h3>
+                <p>{t("hpWhy1B")}</p>
+              </div>
+              <ul class="hp-why-list">
+                <For each={[2, 3, 4, 5, 6] as const}>
+                  {(n) => (
+                    <li>
+                      <h3>{t(`hpWhy${n}T` as Label)}</h3>
+                      <p>{t(`hpWhy${n}B` as Label)}</p>
+                    </li>
+                  )}
+                </For>
+              </ul>
+            </div>
+            <p class="hp-why-more">
+              <span>{t("hpFamiliar")}</span>
+              <a class="text-link" href={href(FAMILIAR_POST)}>
+                {t("familiarLink")}
+                <Icon name="arrow" class="directional" />
+              </a>
+            </p>
+          </div>
+        </section>
+
         {/* the facts in numbers */}
         <section class="hp-part" aria-label={t("hpWhyTitle")}>
-          <dl class="hp-wrap hp-stats" data-rise>
-            <For each={[["7", "hpStat2"], ["4", "hpStat1"], ["AGPL", "hpStat3"], [PRODUCT_VERSION, "hpStat4"]] as const}>
-              {([n, key], i) => (
-                <div classList={{ "hp-stat": true, "hp-stat-lead": i() === 0 }}>
-                  <dt dir="ltr">{n}</dt>
-                  <dd>{t(key)}</dd>
-                </div>
+          <ul class="hp-wrap zx-stats" data-rise>
+            <For each={[["7", "hpStat2", "languages"], ["4", "hpStat1", "monitor"], ["AGPL", "hpStat3", "seal"], [PRODUCT_VERSION, "hpStat4", "sparkle"]] as const}>
+              {([n, key, icon], i) => (
+                <li classList={{ "zx-stat": true, "zx-stat-lead": i() === 0 }}>
+                  <Icon name={icon} class="zx-icon" />
+                  <strong dir="ltr" data-count={/^\d+$/.test(n) ? n : undefined}>{n}</strong>
+                  <span>{t(key)}</span>
+                </li>
               )}
             </For>
-          </dl>
+          </ul>
         </section>
 
         {/* every feature in one moving row, as the chips of the list below; still when motion is reduced */}
@@ -933,6 +967,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <For each={[1, 2, 3, 4, 5, 6] as const}>
                 {(n) => (
                   <section class="hp-ix-item">
+                    <Icon name={(["hash", "headphones", "users", "shield", "palette", "code"] as const)[n - 1]} class="zx-icon" />
                     <h3>{t(`hpIx${n}T` as Label)}</h3>
                     <p>{t(`hpIx${n}S` as Label)}</p>
                   </section>

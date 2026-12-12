@@ -2,7 +2,7 @@
 title: Sprachchat und Bildschirm teilen für deine Community
 summary: Sprachkanäle zum Reinspringen, Bildschirm teilen mit Ton, Bühnenkanäle, ein Soundboard mit 115 Sounds und klare Mikrofon-Einstellungen.
 date: 2026-11-13
-cover: /blog/voice-chat-screen-sharing/cover.jpg
+cover: /blog/voice-chat-screen-sharing/cover-de.jpg
 tags: Sprachchat, Bildschirm teilen, Soundboard, Community
 ---
 Text ist gut, um Dinge festzuhalten. Mit Sprache wird eine Community lebendig: ein später Spieleabend, eine Lerngruppe, ein Freund, der dir etwas auf seinem Bildschirm zeigen will. In Zrzur steht das alles allen offen. Dieser Beitrag erklärt, wie Sprache funktioniert, was du einrichten kannst und was jede Einstellung macht.
