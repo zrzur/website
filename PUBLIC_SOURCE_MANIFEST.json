@@ -1780,8 +1780,8 @@
     },
     {
       "path": "src/legal-page.tsx",
-      "sha256": "d36e7d53cdff65b5dbbe67165acc6384906b41ecbe040405c62f0b9ee4ef7e78",
-      "bytes": 16480,
+      "sha256": "d996235be44245a62d75e288c581b809140cd5ed16b7c08d34c1d26643c46c9f",
+      "bytes": 16475,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1846,8 +1846,8 @@
     },
     {
       "path": "src/policies/community-guidelines.ts",
-      "sha256": "2a5d775791989e56d12e375bc92cb14604a837d1da4ac84e3e2e2050cfac84ca",
-      "bytes": 35174,
+      "sha256": "a131c1393b7dced3b73c5d6bed32e34e9687786c58f78f9ce607a310b00aa81f",
+      "bytes": 35149,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1858,26 +1858,26 @@
     },
     {
       "path": "src/policies/creator-terms.ts",
-      "sha256": "142dbda25d09d6f7e89808bc5375c75ca6bc501278b461b0f68d3f036056aed9",
-      "bytes": 31434,
+      "sha256": "6a9b1c900d8f6a71ab62c294115781abd1468159118eb841a32c0c1ddb1486bf",
+      "bytes": 31423,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/developer-terms.ts",
-      "sha256": "dd25c1e628aefa900901ff7a9c82cae46dfea33bd0f2cbce6defe217c218ef42",
-      "bytes": 24014,
+      "sha256": "cbcd91cab3faeb8c82a4a13b8f44c8926e46547348ca83dcc36a2c6221dc0e74",
+      "bytes": 24008,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/discover-guidelines.ts",
-      "sha256": "02b1021ff77258c55f27076b143da353cde351e224421d76ee82aefa625a43b1",
-      "bytes": 17523,
+      "sha256": "c74566ae54bc2d6cceb39a8ae21b2c3cd28a37d4a73acc78e2f0883ad8946fe1",
+      "bytes": 17514,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/enforcement-appeals.ts",
-      "sha256": "16c0c4cbb9c521cb1f83972cf854f57b54b09bb56757695e7f562d383d5fa126",
-      "bytes": 37254,
+      "sha256": "80b7feca06a78dc054172665b81639d4bcd5b545ddc430e7ee56646e03d49f97",
+      "bytes": 37227,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1888,32 +1888,32 @@
     },
     {
       "path": "src/policies/paid-services.ts",
-      "sha256": "56e219eea9ef35321bb33e5e71e27a8638e23470c19f3e1b2a5283d7a9ac285d",
-      "bytes": 25104,
+      "sha256": "b84cc4aed2d482687d8b5d262c18777201264334d5e7b3cee6d60558d067adc8",
+      "bytes": 25092,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/privacy.ts",
-      "sha256": "a11759cb1558e1d100f8852ecc39700c444fb73e1c52560b77ddd01728e51062",
-      "bytes": 177542,
+      "sha256": "7c8c4fe74592a721e29c231a62c7297003699887150a2f0683fcb75baeab513c",
+      "bytes": 177323,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/server-owner-rules.ts",
-      "sha256": "dbbd336d69c46ad04b4a70b5dfcad6d412096d3880ca67e64f1db22579479106",
-      "bytes": 17312,
+      "sha256": "023a91fc1edf43a2314ff933e0f3cbe95f7805c44e99a04da4b7ea1e2f7be3a3",
+      "bytes": 17310,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/shared.ts",
-      "sha256": "1342403021118f61d3d4baeb02d01a23b7f955c7e96f5386c9507772bd28bb43",
-      "bytes": 5944,
+      "sha256": "9b189b2204d4aa063c0aee88e25de870a860d35de62e3b018330ca0d9cf7e52e",
+      "bytes": 5898,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/policies/terms.ts",
-      "sha256": "fb1278e029d216b30aefbf2dca4854cb610268fa8b6d6fc76f1c0894cc07aed5",
-      "bytes": 40503,
+      "sha256": "3c8014491811b5534b07c2348c3959df312e48f400281d683c34348b99235ef8",
+      "bytes": 40468,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2050,8 +2050,8 @@
     },
     {
       "path": "test/legal.test.mjs",
-      "sha256": "fb56e09fbdd256200e35a98652c7ca355ee12f05962d2db9ce1f513b29aeb4a4",
-      "bytes": 29709,
+      "sha256": "920303d20b8399162b83aad3582fa3ea6430ad69806fb5fc9c437a2d565f8b93",
+      "bytes": 30367,
       "category": "synthetic-test-source-or-fixture"
     },
     {
