@@ -1,5 +1,5 @@
 ---
-title: Une app de discussion arabe dès le départ : Zrzur, de droite à gauche
+title: Une app de chat arabe dès le départ : Zrzur, de droite à gauche
 summary: Zrzur a été conçu pour l'arabe dès le premier jour : toute l'app de droite à gauche, plus de 6 000 textes en arabe standard moderne et un filtre d'insultes arabes.
 date: 2026-11-13
 cover: /blog/arabic-chat-app/cover-fr.jpg

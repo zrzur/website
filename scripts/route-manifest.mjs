@@ -26,6 +26,7 @@ export function sitePaths(posts = readPosts()) {
     "/support",
     "/selfhost",
     "/developers",
+    "/brand",
     "/blog",
     ...posts.map((post) => `/blog/${post.slug}`),
     "/legal",

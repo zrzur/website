@@ -1,5 +1,5 @@
 ---
-title: "Zrzur 26.5: mensajes privados cifrados, una bandeja más segura, stickers y más"
+title: "Zrzur 26.5: mensajes cifrados, stickers y más"
 summary: Mensajes directos cifrados de extremo a extremo, passkeys, filtros de spam, stickers, mensajes programados, fondos de cámara y ligas. Las novedades de Zrzur 26.5, explicadas de forma sencilla.
 date: 2026-12-12
 cover: /blog/zrzur-26-5/cover-es.jpg

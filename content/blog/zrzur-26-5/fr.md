@@ -1,5 +1,5 @@
 ---
-title: "Zrzur 26.5 : messages privés chiffrés, boîte de réception plus sûre, stickers et plus"
+title: "Zrzur 26.5 : messages chiffrés, stickers et plus"
 summary: Messages privés chiffrés de bout en bout, passkeys, filtres anti-spam, stickers, messages programmés, arrière-plans de caméra et ligues. Les nouveautés de Zrzur 26.5, expliquées simplement.
 date: 2026-12-12
 cover: /blog/zrzur-26-5/cover-fr.jpg

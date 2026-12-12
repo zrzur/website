@@ -1,5 +1,5 @@
 ---
-title: Une messagerie hébergée dans l'UE : ce que Zrzur garde, et combien de temps
+title: Chat hébergé dans l'UE : ce que Zrzur garde, et combien de temps
 summary: Où sont les serveurs de Zrzur, quelles entreprises nous aident, ce qui est chiffré ou non, combien de temps nous gardons les données, et comment les télécharger ou les supprimer.
 date: 2026-11-13
 cover: /blog/private-chat-eu/cover-fr.jpg

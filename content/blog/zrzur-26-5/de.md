@@ -1,5 +1,5 @@
 ---
-title: "Zrzur 26.5: private Nachrichten, ein sichereres Postfach, Sticker und mehr"
+title: "Zrzur 26.5: verschlüsselte Nachrichten, Sticker und mehr"
 summary: Ende-zu-Ende-verschlüsselte Direktnachrichten, Passkeys, Spamfilter, Sticker, geplante Nachrichten, Kamerahintergründe und Ligen. Was in Zrzur 26.5 neu ist, einfach erklärt.
 date: 2026-12-12
 cover: /blog/zrzur-26-5/cover-de.jpg

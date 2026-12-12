@@ -60,6 +60,7 @@ export type Page =
   | "support"
   | "selfhost"
   | "developers"
+  | "brand"
   | "blog"
   | "legal"
   | "report"
@@ -91,6 +92,7 @@ export const pageForPath = (path: string): Page => {
         "/support": "support",
         "/selfhost": "selfhost",
         "/developers": "developers",
+        "/brand": "brand",
         "/report": "report",
       } as Record<string, Page>
     )[clean] || "404"
@@ -113,7 +115,7 @@ export const preparePage = (page: Page, language: Language): Promise<unknown> =>
       : Promise.resolve();
 
 /** The pages where the flock flies; legal and report pages stay quiet */
-const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "download", "support", "selfhost", "developers", "blog", "404"];
+const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "download", "support", "selfhost", "developers", "brand", "blog", "404"];
 
 /**
  * What you can do in Zrzur, in four groups of three: each group is one panel
@@ -308,7 +310,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           ? t("reportTitle")
         : page === "blog"
           ? (post()?.text.title ?? t("seoBlogTitle"))
-          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", support: "seoSupportTitle", selfhost: "seoSelfhostTitle", developers: "seoDevelopersTitle", "404": "notFound" } as const)[page as "features"]);
+          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", support: "seoSupportTitle", selfhost: "seoSelfhostTitle", developers: "seoDevelopersTitle", brand: "seoBrandTitle", "404": "notFound" } as const)[page as "features"]);
     // the same title and description as the prerendered page (src/seo.ts)
     document.title = page === "home" ? t("seoHomeTitle") : metaTitle(title, t("brand"), code);
     const description = metaDescription(
@@ -316,7 +318,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         ? t("reportIntro")
         : page === "blog"
           ? (post()?.text.summary ?? t("seoBlogBody"))
-          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", support: "seoSupportBody", selfhost: "seoSelfhostBody", developers: "seoDevelopersBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
+          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", support: "seoSupportBody", selfhost: "seoSelfhostBody", developers: "seoDevelopersBody", brand: "seoBrandBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
       code,
     );
     const meta = (selector: string, value: string) =>
@@ -1495,7 +1497,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 <h1>{text().title}</h1>
                 <p class="blog-lead">{text().summary}</p>
                 <Show when={entry().cover}>
-                  {(cover) => <img class="blog-cover" src={cover()} alt="" width="1200" height="630" fetchpriority="high" decoding="async" />}
+                  {(cover) => <img class="blog-cover" src={cover()} alt={text().title} width="1200" height="630" fetchpriority="high" decoding="async" />}
                 </Show>
                 <Show when={sections().length > 2}>
                   <nav class="blog-contents" aria-label={t("blogContents")}>
@@ -1650,6 +1652,98 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         </div>
         {props.children}
       </section>
+    );
+  }
+  /** How to use the Zrzur logo, colours, fonts and name (Maher, 2026-12-12) */
+  function BrandPage() {
+    const logos = [
+      { tone: "dark", file: "white", label: "brOnDark" },
+      { tone: "light", file: "night", label: "brOnLight" },
+      { tone: "pink", file: "white", label: "brOnPink" },
+    ] as const;
+    const colours = [
+      { name: "brPink", hex: "#E0195F" },
+      { name: "brNight", hex: "#0D0E16" },
+      { name: "brTile", hex: "#171925" },
+      { name: "brText", hex: "#F0F1F8" },
+    ] as const;
+    return (
+      <>
+        <PageHeading title="brTitle" body="brBody" words={t("flockName")} />
+        <Part id="logo" title="brLogoTitle" body="brLogoBody">
+          <ul class="br-logos" data-rise>
+            <For each={logos}>
+              {(logo) => (
+                <li class={`br-logo br-logo-${logo.tone}`}>
+                  <img class="br-mark" src={`/brand/zrzur-logo-${logo.file}.svg`} alt={`${t("brand")}, ${t(logo.label)}`} width="160" height="160" loading="lazy" />
+                  <p>
+                    <span>{t(logo.label)}</span>
+                    <a href={`/brand/zrzur-logo-${logo.file}.svg`} download="">SVG</a>
+                    <a href={`/brand/zrzur-logo-${logo.file}.png`} download="">PNG</a>
+                  </p>
+                </li>
+              )}
+            </For>
+          </ul>
+          <p class="br-more" data-rise>
+            {t("brDownload")}:{" "}
+            <a class="text-link" href="/brand/zrzur-logo-pink.svg" download="" dir="ltr">zrzur-logo-pink.svg</a>{" "}
+            <a class="text-link" href="/brand/zrzur-logo-pink.png" download="" dir="ltr">zrzur-logo-pink.png</a>
+          </p>
+        </Part>
+        <Part id="colours" title="brColoursTitle" body="brColoursBody">
+          <ul class="br-colours" data-rise>
+            <For each={colours}>
+              {(colour) => (
+                <li class="br-colour" style={{ "--swatch": colour.hex }}>
+                  <strong>{t(colour.name)}</strong>
+                  <code dir="ltr">{colour.hex}</code>
+                </li>
+              )}
+            </For>
+          </ul>
+        </Part>
+        <Part id="fonts" title="brTypeTitle" body="brTypeBody">
+          <div class="br-type" data-rise>
+            <figure class="br-font br-font-head">
+              <p lang="ar" dir="rtl">زرزور</p>
+              <figcaption><strong dir="ltr">Alexandria</strong><span>{t("brTypeHead")}</span></figcaption>
+            </figure>
+            <figure class="br-font">
+              <p dir="ltr">Aa أب</p>
+              <figcaption><strong dir="ltr">IBM Plex Sans</strong><span>{t("brTypeText")}</span></figcaption>
+            </figure>
+          </div>
+        </Part>
+        <Part id="name" title="brNameTitle" body="brNameBody">
+          <p class="br-name" data-rise>
+            <span dir="ltr">Zrzur</span>
+            <span lang="ar" dir="rtl">زرزور</span>
+          </p>
+        </Part>
+        <section class="container xp-part" id="rules" aria-label={`${t("brDoTitle")} / ${t("brDontTitle")}`}>
+          <div class="br-rules" data-rise>
+            <article class="br-do">
+              <h2>{t("brDoTitle")}</h2>
+              <ul>
+                <For each={["brDo1", "brDo2", "brDo3"] as const}>{(key) => <li><Icon name="check" />{t(key)}</li>}</For>
+              </ul>
+            </article>
+            <article class="br-dont">
+              <h2>{t("brDontTitle")}</h2>
+              <ul>
+                <For each={["brDont1", "brDont2", "brDont3", "brDont4"] as const}>{(key) => <li><span class="br-dash" aria-hidden="true" />{t(key)}</li>}</For>
+              </ul>
+            </article>
+          </div>
+          <p class="xp-more" data-rise>
+            <a class="text-link" href={href("/legal/contact")}>
+              {t("brAsk")}
+              <Icon name="arrow" class="directional" />
+            </a>
+          </p>
+        </section>
+      </>
     );
   }
   /** Why the project needs help, the ways that cost nothing, then money as plain links */
@@ -1983,6 +2077,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 { href: href("/support"), label: t("supportUs") },
                 { href: href("/selfhost"), label: t("navSelfhost") },
                 { href: href("/developers"), label: t("navDevelopers") },
+                { href: href("/brand"), label: t("navBrand") },
                 { href: href("/project#source"), label: t("licences") },
                 { href: href("/third-party-notices"), label: t("thirdParty") },
               ])}
@@ -2093,6 +2188,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         </Show>
         <Show when={page === "developers"}>
           <Developers />
+        </Show>
+        <Show when={page === "brand"}>
+          <BrandPage />
         </Show>
         <Suspense>
           <Show when={page === "legal"}>

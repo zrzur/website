@@ -77,7 +77,8 @@ test("product pictures are the owner's screenshots, one per slot, with their siz
   // the only product <img> is the Slot component; blog posts show their own pictures
   // Our drawings of devices (owner, 2026-12-12: the support and self-hosting
   // pages) are no app screens: one <img>, inside Art, from public/assets/art
-  assert.equal((app.match(/<img\b(?![^>]*class="(?:blog-|art-figure"))/g) ?? []).length, 1, "one product <img>, inside Slot");
+  // the brand page shows the logo itself (class br-mark), no app screen either
+  assert.equal((app.match(/<img\b(?![^>]*class="(?:blog-|art-figure"|br-mark"))/g) ?? []).length, 1, "one product <img>, inside Slot");
   assert.equal((app.match(/<img class="art-figure" src=\{`\/assets\/art\//g) ?? []).length, 1, "one drawing <img>, inside Art");
   for (const name of ["selfhost-box", "selfhost-devices", "support-heart"]) {
     const art = await readFile(new URL(`../public/assets/art/${name}.svg`, import.meta.url), "utf8");
