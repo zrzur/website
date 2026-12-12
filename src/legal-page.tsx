@@ -287,7 +287,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
       <div class="lg-wrap lg-hub">
         <section class="lg-start" aria-labelledby="lg-start-title">
           <h2 id="lg-start-title" class="lg-kicker">{t("legalStartHere")}</h2>
-          <div class="lg-start-grid">
+          <div class="lg-start-grid" data-rise>
             <For each={start}>
               {(doc) => (
                 <a class="lg-start-card" href={href(`/legal/${doc.slug}`)}>
@@ -310,7 +310,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
             const docs = legalDocuments.filter((doc) => doc.group === group.id && !START_HERE.includes(doc.slug as never));
             return (
               <Show when={docs.length}>
-                <section class="lg-group">
+                <section class="lg-group" data-rise>
                   <h2 class="lg-kicker">{t(group.title)}</h2>
                   <ul class="lg-rows">
                     <For each={docs}>
@@ -330,7 +330,7 @@ export default function LegalPage(props: { language: Language; path: string; t: 
             );
           }}
         </For>
-        <section class="lg-help" aria-labelledby="lg-help-title">
+        <section class="lg-help" aria-labelledby="lg-help-title" data-rise>
           <h2 id="lg-help-title">{t("legalHelpTitle")}</h2>
           <div class="lg-help-grid">
             <a href={href("/report")}>

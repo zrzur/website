@@ -418,10 +418,39 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
     );
     // what is already on screen stays as the prerendered page showed it: only
     // the parts below rise in as the visitor scrolls to them
-    parts.forEach((part) => {
+    const watch = (part: HTMLElement) => {
       if (part.getBoundingClientRect().top < innerHeight) part.classList.add("is-in");
       else observer.observe(part);
-    });
+    };
+    parts.forEach(watch);
+    // parts that arrive later (the legal pages and the report form load on their own)
+    // rise the same way, never stay hidden
+    new MutationObserver((records) => {
+      for (const record of records)
+        record.addedNodes.forEach((node) => {
+          if (!(node instanceof HTMLElement)) return;
+          if (node.matches("[data-rise]:not(.is-in)")) watch(node);
+          node.querySelectorAll<HTMLElement>("[data-rise]:not(.is-in)").forEach(watch);
+        });
+    }).observe(document.body, { childList: true, subtree: true });
+    // a jump (an anchor link, the End key) can pass a part without it ever crossing
+    // the line: anything at or above the bottom of the screen is shown, never left hidden
+    let queued = false;
+    const sweep = () => {
+      queued = false;
+      document.querySelectorAll<HTMLElement>("[data-rise]:not(.is-in)").forEach((part) => {
+        if (part.getBoundingClientRect().top < innerHeight) {
+          part.classList.add("is-in");
+          observer.unobserve(part);
+        }
+      });
+    };
+    addEventListener("scroll", () => {
+      if (!queued) {
+        queued = true;
+        requestAnimationFrame(sweep);
+      }
+    }, { passive: true });
     document.documentElement.classList.add("rise-ready");
   });
   onMount(() => {
