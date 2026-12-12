@@ -386,6 +386,237 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/guide"/>
   </url>
   <url>
+    <loc>https://zrzur.com/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/de/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ar/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/fr/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/es/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ru/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/zh/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/support"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/de/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ar/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/fr/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/es/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ru/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/zh/selfhost</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/selfhost"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/selfhost"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/de/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ar/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/fr/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/es/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ru/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/zh/developers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/developers"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/developers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/developers"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/developers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/developers"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/developers"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/developers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/developers"/>
+  </url>
+  <url>
     <loc>https://zrzur.com/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog"/>
@@ -461,6 +692,90 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/de/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ar/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/fr/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/es/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ru/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/zh/blog/zrzur-26-5</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/blog/zrzur-26-5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/blog/zrzur-26-5"/>
   </url>
   <url>
     <loc>https://zrzur.com/blog/zrzur-26-4-0</loc>
