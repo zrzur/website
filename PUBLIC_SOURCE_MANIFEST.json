@@ -195,6 +195,18 @@
       "category": "reviewed-product-asset"
     },
     {
+      "path": "public/assets/alexandria-latin-ext-wght.woff2",
+      "sha256": "e6bf8237f75aba690223ac20ab6a35bd37677aff57da6af9aad58c2d0f918e40",
+      "bytes": 28556,
+      "category": "reviewed-product-asset"
+    },
+    {
+      "path": "public/assets/alexandria-latin-wght.woff2",
+      "sha256": "98ccec0bc3c456332f8fd0fcaf81d26a4e010b7fc093f9781938f976df9ffbc4",
+      "bytes": 30140,
+      "category": "reviewed-product-asset"
+    },
+    {
       "path": "public/assets/art/selfhost-box.svg",
       "sha256": "6ff1b3f12a522094ae0c5f9f2db4bfff4d5e37d73c4bacde51334bd3d9d2e06b",
       "bytes": 10776,
@@ -1648,8 +1660,8 @@
     },
     {
       "path": "scripts/notices-page.mjs",
-      "sha256": "d4f50ed7ca98c7d0c98880cf046755c44b31b7f4765c0d610d047b5fa7af6c62",
-      "bytes": 4541,
+      "sha256": "49fc52962607d5199adeecafa58cdb6edd1ca9ce78544ad7aa11ffbd0b67fd68",
+      "bytes": 5527,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1714,8 +1726,8 @@
     },
     {
       "path": "scripts/source-page.mjs",
-      "sha256": "1b5da15cbf963f5ddb2a7cf1650ea660ae498037762e47a794aa497dbce053ee",
-      "bytes": 7221,
+      "sha256": "3270d132e1e6c04f572d75689663bc09951bcb9e51b6a569651d579144f07dbd",
+      "bytes": 8448,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1744,8 +1756,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "c7922cbc115dc644f6c719f3dfea7897b02eeba3445bba82220329a45cb37553",
-      "bytes": 93320,
+      "sha256": "bccfac4c9ff903bc58c26d1e1526dc926cf3be0776976ba3b504f5679d080653",
+      "bytes": 93317,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -1852,44 +1864,44 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "d2120afc5f3f46c5795e3ccec79e072033a043ccd1f930600014830f3d311c40",
-      "bytes": 67038,
+      "sha256": "6ff5d6e579557d3c83a7054e0a71432c153e5bb8fb16e9e93712b0b64ba86b63",
+      "bytes": 67085,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "5fe1e99989ee9bb4b22985ccf9efcb2f695102d54afdb46c5d24a53b2a18f7ff",
-      "bytes": 52379,
+      "sha256": "f759d5d119578f661fa74bd51386298a2fa30bfb9957c3af3ba1a0767c3c3d29",
+      "bytes": 52416,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "6b8fa80de34db41e8642127de872fb4f56b9c9e86401b4f80660d1480e6bc21b",
-      "bytes": 48192,
+      "sha256": "4e946d468a88f092af1b3422bf6514eb8ba93ad15cc5e5665163acf8c08a3654",
+      "bytes": 48231,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "a502b9f207da8df36d68cc3837422d0e8c56917a2ff397588eed436866a83beb",
-      "bytes": 51997,
+      "sha256": "5e6928ff5e52856ee0d2f57787fdc66ae3ae7f58edb1fe000ed62f496cf082a2",
+      "bytes": 52033,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "4528ff5c40cfa51447092a3f4c736a87d4f218e75579de92fc7203ca4a418278",
-      "bytes": 54502,
+      "sha256": "201bab9d5eb25753713f824156a77df8b1decd34d2428cb416cf68e922f0fbf6",
+      "bytes": 54546,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "75dd275b975722699b0be6fe29bc7cf53e7dbc3ce40ac431882b9ca477c50680",
-      "bytes": 76464,
+      "sha256": "7eca7361ec78e939899751d8193797655f865ef0f6f52a94b6a1df245d089b0b",
+      "bytes": 76578,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "534da5e0445687c070fd2b035a149bb5a06d3901c93e6fd45f0d9b18bfec89b7",
-      "bytes": 47652,
+      "sha256": "67c66f0a2e4d0f46ccab95cc434688580b285b4af876968b458d047f602f33d0",
+      "bytes": 47703,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2080,8 +2092,8 @@
     },
     {
       "path": "src/site.css",
-      "sha256": "2212017213291f2e263b745b624440147272e9392b73f93dddaa3b2bc5cf41e6",
-      "bytes": 235351,
+      "sha256": "0e0ae9bd6793ecac08c042be0b33a300c1463536be2bb415aab5cb0e90218b9c",
+      "bytes": 240967,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2170,8 +2182,8 @@
     },
     {
       "path": "vite.config.ts",
-      "sha256": "924e3e8fdd8e3d0af1e66b5b3212c51ceb1a36d85ce24a950bfab9734bcd8ebe",
-      "bytes": 3471,
+      "sha256": "3fb7ea90c0855520305591330acae5edd79bf3103d8c665e35540c12c27c710d",
+      "bytes": 3464,
       "category": "product-source-or-build-manifest"
     }
   ],
