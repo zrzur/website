@@ -4295,86 +4295,143 @@ html { scrollbar-width: none; }
    menu and a wide screen, the links sit closer so every language fits */
 @media (max-width: 1040px) and (min-width: 901px) { .main-nav { gap: 16px; } }
 
-/* 26.5 boxes: one card style for the home page and the explainer pages.
-   A raised card with a soft top light, an icon chip in the app's pink, and a
-   lift on hover; tables became two cards side by side, code sits in a window. */
-.xp-card, .hp-ix-item, .xp-cmp, .xp-steps > li, .xp-panel {
-  position: relative;
-  border: 1px solid var(--z-border);
-  border-radius: 18px;
-  background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.035), transparent 42%),
-    var(--z-nav);
-  box-shadow: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 10px 30px rgb(0 0 0 / 0.18);
+
+/* 26.5 calm pass (Maher, 2026-12-12). Five rules:
+   1. one solid colour, no gradient that says nothing; pink means "act" or "Zrzur";
+   2. no icons in coloured squares: the words and the numbers carry it;
+   3. a clear order: one lead item, the rest smaller;
+   4. thin borders; 12px for boxes, 8px for small pieces; a shadow only on what
+      floats above the page (the app windows, the menus);
+   5. numbers in fixed-width figures, with the period they cover, no badges. */
+
+/* 1. backgrounds: solid, no glow */
+.hero, .closing, .open, .site-footer { background: var(--z-frame) !important; }
+.hp-stage::before, .hp-feature::before, .pg-band::before, .lg-hero::before,
+.hp-final-stage::before, .blog-list:not(.blog-more) > .blog-card:first-of-type::before { background: none !important; }
+.hp { --dz-glow: none; }
+.hp-tone-mint, .hp-tone-pink, .hp-tone-blue, .hp-tone-violet { --acc: var(--z-border-strong); }
+.hp-feature-media { background: var(--z-nav) !important; border: 1px solid var(--z-border); border-radius: 14px !important; }
+.hp-final-name, .footer-word {
+  background: none !important;
+  -webkit-background-clip: border-box !important; background-clip: border-box !important;
+  color: var(--z-action) !important;
 }
-:root[data-theme="light"] .xp-card, :root[data-theme="light"] .hp-ix-item, :root[data-theme="light"] .xp-cmp,
-:root[data-theme="light"] .xp-steps > li, :root[data-theme="light"] .xp-panel {
-  background: var(--z-raised);
-  box-shadow: 0 1px 2px rgb(23 25 37 / 0.06), 0 10px 28px rgb(23 25 37 / 0.06);
+
+/* 4. one box style: flat, a hairline, 12px; small pieces 8px; no lift */
+.hp-box, .hp-feature, .hp-feature-note, .story-card, .xp-card, .xp-panel, .xp-cmp,
+.xp-steps > li, .xp-table-wrap, .xp-term, .blog-card {
+  border: 1px solid var(--z-border) !important;
+  border-radius: 12px !important;
+  background: var(--z-nav) !important;
+  box-shadow: none !important;
 }
-.xp-card, .hp-ix-item { transition: border-color 160ms, transform 200ms var(--ease), box-shadow 200ms var(--ease); }
-.xp-card:hover, .hp-ix-item:hover { border-color: var(--z-border-strong); transform: translateY(-3px); }
-.xp-card { gap: 10px; padding: 26px; }
+.hp-feature-note, .xp-code, .xp-badge, .hp-ix-box li, .hp-ix-row li, .hp-marquee-run span { border-radius: 8px !important; }
+.hp-feature-note { background: var(--z-frame) !important; }
+.hp-box:hover, .hp-why-grid li:hover, .hp-gl-grid li:hover, .xp-card:hover, .blog-card:hover {
+  transform: none !important; border-color: var(--z-border-strong) !important;
+}
+:root[data-theme="light"] .hp-box, :root[data-theme="light"] .xp-card, :root[data-theme="light"] .xp-panel,
+:root[data-theme="light"] .xp-cmp, :root[data-theme="light"] .xp-steps > li, :root[data-theme="light"] .xp-term,
+:root[data-theme="light"] .hp-feature { background: var(--z-raised) !important; }
+.hp-band { box-shadow: none !important; }
+.hp-eyebrow-dot, .hero-eyebrow span { box-shadow: none !important; }
+
+/* 3. why people move: one lead promise, five under it */
+.hp-why-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(32px, 6vw, 96px); align-items: start; margin-block-start: clamp(32px, 4vw, 56px); }
+.hp-why-lead { position: sticky; inset-block-start: calc(var(--header) + 32px); display: grid; gap: 16px; padding-block-start: 22px; border-block-start: 2px solid var(--z-action); }
+.hp-why-lead h3 { font-size: clamp(32px, 3.6vw, 48px) !important; line-height: 1.15; font-weight: 800; letter-spacing: -.025em; color: var(--z-title); }
+[dir="rtl"] .hp-why-lead h3 { letter-spacing: 0; line-height: 1.35; }
+.hp .hp-why-lead p { font-size: 18px; line-height: 1.7; color: var(--z-text-2); max-width: 42ch; }
+.hp-why-list { display: grid; margin: 0; padding: 0; list-style: none; border-block-start: 1px solid var(--z-border); }
+.hp-why-list li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 6px 32px; padding-block: 22px; border-block-end: 1px solid var(--z-border); }
+.hp-why-list h3 { font-size: 18px !important; line-height: 1.4; font-weight: 700; color: var(--z-title); }
+.hp .hp-why-list p { margin: 0; font-size: 15.5px; line-height: 1.7; color: var(--z-text-2); }
+.hp-center-title { text-align: start !important; }
+.hp-why-more { align-items: flex-start !important; text-align: start !important; margin-inline: 0 !important; }
+
+/* 3 + 5. the numbers: one lead figure, three small; fixed-width figures */
+.hp-stats { display: grid !important; grid-template-columns: minmax(0, 5fr) repeat(3, minmax(0, 2fr)); gap: 0 !important; align-items: end; border-block: 1px solid var(--z-border); }
+.hp-stat { display: grid; gap: 8px; align-content: end; padding: 28px clamp(16px, 2vw, 28px) !important; border: 0 !important; border-radius: 0 !important; background: none !important; }
+.hp-stat + .hp-stat { border-inline-start: 1px solid var(--z-border) !important; }
+.hp-stat:first-child { padding-inline-start: 0 !important; }
+.hp-stats dt { font-variant-numeric: tabular-nums lining-nums; font-size: 32px !important; letter-spacing: -.01em !important; }
+.hp-stat-lead dt { font-size: clamp(72px, 9vw, 128px) !important; letter-spacing: -.04em !important; color: var(--z-action) !important; }
+.hp-stat-lead dd { font-size: 18px !important; color: var(--z-text) !important; }
+.hp-stats dd { font-size: 14px !important; }
+
+/* 2. the six parts of the app: one frame, hairline cells, no icons */
+.hp-ix-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 !important; border: 1px solid var(--z-border) !important; border-radius: 12px; overflow: hidden; background: var(--z-nav); }
+.hp-ix-item { display: grid; align-content: start; gap: 8px; padding: 26px 28px !important; border: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; }
+.hp-ix-item:hover { transform: none !important; }
+.hp-ix-grid > .hp-ix-item { border-block-end: 1px solid var(--z-border) !important; }
+.hp-ix-grid > .hp-ix-item:not(:nth-child(3n)) { border-inline-end: 1px solid var(--z-border) !important; }
+.hp-ix-grid > .hp-ix-item:nth-last-child(-n + 3) { border-block-end: 0 !important; }
+.hp-ix-item h3 { margin: 0 !important; font-size: 17px !important; color: var(--z-title); }
+.hp .hp-ix-item p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--z-text-2); }
+@media (max-width: 1000px) {
+  .hp-ix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hp-ix-grid > .hp-ix-item { border-inline-end: 0 !important; border-block-end: 1px solid var(--z-border) !important; }
+  .hp-ix-grid > .hp-ix-item:nth-child(odd) { border-inline-end: 1px solid var(--z-border) !important; }
+  .hp-ix-grid > .hp-ix-item:nth-last-child(-n + 2) { border-block-end: 0 !important; }
+}
+
+/* explainer pages */
+.xp-card { gap: 8px; padding: 24px; }
 .xp-card h3 { font-size: 18px; line-height: 1.35; }
 .xp-card p { font-size: 15.5px; line-height: 1.7; }
-.xp-card-icon {
-  display: inline-grid; place-items: center; flex: none;
-  width: 44px; height: 44px; margin-block-end: 6px;
-  border-radius: 12px;
-  border: 1px solid color-mix(in srgb, var(--z-action) 30%, transparent);
-  background: var(--z-action-soft);
-  color: var(--z-action-text);
-}
-.xp-card-icon svg { width: 22px; height: 22px; }
-
-/* the home page: six parts as six equal cards */
-.hp-ix-grid { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px !important; border: 0 !important; }
-.hp-ix-item { display: flex; flex-direction: column; align-items: flex-start; padding: 26px !important; border-block-end: 1px solid var(--z-border) !important; }
-.hp-ix-item h3 { margin-block-end: 6px; font-size: 18px !important; }
-.hp .hp-ix-item p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--z-text-2); }
-@media (max-width: 1000px) { .hp-ix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-
-/* code in a small window: three dots, then the commands */
-.xp-term { width: 100%; max-width: 100%; overflow: hidden; border: 1px solid var(--z-border); border-radius: 14px; background: var(--z-frame); box-shadow: 0 10px 30px rgb(0 0 0 / 0.2); }
-.xp-term-bar { display: flex; gap: 7px; padding: 12px 16px; border-block-end: 1px solid var(--z-border); background: var(--z-nav); }
-.xp-term-bar i { width: 11px; height: 11px; border-radius: 999px; background: var(--z-border-strong); }
-.xp-term-bar i:first-child { background: var(--z-action); }
-.xp-term .xp-code { border: 0; border-radius: 0; background: transparent; padding: 18px 20px 20px; }
-
-/* your own server next to zrzur.com: two cards, the same rows in the same order */
+.xp-term { width: 100%; max-width: 100%; overflow: hidden; background: var(--z-frame) !important; }
+.xp-term-bar { display: flex; gap: 7px; padding: 11px 16px; border-block-end: 1px solid var(--z-border); }
+.xp-term-bar i { width: 10px; height: 10px; border-radius: 999px; background: var(--z-border-strong); }
+.xp-term .xp-code { border: 0; border-radius: 0 !important; background: transparent; padding: 18px 20px 20px; }
 .xp-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.xp-cmp { display: flex; flex-direction: column; padding: 26px 26px 10px; }
-.xp-cmp header { display: flex; align-items: center; gap: 14px; padding-block-end: 18px; border-block-end: 1px solid var(--z-border); }
-.xp-cmp header .xp-card-icon { margin: 0; }
+.xp-cmp { display: flex; flex-direction: column; padding: 24px 24px 8px; }
+.xp-cmp header { padding-block-end: 16px; border-block-end: 1px solid var(--z-border); }
 .xp-cmp h3 { margin: 0; font-size: 20px; color: var(--z-title); }
-.xp-cmp-zrzur { border-color: color-mix(in srgb, var(--z-action) 40%, var(--z-border)); }
+.xp-cmp-zrzur { border-color: var(--z-action) !important; }
+.xp-cmp-zrzur h3 { color: var(--z-action-text); }
 .xp-cmp dl { display: grid; margin: 0; }
-.xp-cmp dl > div { display: grid; gap: 4px; padding-block: 16px; border-block-end: 1px solid var(--z-border); }
+.xp-cmp dl > div { display: grid; gap: 4px; padding-block: 15px; border-block-end: 1px solid var(--z-border); }
 .xp-cmp dl > div:last-child { border-block-end: 0; }
-.xp-cmp dt { font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--z-muted); }
-[dir="rtl"] .xp-cmp dt { letter-spacing: 0; }
+.xp-cmp dt { font-size: 13px; font-weight: 600; color: var(--z-muted); }
 .xp-cmp dd { margin: 0; color: var(--z-text); line-height: 1.6; }
-
-/* what you need: a checked list next to the drawing */
-.xp-check { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.xp-check li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 14px; align-items: start; color: var(--z-text-2); line-height: 1.7; }
-.xp-check-mark { display: grid; place-items: center; width: 28px; height: 28px; margin-block-start: 1px; border-radius: 999px; background: var(--z-action-soft); color: var(--z-action-text); }
-.xp-check-mark svg { width: 16px; height: 16px; }
-
-/* money: the one panel with the pink edge */
-.xp-panel { padding: 30px; }
-.xp-panel-feature { border-color: color-mix(in srgb, var(--z-action) 40%, var(--z-border)); background: linear-gradient(135deg, var(--z-action-soft), transparent 60%), var(--z-nav); }
-
-.xp-steps > li { padding: 26px; }
-.xp-step-n { border: 0; background: var(--z-action); color: var(--z-on-action); }
-
+.xp-check { display: grid; margin: 0; padding: 0; list-style: none; border-block-start: 1px solid var(--z-border); }
+.xp-check li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 14px; align-items: start; padding-block: 14px; border-block-end: 1px solid var(--z-border); color: var(--z-text-2); line-height: 1.7; }
+.xp-check-mark { width: 20px; height: 20px; margin-block-start: 3px; color: var(--z-action-text); }
+.xp-facts dt, .xp-step-n { font-variant-numeric: tabular-nums lining-nums; }
+.xp-step-n { border: 0 !important; width: auto !important; height: auto !important; place-items: start !important; color: var(--z-action-text) !important; font-size: 15px; }
+.xp-steps > li { grid-template-columns: 28px minmax(0, 1fr) !important; padding: 24px; }
+@media (max-width: 900px) {
+  .hp-why-split { grid-template-columns: minmax(0, 1fr); }
+  .hp-why-lead { position: static; }
+  .hp-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hp-stat-lead { grid-column: 1 / -1; padding-inline: 0 !important; border-block-end: 1px solid var(--z-border); }
+  .hp-stat-lead + .hp-stat { border-inline-start: 0 !important; padding-inline-start: 0 !important; }
+}
 @media (max-width: 760px) {
   .xp-compare { grid-template-columns: minmax(0, 1fr); }
+  .hp-why-list li { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
-  .xp-card, .hp-ix-item, .xp-cmp, .xp-panel, .xp-steps > li { padding: 20px !important; }
-  .hp-ix-grid { grid-template-columns: minmax(0, 1fr); }
+  .xp-card, .xp-cmp, .xp-panel, .xp-steps > li { padding: 20px !important; }
+  .hp-stats { grid-template-columns: minmax(0, 1fr); }
+  .hp-stat + .hp-stat { border-inline-start: 0 !important; border-block-start: 1px solid var(--z-border); padding-inline: 0 !important; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .xp-card:hover, .hp-ix-item:hover { transform: none; }
+
+/* app windows float above the page: one neutral shadow, no pink glow */
+.hp-window-shot .product-shot, .hp-hero-stage .hp-window-shot .product-shot, .hp-feature-media .product-shot {
+  box-shadow: 0 0 0 1px var(--z-border-strong), 0 30px 70px -30px rgb(0 0 0 / .7) !important;
 }
+.hp-day-zrzur .hp-day-bar { box-shadow: none !important; }
+/* the feature stages sit on the page, not in boxes: words on one side, the app on the other */
+.hp-feature { border: 0 !important; background: none !important; padding-inline: 0 !important; border-radius: 0 !important; }
+.hp-feature-media { padding: 0 !important; border: 0 !important; background: none !important; }
+.hp-feature + .hp-feature { border-block-start: 1px solid var(--z-border) !important; border-radius: 0 !important; }
+/* touch: no double-tap delay, a quiet tap colour */
+a, button, summary, [role="button"] { touch-action: manipulation; -webkit-tap-highlight-color: rgb(224 25 95 / 0.15); }
+.hp-why-lead h3, .hp-why-list h3, .xp-card h3, .xp-cmp h3, .hp-ix-item h3 { text-wrap: balance; }
+/* cards of equal things are not boxes: columns under a short rule, the words carry them */
+.xp-cards { gap: 32px 40px !important; }
+.xp-card { padding: 20px 0 0 !important; border: 0 !important; border-block-start: 2px solid var(--z-border-strong) !important; border-radius: 0 !important; background: none !important; }
+.xp-card:hover { border-color: var(--z-action) !important; }
+.xp-cards-stack .xp-card { padding-block: 18px !important; }
+.hp-why-lead { position: static !important; }
