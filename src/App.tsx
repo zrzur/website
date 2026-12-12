@@ -868,7 +868,6 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
               {/* the name opens the main heading, so search engines read "Zrzur" (and "زرزور") in it */}
               <h1 id="hero-title">
-                <span class="hp-hero-name">{t("brand")}</span>
                 {t("hpTitle")}
               </h1>
               <p class="hp-lede">{t("hpBody")}</p>
