@@ -178,20 +178,20 @@
     },
     {
       "path": "public/assets/art/selfhost-box.svg",
-      "sha256": "0465b156db46df7073313a6af95221bf3ddb23076703a152fbcedbd349340454",
-      "bytes": 5796,
+      "sha256": "08749ba653f1a786f3e2cce967051549f303f09db6fe994d7f011f0dbb79e285",
+      "bytes": 7487,
       "category": "reviewed-product-asset"
     },
     {
       "path": "public/assets/art/selfhost-devices.svg",
-      "sha256": "c82d092e9d97c37c124b76b0a0ddba2531e976f141e6e14750a6b23919ab656d",
-      "bytes": 8828,
+      "sha256": "3f63240fb23f225b4a8af5d6aa541bd074aac4dd317379e8588f1be0e6a293e0",
+      "bytes": 10249,
       "category": "reviewed-product-asset"
     },
     {
       "path": "public/assets/art/support-heart.svg",
-      "sha256": "ea815649af5a7731dc0f923839452de194c3bb4559d1784eefb2d624dda40a74",
-      "bytes": 5770,
+      "sha256": "e9050073ad9ccd6506efc73daa966e76561362918ee0027a0a395f4ad6a47286",
+      "bytes": 7455,
       "category": "reviewed-product-asset"
     },
     {
