@@ -104,3 +104,16 @@ test("the download check reports a wrong checksum, a wrong size and a missing fi
     console.log = quiet;
   }
 });
+
+test("the page texts name the release the site points at, in every language", async () => {
+  const { readFileSync, readdirSync } = await import("node:fs");
+  const { PRODUCT_VERSION } = await import("../src/releases.ts");
+  const dir = new URL("../src/locales/", import.meta.url);
+  for (const name of readdirSync(dir).filter((file) => file.endsWith(".ts"))) {
+    const text = readFileSync(new URL(name, dir), "utf8");
+    // product versions are YY.M.N (26.5.0); other numbers (WebKitGTK 4.1) are not
+    for (const [, version] of text.matchAll(/(?<![\d.])(2\d\.\d{1,2}\.\d+)(?![\d.])/g)) {
+      assert.equal(version, PRODUCT_VERSION, `${name} names ${version}`);
+    }
+  }
+});

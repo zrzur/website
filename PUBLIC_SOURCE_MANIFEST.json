@@ -1864,43 +1864,43 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "6cd6f3630620014fd6985049060ab56ab4062803f3a0e0cbc9c6bfa8d4a4eb99",
+      "sha256": "bc359fd2c5b51bfb66c461f596369eaaf290d2a9724943e31e113678c198705b",
       "bytes": 71420,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "cfa54843f668ffa6bd70db07d22d795c9cbc9b5ffc9f5600794b051903bcf303",
+      "sha256": "6b232e7ac958b6b540361cc3383c1a4a4d7423e2850f03efd3bcdd3f354009ee",
       "bytes": 55802,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "3d7e7f888ccc5cf05bfb5fbb214bac0ef10846729c27240a46d35270929ede7e",
+      "sha256": "3000783bae552183a533b51200b8143848eb9aaac7ddcde27457351643dae3d5",
       "bytes": 51209,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "df91861a7cfe3d4dc9aa2b5036f0113ca2337bce1e14e68216fc078d33cb0a93",
+      "sha256": "e7392710f36f341542dd77dda2635aaf9ade6765680b02de542ed7c847e8b106",
       "bytes": 55409,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "cde170ce8ef91386aaad9b35dd20c9b3e6952e773f6dba20e4ddacb79f8237dd",
+      "sha256": "9743590c27296a5db3f25932a974891ed004619f52d26280ff06321c47258908",
       "bytes": 58067,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "c713261015fd268624cd34ff07531bb1f0b4e478f1d71a89bd459938c1cc4082",
+      "sha256": "5688f7e678a8877ebc64837fa17c35461f43b6c6dc254ffa4e5d75fe3def7ae4",
       "bytes": 81665,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "c24c6f83b4a830e63718957135b7c187586a379298d5d1192d4c29a03f5f2115",
+      "sha256": "f609704ab242473a7fc1497ca07d49e709f13d6e0b1c7e05aed12200c190da82",
       "bytes": 50770,
       "category": "product-source-or-build-manifest"
     },
@@ -2140,8 +2140,8 @@
     },
     {
       "path": "test/release-manifest.test.mjs",
-      "sha256": "e314bb81064ca7d03da251e4608d494f4f585755e4430101d9101254ea5ee3da",
-      "bytes": 6044,
+      "sha256": "5726ab8cd0f73cb1d023369e25cad15488eb363a3636c49191e6332677764b71",
+      "bytes": 6727,
       "category": "synthetic-test-source-or-fixture"
     },
     {
