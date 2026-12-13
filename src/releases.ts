@@ -92,12 +92,12 @@ export const DESKTOP_DOWNLOADS = {
     { url: asset("Zrzur_26.5.0_x64_en-US.msi"), sha256: "2710f03b5656c8fbba64a3ae36af23136d35fbe6fe3598291282deab1f905ea3", size: 4, label: "dlWindowsMsi" },
   ],
   mac: [
-    { url: asset("Zrzur_26.5.0_aarch64.dmg"), sha256: "ea1d03c8a642f7ac98728274a2796d78a7bbedca9c5acee851dbc8c463960064", size: 4, label: "dlMacArm" },
+    { url: asset("Zrzur_26.5.0_aarch64.dmg"), sha256: "ea1d03c8a642f7ac98728274a2796d78a7bbedca9c5acee851dbc8c463960064", size: 3, label: "dlMacArm" },
     { url: asset("Zrzur_26.5.0_x64.dmg"), sha256: "4c69131e41edf458e7f75d904cffa795ed5197e895ba6301afcbe39a4c185833", size: 4, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset("Zrzur_26.5.0_amd64.deb"), sha256: "9618d1bbe020ab87a81953d2209703bef12ff55e89b27bf0209ff1a726c60332", size: 5, label: "dlLinuxDeb" },
-    { url: asset("Zrzur_26.5.0_amd64.AppImage"), sha256: "e5da83d535a348c2304cbc978b6cc2dcf4112c84d443b586ef7f2d74272d904b", size: 80, label: "dlLinuxAppImage" },
+    { url: asset("Zrzur_26.5.0_amd64.deb"), sha256: "9618d1bbe020ab87a81953d2209703bef12ff55e89b27bf0209ff1a726c60332", size: 4, label: "dlLinuxDeb" },
+    { url: asset("Zrzur_26.5.0_amd64.AppImage"), sha256: "e5da83d535a348c2304cbc978b6cc2dcf4112c84d443b586ef7f2d74272d904b", size: 79, label: "dlLinuxAppImage" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 
