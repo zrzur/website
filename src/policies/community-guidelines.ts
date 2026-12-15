@@ -58,9 +58,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_12_06, doc({
       "hate",
       { en: "No hate", ar: "لا لخطاب الكراهية", de: "Kein Hass" },
       {
-        en: "Do not attack, dehumanise or call for exclusion of people because of their race, ethnicity, nationality, religion, sex, gender identity, sexual orientation, disability, age or serious illness. Do not share hateful symbols or content that praises hate groups. Discussing these topics in good faith, for example in news or education, is allowed.",
-        ar: "لا تهاجم الناس أو تجرّدهم من إنسانيتهم أو تدعُ إلى إقصائهم بسبب العرق أو الأصل أو الجنسية أو الدين أو الجنس أو الهوية الجندرية أو التوجّه الجنسي أو الإعاقة أو العمر أو المرض الخطير. ولا تنشر رموز الكراهية أو المحتوى الذي يمجّد جماعات الكراهية. ويُسمح بمناقشة هذه الموضوعات بحسن نية، كما في الأخبار أو التعليم.",
-        de: "Greife Menschen nicht wegen ihrer Herkunft, ethnischen Zugehörigkeit, Staatsangehörigkeit, Religion, ihres Geschlechts, ihrer Geschlechtsidentität, sexuellen Orientierung, Behinderung, ihres Alters oder einer schweren Krankheit an, sprich ihnen nicht ihre Menschlichkeit ab und rufe nicht zu ihrem Ausschluss auf. Teile keine Hasssymbole und keine Inhalte, die Hassgruppen verherrlichen. Die Auseinandersetzung mit diesen Themen in gutem Glauben, etwa in Nachrichten oder in der Bildung, ist erlaubt.",
+        en: "Do not attack, dehumanise or call for exclusion of people because of their race, ethnicity, nationality, religion, sex, disability, age or serious illness. Do not share hateful symbols or content that praises hate groups. Discussing these topics in good faith, for example in news or education, is allowed.",
+        ar: "لا تهاجم الناس أو تجرّدهم من إنسانيتهم أو تدعُ إلى إقصائهم بسبب العرق أو الأصل أو الجنسية أو الدين أو الجنس أو الإعاقة أو العمر أو المرض الخطير. ولا تنشر رموز الكراهية أو المحتوى الذي يمجّد جماعات الكراهية. ويُسمح بمناقشة هذه الموضوعات بحسن نية، كما في الأخبار أو التعليم.",
+        de: "Greife Menschen nicht wegen ihrer Herkunft, ethnischen Zugehörigkeit, Staatsangehörigkeit, Religion, ihres Geschlechts, einer Behinderung, ihres Alters oder einer schweren Krankheit an, sprich ihnen nicht ihre Menschlichkeit ab und rufe nicht zu ihrem Ausschluss auf. Teile keine Hasssymbole und keine Inhalte, die Hassgruppen verherrlichen. Die Auseinandersetzung mit diesen Themen in gutem Glauben, etwa in Nachrichten oder in der Bildung, ist erlaubt.",
       },
     ),
     section(

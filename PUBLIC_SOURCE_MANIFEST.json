@@ -1918,8 +1918,8 @@
     },
     {
       "path": "src/policies/community-guidelines.ts",
-      "sha256": "a131c1393b7dced3b73c5d6bed32e34e9687786c58f78f9ce607a310b00aa81f",
-      "bytes": 35149,
+      "sha256": "734ba7e85b917b4a39583f1080ddd5f05e7242f0729baf372ba2bbaba28f3354",
+      "bytes": 34997,
       "category": "product-source-or-build-manifest"
     },
     {
