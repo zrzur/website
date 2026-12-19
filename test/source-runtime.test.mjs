@@ -51,7 +51,7 @@ test("every /source page reads the services and says where its values come from"
     const status = html.match(/<p class="status" id="source-status"[^>]*>([^<]*)<\/p>/);
     assert(status, code);
     assert.equal(status[1].replace(/&#39;|&quot;|&amp;/g, (m) => ({ "&#39;": "'", "&quot;": '"', "&amp;": "&" })[m]), labels.sourceFallback, code);
-    assert(!/data-live="[^"]*" data-version-key="[^"]*" data-repo="desktop"/.test(html), `${code}: desktop row is not live`);
+    assert(!/data-live="[^"]*" data-version-key="[^"]*" data-repo="native"/.test(html), `${code}: desktop row is not live`);
   }
 });
 

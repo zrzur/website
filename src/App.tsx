@@ -155,7 +155,7 @@ const GITHUB = "https://github.com/zrzur";
 const REPOS = [
   { name: "backend", what: "hpRepoBackend", lang: "Rust" },
   { name: "web", what: "hpRepoWeb", lang: "Solid.js" },
-  { name: "desktop", what: "hpRepoDesktop", lang: "Tauri" },
+  { name: "native", what: "hpRepoDesktop", lang: "Rust" },
   { name: "sdk-js", what: "hpRepoSdk", lang: "TypeScript" },
   { name: "self-hosted", what: "hpRepoSelf", lang: "Docker" },
   { name: "website", what: "hpRepoSite", lang: "Solid.js" },
@@ -1211,7 +1211,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <Part id="why-zrzur" title="abWhyTitle" body="abWhyBody">
           <Cards
             items={[
-              { title: "ab1T", body: "ab1B", link: { href: "/blog/zrzur-26-5", label: "ab1L" } },
+              { title: "ab1T", body: "ab1B", link: { href: "/blog/zrzur-27", label: "ab1L" } },
               { title: "ab2T", body: "ab2B", link: { href: "/source", label: "homeOpenSource" } },
               { title: "ab3T", body: "ab3B" },
               { title: "ab4T", body: "ab4B", link: { href: VOICE_RELEASES, label: "ab4L", external: true } },
@@ -1350,7 +1350,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 <details class="download-first">
                   <summary>{t("dlFirstRun")}</summary>
                 <p class="download-how">
-                  <For each={t(system.how).replace(/[\u200e\u200f]/g, "").split(/(sudo apt install \S+?\.deb|chmod \+x \S+)/)}>
+                  <For each={t(system.how).replace(/[\u200e\u200f]/g, "").split(/(sudo apt install \S+?\.deb|chmod \+x [^\s)\u2069]+)/)}>
                     {(part, index) => (index() % 2 ? <code dir="ltr">{part}</code> : part)}
                   </For>
                 </p>
@@ -1504,7 +1504,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative", "move-from-discord"] },
       { id: "guides", title: "blogShelfGuides", body: "blogShelfGuidesBody", slugs: [] as string[] },
       { id: "story", title: "blogShelfStory", body: "blogShelfStoryBody", slugs: ["why-zrzur", "why-it-looks-familiar", "arabic-chat-app", "private-chat-eu", "support-zrzur", "contribute-to-zrzur"] },
-      { id: "releases", title: "blogShelfReleases", body: "blogShelfReleasesBody", slugs: ["zrzur-26-5", "zrzur-26-4-0", "zrzur-26-3-3"] },
+      { id: "releases", title: "blogShelfReleases", body: "blogShelfReleasesBody", slugs: ["zrzur-27", "zrzur-26-5", "zrzur-26-4-0", "zrzur-26-3-3"] },
     ] as const;
     const shelfOf = (slug: string) => SHELVES.find((shelf) => (shelf.slugs as readonly string[]).includes(slug))?.id ?? "guides";
     const shelved = (id: string) => posts().slice(1).filter((entry) => shelfOf(entry.slug) === id);

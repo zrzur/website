@@ -17,8 +17,11 @@ test("every part names a version and a full commit", () => {
 
 test("every desktop file is on the GitHub release of the desktop version", () => {
   const files = Object.values(DESKTOP_DOWNLOADS).flat();
-  assert.equal(files.length, 6);
-  const release = `https://github.com/zrzur/desktop/releases/download/v${RELEASES.desktop.version}/`;
+  // native (K51): one Windows installer, two macOS disk images, .deb and .tar.gz (src/releases.ts)
+  assert.equal(files.length, 5);
+  // the native app's own public repository (K50/K51), the one /source names
+  assert.equal(RELEASES.desktop.repo, "native");
+  const release = `https://github.com/zrzur/native/releases/download/v${RELEASES.desktop.version}/`;
   for (const file of files) {
     assert.ok(file.url.startsWith(release), file.url);
     assert.ok(file.url.includes(`-${RELEASES.desktop.version}`) || file.url.includes(`_${RELEASES.desktop.version}_`), `${file.url} is not ${RELEASES.desktop.version}`);

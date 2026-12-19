@@ -22,7 +22,8 @@ import { pathToFileURL } from "node:url";
 export const PLACEHOLDERS = ["lorem ipsum", "TODO", "TBD:", "[object Object]", "{{", "https\\:", "__VITE_"];
 
 const attr = (tag, name) => tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1] ?? null;
-const decode = (text) => text.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+// &amp; last: decoding it first would turn "&amp;lt;" into "<"
+const decode = (text) => text.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 
 /**
  * The problems of one page.
