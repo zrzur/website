@@ -146,7 +146,7 @@ function structured(path, code, words) {
       url: url("/", code),
       downloadUrl: RELEASE_PAGE,
       installUrl: url("/download", code),
-      releaseNotes: url("/blog/zrzur-26-5", canonicalLanguage("/blog/zrzur-26-5", code)),
+      releaseNotes: url("/blog/zrzur-27", canonicalLanguage("/blog/zrzur-27", code)),
       description: t.seoHomeBody,
       inLanguage: tagOf(code),
       license: "https://www.gnu.org/licenses/agpl-3.0.html",

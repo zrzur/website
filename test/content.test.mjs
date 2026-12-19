@@ -164,10 +164,13 @@ test("launch copy: only what exists, no prices, no paid extras", async () => {
     assert.doesNotMatch(labels[language].heroBody, word, language);
   // every system the copy names has a real file on the GitHub release
   // (the release manifest the download page reads; checksums: release-manifest test)
-  const app = await readFile(new URL("../src/releases.ts", import.meta.url), "utf8");
-  // (named as the Tauri build names them since 26.4.0)
-  for (const file of [/Zrzur_[\w.-]+_x64-setup\.exe/, /Zrzur_[\w.-]+_x64_en-US\.msi/, /Zrzur_[\w.-]+_aarch64\.dmg/, /Zrzur_[\w.-]+_x64\.dmg/, /Zrzur_[\w.-]+_amd64\.deb/, /Zrzur_[\w.-]+_amd64\.AppImage/])
-    assert.match(app, new RegExp(`url: asset\\("${file.source}"\\)`), file.source);
+  const { DESKTOP_DOWNLOADS } = await import("../src/releases.ts");
+  const names = (system) => DESKTOP_DOWNLOADS[system].map((file) => file.url.split("/").pop());
+  // 27: every system gets the native app (K51), named as zrzur-native's build scripts name them
+  assert.deepEqual(names("windows").map((n) => /^Zrzur-[\w.-]+-native-windows-x64-setup\.exe$/.test(n)), [true]);
+  assert.deepEqual(names("mac").map((n) => /^Zrzur-[\w.-]+-macos-(arm64|x86_64)\.dmg$/.test(n)), [true, true]);
+  assert.ok(names("linux").some((n) => /^zrzur_[\w.-]+_amd64\.deb$/.test(n)), names("linux").join());
+  assert.ok(names("linux").some((n) => /^zrzur-[\w.-]+-linux-x86_64\.tar\.gz$/.test(n)), names("linux").join());
 });
 
 test("the flock fills a shape with exactly as many birds as it has", async () => {

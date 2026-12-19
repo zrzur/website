@@ -14,7 +14,7 @@ Key facts:
 
 - [Home](https://zrzur.com/): what Zrzur is and who it is for
 - [Features](https://zrzur.com/features): servers and channels, voice and screen sharing, files, roles and permissions, Discover, appearance
-- [Download](https://zrzur.com/download): the desktop app for Windows, macOS and Linux, or use it in the browser
+- [Download](https://zrzur.com/download): the desktop app for Windows, macOS and Linux (the new native app on Windows and Linux), or use it in the browser
 - [Guide](https://zrzur.com/guide): a short guide to finding your way around
 - [About the project](https://zrzur.com/project): where Zrzur comes from and how it is built
 - [Self-hosting](https://zrzur.com/selfhost): run your own Zrzur server with Docker Compose on Linux: requirements, ports, quick start, updates and backups, and how it compares with zrzur.com
@@ -23,6 +23,7 @@ Key facts:
 
 ## Blog
 
+- [Zrzur 27: a new desktop app, fast and light](https://zrzur.com/blog/zrzur-27)
 - [Zrzur 26.5: private messages, safer inboxes, stickers and more](https://zrzur.com/blog/zrzur-26-5)
 - [Zrzur 26.4.0: tournaments, teams, applications and a new look](https://zrzur.com/blog/zrzur-26-4-0)
 - [Looking for a Discord alternative? Here is everything Zrzur does](https://zrzur.com/blog/discord-alternative)
