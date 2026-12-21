@@ -126,22 +126,22 @@ export function distLookup(dist) {
 }
 
 /**
- * What a running service says about itself, checked against the one product
- * version (ZR-002, ZR-003). `answer` is what the live check read from it.
+ * What a running service says about itself, checked against the version its
+ * row in src/releases.ts names (ZR-002, ZR-003). `answer` is what the live check read from it.
  * @param {{ repo: string, url: string, versionKey: string }} part
  * @param {{ status: number, allowOrigin: string | null, json: unknown, public: boolean | null }} answer
- * @param {string} productVersion
+ * @param {string} expected the version the row names
  * @param {(json: unknown, key: string) => { version: string, commit: string } | null} readLive
  * @returns {string[]}
  */
-export function runningProblems(part, answer, productVersion, readLive) {
+export function runningProblems(part, answer, expected, readLive) {
   const problems = [];
   if (answer.status !== 200) return [`${part.url}: status ${answer.status}`];
   if (answer.allowOrigin !== "*" && answer.allowOrigin !== "https://zrzur.com")
     problems.push(`${part.url}: zrzur.com may not read it (Access-Control-Allow-Origin: ${answer.allowOrigin ?? "none"})`);
   const live = readLive(answer.json, part.versionKey);
   if (!live) return [...problems, `${part.url}: no version under "${part.versionKey}" or no full commit`];
-  if (live.version !== productVersion) problems.push(`${part.repo} runs ${live.version}, the product version is ${productVersion}`);
+  if (live.version !== expected) problems.push(`${part.repo} runs ${live.version}, the site says ${expected}`);
   if (answer.public === false) problems.push(`${part.repo} runs ${live.commit.slice(0, 12)}, which is not public at github.com/zrzur/${part.repo}`);
   return problems;
 }
@@ -293,7 +293,7 @@ export async function runChecks(target) {
         const github = await fetch(`https://api.github.com/repos/zrzur/${part.repo}/commits/${live.commit}`, { headers }).catch(() => null);
         answer.public = github ? (github.status === 200 ? true : github.status === 404 || github.status === 422 ? false : null) : null;
       }
-      for (const problem of runningProblems({ repo: part.repo, url: part.live.url, versionKey: part.live.versionKey }, answer, PRODUCT_VERSION, readLive))
+      for (const problem of runningProblems({ repo: part.repo, url: part.live.url, versionKey: part.live.versionKey }, answer, part.version, readLive))
         fail("/source", problem);
     }
   }

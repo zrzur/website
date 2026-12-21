@@ -42,11 +42,12 @@ export interface Component {
 }
 
 /**
- * The one product version (owner rule ZR-002): the desktop app, the web app
- * and the server name the same version. The live check fails when a running
- * part says otherwise.
+ * The one product version (owner rule ZR-002): the version the site offers,
+ * the desktop app's. The web app and the server may run an earlier patch of
+ * it (Maher, 2026-12-21: 27.0.1 is a desktop-only release); each row below
+ * says what runs, and the live check holds every running part to its row.
  */
-export const PRODUCT_VERSION = "27.0.0";
+export const PRODUCT_VERSION = "27.0.1";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
@@ -63,17 +64,17 @@ export const RELEASES = {
     commit: "0123cc3f62af9b804d6899a05acb84b30301ff2d",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
-  // the native app (K51: the only desktop app). PLACEHOLDER commit: the
-  // coordinator puts the zrzur/native commit the 27.0.0 installers were built from
+  // the native app (K51: the only desktop app): the zrzur/native commit the
+  // 27.0.1 installers were built from
   desktop: {
     repo: "native",
-    version: "27.0.0",
+    version: "27.0.1",
     commit: "1b432ee1f33b35b7cc726d7994140549ebd6553f",
   },
 } as const satisfies Record<ComponentId, Component>;
 
 /**
- * The release day of 27.0.0 (Maher, K51: 2026-12-19). The release post
+ * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 is a patch of it). The release post
  * content/blog/zrzur-27/*.md carries the same date (test/desktop-feed.test.mjs checks it).
  */
 export const RELEASE_DATE = "2026-12-19";
