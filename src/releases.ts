@@ -69,7 +69,7 @@ export const RELEASES = {
   desktop: {
     repo: "native",
     version: "27.0.1",
-    commit: "1b432ee1f33b35b7cc726d7994140549ebd6553f",
+    commit: "7951226d5d924ef9a9231df0d5098187c506824f",
   },
 } as const satisfies Record<ComponentId, Component>;
 
@@ -132,14 +132,14 @@ export const MAC_FROM_TAURI = false;
 // and size of each file from the release's checksum list, then set DESKTOP_RELEASE_PENDING false.
 /** The desktop files on GitHub Releases, per system, named as the release names them */
 export const DESKTOP_DOWNLOADS = {
-  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "fb688a6d6c474ff111081fdb605d3a0ffa6947a30f7db7360e56067942bd519d", size: 46, label: "dlWindowsSetup" }],
+  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "2f15382dd7f3713707a5e67fc051bd511ed1174414ba87dc47c6099689af6298", size: 46, label: "dlWindowsSetup" }],
   mac: [
-    { url: asset(NATIVE_FILES.macArm), sha256: "707b0f71e67dc4730dc4d8f4d52dbec4b66184b38918b6e1f1c3348a5feaf9ed", size: 62, label: "dlMacArm" },
-    { url: asset(NATIVE_FILES.macIntel), sha256: "e5c2f4f164c6ab4a8ae2b00ecb07ff342ff4e266449ea71e6061ef6bc23d913e", size: 69, label: "dlMacIntel" },
+    { url: asset(NATIVE_FILES.macArm), sha256: "bb7e670e212ce6f3018956529a184aeee72bde38375249834dce247d77e0088f", size: 62, label: "dlMacArm" },
+    { url: asset(NATIVE_FILES.macIntel), sha256: "f663e873e7e5459eddfa8028c6b364364681399c40776fb8b00d46ea0ebcf217", size: 69, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset(NATIVE_FILES.linuxDeb), sha256: "1869390061b2708d1d42e5be922c161951d4a0abcf665733824003c8925524c4", size: 55, label: "dlLinuxDeb" },
-    { url: asset(NATIVE_FILES.linuxTar), sha256: "5883451cab3720421b34fca2c35872bf0c72c4c9ac51512c8f85442cea552598", size: 70, label: "dlLinuxTar" },
+    { url: asset(NATIVE_FILES.linuxDeb), sha256: "b9251db764c1096b6e46f610c626e4ee912252c447b94b3a041347303627f11e", size: 55, label: "dlLinuxDeb" },
+    { url: asset(NATIVE_FILES.linuxTar), sha256: "78197e1cdd634ca8f49bca659589aa4a0242ca1a5188d76877be241ea471756d", size: 70, label: "dlLinuxTar" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 
