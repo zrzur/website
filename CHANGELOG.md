@@ -6,6 +6,14 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ## [Unreleased]
 
+## [27.0.3] - 2026-12-24
+
+Downloads and the release manifest point at the desktop app 27.0.3. The server stays on 27.0.2.
+
+### Changed
+
+- Downloads: Zrzur 27.0.3 for Windows, macOS and Linux, in every language. The web app stays on 27.0.0.
+
 ## [27.0.2] - 2026-12-24
 
 Downloads and the release manifest point at the desktop app 27.0.2 and the server 27.0.2.
