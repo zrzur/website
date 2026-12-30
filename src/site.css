@@ -5132,3 +5132,15 @@ html body .ft-tiles-grid li:first-child h3 .ft-tile-icon { color: #fff; }
 html body .ft-tiles-grid h3 .ft-tile-icon svg { width: 24px; height: 24px; margin: 0; }
 html body .ft-tiles-grid h3 { align-items: flex-start; }
 html body .ft-tiles-grid h3 .ft-tile-icon { align-self: flex-start; margin-block-start: 1px; }
+
+/* ---- the release history (/releases) ---- */
+.rel-entry { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr); gap: 16px 48px; padding-block: 36px; border-block-start: 1px solid var(--z-border); scroll-margin-block-start: calc(var(--header) + 24px); }
+.rel-entry:first-child { border-block-start: 0; padding-block-start: 0; }
+.rel-when h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; color: var(--z-title); font-variant-numeric: tabular-nums; }
+.rel-when time { display: block; margin-block-start: 6px; font-size: 15px; color: var(--z-text-2); }
+.rel-lead { margin: 0; font-size: 20px; font-weight: 650; line-height: 1.5; color: var(--z-title); }
+.rel-what ul { margin: 14px 0 0; padding-inline-start: 22px; display: grid; gap: 8px; line-height: 1.75; color: var(--z-text); }
+.rel-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 16px 0 0; }
+@media (max-width: 760px) {
+  .rel-entry { grid-template-columns: minmax(0, 1fr); padding-block: 28px; }
+}

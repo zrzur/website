@@ -6,6 +6,14 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ## [Unreleased]
 
+### Added
+
+- A page with every release in plain words, `/releases`, in seven languages, linked in the footer. Its rows are in `src/release-history.ts`.
+
+### Changed
+
+- README: the desktop app lives in [native](https://github.com/zrzur/native).
+
 ## [27.0.3] - 2026-12-24
 
 Downloads and the release manifest point at the desktop app 27.0.3. The server stays on 27.0.2.

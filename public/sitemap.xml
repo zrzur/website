@@ -694,6 +694,83 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/brand"/>
   </url>
   <url>
+    <loc>https://zrzur.com/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/de/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ar/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/fr/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/es/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/ru/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
+    <loc>https://zrzur.com/zh/releases</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/releases"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/releases"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://zrzur.com/ar/releases"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://zrzur.com/fr/releases"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://zrzur.com/es/releases"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://zrzur.com/ru/releases"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://zrzur.com/zh/releases"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zrzur.com/releases"/>
+  </url>
+  <url>
     <loc>https://zrzur.com/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://zrzur.com/blog"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://zrzur.com/de/blog"/>
