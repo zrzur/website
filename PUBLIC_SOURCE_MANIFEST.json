@@ -136,13 +136,13 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "2581818cbd293d0a47adc6c6fcbec285fe38141dbec91af3a4012f662277cfee",
+      "sha256": "b955f7e5f723a948afc10bf0f106698f01b0d7444ec9f6387c392aa896cac4c4",
       "bytes": 65695,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "package.json",
-      "sha256": "f20cb3c8da21a9da90b220c88a8f995742ebe9a947d2ceccf4751482eb4f9843",
+      "sha256": "4fffc5f94999762aa1255fbe8260ad8e87e522e4e61a1e181186336cf350bd08",
       "bytes": 1296,
       "category": "product-source-or-build-manifest"
     },
