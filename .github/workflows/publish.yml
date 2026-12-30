@@ -71,6 +71,7 @@ jobs:
             test -s "dist/$page" || { echo "missing dist/$page"; exit 1; }
           done
       - name: Hand the site to the server
+        id: publish
         env:
           KEY: ${{ secrets.ZRZUR_SITE_DEPLOY_KEY }}
         run: |
@@ -93,4 +94,6 @@ jobs:
       - name: Every installer on the download page matches its SHA-256
         run: node --experimental-strip-types scripts/check-downloads.mjs https://zrzur.com
       - name: Tell Bing and the other IndexNow engines about every page (a failure only warns)
+        # the site is out: a failed check above must not keep the engines from the new pages
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
         run: node --experimental-strip-types scripts/indexnow.mjs https://zrzur.com

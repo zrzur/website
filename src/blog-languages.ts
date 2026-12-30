@@ -1,6 +1,15 @@
 // Written by scripts/generate-sitemap.mjs from content/blog; do not edit by hand.
 /** The languages each blog post is written in */
 export const postLanguages: Record<string, readonly string[]> = {
+  "best-discord-alternatives": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
   "zrzur-27": [
     "en",
     "de",

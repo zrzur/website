@@ -54,14 +54,14 @@ export const RELEASES = {
   // page cannot read the running service (no JavaScript, service down)
   web: {
     repo: "web",
-    version: "27.0.0",
-    commit: "60970c2b27e236ff254fb6f57d3953e3eb80fb84",
+    version: "27.0.3",
+    commit: "b7bc66931ed77065bf48a5f956bb4453f7771c5d",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
     version: "27.0.2",
-    commit: "0123cc3f62af9b804d6899a05acb84b30301ff2d",
+    commit: "7839548605cfa6eaa931d7ef527ca8c29a29f482",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   // the native app (K51: the only desktop app): the zrzur/native commit the
