@@ -392,7 +392,7 @@ const labels = {
   hpWhy1T: "Familiar on purpose.",
   hpWhy1B: "Servers, channels and voice where you expect them. Nothing new to learn on day one.",
   hpWhy2T: "Arabic, done by people.",
-  hpWhy2B: "Every screen right to left, every line checked by a person. The other six languages get the same care.",
+  hpWhy2B: "Every screen right to left, in Modern Standard Arabic. Six more languages are there from the start; tell us if a line reads badly.",
   hpWhy3T: "No ID, no face scan.",
   hpWhy3B: "You state your age yourself. We never ask for a document or a picture of your face.",
   hpWhy4T: "Open, every line.",

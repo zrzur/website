@@ -13,11 +13,11 @@ Ouvre [app.zrzur.com](https://app.zrzur.com) dans un navigateur récent et conne
 
 ## L'app de bureau pour Windows, macOS et Linux
 
-L'app de bureau est construite avec Tauri et un cœur en Rust, elle est donc légère : l'installateur Windows fait environ 3 Mo, et l'app utilise bien moins de mémoire qu'une app de chat à l'ancienne. Elle ajoute ce qu'un onglet de navigateur ne peut pas faire : une icône dans la barre des tâches avec un badge des non-lus, des notifications, le partage d'écran avec le sélecteur de Zrzur, le son de l'ordinateur dans un écran partagé, les touches de jeu et, sur Windows, un overlay en jeu qui montre qui parle par-dessus ton jeu.
+L'app de bureau est écrite en Rust : c'est une vraie app native, sans navigateur à l'intérieur. L'installateur Windows fait environ 47 Mo. Elle ajoute ce qu'un onglet de navigateur ne peut pas faire : une icône dans la barre des tâches avec un badge des non-lus, des notifications, le partage d'écran avec le sélecteur de Zrzur, le son de l'ordinateur dans un écran partagé, les touches de jeu et, sur Windows, un overlay en jeu qui montre qui parle par-dessus ton jeu.
 
-- **Windows :** Windows 10 et 11, 64 bits. Un installateur `.exe`, ou un fichier `.msi` pour installer sur de nombreux ordinateurs.
+- **Windows :** Windows 10 et 11, 64 bits. Un installateur `.exe`.
 - **macOS :** macOS 13 ou plus récent, pour Apple silicon et pour Intel.
-- **Linux :** 64 bits, un paquet `.deb` pour Debian et Ubuntu, ou une AppImage pour les autres systèmes. L'AppImage a besoin de WebKitGTK 4.1.
+- **Linux :** 64 bits, un paquet `.deb` pour Debian et Ubuntu, ou une archive `.tar.gz` pour les autres systèmes.
 
 Récupère les fichiers sur la [page de téléchargement](/fr/download). Elle repère ton système et montre comment ouvrir l'app la première fois.
 

@@ -31,7 +31,7 @@ Preferimos ser claros antes que impresionantes:
 
 ## Llamadas cifradas y cifrado en reposo
 
-Las llamadas en los mensajes directos también pueden estar cifradas de extremo a extremo. Es algo nuevo y aún lo estamos probando en más navegadores y apps. Funciona en una versión reciente de Chrome, Edge, Firefox o Safari, o en la [app de escritorio](/es/download). Si alguien en la llamada no está cifrado, la llamada te lo indica.
+Las llamadas en los mensajes directos también pueden estar cifradas de extremo a extremo. Es algo nuevo y aún lo estamos probando en más navegadores y apps. Por ahora solo lo hemos probado en Chrome; los demás navegadores y nuestras apps vendrán después. Si alguien en la llamada no está cifrado, la llamada te lo indica.
 
 Aparte de tus chats, Zrzur guarda **las direcciones de correo y los archivos subidos cifrados** en sus servidores. Una copia de la base de datos por sí sola no los revela. Todo lo que viaja entre tu dispositivo y nuestros servidores también va cifrado en tránsito. Dónde están los servidores y cuánto tiempo guardamos los datos lo explicamos en nuestro artículo sobre el [chat alojado en la UE](/es/blog/private-chat-eu).
 

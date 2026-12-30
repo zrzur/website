@@ -13,11 +13,11 @@ Open [app.zrzur.com](https://app.zrzur.com) in any recent browser and sign in. T
 
 ## The desktop app for Windows, macOS and Linux
 
-The desktop app is built with Tauri and a Rust core, so it is small: the Windows installer is about 3 MB, and the app uses far less memory than an old-style chat app. It adds what a browser tab cannot: a tray icon with an unread badge, notifications, screen sharing with Zrzur's own picker, computer sound in a shared screen, game keys and, on Windows, a game overlay that shows who is talking over your game.
+The desktop app is written in Rust as a real native app, with no browser inside. The Windows installer is about 47 MB. It adds what a browser tab cannot: a tray icon with an unread badge, notifications, screen sharing with Zrzur's own picker, computer sound in a shared screen, game keys and, on Windows, a game overlay that shows who is talking over your game.
 
-- **Windows:** Windows 10 and 11, 64-bit. An `.exe` installer, or an `.msi` file for installing on many computers.
+- **Windows:** Windows 10 and 11, 64-bit. An `.exe` installer.
 - **macOS:** macOS 13 or later, for Apple silicon and for Intel.
-- **Linux:** 64-bit, a `.deb` package for Debian and Ubuntu, or an AppImage for other systems. The AppImage needs WebKitGTK 4.1.
+- **Linux:** 64-bit, a `.deb` package for Debian and Ubuntu, or a `.tar.gz` archive for other systems.
 
 Get the files from the [download page](/download). It picks out your own system and shows how to open the app the first time.
 

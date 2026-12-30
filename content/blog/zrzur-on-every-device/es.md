@@ -13,11 +13,11 @@ Abre [app.zrzur.com](https://app.zrzur.com) en cualquier navegador reciente e in
 
 ## La app de escritorio para Windows, macOS y Linux
 
-La app de escritorio está hecha con Tauri y un núcleo en Rust, así que es pequeña: el instalador de Windows ocupa unos 3 MB, y la app usa mucha menos memoria que una app de chat de las de antes. Añade lo que una pestaña del navegador no puede: un icono en la bandeja del sistema con el contador de no leídos, notificaciones, pantalla compartida con el selector propio de Zrzur, el sonido del ordenador en una pantalla compartida, teclas en juegos y, en Windows, una superposición en juegos que muestra quién habla encima de tu partida.
+La app de escritorio está escrita en Rust como una app nativa de verdad, sin un navegador dentro. El instalador de Windows ocupa unos 47 MB. Añade lo que una pestaña del navegador no puede: un icono en la bandeja del sistema con el contador de no leídos, notificaciones, pantalla compartida con el selector propio de Zrzur, el sonido del ordenador en una pantalla compartida, teclas en juegos y, en Windows, una superposición en juegos que muestra quién habla encima de tu partida.
 
-- **Windows:** Windows 10 y 11, de 64 bits. Un instalador `.exe`, o un archivo `.msi` para instalarlo en muchos ordenadores.
+- **Windows:** Windows 10 y 11, de 64 bits. Un instalador `.exe`.
 - **macOS:** macOS 13 o posterior, para Apple silicon y para Intel.
-- **Linux:** 64 bits, un paquete `.deb` para Debian y Ubuntu, o un AppImage para otros sistemas. El AppImage necesita WebKitGTK 4.1.
+- **Linux:** 64 bits, un paquete `.deb` para Debian y Ubuntu, o un archivo `.tar.gz` para otros sistemas.
 
 Consigue los archivos en la [página de descarga](/es/download). Detecta tu sistema y te enseña cómo abrir la app la primera vez.
 
