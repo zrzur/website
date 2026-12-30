@@ -31,7 +31,7 @@ Nous préférons être clairs plutôt qu'impressionnants :
 
 ## Appels chiffrés et chiffrement au repos
 
-Les appels dans les messages privés peuvent eux aussi être chiffrés de bout en bout. C'est nouveau, et nous les testons encore dans d'autres navigateurs et applications. Pour l'instant, nous ne les avons testés que dans Chrome ; les autres navigateurs et nos apps viendront ensuite. Si une personne de l'appel n'est pas chiffrée, l'appel te le signale.
+Les appels dans les messages privés peuvent eux aussi être chiffrés de bout en bout. C'est nouveau, et nous les testons encore dans d'autres navigateurs et applications. Pour l'instant, nous ne les avons testés que dans Chrome ; les autres navigateurs et nos apps viendront ensuite. Si une personne de l'appel n'est pas chiffrée, l'appel te le signale.
 
 Indépendamment de tes discussions, Zrzur stocke **les adresses e-mail et les fichiers envoyés de façon chiffrée** sur ses serveurs. Une copie de la base de données ne suffit pas à les révéler. Tout ce qui passe entre ton appareil et nos serveurs est aussi chiffré en transit. Où sont les serveurs et combien de temps nous gardons les données : tout est dans notre article sur le [chat hébergé dans l'UE](/fr/blog/private-chat-eu).
 

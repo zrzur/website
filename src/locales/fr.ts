@@ -391,7 +391,7 @@ const labels: Labels = {
   hpWhy1T: "Familier, exprès.",
   hpWhy1B: "Serveurs, salons et vocal là où tu les attends. Rien de nouveau à apprendre le premier jour.",
   hpWhy2T: "L'arabe, fait par des gens.",
-  hpWhy2B: "Chaque écran de droite à gauche, en arabe standard moderne. Six autres langues sont là dès le début ; dis-nous si une phrase sonne mal.",
+  hpWhy2B: "Chaque écran de droite à gauche, en arabe standard moderne. Six autres langues sont là dès le début ; dis-nous si une phrase sonne mal.",
   hpWhy3T: "Ni pièce d'identité, ni scan du visage.",
   hpWhy3B: "Tu indiques ton âge toi-même. On ne demande jamais de document ni de photo de ton visage.",
   hpWhy4T: "Ouvert, ligne par ligne.",

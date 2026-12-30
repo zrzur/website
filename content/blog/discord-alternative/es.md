@@ -55,6 +55,8 @@ Aquí se ve si una app de chat está hecha para comunidades o solo para grupos p
 - **Tus datos son tuyos.** Inicio de sesión en dos pasos, una lista de tus sesiones activas, la descarga de tus datos cuando quieras y una cuenta que puedes borrar tú mismo.
 - **Donde estés.** En cualquier navegador actual en ordenador o móvil, y como app de escritorio para Windows, macOS y Linux.
 
+Zrzur frente a otras apps, con sus puntos fuertes: [Las mejores alternativas a Discord: Zrzur, Fluxer, Stoat, Element y más](/es/blog/best-discord-alternatives).
+
 ## Cómo traer a tu comunidad
 
 1. [Abre Zrzur](https://app.zrzur.com) y crea una cuenta.

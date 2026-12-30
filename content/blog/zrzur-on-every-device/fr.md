@@ -13,7 +13,7 @@ Ouvre [app.zrzur.com](https://app.zrzur.com) dans un navigateur récent et conne
 
 ## L'app de bureau pour Windows, macOS et Linux
 
-L'app de bureau est écrite en Rust : c'est une vraie app native, sans navigateur à l'intérieur. L'installateur Windows fait environ 47 Mo. Elle ajoute ce qu'un onglet de navigateur ne peut pas faire : une icône dans la barre des tâches avec un badge des non-lus, des notifications, le partage d'écran avec le sélecteur de Zrzur, le son de l'ordinateur dans un écran partagé, les touches de jeu et, sur Windows, un overlay en jeu qui montre qui parle par-dessus ton jeu.
+L'app de bureau est écrite en Rust : c'est une vraie app native, sans navigateur à l'intérieur. L'installateur Windows fait environ 47 Mo. Elle ajoute ce qu'un onglet de navigateur ne peut pas faire : une icône dans la barre des tâches avec un badge des non-lus, des notifications, le partage d'écran avec le sélecteur de Zrzur, le son de l'ordinateur dans un écran partagé, les touches de jeu et, sur Windows, un overlay en jeu qui montre qui parle par-dessus ton jeu.
 
 - **Windows :** Windows 10 et 11, 64 bits. Un installateur `.exe`.
 - **macOS :** macOS 13 ou plus récent, pour Apple silicon et pour Intel.
