@@ -13,11 +13,11 @@ Zrzur ist ein Konto, das dich überallhin begleitet. Du kannst im Browser auf de
 
 ## Die Desktop-App für Windows, macOS und Linux
 
-Die Desktop-App ist mit Tauri und einem Kern in Rust gebaut, deshalb ist sie klein: Der Windows-Installer hat etwa 3 MB, und die App braucht viel weniger Arbeitsspeicher als eine Chat-App alter Bauart. Sie kann, was ein Browser-Tab nicht kann: ein Tray-Symbol mit Ungelesen-Abzeichen, Benachrichtigungen, Bildschirmfreigabe mit Zrzurs eigener Auswahl, Computer-Ton in einem geteilten Bildschirm, Spieltasten und unter Windows ein Spiel-Overlay, das über deinem Spiel zeigt, wer gerade spricht.
+Die Desktop-App ist in Rust als echte native App geschrieben, ohne Browser im Inneren. Der Windows-Installer hat etwa 47 MB. Sie kann, was ein Browser-Tab nicht kann: ein Tray-Symbol mit Ungelesen-Abzeichen, Benachrichtigungen, Bildschirmfreigabe mit Zrzurs eigener Auswahl, Computer-Ton in einem geteilten Bildschirm, Spieltasten und unter Windows ein Spiel-Overlay, das über deinem Spiel zeigt, wer gerade spricht.
 
-- **Windows:** Windows 10 und 11, 64 Bit. Ein `.exe`-Installer oder eine `.msi`-Datei für die Installation auf vielen Computern.
+- **Windows:** Windows 10 und 11, 64 Bit. Ein `.exe`-Installer.
 - **macOS:** macOS 13 oder neuer, für Apple Silicon und für Intel.
-- **Linux:** 64 Bit, ein `.deb`-Paket für Debian und Ubuntu oder ein AppImage für andere Systeme. Das AppImage braucht WebKitGTK 4.1.
+- **Linux:** 64 Bit, ein `.deb`-Paket für Debian und Ubuntu oder ein `.tar.gz`-Archiv für andere Systeme.
 
 Hol dir die Dateien von der [Download-Seite](/de/download). Sie erkennt dein System und zeigt, wie du die App beim ersten Mal öffnest.
 

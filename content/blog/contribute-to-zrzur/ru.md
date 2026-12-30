@@ -38,7 +38,7 @@ Zrzur говорит на семи языках: английском, араб�
 
 - **backend** (Rust): API, события в реальном времени, файлы и медиа.
 - **web** (Solid.js): приложение в браузере.
-- **desktop** (Tauri): приложение для Windows, macOS и Linux.
+- **native** (Rust): приложение для Windows, macOS и Linux.
 - **sdk-js** (TypeScript): библиотека для ботов и приложений.
 - **self-hosted** (Docker): запуск собственного сервера Zrzur.
 - **website** (Solid.js): исходный код этого сайта.

@@ -391,7 +391,7 @@ const labels: Labels = {
   hpWhy1T: "Bewusst vertraut.",
   hpWhy1B: "Server, Kanäle und Sprache genau dort, wo du sie erwartest. Am ersten Tag nichts Neues zu lernen.",
   hpWhy2T: "Arabisch, von Menschen gemacht.",
-  hpWhy2B: "Jeder Bildschirm von rechts nach links, jede Zeile von einem Menschen geprüft. Die anderen sechs Sprachen mit derselben Sorgfalt.",
+  hpWhy2B: "Jeder Bildschirm von rechts nach links, in modernem Hocharabisch. Sechs weitere Sprachen sind von Anfang an dabei; sag uns, wenn eine Zeile holprig klingt.",
   hpWhy3T: "Kein Ausweis, kein Gesichtsscan.",
   hpWhy3B: "Du gibst dein Alter selbst an. Wir verlangen nie ein Dokument oder ein Foto deines Gesichts.",
   hpWhy4T: "Offen, jede Zeile.",

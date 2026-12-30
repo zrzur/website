@@ -12,6 +12,8 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ### Changed
 
+- What the pages say is true today: encrypted calls are tested in Chrome only, the desktop app is a native one in Rust with its real sizes and files, and no page claims that every line of every language was checked by a person.
+- The comparison of Discord alternatives is linked from the page about Zrzur as an alternative, and `llms.txt` lists every post.
 - README: the desktop app lives in [native](https://github.com/zrzur/native).
 
 ## [27.0.3] - 2026-12-24

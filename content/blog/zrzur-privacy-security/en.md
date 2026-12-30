@@ -31,7 +31,7 @@ We would rather be clear than impressive:
 
 ## Encrypted calls and encryption at rest
 
-Calls in direct messages can be end-to-end encrypted as well. This is new, and we are still testing it in more browsers and apps. It works in a recent Chrome, Edge, Firefox or Safari, or in the [desktop app](/download). If someone in the call is not encrypted, the call tells you so.
+Calls in direct messages can be end-to-end encrypted as well. This is new, and we are still testing it in more browsers and apps. So far we have tested it in Chrome only; other browsers and our apps are still to come. If someone in the call is not encrypted, the call tells you so.
 
 Separately from your chats, Zrzur stores **email addresses and uploaded files encrypted** on its servers. A copied database alone does not give them away. Everything between your device and our servers is also encrypted in transit. Where the servers are and how long we keep data is in our post about [chat hosted in the EU](/blog/private-chat-eu).
 

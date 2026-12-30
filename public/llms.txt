@@ -6,7 +6,7 @@ Key facts:
 
 - Price: there is nothing to pay in the current version, no subscription and no checkout.
 - Open source under the GNU AGPL-3.0, built on an open-source foundation with licences and contributor credit kept intact.
-- Servers are hosted in the European Union (Frankfurt am Main, Germany); Zrzur is run from Austria by the Zrzur team as a non-commercial project in its beta phase.
+- Servers are hosted in the European Union (Frankfurt am Main, Germany); Zrzur is run from Austria by the Zrzur team as a non-commercial project.
 - Web app: https://app.zrzur.com. Invite links use https://zrzur.cc/<code>.
 - Public servers can be found on Discover: https://discover.zrzur.com.
 
@@ -14,7 +14,7 @@ Key facts:
 
 - [Home](https://zrzur.com/): what Zrzur is and who it is for
 - [Features](https://zrzur.com/features): servers and channels, voice and screen sharing, files, roles and permissions, Discover, appearance
-- [Download](https://zrzur.com/download): the desktop app for Windows, macOS and Linux (the new native app on Windows and Linux), or use it in the browser
+- [Download](https://zrzur.com/download): the desktop app for Windows, macOS and Linux, or use it in the browser
 - [Guide](https://zrzur.com/guide): a short guide to finding your way around
 - [About the project](https://zrzur.com/project): where Zrzur comes from and how it is built
 - [Every release, explained](https://zrzur.com/releases): what each Zrzur version brought, in plain words
@@ -24,15 +24,37 @@ Key facts:
 
 ## Blog
 
+- [The best Discord alternatives compared: Zrzur, Fluxer, Stoat, Element and more](https://zrzur.com/blog/best-discord-alternatives)
 - [Zrzur 27: a new desktop app, fast and light](https://zrzur.com/blog/zrzur-27)
+- [Servers, channels, roles: the words of Zrzur explained](https://zrzur.com/blog/zrzur-words-explained)
+- [Privacy and security in Zrzur: an encrypted chat app, explained](https://zrzur.com/blog/zrzur-privacy-security)
+- [Zrzur on every device: browser, Windows, macOS, Linux and phones](https://zrzur.com/blog/zrzur-on-every-device)
+- [Your first ten minutes in Zrzur](https://zrzur.com/blog/zrzur-getting-started)
+- [Zrzur API and webhooks: a developer's guide beyond your first bot](https://zrzur.com/blog/zrzur-api-webhooks)
 - [Zrzur 26.5: private messages, safer inboxes, stickers and more](https://zrzur.com/blog/zrzur-26-5)
+- [What is Zrzur? A plain guide for newcomers](https://zrzur.com/blog/what-is-zrzur)
+- [Tournaments and teams on Zrzur: run a competition in your server](https://zrzur.com/blog/tournaments-and-teams)
+- [Server applications on Zrzur: forms, reviews and decisions](https://zrzur.com/blog/server-applications)
+- [Run Zrzur on your own server: a self-hosting guide](https://zrzur.com/blog/self-host-zrzur)
+- [Roles and permissions on Zrzur, explained simply](https://zrzur.com/blog/roles-and-permissions)
+- [Move from Discord to Zrzur: bring your community's server over](https://zrzur.com/blog/move-from-discord)
+- [Messages in Zrzur: formatting, threads, forum channels, stickers and more](https://zrzur.com/blog/messages-in-zrzur)
+- [Make Zrzur yours: customize your profile, designs and themes](https://zrzur.com/blog/make-zrzur-yours)
+- [Zrzur Discover: find servers and grow your community](https://zrzur.com/blog/grow-on-discover)
+- [Zrzur from A to Z: what it is and every feature, explained](https://zrzur.com/blog/everything-in-zrzur)
+- [Zrzur events and calendar: plan, remind and never miss a meetup](https://zrzur.com/blog/events-and-calendar)
+- [Contribute to Zrzur: help build an open-source Discord alternative](https://zrzur.com/blog/contribute-to-zrzur)
+- [Build your first Zrzur bot with @zrzur/sdk](https://zrzur.com/blog/build-a-zrzur-bot)
 - [Zrzur 26.4.0: tournaments, teams, applications and a new look](https://zrzur.com/blog/zrzur-26-4-0)
-- [Looking for a Discord alternative? Here is everything Zrzur does](https://zrzur.com/blog/discord-alternative)
+- [Zrzur 26.3.3: everything new in this release](https://zrzur.com/blog/zrzur-26-3-3)
+- [Why we made Zrzur, and why it looks like Discord](https://zrzur.com/blog/why-it-looks-familiar)
 - [Voice chat and screen sharing for your community](https://zrzur.com/blog/voice-chat-screen-sharing)
-- [How to keep your community server safe: AutoMod, slowmode and emergency pauses](https://zrzur.com/blog/moderate-your-server)
-- [How to set up a community server: channels, roles, lobby and welcome questions](https://zrzur.com/blog/set-up-community-server)
+- [Who keeps Zrzur running, and how you can help](https://zrzur.com/blog/support-zrzur)
+- [How to set up a community server on Zrzur, step by step](https://zrzur.com/blog/set-up-community-server)
+- [Chat hosted in the EU: what Zrzur keeps, and for how long](https://zrzur.com/blog/private-chat-eu)
+- [Keep your server safe: AutoMod, slow mode and pauses](https://zrzur.com/blog/moderate-your-server)
+- [Looking for a Discord alternative? Here is what Zrzur does](https://zrzur.com/blog/discord-alternative)
 - [An Arabic chat app from the ground up: Zrzur, right to left](https://zrzur.com/blog/arabic-chat-app)
-- [A privacy-friendly chat app hosted in the EU: what Zrzur keeps, and for how long](https://zrzur.com/blog/private-chat-eu)
 - [Zrzur: why we built it, and everything it can do](https://zrzur.com/blog/zrzur-features)
 - [Why we are building Zrzur](https://zrzur.com/blog/why-zrzur)
 

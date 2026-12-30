@@ -38,7 +38,7 @@ Zrzur 支持七种语言：英语、阿拉伯语、德语、法语、西班牙�
 
 - **backend**（Rust）：API、实时事件、文件和媒体。
 - **web**（Solid.js）：浏览器中的应用。
-- **desktop**（Tauri）：Windows、macOS 和 Linux 应用。
+- **native**（Rust）：Windows、macOS 和 Linux 应用。
 - **sdk-js**（TypeScript）：用于机器人和应用的库。
 - **self-hosted**（Docker）：运行你自己的 Zrzur 服务器。
 - **website**（Solid.js）：本网站的源代码。

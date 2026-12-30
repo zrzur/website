@@ -31,7 +31,7 @@ Wir sind lieber klar als beeindruckend:
 
 ## Verschlüsselte Anrufe und Verschlüsselung im Ruhezustand
 
-Auch Anrufe in Direktnachrichten können Ende-zu-Ende-verschlüsselt sein. Das ist neu, und wir testen es noch in weiteren Browsern und Apps. Es funktioniert in einem aktuellen Chrome, Edge, Firefox oder Safari oder in der [Desktop-App](/de/download). Ist jemand im Anruf nicht verschlüsselt, zeigt der Anruf das an.
+Auch Anrufe in Direktnachrichten können Ende-zu-Ende-verschlüsselt sein. Das ist neu, und wir testen es noch in weiteren Browsern und Apps. Bisher haben wir es nur in Chrome getestet; andere Browser und unsere Apps folgen noch. Ist jemand im Anruf nicht verschlüsselt, zeigt der Anruf das an.
 
 Unabhängig von deinen Chats speichert Zrzur **E-Mail-Adressen und hochgeladene Dateien verschlüsselt** auf seinen Servern. Eine kopierte Datenbank allein verrät sie nicht. Zwischen deinem Gerät und unseren Servern ist außerdem alles auf dem Transportweg verschlüsselt. Wo die Server stehen und wie lange wir Daten aufbewahren, steht in unserem Beitrag über [Chat aus der EU](/de/blog/private-chat-eu).
 

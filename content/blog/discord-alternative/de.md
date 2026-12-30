@@ -55,6 +55,8 @@ Hier zeigt sich, ob eine Chat-App für Communitys gemacht ist oder nur für klei
 - **Deine Daten bleiben deine.** Anmeldung in zwei Schritten, eine Liste deiner Sitzungen, ein Datenexport, wann immer du willst, und ein Konto, das du selbst löschen kannst.
 - **Überall, wo du bist.** In jedem aktuellen Browser auf Computer und Handy und als Desktop-App für Windows, macOS und Linux.
 
+Wie Zrzur neben anderen Apps dasteht, mit deren Stärken: [Die besten Discord-Alternativen im Vergleich: Zrzur, Fluxer, Stoat, Element und mehr](/de/blog/best-discord-alternatives).
+
 ## So zieht deine Community um
 
 1. [Öffne Zrzur](https://app.zrzur.com) und lege ein Konto an.

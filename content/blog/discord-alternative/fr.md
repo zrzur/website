@@ -55,6 +55,8 @@ C'est ici qu'une app de discussion montre si elle est faite pour les communauté
 - **Tes données restent à toi.** Connexion en deux étapes, liste de tes sessions actives, export de tes données quand tu veux, et un compte que tu peux supprimer toi-même.
 - **Partout où tu es.** Dans tout navigateur récent sur ordinateur ou téléphone, et en app de bureau pour Windows, macOS et Linux.
 
+Zrzur face aux autres apps, avec leurs points forts : [Les meilleures alternatives à Discord comparées : Zrzur, Fluxer, Stoat, Element et d’autres](/fr/blog/best-discord-alternatives).
+
 ## Faire venir ta communauté
 
 1. [Ouvre Zrzur](https://app.zrzur.com) et crée un compte.

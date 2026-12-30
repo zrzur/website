@@ -55,6 +55,8 @@ Zrzur 以**服务器**为中心。服务器是你社区的家：一分钟就能�
 - **你的数据属于你。** 两步登录、活跃会话列表、随时下载你的数据，以及可以自行删除的账号。
 - **随时随地。** 可在电脑或手机上的任何新版浏览器中使用，也有适用于 Windows、macOS 和 Linux 的桌面应用。
 
+Zrzur 与其他应用的对比，也包括它们的优点：[最好的 Discord 替代品对比：Zrzur、Fluxer、Stoat、Element 等](/zh/blog/best-discord-alternatives)。
+
 ## 把社区搬过来
 
 1. [打开 Zrzur](https://app.zrzur.com)并创建账号。

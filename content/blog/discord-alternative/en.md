@@ -50,10 +50,12 @@ This is where a chat app shows whether it is made for communities or only for sm
 ## What is different about Zrzur
 
 - **Open source.** Zrzur is open source under the AGPL licence. It started from an open-source chat project, and we redesigned every screen and added much more. The original contributors stay credited.
-- **Arabic from the ground up.** The app reads properly from right to left. All seven languages, Arabic, English, German, French, Spanish, Russian and Chinese, are checked line by line.
+- **Arabic from the ground up.** The app reads properly from right to left. English, German, French, Spanish, Russian and Chinese are there too; tell us if a line reads badly.
 - **Hosted in the EU.** Our servers are in Frankfurt am Main, Germany, and Zrzur is run from Austria. We do not show advertising based on profiling.
 - **Your data stays yours.** Two-step sign-in, a list of your sessions, a data download whenever you want, and an account you can delete yourself.
 - **Everywhere you are.** In any current browser on a computer or a phone, and as a desktop app for Windows, macOS and Linux.
+
+How Zrzur compares with other apps, their strengths included: [The best Discord alternatives compared: Zrzur, Fluxer, Stoat, Element and more](/blog/best-discord-alternatives).
 
 ## Bringing your community over
 

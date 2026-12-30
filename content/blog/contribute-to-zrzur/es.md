@@ -38,7 +38,7 @@ Estos son los repositorios públicos:
 
 - **backend** (Rust): la API, los eventos en tiempo real, los archivos y los medios.
 - **web** (Solid.js): la aplicación en el navegador.
-- **desktop** (Tauri): la aplicación para Windows, macOS y Linux.
+- **native** (Rust): la app para Windows, macOS y Linux.
 - **sdk-js** (TypeScript): la biblioteca para bots y aplicaciones.
 - **self-hosted** (Docker): ejecuta tu propio servidor de Zrzur.
 - **website** (Solid.js): el código de este sitio.
