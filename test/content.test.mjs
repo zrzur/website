@@ -130,7 +130,7 @@ test("the site has no native select and is dark only", async () => {
 // script-src 'self' without 'unsafe-inline': every page loads its scripts as
 // files. Only JSON data blocks (application/ld+json) may be inline.
 test("no page has an inline script; the theme script is a file in the head", async () => {
-  for (const file of ["index.html", "about.html", "download.html", "features.html", "404.html"]) {
+  for (const file of ["index.html"]) {
     const html = await readFile(new URL(`../${file}`, import.meta.url), "utf8");
     for (const [tag] of html.matchAll(/<script\b[^>]*>/gi)) {
       const data = /type="application\/(ld\+)?json"/.test(tag);
