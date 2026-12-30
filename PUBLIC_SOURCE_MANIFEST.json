@@ -28,8 +28,8 @@
     },
     {
       "path": ".github/workflows/publish.yml",
-      "sha256": "d065defc69c62308cc834c0baf9f1fa4f2e6beeb74e08cdec07068dd4408391a",
-      "bytes": 4645,
+      "sha256": "9a923330bc8635bc5819fea0c414fd83c28eed228857faa3b1ff10ac5227929c",
+      "bytes": 4828,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1594,8 +1594,8 @@
     },
     {
       "path": "public/sitemap.xml",
-      "sha256": "86e4921eb4984f506a07d832e75b4fc64967577505079c2c59af77201f7c6be8",
-      "bytes": 286674,
+      "sha256": "6fe3ad22911e377426c88e4ec80169332f731884916a33735f5b945192f37008",
+      "bytes": 293531,
       "category": "reviewed-product-asset"
     },
     {
@@ -1780,14 +1780,14 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "bbc03127ada5b9645fa6c98017f2da0e0cf26ae8286dbb1d8ce769b22cca89ce",
-      "bytes": 101441,
+      "sha256": "0c987f6aae1e110d0c22703c3dafb1509fb805420c5015c392374e6118c13d3d",
+      "bytes": 101470,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/blog-languages.ts",
-      "sha256": "5de5583d8e3290e6219f03ffa0cf03672792c6b0fc99ac873c5dc36bc451699e",
-      "bytes": 3373,
+      "sha256": "987e1d8a92798196435841eb5f7ff203e6197d5901966fa1d7df9620e8494898",
+      "bytes": 3480,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2020,7 +2020,7 @@
     },
     {
       "path": "src/releases.ts",
-      "sha256": "8ae5271db55778ba276c4d3c70f426069541bf54db6c417556065e8ac9d7d81a",
+      "sha256": "00a512270ef6e9206b4517fc11c4fb145753e21cc54d5a0e86520f6a50cee034",
       "bytes": 7896,
       "category": "product-source-or-build-manifest"
     },
