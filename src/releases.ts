@@ -109,7 +109,7 @@ const asset = (name: string) => `https://github.com/zrzur/${DESKTOP_RELEASE_REPO
 
 /**
  * The native app's file names, exactly as its build scripts write them
- * (zrzur-native: packaging/build-windows.ps1, scripts/build.sh, BUILDING.md "Where the outputs land").
+ * (zrzur-native: packaging/build-windows.ps1, scripts/build.sh, docs/BUILDING.md "Where the outputs land").
  * Windows: one per-user NSIS installer that also moves an existing 26.5 install over.
  * macOS: one disk image per processor, `Zrzur-<version>-macos-<arch>` with arch from `uname -m`
  * on the build Mac (arm64 for Apple silicon, x86_64 for Intel); ad-hoc signed, not notarised.
