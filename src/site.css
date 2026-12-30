@@ -5139,7 +5139,7 @@ html body .ft-tiles-grid h3 .ft-tile-icon { align-self: flex-start; margin-block
 .rel-when h2 { margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; color: var(--z-title); font-variant-numeric: tabular-nums; }
 .rel-when time { display: block; margin-block-start: 6px; font-size: 15px; color: var(--z-text-2); }
 .rel-lead { margin: 0; font-size: 20px; font-weight: 650; line-height: 1.5; color: var(--z-title); }
-.rel-what ul { margin: 14px 0 0; padding-inline-start: 22px; display: grid; gap: 8px; line-height: 1.75; color: var(--z-text); }
+.rel-what ul { list-style: disc; margin: 14px 0 0; padding-inline-start: 22px; display: grid; gap: 8px; line-height: 1.75; color: var(--z-text); }
 .rel-links { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 16px 0 0; }
 @media (max-width: 760px) {
   .rel-entry { grid-template-columns: minmax(0, 1fr); padding-block: 28px; }
