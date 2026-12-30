@@ -367,3 +367,18 @@ test("money support links: owner-set https addresses only, Ko-fi otherwise", asy
   assert.match(example, /^VITE_SUPPORT_URL=$/m);
   assert.match(example, /^VITE_SUPPORT_SPONSORS_URL=$/m);
 });
+
+test("the release history: newest first, every version with words, links to pages that exist", async () => {
+  const { RELEASE_HISTORY } = await import("../src/release-history.ts");
+  const { PRODUCT_VERSION } = await import("../src/releases.ts");
+  const { postLanguages } = await import("../src/blog-languages.ts");
+  assert.equal(RELEASE_HISTORY[0].version, PRODUCT_VERSION, "add the new release to src/release-history.ts");
+  const number = (v) => v.split(".").reduce((sum, part) => sum * 1000 + Number(part), 0);
+  for (const [i, entry] of RELEASE_HISTORY.entries()) {
+    if (i) assert(number(entry.version) < number(RELEASE_HISTORY[i - 1].version) && entry.date <= RELEASE_HISTORY[i - 1].date, entry.version);
+    if (entry.post) assert(postLanguages[entry.post], entry.post);
+    const points = labels.en[entry.words].split("|").length;
+    assert(points > 1, entry.version);
+    for (const { code } of LOCALES) assert.equal(labels[code][entry.words].split("|").length, points, `${code} ${entry.version}`);
+  }
+});

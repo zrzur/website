@@ -34,6 +34,7 @@ import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotF
 import { loadReportText } from "./report-text";
 import type { Block, Inline } from "./blog-md";
 import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
+import { RELEASE_HISTORY, releaseNotesUrl, type ReleaseEntry } from "./release-history";
 
 /**
  * The desktop app on zrzur.com, for each system: version, files and
@@ -61,6 +62,7 @@ export type Page =
   | "selfhost"
   | "developers"
   | "brand"
+  | "releases"
   | "blog"
   | "legal"
   | "report"
@@ -93,6 +95,7 @@ export const pageForPath = (path: string): Page => {
         "/selfhost": "selfhost",
         "/developers": "developers",
         "/brand": "brand",
+        "/releases": "releases",
         "/report": "report",
       } as Record<string, Page>
     )[clean] || "404"
@@ -310,7 +313,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           ? t("reportTitle")
         : page === "blog"
           ? (post()?.text.title ?? t("seoBlogTitle"))
-          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", support: "seoSupportTitle", selfhost: "seoSelfhostTitle", developers: "seoDevelopersTitle", brand: "seoBrandTitle", "404": "notFound" } as const)[page as "features"]);
+          : t(({ features: "seoFeaturesTitle", project: "seoProjectTitle", download: "seoDownloadTitle", guide: "seoGuideTitle", support: "seoSupportTitle", selfhost: "seoSelfhostTitle", developers: "seoDevelopersTitle", brand: "seoBrandTitle", releases: "seoReleasesTitle", "404": "notFound" } as const)[page as "features"]);
     // the same title and description as the prerendered page (src/seo.ts)
     document.title = page === "home" ? t("seoHomeTitle") : metaTitle(title, t("brand"), code);
     const description = metaDescription(
@@ -318,7 +321,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         ? t("reportIntro")
         : page === "blog"
           ? (post()?.text.summary ?? t("seoBlogBody"))
-          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", support: "seoSupportBody", selfhost: "seoSelfhostBody", developers: "seoDevelopersBody", brand: "seoBrandBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
+          : t(({ home: "seoHomeBody", features: "seoFeaturesBody", project: "seoProjectBody", download: "seoDownloadBody", guide: "seoGuideBody", support: "seoSupportBody", selfhost: "seoSelfhostBody", developers: "seoDevelopersBody", brand: "seoBrandBody", releases: "seoReleasesBody", "404": "notFoundBody", legal: "legalIntro" } as const)[page as "home"]),
       code,
     );
     const meta = (selector: string, value: string) =>
@@ -2109,6 +2112,53 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </>
     );
   }
+  /** Every version in plain words, newest first (src/release-history.ts) */
+  function Releases() {
+    const date = (iso: string) =>
+      new Intl.DateTimeFormat(tagOf(language()), { year: "numeric", month: "long", day: "numeric" }).format(new Date(`${iso}T12:00:00Z`));
+    const label = { native: "relFiles", desktop: "relFiles", web: "relWeb", backend: "relServer" } as const;
+    return (
+      <>
+        <PageHeading title="relTitle" body="relBody" words={t("flockName")} />
+        <div class="container rel-list">
+          <For each={RELEASE_HISTORY}>
+            {(entry: ReleaseEntry) => {
+              const words = () => t(entry.words as Label).split("|");
+              return (
+                <section class="rel-entry" id={`v${entry.version}`} aria-labelledby={`v${entry.version}-title`}>
+                  <div class="rel-when">
+                    <h2 id={`v${entry.version}-title`}><bdi>{entry.version}</bdi></h2>
+                    <time dateTime={entry.date}>{date(entry.date)}</time>
+                  </div>
+                  <div class="rel-what">
+                    <p class="rel-lead">{words()[0]}</p>
+                    <ul>
+                      <For each={words().slice(1)}>{(point) => <li>{point}</li>}</For>
+                    </ul>
+                    <p class="rel-links">
+                      <Show when={entry.post}>
+                        {(post) => <a class="text-link" href={href(`/blog/${post()}`)}>{t("relBlog")}</a>}
+                      </Show>
+                      <For each={entry.notes}>
+                        {(repo) => (
+                          <a class="text-link" href={releaseNotesUrl(repo, entry.version)} target="_blank" rel="noopener noreferrer">
+                            {t(label[repo])}
+                          </a>
+                        )}
+                      </For>
+                    </p>
+                  </div>
+                </section>
+              );
+            }}
+          </For>
+        </div>
+        <Part id="more-releases" title="relAllTitle" body="relAllBody">
+          <a class="text-link" href="https://github.com/zrzur" target="_blank" rel="noopener noreferrer">{t("relAllLink")}</a>
+        </Part>
+      </>
+    );
+  }
   function NotFound() {
     return (
       <section class="container not-found">
@@ -2190,6 +2240,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               ])}
               {column("footerResources", [
                 { href: href("/blog"), label: t("blog") },
+                { href: href("/releases"), label: t("navReleases") },
                 { href: href("/guide"), label: t("gettingStarted") },
                 { href: href("/guide#faq"), label: t("questions") },
                 { href: href("/legal/community-guidelines"), label: t("safety") },
@@ -2295,6 +2346,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         </Show>
         <Show when={page === "developers"}>
           <Developers />
+        </Show>
+        <Show when={page === "releases"}>
+          <Releases />
         </Show>
         <Show when={page === "brand"}>
           <BrandPage />
