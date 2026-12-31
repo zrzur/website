@@ -52,8 +52,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "f40bb78d06332fb5c54af0f04247d9b443ca61062fa6b5776ea3fc9df8e69ada",
-      "bytes": 9078,
+      "sha256": "a09e2b44e6ce19bd1da9937eb4945d283ffd1ff55b884c3a6f7db6a2dc884bba",
+      "bytes": 9204,
       "category": "public-documentation"
     },
     {
@@ -1930,44 +1930,44 @@
     },
     {
       "path": "src/locales/ar.ts",
-      "sha256": "bc5fe581433d50680a3e624ca11b523de0fc73f5477c6ed4db47369e423d8346",
-      "bytes": 79271,
+      "sha256": "ef78582fb4e8dd3895f72a749f61787d6c436f83848ac26cc76d0f727bcffe04",
+      "bytes": 79662,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/de.ts",
-      "sha256": "7be3bb926eb1c7de4c72be301970613b8b14e415f265d29d63dcea17b709209b",
-      "bytes": 61893,
+      "sha256": "e33d0acc0c6bb1ed436c9d478a5ff824752fcabae3b45f03135dbc4642ed7838",
+      "bytes": 62195,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/en.ts",
-      "sha256": "91de186d42ca039941f4e3991c061e1fb611be41a5550207a8ea8a4ff5673869",
-      "bytes": 56773,
+      "sha256": "82a225e4b72a0a1dbec6196d16d758480ecaee12a65def308cc2eb5d43732ff8",
+      "bytes": 57027,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/es.ts",
-      "sha256": "155773131c2cf7b76484f6a8ad655876bfa89905105be7fb33fd15e2448b1006",
-      "bytes": 61582,
+      "sha256": "ca8e29e6fbe5aa47d528817aa1fb6ecc9c8ec007a53392d6bd76a75a79e96ae8",
+      "bytes": 61900,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/fr.ts",
-      "sha256": "0c81a6ed23098f9762a2df84d6a4b7ab367a8d0a02ea4f7049c1917a3280b653",
-      "bytes": 64460,
+      "sha256": "16bbc6113e2e9f5aef7b7f1327f4c1f3a2bc89b09c4ca5036883a6ce3f517c49",
+      "bytes": 64792,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/ru.ts",
-      "sha256": "1d85f843692f91944700f3f040c792851f69668b2c867c1cb8335cb0385b9f62",
-      "bytes": 90937,
+      "sha256": "b7dcb5fdaf06a8573a54fd1f0a4f5a31abc7df830fa57bd56073b8a5a01b0784",
+      "bytes": 91426,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/locales/zh.ts",
-      "sha256": "00f1d10ce224e4213d032faf9f97ad9541708e62a8f0b6185199041dd2b39277",
-      "bytes": 56629,
+      "sha256": "87c498cd9ff5fb77cd0045e9324ef0634bb8bffd327b0e66c5f2c2d1cd30070e",
+      "bytes": 56848,
       "category": "product-source-or-build-manifest"
     },
     {
@@ -2068,13 +2068,13 @@
     },
     {
       "path": "src/release-history.ts",
-      "sha256": "54d26497f3a842e5e74bd5f08e3551ed288919aa68cac162378391691adb40f5",
-      "bytes": 1968,
+      "sha256": "66610012488fad9d1b541a0869faa14f5fa05d6034752f584d38f4107c205539",
+      "bytes": 2050,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/releases.ts",
-      "sha256": "f9a14cd757f219ce01f018f139219880e76220ee067ab8227145c1991d5eed92",
+      "sha256": "ac4460e9d0a79a75c1bd8e9eb7d46820f4a5116d5438927bb179461671ebd894",
       "bytes": 7901,
       "category": "product-source-or-build-manifest"
     },

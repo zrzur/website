@@ -47,7 +47,7 @@ export interface Component {
  * it (Maher, 2026-12-21: 27.0.1 is a desktop-only release); each row below
  * says what runs, and the live check holds every running part to its row.
  */
-export const PRODUCT_VERSION = "27.0.3";
+export const PRODUCT_VERSION = "27.0.4";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
@@ -65,16 +65,16 @@ export const RELEASES = {
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   // the native app (K51: the only desktop app): the zrzur/native commit the
-  // 27.0.3 installers were built from
+  // 27.0.4 installers were built from
   desktop: {
     repo: "native",
-    version: "27.0.3",
-    commit: "22f25d4b707b5111715ce8dc1f1b6c1719966a34",
+    version: "27.0.4",
+    commit: "5f79e49858b03107f9fce7aed544122e76c24db3",
   },
 } as const satisfies Record<ComponentId, Component>;
 
 /**
- * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.0.3 are patches of it). The release post
+ * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.0.4 are patches of it). The release post
  * content/blog/zrzur-27/*.md carries the same date (test/desktop-feed.test.mjs checks it).
  */
 export const RELEASE_DATE = "2026-12-19";
@@ -132,14 +132,14 @@ export const MAC_FROM_TAURI = false;
 // and size of each file from the release's checksum list, then set DESKTOP_RELEASE_PENDING false.
 /** The desktop files on GitHub Releases, per system, named as the release names them */
 export const DESKTOP_DOWNLOADS = {
-  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "47eaea26429bef25690ca8eba8439da43242fc1c1016f24dc8f0acdf1ffff2c4", size: 47, label: "dlWindowsSetup" }],
+  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "3e7eca56f8cb693cfe12962d0ca4d6b813b82c75ff916087da9902e6a83e02c3", size: 47, label: "dlWindowsSetup" }],
   mac: [
-    { url: asset(NATIVE_FILES.macArm), sha256: "9144b719961454fe8446502d216317e53b7664612ce9a73aea28af8cc4635b3d", size: 63, label: "dlMacArm" },
-    { url: asset(NATIVE_FILES.macIntel), sha256: "4137e7cded245530fe3a960b9be9c9bc5b09ee6da1b9330f9dd49a1c53590007", size: 70, label: "dlMacIntel" },
+    { url: asset(NATIVE_FILES.macArm), sha256: "12aa8b8738bbad15677c5c3d7261af2c1fe1ca1e91c1018cb3a38d607f967ee3", size: 63, label: "dlMacArm" },
+    { url: asset(NATIVE_FILES.macIntel), sha256: "1e85061b28001237d358c3a7024c9aface24c0eb51e8576698e959f2faedb64a", size: 70, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset(NATIVE_FILES.linuxDeb), sha256: "53ac739db15e3cb05b7454424f7f0180e404bb4b3f5b4d41432497618b4a3daa", size: 56, label: "dlLinuxDeb" },
-    { url: asset(NATIVE_FILES.linuxTar), sha256: "e6239b07e9784576a1d6a436c2c7a493b753249c0d824d658a1c3a098cf3dbfb", size: 71, label: "dlLinuxTar" },
+    { url: asset(NATIVE_FILES.linuxDeb), sha256: "87b6c3a76974d906c1506b9a75e6752b13727ada76969c64e76c66b98e4a295a", size: 56, label: "dlLinuxDeb" },
+    { url: asset(NATIVE_FILES.linuxTar), sha256: "c89c79e8592dec82dc26627a951ab78105f3e32a25b9197f80e7289324760cd0", size: 71, label: "dlLinuxTar" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 
