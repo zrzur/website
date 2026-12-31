@@ -1,11 +1,12 @@
 ---
 title: "Zrzur from A to Z: what it is and every feature, explained"
-summary: What Zrzur is, why it exists and every feature of Zrzur 26.5, from servers, voice and tournaments to encrypted messages, bots and self-hosting, each with its own guide.
+summary: What Zrzur is, why it exists and every feature of Zrzur 27, from servers, voice and tournaments to encrypted messages, bots and self-hosting, each with its own guide.
 date: 2026-12-12
+updated: 2026-12-31
 cover: /blog/everything-in-zrzur/cover-en.jpg
 tags: Zrzur features, what is Zrzur, Zrzur guide, Discord alternative, open source chat app
 ---
-Zrzur (زرزور, Arabic for starling) is an open-source group chat app where friends and communities talk in text, by voice and on a shared screen. This page explains every feature of Zrzur as of version 26.5, a few sentences each, with a link to the guide that covers it in depth. Read it top to bottom, or jump to the part you need.
+Zrzur (زرزور, Arabic for starling) is an open-source group chat app where friends and communities talk in text, by voice and on a shared screen. This page explains every feature of Zrzur as of version 27, a few sentences each, with a link to the guide that covers it in depth. Read it top to bottom, or jump to the part you need.
 
 ## What Zrzur is, and why it exists
 
@@ -14,10 +15,10 @@ A starling never lives alone: it flies in huge flocks and talks to the others in
 Three things guide how we build it:
 
 - **Familiar on purpose.** Servers along the side, channels next to them, the conversation in the middle. If you know Discord, you already know your way around; we explain why in [why it looks familiar](/blog/why-it-looks-familiar).
-- **Arabic first, among seven languages.** Every screen reads right to left in Arabic, checked line by line.
+- **Arabic first, among seven languages.** Every screen reads right to left in Arabic.
 - **Open and independent.** The code is public, there are no ads and no investors, and volunteers build it.
 
-The longer story is in [why Zrzur exists](/blog/why-zrzur), and a short introduction is in [what is Zrzur](/blog/what-is-zrzur). If a word like "server" or "role" is new to you, keep [Zrzur's words explained](/blog/zrzur-words-explained) open beside this page.
+The longer story is in [why Zrzur exists](/blog/why-zrzur), and a short introduction is in [what is Zrzur](/blog/what-is-zrzur). If a word like "server" or "role" is new to you, keep [Zrzur's words explained](/blog/zrzur-words-explained) open beside this page. To check quickly whether a feature is there, use [Zrzur features at a glance](/blog/zrzur-features).
 
 ## Getting started
 
@@ -50,7 +51,7 @@ Messages have formatting, replies, reactions, emoji, GIFs, **stickers**, polls a
 
 For a clear voice there are noise suppression and push to talk. The **soundboard** plays short sounds into a call, your own or from a library of 115. A **stage** is for talks with an audience: a few people speak, and listeners ask to speak. Servers can also let members open a voice room of their own with one click.
 
-If you play, **Zrzur Voice** is a small voice-only app with your voice rooms, the room's chat and screen sharing, in about 15 MB of memory; [get it on GitHub](https://github.com/zrzur/voice/releases/latest). The full guide is [voice chat and screen sharing](/blog/voice-chat-screen-sharing).
+If you play, **Zrzur Voice** is a small voice-only app with your voice rooms, the room's chat and screen sharing, in about 15 MB of memory; [get it on GitHub](https://github.com/zrzur/voice/releases/latest). The full guide is [voice chat and screen sharing](/blog/voice-chat-screen-sharing). Since 27.0.2 the desktop app has a voice window of its own too: a small window with only your rooms, the call and its chat.
 
 ## Events and your calendar
 
@@ -93,7 +94,7 @@ Pick one of eight dark themes or a light one, an accent colour, and keyboard sho
 
 ## On every device
 
-Zrzur runs in any recent browser. The desktop app for Windows, macOS and Linux is a small download, and on Windows it has a game overlay that shows who is in your call. There is no phone app in the stores yet: you open Zrzur in your phone's browser and add it to your home screen, where it opens like an app. Get it from the [download page](/download), and read [Zrzur on every device](/blog/zrzur-on-every-device).
+Zrzur runs in any recent browser. The desktop app for Windows, macOS and Linux is a native app written in Rust, with no browser inside, and on Windows it has a game overlay that shows who is in your call. There is no phone app in the stores yet: you open Zrzur in your phone's browser and add it to your home screen, where it opens like an app. Get it from the [download page](/download), and read [Zrzur on every device](/blog/zrzur-on-every-device).
 
 ## Seven languages, Arabic first
 
@@ -115,7 +116,7 @@ You can help by translating, reporting bugs, building bots or telling friends. R
 
 ## What's new, and where to start
 
-The newest release is described in [Zrzur 26.5](/blog/zrzur-26-5), and the [features page](/features) shows everything at a glance.
+The newest release is described in [Zrzur 27](/blog/zrzur-27), and the [features page](/features) shows everything at a glance.
 
 1. [Open Zrzur](https://app.zrzur.com), or [download the app](/download).
 2. Create your account and choose your language.

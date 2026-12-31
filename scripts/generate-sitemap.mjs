@@ -28,14 +28,15 @@ const { routeManifest } = await import("./route-manifest.mjs");
 
 /**
  * The date a page last really changed, where we know it: a policy carries
- * the date of its version, a post its own date. Other pages give none, since
+ * the date of its version, a post its own
+ * (the day it was last changed, when it was). Other pages give none, since
  * a build date would claim changes that did not happen.
  */
 function lastModified(page) {
   const doc = legalDocuments.find((entry) => page === `/legal/${entry.slug}`);
   if (doc) return doc.version;
   const post = posts.find((entry) => page === `/blog/${entry.slug}`);
-  if (post) return post.date;
+  if (post) return post.updated ?? post.date;
   if (page === "/legal") return legalDocuments.map((entry) => entry.version).sort().at(-1);
   return null;
 }

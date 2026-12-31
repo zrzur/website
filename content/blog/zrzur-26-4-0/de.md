@@ -5,7 +5,7 @@ date: 2026-12-09
 cover: /blog/zrzur-26-4-0/cover-de.jpg
 tags: Zrzur 26.4.0, Updates, neue Funktionen, Turniere, Discord-Alternative
 ---
-Zrzur 26.4.0 ist da: auf [app.zrzur.com](https://app.zrzur.com/), in der Desktop-App von der [Download-Seite](/download) und auf dem Handy im Browser. Es ist die bisher größte Version. Server können jetzt Turniere veranstalten, Spieler können Teams bilden, Communities können Bewerbungen annehmen, und die ganze App sieht ruhiger und klarer aus. Hier ist alles, was sich geändert hat, und wie jeder Teil funktioniert.
+Zrzur 26.4.0 ist da: auf [app.zrzur.com](https://app.zrzur.com/), in der Desktop-App von der [Download-Seite](/de/download) und auf dem Handy im Browser. Es ist die bisher größte Version. Server können jetzt Turniere veranstalten, Spieler können Teams bilden, Communities können Bewerbungen annehmen, und die ganze App sieht ruhiger und klarer aus. Hier ist alles, was sich geändert hat, und wie jeder Teil funktioniert.
 
 ## Turniere
 
@@ -86,7 +86,7 @@ Die Desktop-App ist neu auf **Tauri** mit einem Kern in Rust gebaut. Der Windows
 
 - **Spiel-Overlay (Windows):** wer in deinem Anruf ist und wer gerade spricht, in einer Ecke über deinem Spiel, und Klicks gehen direkt hindurch. Es ist aus, bis du es unter **Einstellungen → Desktop** einschaltest.
 - Vollbild bei einem geteilten Bildschirm oder einem Video füllt unter Windows jetzt den ganzen Bildschirm.
-- Installer für Windows (`.exe` und `.msi`), macOS (Apple Silicon und Intel) und Linux (`.deb`, `.rpm` und AppImage) gibt es auf der [Download-Seite](/download) und im [GitHub-Release](https://github.com/zrzur/desktop/releases/tag/v26.4.0), jeweils mit ihrer SHA-256-Prüfsumme.
+- Installer für Windows (`.exe` und `.msi`), macOS (Apple Silicon und Intel) und Linux (`.deb`, `.rpm` und AppImage) gibt es auf der [Download-Seite](/de/download) und im [GitHub-Release](https://github.com/zrzur/desktop/releases/tag/v26.4.0), jeweils mit ihrer SHA-256-Prüfsumme.
 
 ## Behobene Probleme
 

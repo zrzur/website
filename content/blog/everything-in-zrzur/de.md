@@ -1,11 +1,12 @@
 ---
 title: "Zrzur von A bis Z: was es ist und alle Funktionen erklärt"
-summary: Was Zrzur ist, warum es das gibt, und alle Funktionen von Zrzur 26.5, von Servern, Sprache und Turnieren bis zu verschlüsselten Nachrichten, Bots und Self-Hosting.
+summary: Was Zrzur ist, warum es das gibt, und alle Funktionen von Zrzur 27, von Servern, Sprache und Turnieren bis zu verschlüsselten Nachrichten, Bots und Self-Hosting.
 date: 2026-12-12
+updated: 2026-12-31
 cover: /blog/everything-in-zrzur/cover-de.jpg
 tags: Zrzur Funktionen, was ist Zrzur, Zrzur Anleitung, Discord-Alternative, Open-Source-Chat-App
 ---
-Zrzur (زرزور, arabisch für Star, den Vogel) ist eine Open-Source-App für Gruppenchats, in der Freunde und Communities schreiben, reden und ihren Bildschirm teilen. Diese Seite erklärt alle Funktionen von Zrzur in Version 26.5, jede in ein paar Sätzen und mit einem Link zur Anleitung, die sie genau beschreibt. Lies sie von oben nach unten oder spring direkt zu dem Teil, den du brauchst.
+Zrzur (زرزور, arabisch für Star, den Vogel) ist eine Open-Source-App für Gruppenchats, in der Freunde und Communities schreiben, reden und ihren Bildschirm teilen. Diese Seite erklärt alle Funktionen von Zrzur in Version 27, jede in ein paar Sätzen und mit einem Link zur Anleitung, die sie genau beschreibt. Lies sie von oben nach unten oder spring direkt zu dem Teil, den du brauchst.
 
 ## Was Zrzur ist und warum es das gibt
 
@@ -14,10 +15,10 @@ Ein Star lebt nie allein: Er fliegt in riesigen Schwärmen und spricht mit den a
 Drei Dinge leiten, wie wir es bauen:
 
 - **Bewusst vertraut.** Server am Rand, Kanäle daneben, das Gespräch in der Mitte. Wenn du Discord kennst, findest du dich sofort zurecht; warum, erklären wir in [warum es vertraut aussieht](/de/blog/why-it-looks-familiar).
-- **Arabisch zuerst, unter sieben Sprachen.** Jeder Bildschirm liest sich auf Arabisch von rechts nach links, Zeile für Zeile geprüft.
+- **Arabisch zuerst, unter sieben Sprachen.** Jeder Bildschirm liest sich auf Arabisch von rechts nach links.
 - **Offen und unabhängig.** Der Code ist öffentlich, es gibt keine Werbung und keine Investoren, und Freiwillige bauen es.
 
-Die längere Geschichte steht in [warum es Zrzur gibt](/de/blog/why-zrzur), eine kurze Einführung in [was ist Zrzur](/de/blog/what-is-zrzur). Wenn dir Wörter wie „Server" oder „Rolle" neu sind, halte [Zrzurs Begriffe erklärt](/de/blog/zrzur-words-explained) neben dieser Seite offen.
+Die längere Geschichte steht in [warum es Zrzur gibt](/de/blog/why-zrzur), eine kurze Einführung in [was ist Zrzur](/de/blog/what-is-zrzur). Wenn dir Wörter wie „Server" oder „Rolle" neu sind, halte [Zrzurs Begriffe erklärt](/de/blog/zrzur-words-explained) neben dieser Seite offen. Ob es eine Funktion gibt, siehst du am schnellsten in [Alle Zrzur-Funktionen auf einen Blick](/de/blog/zrzur-features).
 
 ## Der Einstieg
 
@@ -50,7 +51,7 @@ Nachrichten haben Formatierung, Antworten, Reaktionen, Emoji, GIFs, **Sticker**,
 
 Für eine klare Stimme gibt es Rauschunterdrückung und Push-to-Talk. Das **Soundboard** spielt kurze Sounds in den Anruf, deine eigenen oder aus einer Bibliothek mit 115. Eine **Bühne** ist für Vorträge vor Publikum: Wenige sprechen, Zuhörer melden sich zu Wort. Server können Mitgliedern auch erlauben, mit einem Klick einen eigenen Sprachraum zu öffnen.
 
-Wenn du spielst: **Zrzur Voice** ist eine kleine App nur für Sprache, mit deinen Sprachräumen, dem Chat des Raums und Bildschirmfreigabe, in etwa 15 MB Arbeitsspeicher; [hol sie dir auf GitHub](https://github.com/zrzur/voice/releases/latest). Die ganze Anleitung steht in [Sprachchat und Bildschirmfreigabe](/de/blog/voice-chat-screen-sharing).
+Wenn du spielst: **Zrzur Voice** ist eine kleine App nur für Sprache, mit deinen Sprachräumen, dem Chat des Raums und Bildschirmfreigabe, in etwa 15 MB Arbeitsspeicher; [hol sie dir auf GitHub](https://github.com/zrzur/voice/releases/latest). Die ganze Anleitung steht in [Sprachchat und Bildschirmfreigabe](/de/blog/voice-chat-screen-sharing). Seit 27.0.2 hat auch die Desktop-App ein eigenes Sprachfenster: klein, nur mit deinen Räumen, dem Gespräch und seinem Chat.
 
 ## Events und dein Kalender
 
@@ -93,7 +94,7 @@ Wähle eines von acht dunklen Themes oder ein helles, eine Akzentfarbe und Taste
 
 ## Auf jedem Gerät
 
-Zrzur läuft in jedem aktuellen Browser. Die Desktop-App für Windows, macOS und Linux ist ein kleiner Download, und unter Windows zeigt ein Spiel-Overlay, wer in deinem Anruf ist. Eine Handy-App in den Stores gibt es noch nicht: Du öffnest Zrzur im Browser deines Handys und legst es auf den Startbildschirm, wo es sich wie eine App öffnet. Hol es dir auf der [Download-Seite](/de/download) und lies [Zrzur auf jedem Gerät](/de/blog/zrzur-on-every-device).
+Zrzur läuft in jedem aktuellen Browser. Die Desktop-App für Windows, macOS und Linux ist ein natives, in Rust geschriebenes Programm ohne eingebauten Browser, und unter Windows zeigt ein Spiel-Overlay, wer in deinem Anruf ist. Eine Handy-App in den Stores gibt es noch nicht: Du öffnest Zrzur im Browser deines Handys und legst es auf den Startbildschirm, wo es sich wie eine App öffnet. Hol es dir auf der [Download-Seite](/de/download) und lies [Zrzur auf jedem Gerät](/de/blog/zrzur-on-every-device).
 
 ## Sieben Sprachen, Arabisch zuerst
 
@@ -115,7 +116,7 @@ Du kannst helfen, indem du übersetzt, Fehler meldest, Bots baust oder Freunden 
 
 ## Was neu ist, und wo du anfängst
 
-Die neueste Version beschreibt [Zrzur 26.5](/de/blog/zrzur-26-5), und die [Funktionsseite](/de/features) zeigt alles auf einen Blick.
+Die neueste Version beschreibt [Zrzur 27](/de/blog/zrzur-27), und die [Funktionsseite](/de/features) zeigt alles auf einen Blick.
 
 1. [Öffne Zrzur](https://app.zrzur.com) oder [lade die App herunter](/de/download).
 2. Leg dein Konto an und wähle deine Sprache.

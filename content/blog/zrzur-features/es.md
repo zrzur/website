@@ -1,25 +1,11 @@
 ---
-title: Zrzur: por qué lo creamos y todo lo que puede hacer
-summary: Tomamos un proyecto de chat de código abierto, rediseñamos cada pantalla y añadimos mucho más. Aquí está por qué creamos Zrzur, y todo lo que hace hoy.
+title: "Las funciones de Zrzur de un vistazo"
+summary: "Cada función de Zrzur en una o dos líneas: canales, voz, eventos, torneos, moderación, perfiles, bots y privacidad, para ver rápido si tiene lo que necesitas."
 date: 2026-11-12
-cover: /blog/zrzur-features/cover-es.jpg
+updated: 2026-12-31
 tags: alternativa a Discord, código abierto, servidores, chat de voz
 ---
-Zrzur es un lugar donde se reúnen amigos y comunidades: servidores con canales de texto y de voz, pantalla compartida, roles y permisos, en tu navegador y en Windows, macOS y Linux. En este artículo te contamos por qué lo creamos y repasamos todo lo que puede hacer hoy.
-
-## Por qué creamos Zrzur
-
-Las apps de chat eran sencillas: creabas un servidor, invitabas a tus amigos y hablabais. Queríamos recuperar esa sencillez en una app de código abierto, alojada en la Unión Europea y pensada para el árabe desde el principio, no traducida a última hora.
-
-Queríamos un lugar donde lo de todos los días simplemente funcione: escribir, llamar, compartir pantalla y llevar una comunidad.
-
-## De dónde viene Zrzur
-
-No empezamos de cero. Encontramos un proyecto de chat de código abierto con una base sólida y una buena idea detrás. Nos gustaba cómo funcionaba. No nos gustaba cómo se veía, y le faltaba mucho de lo que la gente usa a diario.
-
-Así que tomamos su código y empezamos a construir sobre él. Rediseñamos cada pantalla, desde la de inicio de sesión hasta el último ajuste. Rehicimos la experiencia en árabe para que se lea bien de derecha a izquierda. Y añadimos función tras función hasta convertirlo en una plataforma completa y propia. Zrzur es un producto independiente, con su propio diseño, sus propias versiones y sus propios servicios.
-
-El proyecto del que partimos sigue reconocido: Zrzur es de código abierto bajo la licencia AGPL, las licencias y los nombres de quienes contribuyeron al original se mantienen, y no presentamos su trabajo como nuestro.
+Esta es la lista corta: lo que Zrzur puede hacer hoy, una o dos líneas por función, para que veas rápido si tiene lo que tu grupo necesita. Cómo funciona cada parte está en la guía larga, [Zrzur de la A a la Z](/es/blog/everything-in-zrzur). Por qué lo creamos está en [por qué creamos Zrzur](/es/blog/why-zrzur).
 
 ## Servidores y canales
 
@@ -48,6 +34,11 @@ Cada comunidad tiene su servidor, y cada tema su lugar dentro de él.
 ## Eventos
 
 - **Los eventos** permiten a un servidor planear noches de juegos y quedadas. Los miembros responden «Voy», «Quizá» o «No puedo», y una fila de Eventos aparece para todos.
+
+## Torneos y equipos
+
+- **Torneos** con inscripción, confirmación de asistencia, cuadro en directo, veto de mapas y árbitros, y **ligas** con clasificación.
+- **Equipos** con escudo, etiqueta, chat propio e historial. Más en [torneos y equipos](/es/blog/tournaments-and-teams).
 
 ## Roles, moderación y seguridad
 
@@ -78,11 +69,12 @@ Quienes desarrollan pueden crear **bots y aplicaciones** para Zrzur. Un bot veri
 - **El modo streamer** oculta tus datos personales mientras transmites.
 - **Menos movimiento** para quien prefiere menos animación.
 - **Ahorro de datos**: en este dispositivo, los GIF y los vídeos esperan a que los toques, y los emojis animados se muestran quietos.
-- **El árabe, el inglés y el alemán** se revisan línea por línea, el árabe por completo de derecha a izquierda, y la app habla muchos idiomas más.
+- **Siete idiomas**: árabe, inglés, alemán, francés, español, ruso y chino, con el árabe de derecha a izquierda.
 
 ## Tu cuenta, tus datos
 
 - **Inicio de sesión en dos pasos** y una lista de tus sesiones, que puedes cerrar cuando quieras.
+- **Mensajes directos y grupos cifrados de extremo a extremo**, si lo activas. Los canales de los servidores no están cifrados de extremo a extremo.
 - **Descarga tus datos** cuando quieras.
 - **Elimina tu cuenta** tú mismo: se bloquea al instante y se borra 14 días después.
 - No mostramos a nadie publicidad basada en perfiles.
@@ -91,6 +83,6 @@ Quienes desarrollan pueden crear **bots y aplicaciones** para Zrzur. Un bot veri
 
 Zrzur funciona en cualquier navegador actual, en el ordenador o en el móvil. Para tu ordenador hay una app de escritorio para Windows, macOS y Linux en la [página de descarga](/es/download).
 
-## Abierto, y seguirá abierto
+## Qué leer después
 
-Zrzur está empezando, y este blog es donde te contamos qué construimos y por qué. [Abre Zrzur](https://app.zrzur.com), crea un servidor para tus amigos y dinos qué le falta.
+¿Acabas de llegar? Lee primero [qué es Zrzur](/es/blog/what-is-zrzur). ¿Estás comparando? Mira [las mejores alternativas a Discord, comparadas](/es/blog/best-discord-alternatives). O [abre Zrzur](https://app.zrzur.com), crea un servidor para tus amigos y dinos qué le falta.

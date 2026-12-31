@@ -55,4 +55,4 @@ Geld ist nur ein Weg. Das meiste, was Zrzur braucht, ist gar kein Geld:
 
 ## Danke
 
-Jeder Server, der aufmacht, jeder Freund, der beitritt, und jeder Kaffee auf Ko-fi hält Zrzur am Laufen. Danke, dass du dabei bist. Wenn du es noch nicht ausprobiert hast, [öffne Zrzur](https://app.zrzur.com) oder lies zuerst, [was Zrzur kann](/de/blog/discord-alternative).
+Jeder Server, der aufmacht, jeder Freund, der beitritt, und jeder Kaffee auf Ko-fi hält Zrzur am Laufen. Danke, dass du dabei bist. Wenn du es noch nicht ausprobiert hast, [öffne Zrzur](https://app.zrzur.com) oder lies zuerst, [was Zrzur kann](/de/blog/zrzur-features).

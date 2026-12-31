@@ -1,6 +1,24 @@
 // Written by scripts/generate-sitemap.mjs from content/blog; do not edit by hand.
 /** The languages each blog post is written in */
 export const postLanguages: Record<string, readonly string[]> = {
+  "move-gaming-community": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
+  "voice-chat-weak-computers": [
+    "en",
+    "de",
+    "ar",
+    "fr",
+    "es",
+    "ru",
+    "zh"
+  ],
   "best-discord-alternatives": [
     "en",
     "de",

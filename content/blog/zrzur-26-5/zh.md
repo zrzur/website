@@ -43,12 +43,12 @@ Zrzur 26.5 是迄今为止最大的一步，让它成为你可以放心托付一
 
 ## 本网站的新页面
 
-- [运行你自己的 Zrzur](/selfhost)： 你需要什么、启动它的五条命令，以及你的服务器与 zrzur.com 的对比。
-- [编写机器人](/developers)： 用 @zrzur/sdk 十五行写出一个能用的机器人，还有斜杠命令、按钮和表单。
-- [支持 Zrzur](/support)： 我们为什么不接受广告和投资，以及你可以怎样帮忙，花钱或不花钱都行。
+- [运行你自己的 Zrzur](/zh/selfhost)： 你需要什么、启动它的五条命令，以及你的服务器与 zrzur.com 的对比。
+- [编写机器人](/zh/developers)： 用 @zrzur/sdk 十五行写出一个能用的机器人，还有斜杠命令、按钮和表单。
+- [支持 Zrzur](/zh/support)： 我们为什么不接受广告和投资，以及你可以怎样帮忙，花钱或不花钱都行。
 
 如果你玩游戏，试试 **Zrzur Voice**，我们只做语音的小应用，只占约 15 MB 内存：[在 GitHub 上下载](https://github.com/zrzur/voice/releases/latest)。
 
 ## 开始使用
 
-在浏览器中打开 [app.zrzur.com](https://app.zrzur.com)，或在[下载页面](/download)获取桌面应用。Zrzur 由志愿者打造：如果有什么不对劲，[请告诉我们](/legal/contact)。每一份反馈都有帮助。
+在浏览器中打开 [app.zrzur.com](https://app.zrzur.com)，或在[下载页面](/zh/download)获取桌面应用。Zrzur 由志愿者打造：如果有什么不对劲，[请告诉我们](/zh/legal/contact)。每一份反馈都有帮助。

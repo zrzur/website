@@ -39,4 +39,4 @@ Unter Windows findet das Installationsprogramm die bisherige Zrzur-App, entfernt
 
 ## So bekommst du sie
 
-Hol dir die neue App auf der [Download-Seite](/download), oder öffne [app.zrzur.com](https://app.zrzur.com) im Browser mit demselben Konto. Zrzur wird von Freiwilligen gebaut. Wenn etwas nicht so funktioniert, wie es sollte, [sag uns Bescheid](/legal/contact). Jede Meldung hilft.
+Hol dir die neue App auf der [Download-Seite](/de/download), oder öffne [app.zrzur.com](https://app.zrzur.com) im Browser mit demselben Konto. Zrzur wird von Freiwilligen gebaut. Wenn etwas nicht so funktioniert, wie es sollte, [sag uns Bescheid](/de/legal/contact). Jede Meldung hilft.

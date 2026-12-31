@@ -1,25 +1,11 @@
 ---
-title: Zrzur : pourquoi nous l'avons créé, et ce qu'il sait faire
-summary: Nous avons repris un projet de discussion open source, redessiné chaque écran et ajouté beaucoup. Voici pourquoi, et tout ce que fait Zrzur.
+title: "Les fonctionnalités de Zrzur en un coup d'œil"
+summary: "Chaque fonctionnalité de Zrzur en une ou deux lignes : salons, voix, événements, tournois, modération, profils, bots et vie privée, pour voir vite s'il te convient."
 date: 2026-11-12
-cover: /blog/zrzur-features/cover-fr.jpg
+updated: 2026-12-31
 tags: alternative à Discord, open source, serveurs, chat vocal
 ---
-Zrzur est un lieu où se retrouvent amis et communautés : des serveurs avec des salons textuels et vocaux, le partage d'écran, des rôles et des permissions, dans ton navigateur et sur Windows, macOS et Linux. Dans cet article, nous expliquons pourquoi nous l'avons créé et nous passons en revue tout ce qu'il sait faire aujourd'hui.
-
-## Pourquoi nous avons créé Zrzur
-
-Les applications de discussion étaient simples : tu créais un serveur, tu invitais tes amis et vous parliez. Nous voulions retrouver cette simplicité, dans une application open source, hébergée dans l'Union européenne et pensée pour l'arabe dès le départ, pas traduite après coup.
-
-Nous voulions un lieu où le quotidien fonctionne, tout simplement : écrire, appeler, partager son écran et faire vivre une communauté.
-
-## D'où vient Zrzur
-
-Nous ne sommes pas partis d'une page blanche. Nous avons trouvé un projet de discussion open source, avec des bases solides et une bonne idée derrière. Nous aimions sa façon de fonctionner. Nous n'aimions pas son apparence, et il lui manquait beaucoup de ce que les gens utilisent chaque jour.
-
-Alors nous avons repris son code et nous avons construit dessus. Nous avons redessiné chaque écran, de la page de connexion jusqu'au dernier réglage. Nous avons reconstruit l'interface arabe pour qu'elle se lise correctement de droite à gauche. Et nous avons ajouté fonctionnalité après fonctionnalité, jusqu'à en faire une plateforme complète à part entière. Zrzur est un produit indépendant, avec son propre design, ses propres versions et ses propres services.
-
-Le projet dont nous sommes partis reste crédité : Zrzur est open source sous licence AGPL, les licences et les noms des contributeurs d'origine sont conservés, et nous ne présentons pas leur travail comme le nôtre.
+Voici la liste courte : ce que Zrzur sait faire aujourd'hui, une ou deux lignes par fonctionnalité, pour voir vite si ton groupe y trouve ce qu'il lui faut. Le fonctionnement de chaque partie est dans le guide complet, [Zrzur de A à Z](/fr/blog/everything-in-zrzur). Et si tu veux savoir pourquoi nous le créons, lis [pourquoi nous créons Zrzur](/fr/blog/why-zrzur).
 
 ## Serveurs et salons
 
@@ -29,25 +15,30 @@ Chaque communauté a son serveur, et chaque sujet y trouve sa place.
 - **Les salons forum** accueillent les discussions plus longues : chaque publication a ses propres réponses, triées par tags.
 - **Les fils** sortent une conversation annexe d'un salon chargé sans la perdre.
 - **Les messages** contiennent images, fichiers, mise en forme, emojis et réactions. Chaque serveur peut ajouter ses propres emojis.
-- **Messages enregistrés** et **Me le rappeler** : garde un message pour plus tard, ou fais-le revenir à l'heure que tu choisis.
+- **Messages enregistrés** et **Me le rappeler** : garde un message pour plus tard, ou fais-le revenir à l'heure que tu choisis.
 
 ## Voix, vidéo et partage d'écran
 
-- **Les salons vocaux** sont des pièces ouvertes : tu les rejoins en un clic et tu pars quand tu veux.
-- **Le partage d'écran** directement dans l'appel ; passe la souris sur quelqu'un qui diffuse pour voir une image de son écran.
+- **Les salons vocaux** sont des pièces ouvertes : tu les rejoins en un clic et tu pars quand tu veux.
+- **Le partage d'écran** directement dans l'appel ; passe la souris sur quelqu'un qui diffuse pour voir une image de son écran.
 - **Les salons conférence** pour les présentations et les événements : les intervenants parlent, le public écoute, et chacun peut demander la parole.
-- **La table de sons** : de courts sons à jouer dans l'appel, avec une bibliothèque de 115 sons que chaque serveur peut ajouter.
+- **La table de sons** : de courts sons à jouer dans l'appel, avec une bibliothèque de 115 sons que chaque serveur peut ajouter.
 - **Appuyer pour parler et sensibilité du micro**, pour que ton micro n'envoie que ce que tu veux dire.
 
 ## Un accueil à l'image de ta communauté
 
 - Chaque serveur peut avoir une **page d'accueil** avec son icône, sa bannière et sa description.
 - Quand ils ouvrent le serveur pour la première fois, les nouveaux **choisissent leurs centres d'intérêt** en répondant à quelques questions et reçoivent aussitôt les rôles correspondants. Ils peuvent passer cette étape et changer plus tard.
-- **Les règles** : les nouveaux membres acceptent les règles de ton serveur avant d'écrire, et **les demandes d'adhésion** te permettent d'accepter les membres toi-même.
+- **Les règles** : les nouveaux membres acceptent les règles de ton serveur avant d'écrire, et **les demandes d'adhésion** te permettent d'accepter les membres toi-même.
 
 ## Événements
 
-- **Les événements** permettent à un serveur d'organiser des soirées jeux et des rencontres. Les membres répondent « J'y vais », « Peut-être » ou « Je ne peux pas », et une ligne Événements s'affiche pour tout le monde.
+- **Les événements** permettent à un serveur d'organiser des soirées jeux et des rencontres. Les membres répondent « J'y vais », « Peut-être » ou « Je ne peux pas », et une ligne Événements s'affiche pour tout le monde.
+
+## Tournois et équipes
+
+- **Des tournois** avec inscription, confirmation de présence, tableau en direct, bannissement de cartes et arbitres, et des **ligues** avec un classement.
+- **Des équipes** avec un blason, un tag, leur propre chat et leurs résultats. La suite dans [tournois et équipes](/fr/blog/tournaments-and-teams).
 
 ## Rôles, modération et sécurité
 
@@ -77,12 +68,13 @@ Les développeurs peuvent créer des **bots et des applications** pour Zrzur. Un
 - **Des raccourcis clavier** pour ce que tu fais le plus souvent ; appuie sur Ctrl+/ pour tous les voir.
 - **Le mode streamer** masque tes informations personnelles pendant que tu diffuses.
 - **Moins d'animations** pour celles et ceux qui préfèrent moins de mouvement.
-- **Économie de données** : sur cet appareil, les GIF et les vidéos attendent que tu les touches, et les emojis animés restent fixes.
-- **L'arabe, l'anglais et l'allemand** sont relus ligne par ligne, l'arabe entièrement de droite à gauche, et l'application parle bien d'autres langues.
+- **Économie de données** : sur cet appareil, les GIF et les vidéos attendent que tu les touches, et les emojis animés restent fixes.
+- **Sept langues** : l'arabe, l'anglais, l'allemand, le français, l'espagnol, le russe et le chinois, avec l'arabe de droite à gauche.
 
 ## Ton compte, tes données
 
 - **La connexion en deux étapes** et la liste de tes sessions, que tu peux fermer à tout moment.
+- **Messages privés et groupes chiffrés de bout en bout**, si tu l'actives. Les salons de serveur ne sont pas chiffrés de bout en bout.
 - **Télécharge tes données** quand tu veux.
 - **Supprime ton compte** toi-même : il est verrouillé aussitôt et effacé 14 jours plus tard.
 - Nous ne montrons à personne de publicité fondée sur le profilage.
@@ -91,6 +83,6 @@ Les développeurs peuvent créer des **bots et des applications** pour Zrzur. Un
 
 Zrzur fonctionne dans tout navigateur récent, sur ordinateur ou sur téléphone. Pour ton ordinateur, une application de bureau pour Windows, macOS et Linux t'attend sur la [page de téléchargement](/fr/download).
 
-## Ouvert, et pour de bon
+## Et ensuite ?
 
-Zrzur n'en est qu'à ses débuts, et ce blog est l'endroit où nous te racontons ce que nous construisons et pourquoi. [Ouvre Zrzur](https://app.zrzur.com), crée un serveur pour tes amis, et dis-nous ce qui manque.
+Tu découvres Zrzur ? Lis d'abord [ce qu'est Zrzur](/fr/blog/what-is-zrzur). Tu compares ? Voici [les meilleures alternatives à Discord comparées](/fr/blog/best-discord-alternatives). Ou bien [ouvre Zrzur](https://app.zrzur.com), crée un serveur pour tes amis et dis-nous ce qui manque.

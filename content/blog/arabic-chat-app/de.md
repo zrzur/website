@@ -2,6 +2,7 @@
 title: Eine arabische Chat-App von Grund auf: Zrzur
 summary: Zrzur ist von Anfang an für Arabisch gebaut: die ganze App von rechts nach links, über 6.000 Texte in Hocharabisch und ein Filter für Beleidigungen.
 date: 2026-11-13
+updated: 2026-12-31
 cover: /blog/arabic-chat-app/cover-de.jpg
 tags: arabische Chat-App, arabische Discord-Alternative, von rechts nach links, arabische Communitys, Sprachchat
 ---
@@ -11,9 +12,9 @@ Die meisten Chat-Apps wurden zuerst auf Englisch gebaut, und Arabisch kam späte
 
 Wenn du Arabisch wählst, dreht sich die ganze Oberfläche um: Serverliste, Kanäle, Nachrichten, Einstellungen, Dialoge und Menüs. Wir testen das am Computer und in Handybreite. Findest du trotzdem einen Bildschirm, der von links nach rechts geblieben ist, sag es uns, und wir beheben es.
 
-## Hocharabisch, keine Maschinenübersetzung
+## Modernes Hocharabisch
 
-Die App hat mehr als **sechstausend** Texte, alle ins Hocharabische übersetzt und **Zeile für Zeile** geprüft. Wir schreiben «سيرفر» für Server, weil die Leute dieses Wort benutzen, und wir schreiben Sätze so, wie ein Mensch sie schreibt. Wenn ein Satz unklar ist, sag es uns, und wir verbessern ihn.
+Die App hat mehr als **sechstausend** Texte, und alle sind ins Hocharabische übersetzt. Wir schreiben «سيرفر» für Server, weil die Leute dieses Wort benutzen. Wir haben noch nicht jede Zeile gegengelesen, hier und da kann also ein Satz holprig klingen: Sag es uns, und wir verbessern ihn.
 
 ## Eine klare arabische Schrift
 
@@ -41,7 +42,7 @@ Zrzur läuft in jedem aktuellen Browser auf Computer und Handy, du brauchst also
 
 ## Auch andere Sprachen
 
-Sieben Sprachen prüfen wir Zeile für Zeile: Arabisch, Englisch, Deutsch, Französisch, Spanisch, Russisch und Chinesisch. Zrzur wählt die Sprache deines Geräts von selbst, und du kannst sie jederzeit unter **Einstellungen › Sprache** ändern. Unsere Website zrzur.com gibt es in sieben Sprachen, darunter Arabisch.
+Zrzur ist auch ins Englische, Deutsche, Französische, Spanische, Russische und Chinesische übersetzt. Wie beim Arabischen ist noch nicht jede Zeile gegengelesen, und wir freuen uns über jeden Hinweis. Zrzur wählt die Sprache deines Geräts von selbst, und du kannst sie jederzeit unter **Einstellungen › Sprache** ändern. Unsere Website zrzur.com gibt es in denselben sieben Sprachen.
 
 ## Open Source, gehostet in der EU
 

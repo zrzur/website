@@ -42,7 +42,7 @@ tags: 为什么选择 Zrzur, 设计, 阿拉伯语, 开源
 - Zrzur 是开源的。代码公开在 [GitHub](https://github.com/zrzur) 上，任何人都可以阅读和检查。
 - 它由志愿者打造，没有广告，也没有投资者。我们不展示广告，也不出售任何关于你的数据。
 - 私信和群聊可以端到端加密，只有其中的人才能读到。
-- 如果你宁愿完全不依赖我们，也可以在自己的机器上[自行运行 Zrzur](/selfhost)。
+- 如果你宁愿完全不依赖我们，也可以在自己的机器上[自行运行 Zrzur](/zh/selfhost)。
 
 ## 那么，Zrzur 是什么？
 
@@ -136,4 +136,4 @@ Zrzur 建立在多个开源项目之上，其中包括 Stoat（前身为 Revolt�
 
 [打开 Zrzur](https://app.zrzur.com/)
 
-[下载桌面应用](/download)
+[下载桌面应用](/zh/download)

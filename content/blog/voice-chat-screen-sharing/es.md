@@ -48,4 +48,4 @@ Zrzur tiene su propio servidor de voz, construido sobre el software de código a
 
 ## Pruébalo
 
-[Abre Zrzur](https://app.zrzur.com), crea un servidor y añade un canal de voz: lleva un minuto. Después envía a tus amigos el enlace de invitación y entra. Si vienes de Discord, nuestro artículo sobre [cómo traer a tu comunidad](/blog/discord-alternative) tiene los pasos.
+[Abre Zrzur](https://app.zrzur.com), crea un servidor y añade un canal de voz: lleva un minuto. Después envía a tus amigos el enlace de invitación y entra. Si vienes de Discord, nuestro artículo sobre [cómo traer a tu comunidad](/es/blog/move-from-discord) tiene los pasos.

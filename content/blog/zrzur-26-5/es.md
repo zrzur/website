@@ -43,12 +43,12 @@ Los mensajes de los canales de un servidor no están cifrados de extremo a extre
 
 ## Páginas nuevas en esta web
 
-- [Ejecuta tu propio Zrzur](/selfhost): qué necesitas, los cinco comandos para arrancarlo y cómo se compara tu servidor con zrzur.com.
-- [Crea bots](/developers): un bot que funciona en quince líneas con @zrzur/sdk, comandos de barra, botones y formularios.
-- [Apoya a Zrzur](/support): por qué no aceptamos anuncios ni inversores, y cómo puedes ayudar, con dinero o sin él.
+- [Ejecuta tu propio Zrzur](/es/selfhost): qué necesitas, los cinco comandos para arrancarlo y cómo se compara tu servidor con zrzur.com.
+- [Crea bots](/es/developers): un bot que funciona en quince líneas con @zrzur/sdk, comandos de barra, botones y formularios.
+- [Apoya a Zrzur](/es/support): por qué no aceptamos anuncios ni inversores, y cómo puedes ayudar, con dinero o sin él.
 
 Y si juegas, prueba **Zrzur Voice**, nuestra pequeña app solo de voz que usa unos 15 MB de memoria: [descárgala en GitHub](https://github.com/zrzur/voice/releases/latest).
 
 ## Consíguelo
 
-Abre [app.zrzur.com](https://app.zrzur.com) en tu navegador o descarga la app de escritorio desde la [página de descargas](/download). Zrzur lo construyen voluntarios: si algo no funciona como debería, [cuéntanoslo](/legal/contact). Cada informe ayuda.
+Abre [app.zrzur.com](https://app.zrzur.com) en tu navegador o descarga la app de escritorio desde la [página de descargas](/es/download). Zrzur lo construyen voluntarios: si algo no funciona como debería, [cuéntanoslo](/es/legal/contact). Cada informe ayuda.

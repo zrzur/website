@@ -39,4 +39,4 @@ En Windows, el instalador encuentra la aplicación anterior de Zrzur, la quita y
 
 ## Cómo conseguirla
 
-Descarga la nueva aplicación en la [página de descargas](/download), o abre [app.zrzur.com](https://app.zrzur.com) en tu navegador con la misma cuenta. Zrzur lo hacen voluntarios: si algo no funciona como debería, [cuéntanoslo](/legal/contact). Cada aviso ayuda.
+Descarga la nueva aplicación en la [página de descargas](/es/download), o abre [app.zrzur.com](https://app.zrzur.com) en tu navegador con la misma cuenta. Zrzur lo hacen voluntarios: si algo no funciona como debería, [cuéntanoslo](/es/legal/contact). Cada aviso ayuda.

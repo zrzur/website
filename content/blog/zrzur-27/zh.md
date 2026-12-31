@@ -39,4 +39,4 @@ Zrzur 27 主要围绕一件事：你电脑上的应用。我们把它从头重�
 
 ## 如何获取
 
-在[下载页面](/download)获取新应用，或者在浏览器中用同一账号打开 [app.zrzur.com](https://app.zrzur.com)。Zrzur 由志愿者打造，如果有什么地方不正常，请[告诉我们](/legal/contact)。每一份反馈都有帮助。
+在[下载页面](/zh/download)获取新应用，或者在浏览器中用同一账号打开 [app.zrzur.com](https://app.zrzur.com)。Zrzur 由志愿者打造，如果有什么地方不正常，请[告诉我们](/zh/legal/contact)。每一份反馈都有帮助。

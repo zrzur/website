@@ -32,7 +32,7 @@ import { hasPost, loadPosts, type Post } from "./blog";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./seo";
 import { DEFAULT_SIZES, EMPTY_SIZE, HERO_SIZES, PHONE_SIZES, SHOTS, SLOTS, shotFiles, shotFor, type SlotId } from "./shots";
 import { loadReportText } from "./report-text";
-import type { Block, Inline } from "./blog-md";
+import { plain, type Block, type Inline } from "./blog-md";
 import { CHECKSUMS_FILE, DESKTOP_DOWNLOADS, RELEASES, RELEASE_PAGE, displayVersion } from "./releases";
 import { RELEASE_HISTORY, releaseNotesUrl, type ReleaseEntry } from "./release-history";
 
@@ -1498,13 +1498,27 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           return <ol><For each={block.items}>{(item) => <li><Parts parts={item} /></li>}</For></ol>;
         case "code":
           return <pre dir="ltr"><code>{block.text}</code></pre>;
+        case "table":
+          return (
+            // wider than a phone: it scrolls sideways on its own, also with the keyboard
+            <div class="blog-table" role="region" tabindex="0" aria-label={block.head.map(plain).join(", ")}>
+              <table>
+                <thead><tr><For each={block.head}>{(cell) => <th scope="col"><Parts parts={cell} /></th>}</For></tr></thead>
+                <tbody>
+                  <For each={block.rows}>
+                    {(row) => <tr><th scope="row"><Parts parts={row[0]} /></th><For each={row.slice(1)}>{(cell) => <td><Parts parts={cell} /></td>}</For></tr>}
+                  </For>
+                </tbody>
+              </table>
+            </div>
+          );
         case "image":
           return <img class="blog-image" src={block.src} alt={block.alt} loading="lazy" decoding="async" />;
       }
     };
     /** the blog's shelves, in reading order; a post not named here sits with the guides */
     const SHELVES = [
-      { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["best-discord-alternatives", "what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative", "move-from-discord"] },
+      { id: "start", title: "blogShelfStart", body: "blogShelfStartBody", slugs: ["best-discord-alternatives", "what-is-zrzur", "zrzur-getting-started", "zrzur-words-explained", "everything-in-zrzur", "zrzur-features", "zrzur-on-every-device", "discord-alternative", "move-from-discord", "move-gaming-community"] },
       { id: "guides", title: "blogShelfGuides", body: "blogShelfGuidesBody", slugs: [] as string[] },
       { id: "story", title: "blogShelfStory", body: "blogShelfStoryBody", slugs: ["why-zrzur", "why-it-looks-familiar", "arabic-chat-app", "private-chat-eu", "support-zrzur", "contribute-to-zrzur"] },
       { id: "releases", title: "blogShelfReleases", body: "blogShelfReleasesBody", slugs: ["zrzur-27", "zrzur-26-5", "zrzur-26-4-0", "zrzur-26-3-3"] },
@@ -1601,6 +1615,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 </a>
                 <p class="blog-meta">
                   <time dateTime={entry().date}>{date(entry().date)}</time>
+                  <Show when={entry().updated}>
+                    {(updated) => <span>{t("blogUpdated")} <time dateTime={updated()}>{date(updated())}</time></span>}
+                  </Show>
                   <span>{minutes(entry().minutes)}</span>
                   <span>{t("blogBy")}</span>
                 </p>

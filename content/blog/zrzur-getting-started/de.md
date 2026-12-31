@@ -57,7 +57,7 @@ Drück im Anruf auf **Bildschirm teilen** und wähle ein Fenster, einen Tab oder
 3. Leg in den Servereinstellungen **Rollen** an, etwa Moderatoren. Gib jeder eine Farbe und bestimme, was sie darf: wer liest, wer schreibt, wer verwaltet. Das geht für den ganzen Server oder für einzelne Kanäle.
 4. Erstell im Servermenü einen **Einladungslink** und schick ihn deinen Freunden.
 
-Fang klein an: Fünf gute Kanäle sind besser als dreißig leere. Wenn deine Community wächst, erklärt unser Leitfaden zum [Einrichten eines Community-Servers](/de/blog/set-up-community-server) Willkommensfragen, Regeln, Events und Entdecken. Du kommst von Discord? Lies, [wie du deine Community mitbringst](/de/blog/discord-alternative).
+Fang klein an: Fünf gute Kanäle sind besser als dreißig leere. Wenn deine Community wächst, erklärt unser Leitfaden zum [Einrichten eines Community-Servers](/de/blog/set-up-community-server) Willkommensfragen, Regeln, Events und Entdecken. Du kommst von Discord? Lies, [wie du deine Community mitbringst](/de/blog/move-from-discord).
 
 ## Nächste Schritte
 

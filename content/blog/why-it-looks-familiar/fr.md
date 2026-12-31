@@ -5,15 +5,15 @@ date: 2026-11-20
 cover: /blog/why-it-looks-familiar/cover-fr.jpg
 tags: pourquoi Zrzur, design, arabe, open source
 ---
-Depuis le jour où nous avons commencé à travailler sur Zrzur, une question ne nous a pas quittés : pourquoi faudrait-il se battre simplement pour essayer une nouvelle application ?
+Depuis le jour où nous avons commencé à travailler sur Zrzur, une question ne nous a pas quittés : pourquoi faudrait-il se battre simplement pour essayer une nouvelle application ?
 
 Imaginez que vous utilisez Discord depuis des années. Vos amis y sont, vos serveurs y sont, et vous savez où se trouve chaque chose. Vous savez comment rejoindre un salon vocal, envoyer un message, créer un salon ou changer ce que les membres ont le droit de faire.
 
-Puis une nouvelle application arrive et vous dit : venez m'essayer.
+Puis une nouvelle application arrive et vous dit : venez m'essayer.
 
 Vous l'ouvrez et découvrez que tout est ailleurs. Vous cherchez les paramètres, les salons, les choses les plus simples que vous faisiez sans réfléchir.
 
-Honnêtement, pourquoi faut-il que ce soit ainsi ?
+Honnêtement, pourquoi faut-il que ce soit ainsi ?
 
 Cette question a mené à l'une des idées les plus importantes derrière Zrzur.
 
@@ -25,26 +25,26 @@ Ce n'est pas un hasard.
 
 Nous l'avons choisi exprès, parce que nous ne voulons pas qu'une personne habituée à Discord ait l'impression de devoir apprendre un nouveau programme de zéro.
 
-Si vous avez l'habitude des serveurs sur le bord de l'écran, des salons juste à côté et de la conversation au milieu, pourquoi devrions-nous déplacer tout cela simplement parce que nous faisons une autre application ?
+Si vous avez l'habitude des serveurs sur le bord de l'écran, des salons juste à côté et de la conversation au milieu, pourquoi devrions-nous déplacer tout cela simplement parce que nous faisons une autre application ?
 
-Et à quoi bon un design étrange qui n'existe que pour pouvoir le dire nouveau ?
+Et à quoi bon un design étrange qui n'existe que pour pouvoir le dire nouveau ?
 
 Pour nous, un bon design n'est pas celui qui impressionne pendant cinq minutes puis épuise. Un bon design, c'est celui qu'on comprend vite, jusqu'à oublier qu'on utilise une interface.
 
 Nous avons donc décidé de garder une façon de faire que les gens connaissent déjà, et de mettre nos efforts dans l'expérience elle-même.
 
-Cela ne veut pas dire que nous voulons rester la copie d'une autre plateforme. Au contraire : nous voulons que Zrzur ait son propre caractère et sa propre identité. Nous ne voulons simplement pas changer ce qui est facile pour le seul plaisir de changer.
+Cela ne veut pas dire que nous voulons rester la copie d'une autre plateforme. Au contraire : nous voulons que Zrzur ait son propre caractère et sa propre identité. Nous ne voulons simplement pas changer ce qui est facile pour le seul plaisir de changer.
 
-## Alors, où est la différence ?
+## Alors, où est la différence ?
 
-La première raison, en une phrase : les gens connaissent déjà cette disposition, donc avec Zrzur il n'y a rien de nouveau à apprendre. La différence n'est pas dans l'emplacement des boutons. Elle est dans qui fait tourner l'application et ce qu'il fait de vos données.
+La première raison, en une phrase : les gens connaissent déjà cette disposition, donc avec Zrzur il n'y a rien de nouveau à apprendre. La différence n'est pas dans l'emplacement des boutons. Elle est dans qui fait tourner l'application et ce qu'il fait de vos données.
 
 - Zrzur est open source. Le code est public sur [GitHub](https://github.com/zrzur), donc chacun peut le lire et le vérifier.
 - Il est construit par des bénévoles, sans publicité et sans investisseurs. Nous ne montrons aucune publicité et ne vendons aucune donnée sur vous.
 - Les messages privés et les discussions de groupe peuvent être chiffrés de bout en bout, pour que seules les personnes qui y participent puissent les lire.
-- Si vous préférez ne pas dépendre de nous du tout, vous pouvez [héberger Zrzur vous-même](/selfhost) sur une machine à vous.
+- Si vous préférez ne pas dépendre de nous du tout, vous pouvez [héberger Zrzur vous-même](/fr/selfhost) sur une machine à vous.
 
-## Alors, qu'est-ce que Zrzur ?
+## Alors, qu'est-ce que Zrzur ?
 
 Zrzur est une plateforme qui réunit amis et communautés en un seul endroit.
 
@@ -68,11 +68,11 @@ C'est pourquoi nous soignons la traduction, les pages qui vont de droite à gauc
 
 En même temps, Zrzur n'est pas réservé aux arabophones. Nous voulons que des gens de nombreux pays l'utilisent dans leur propre langue, et le trouvent clair et agréable.
 
-## Que pouvez-vous faire dans Zrzur ?
+## Que pouvez-vous faire dans Zrzur ?
 
 D'abord, il y a les serveurs et les salons.
 
-Au lieu que toutes les conversations se mélangent, chaque sujet a sa propre place : un salon pour les nouvelles, un pour la discussion, un pour les images, et des salons vocaux pour vos amis.
+Au lieu que toutes les conversations se mélangent, chaque sujet a sa propre place : un salon pour les nouvelles, un pour la discussion, un pour les images, et des salons vocaux pour vos amis.
 
 Il y a les messages privés, le partage de fichiers et d'images, et des outils qui vous aident à suivre vos conversations.
 
@@ -82,15 +82,15 @@ Si vous gérez un serveur, les rôles et les permissions vous aident à organise
 
 Une partie de ce que nous avions promis est déjà là, comme les événements et le transfert d'une communauté depuis Discord, et nous continuons à construire des outils pour organiser le contenu et des façons de personnaliser les choses.
 
-Mais nous voulons être clairs : toutes les fonctions sur lesquelles nous travaillons ne sont pas prêtes pour tout le monde. Parfois, nous devons désactiver une fonction pendant un temps, pour corriger ses problèmes et nous assurer qu'elle fonctionne comme il faut.
+Mais nous voulons être clairs : toutes les fonctions sur lesquelles nous travaillons ne sont pas prêtes pour tout le monde. Parfois, nous devons désactiver une fonction pendant un temps, pour corriger ses problèmes et nous assurer qu'elle fonctionne comme il faut.
 
 Nous préférons cela plutôt que de laisser les gens utiliser quelque chose qui ne marche pas.
 
-## Pourquoi ne pas ajouter toutes les fonctions d'un coup ?
+## Pourquoi ne pas ajouter toutes les fonctions d'un coup ?
 
 Parce que, honnêtement, ajouter des fonctions est plus facile que de les garder stables.
 
-Nous pourrions ajouter dix nouvelles fonctions et écrire un long article à leur sujet. Mais à quoi cela vous sert-il si l'application se met à figer, ou si une fonction de base cesse de marcher ?
+Nous pourrions ajouter dix nouvelles fonctions et écrire un long article à leur sujet. Mais à quoi cela vous sert-il si l'application se met à figer, ou si une fonction de base cesse de marcher ?
 
 Nous avons donc mis une grande part de nos efforts dans les tests, la correction de bugs et la rapidité.
 
@@ -100,7 +100,7 @@ Nous ne prétendrons pas que Zrzur est terminé ou sans bugs. Le projet grandit 
 
 Ce qui compte pour nous, c'est que chaque version soit un pas en avant, et pas seulement un nouveau numéro.
 
-## Zrzur a-t-il été construit de zéro ?
+## Zrzur a-t-il été construit de zéro ?
 
 Non, et nous voulons en parler ouvertement.
 
@@ -110,9 +110,9 @@ Nous sommes partis de cette base, et nous continuons à la développer, à la mo
 
 Il n'y a aucune raison de prétendre que nous avons tout inventé nous-mêmes. D'autres développeurs ont travaillé avant nous, d'autres projets nous ont aidés à arriver ici, et il est important de reconnaître ce travail.
 
-En même temps, Zrzur suit son propre chemin : nos propres décisions, nos propres priorités et notre propre façon de faire évoluer la plateforme.
+En même temps, Zrzur suit son propre chemin : nos propres décisions, nos propres priorités et notre propre façon de faire évoluer la plateforme.
 
-## Où voulons-nous arriver ?
+## Où voulons-nous arriver ?
 
 Nous ne voulons pas que les gens utilisent Zrzur simplement parce qu'il est nouveau.
 
@@ -124,7 +124,7 @@ Nous voulons que les communautés trouvent les outils dont elles ont besoin, que
 
 Avec le temps, Zrzur changera et grandira, bien sûr. Nous ajouterons des choses, nous en améliorerons, et nous repenserons peut-être certaines décisions.
 
-Mais il y a une idée que nous ne voulons pas oublier :
+Mais il y a une idée que nous ne voulons pas oublier :
 
 **Il n'est pas nécessaire de tout changer pour améliorer quelque chose.**
 
@@ -132,8 +132,8 @@ Parfois, le mieux est de garder ce à quoi les gens sont habitués, et de travai
 
 C'est exactement ce que nous essayons de faire avec Zrzur.
 
-Si vous voulez découvrir le projet, entrez et essayez-le vous-même :
+Si vous voulez découvrir le projet, entrez et essayez-le vous-même :
 
 [Ouvrir Zrzur](https://app.zrzur.com/)
 
-[Télécharger l'application de bureau](/download)
+[Télécharger l'application de bureau](/fr/download)

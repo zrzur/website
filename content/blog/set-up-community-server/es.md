@@ -70,4 +70,4 @@ Las **Estadísticas** muestran los mensajes por canal, quién entró y quién se
 
 ## Siguiente paso
 
-Si traes una comunidad que ya existe en Discord, lee [nuestra guía para mudarte](/es/blog/discord-alternative).
+Si traes una comunidad que ya existe en Discord, lee [nuestra guía para mudarte](/es/blog/move-from-discord).

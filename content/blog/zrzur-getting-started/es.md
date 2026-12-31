@@ -57,7 +57,7 @@ En la llamada, pulsa **Compartir pantalla** y elige una ventana, una pestaña o 
 3. Crea **roles** en los ajustes del servidor, por ejemplo Moderadores. Dale a cada uno un color y decide qué puede hacer: quién lee, quién escribe, quién gestiona. Puedes ajustarlo para todo el servidor o canal por canal.
 4. Crea un **enlace de invitación** desde el menú del servidor y envíaselo a tus amigos.
 
-Empieza con poco: cinco buenos canales valen más que treinta vacíos. Cuando tu comunidad crezca, nuestra guía para [montar un servidor de comunidad](/es/blog/set-up-community-server) cubre las preguntas de bienvenida, las normas, los eventos y Descubrir. ¿Vienes de Discord? Lee [cómo traer a tu comunidad](/es/blog/discord-alternative).
+Empieza con poco: cinco buenos canales valen más que treinta vacíos. Cuando tu comunidad crezca, nuestra guía para [montar un servidor de comunidad](/es/blog/set-up-community-server) cubre las preguntas de bienvenida, las normas, los eventos y Descubrir. ¿Vienes de Discord? Lee [cómo traer a tu comunidad](/es/blog/move-from-discord).
 
 ## Siguientes pasos
 
