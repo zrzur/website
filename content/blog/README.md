@@ -47,7 +47,9 @@ cover: /blog/my-first-post/cover.jpg
 ```
 
 - `title` و`summary` و`date` إلزامية، والتاريخ نفسه في الملفات الثلاثة.
+- `updated` اختيارية: اليوم الذي تغيّر فيه نص المقال آخر مرة، مثل `updated: 2026-12-31`، وتكون نفسها في كل ملفات المقال. تظهر تحت العنوان وفي خريطة الموقع ونتائج البحث. لا تغيّر `date`، ولا تضعها لتصحيح خطأ إملائي.
 - `cover` اختيارية: صورة 1200 × 630 تظهر أعلى المقال وعند مشاركة الرابط. ضع الصور في `public/blog/<اسم-المقال>/`.
+- الجدول: صف العناوين، ثم صف `|---|---|`، ثم الصفوف، وكل صف يبدأ بالرمز `|`.
 - لكل صورة وصف بين القوسين المربعين.
 - الروابط تبدأ بـ `https://` أو بـ `/` (صفحة من موقعنا). لا يُقبل HTML داخل المقال.
 - اكتب العربية بالفصحى. وتظهر المقالات بالتلقائية في خريطة الموقع وفي خلاصات RSS لكل لغة.
@@ -69,4 +71,4 @@ Optional translations may sit beside them: `fr.md`, `es.md`, `ru.md` and `zh.md`
 
 **Publishing from GitHub:** open `zrzur/website`, switch to the `beta` branch, go to `content/blog/`, choose **Add file → Create new file**, name it `my-first-post/en.md`, paste the post and **Commit changes**; do the same for `ar.md` and `de.md`. GitHub then tests, builds and publishes the site on zrzur.com within minutes (Actions → "Publish the website"). If anything is missing, publishing stops with a message that says what to fix, and the live site stays as it is.
 
-**The header** (`title`, `summary`, `date` required; the same date in all three files; `tags` and a 1200 × 630 `cover` optional) and **the body** (`##`/`###` headings, paragraphs, `-` and `1.` lists, `>` quotes, code blocks, `![description](/path)` pictures, `**bold**`, `*italic*`, `` `code` ``, `[links](https://…)`) are shown in the Arabic example above. No HTML is accepted. Pictures go in `public/blog/<post-name>/`. Posts appear in the sitemap and in an RSS feed per language on their own.
+**The header** (`title`, `summary`, `date` required; the same date in all three files; `tags`, a 1200 × 630 `cover` and `updated` optional; `updated: 2026-12-31` is the day the text last really changed, the same in every file, shown on the page and given to search engines) and **the body** (`##`/`###` headings, paragraphs, `-` and `1.` lists, `>` quotes, code blocks, `| tables |` with a `|---|` row under the header, `![description](/path)` pictures, `**bold**`, `*italic*`, `` `code` ``, `[links](https://…)`) are shown in the Arabic example above. No HTML is accepted. Pictures go in `public/blog/<post-name>/`. Posts appear in the sitemap and in an RSS feed per language on their own.

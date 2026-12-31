@@ -1,11 +1,12 @@
 ---
 title: "Zrzur de la A a la Z: qué es y todas sus funciones, explicadas"
-summary: Qué es Zrzur, por qué existe y todas las funciones de Zrzur 26.5, desde servidores, voz y torneos hasta mensajes cifrados, bots y autoalojamiento, cada una con su guía.
+summary: Qué es Zrzur, por qué existe y todas las funciones de Zrzur 27, desde servidores, voz y torneos hasta mensajes cifrados, bots y autoalojamiento, cada una con su guía.
 date: 2026-12-12
+updated: 2026-12-31
 cover: /blog/everything-in-zrzur/cover-es.jpg
 tags: funciones de Zrzur, qué es Zrzur, guía de Zrzur, alternativa a Discord, app de chat de código abierto
 ---
-Zrzur (زرزور, «estornino» en árabe) es una app de chat en grupo de código abierto donde amigos y comunidades hablan por texto, por voz y en una pantalla compartida. Esta página explica todas las funciones de Zrzur en la versión 26.5, en unas pocas frases cada una, con un enlace a la guía que la explica a fondo. Léela de arriba abajo o salta a la parte que necesites.
+Zrzur (زرزور, «estornino» en árabe) es una app de chat en grupo de código abierto donde amigos y comunidades hablan por texto, por voz y en una pantalla compartida. Esta página explica todas las funciones de Zrzur en la versión 27, en unas pocas frases cada una, con un enlace a la guía que la explica a fondo. Léela de arriba abajo o salta a la parte que necesites.
 
 ## Qué es Zrzur y por qué existe
 
@@ -14,10 +15,10 @@ Un estornino nunca vive solo: vuela en bandadas enormes y habla con los demás c
 Tres cosas guían cómo lo construimos:
 
 - **Familiar a propósito.** Los servidores a un lado, los canales al lado, la conversación en el centro. Si conoces Discord, ya sabes moverte; te explicamos por qué en [por qué te resulta familiar](/es/blog/why-it-looks-familiar).
-- **Primero el árabe, entre siete idiomas.** Cada pantalla se lee de derecha a izquierda en árabe, revisada línea por línea.
+- **Primero el árabe, entre siete idiomas.** Cada pantalla se lee de derecha a izquierda en árabe.
 - **Abierto e independiente.** El código es público, no hay anuncios ni inversores, y lo construyen voluntarios.
 
-La historia completa está en [por qué existe Zrzur](/es/blog/why-zrzur), y una introducción breve en [qué es Zrzur](/es/blog/what-is-zrzur). Si una palabra como «servidor» o «rol» es nueva para ti, ten abierta [las palabras de Zrzur explicadas](/es/blog/zrzur-words-explained) junto a esta página.
+La historia completa está en [por qué existe Zrzur](/es/blog/why-zrzur), y una introducción breve en [qué es Zrzur](/es/blog/what-is-zrzur). Si una palabra como «servidor» o «rol» es nueva para ti, ten abierta [las palabras de Zrzur explicadas](/es/blog/zrzur-words-explained) junto a esta página. Para ver rápido si una función existe, mira [las funciones de Zrzur de un vistazo](/es/blog/zrzur-features).
 
 ## Primeros pasos
 
@@ -50,7 +51,7 @@ Los **mensajes directos** funcionan con una persona o un grupo pequeño, fuera d
 
 Para una voz clara hay supresión de ruido y pulsar para hablar. El **soundboard** reproduce sonidos cortos en la llamada, los tuyos o de una biblioteca de 115. Un **escenario** sirve para charlas ante un público: hablan unas pocas personas y los oyentes piden la palabra. Un servidor también puede dejar que sus miembros abran su propia sala de voz con un clic.
 
-Si juegas, **Zrzur Voice** es una pequeña app solo de voz, con tus salas de voz, el chat de la sala y compartir pantalla, en unos 15 MB de memoria; [descárgala en GitHub](https://github.com/zrzur/voice/releases/latest). La guía completa está en [chat de voz y compartir pantalla](/es/blog/voice-chat-screen-sharing).
+Si juegas, **Zrzur Voice** es una pequeña app solo de voz, con tus salas de voz, el chat de la sala y compartir pantalla, en unos 15 MB de memoria; [descárgala en GitHub](https://github.com/zrzur/voice/releases/latest). La guía completa está en [chat de voz y compartir pantalla](/es/blog/voice-chat-screen-sharing). Desde la 27.0.2, la app de escritorio también tiene su propia ventana de voz: pequeña, solo con tus salas, la llamada y su chat.
 
 ## Eventos y tu calendario
 
@@ -93,7 +94,7 @@ Elige uno de ocho temas oscuros o uno claro, un color de acento y atajos de tecl
 
 ## En todos tus dispositivos
 
-Zrzur funciona en cualquier navegador actual. La app de escritorio para Windows, macOS y Linux es una descarga pequeña, y en Windows tiene un overlay de juego que muestra quién está en tu llamada. Todavía no hay app de móvil en las tiendas: abres Zrzur en el navegador del móvil y lo añades a la pantalla de inicio, donde se abre como una app. Consíguelo en la [página de descarga](/es/download) y lee [Zrzur en todos tus dispositivos](/es/blog/zrzur-on-every-device).
+Zrzur funciona en cualquier navegador actual. La app de escritorio para Windows, macOS y Linux es una app nativa escrita en Rust, sin navegador dentro, y en Windows tiene un overlay de juego que muestra quién está en tu llamada. Todavía no hay app de móvil en las tiendas: abres Zrzur en el navegador del móvil y lo añades a la pantalla de inicio, donde se abre como una app. Consíguelo en la [página de descarga](/es/download) y lee [Zrzur en todos tus dispositivos](/es/blog/zrzur-on-every-device).
 
 ## Siete idiomas, primero el árabe
 
@@ -115,7 +116,7 @@ Puedes ayudar traduciendo, informando de errores, creando bots o contándoselo a
 
 ## Qué hay de nuevo y por dónde empezar
 
-La última versión se explica en [Zrzur 26.5](/es/blog/zrzur-26-5), y la [página de funciones](/es/features) lo muestra todo de un vistazo.
+La última versión se explica en [Zrzur 27](/es/blog/zrzur-27), y la [página de funciones](/es/features) lo muestra todo de un vistazo.
 
 1. [Abre Zrzur](https://app.zrzur.com) o [descarga la app](/es/download).
 2. Crea tu cuenta y elige tu idioma.

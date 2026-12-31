@@ -2,6 +2,7 @@
 title: What is Zrzur? A plain guide for newcomers
 summary: Zrzur is an open-source home for friends and communities: servers with text and voice channels, screen sharing and roles. What it is, who it is for and where it runs.
 date: 2026-12-12
+updated: 2026-12-31
 tags: what is Zrzur, open source, Discord alternative, group chat
 cover: /blog/what-is-zrzur/cover-en.jpg
 ---
@@ -60,7 +61,7 @@ If you would rather run it yourself, you can: the whole server runs with Docker 
 
 ## Seven languages, Arabic among them
 
-Zrzur speaks English, Arabic, German, French, Spanish, Russian and Simplified Chinese. Arabic is not an afterthought: every screen reads from right to left, and the Arabic is written by people who speak it, not a rushed translation.
+Zrzur speaks English, Arabic, German, French, Spanish, Russian and Simplified Chinese. Arabic is not an afterthought: every screen reads from right to left. More about it in [an Arabic chat app](/blog/arabic-chat-app).
 
 ## Where to go next
 

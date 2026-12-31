@@ -9,11 +9,22 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 ### Added
 
 - A page with every release in plain words, `/releases`, in seven languages, linked in the footer. Its rows are in `src/release-history.ts`.
+- Two posts in seven languages: moving a gaming community from Discord in four weeks, and voice chat for weak computers with our own measurements.
+- Posts can carry `updated:`, the day their text last changed. It is shown on the page, and used for `dateModified` and the sitemap's `lastmod`.
+- Posts can hold tables. On a phone they scroll sideways inside the page.
 
 ### Changed
 
 - What the pages say is true today: encrypted calls are tested in Chrome only, the desktop app is a native one in Rust with its real sizes and files, and no page claims that every line of every language was checked by a person.
 - The comparison of Discord alternatives is linked from the page about Zrzur as an alternative, and `llms.txt` lists every post.
+- The comparison of Discord alternatives opens with one table, checked on the makers' own pages on 31 December 2026, and names what Zrzur still lacks.
+- The posts about what Zrzur is, why it exists, what it can do and how it compares each have one purpose now and link to each other. All addresses stay.
+- The first text of the home page names what people look for, in every language. Texts about languages say that not every line has been proofread.
+
+### Fixed
+
+- Links inside posts in Arabic, German, French, Spanish, Russian and Chinese that led to the English pages.
+- Lists in posts show their bullets and numbers again, and a long address in a post no longer runs off a phone screen.
 - README: the desktop app lives in [native](https://github.com/zrzur/native).
 
 ## [27.0.3] - 2026-12-24

@@ -2,6 +2,7 @@
 title: "Zrzur, c'est quoi ? Un guide simple pour débuter"
 summary: Zrzur est un lieu open source pour les amis et les communautés : serveurs avec salons écrits et vocaux, partage d'écran et rôles. Ce que c'est, pour qui et où ça marche.
 date: 2026-12-12
+updated: 2026-12-31
 tags: Zrzur c'est quoi, open source, alternative à Discord, chat de groupe
 cover: /blog/what-is-zrzur/cover-fr.jpg
 ---
@@ -60,7 +61,7 @@ Si tu préfères le faire tourner toi-même, c'est possible : tout le serveur fo
 
 ## Sept langues, dont l'arabe
 
-Zrzur parle anglais, arabe, allemand, français, espagnol, russe et chinois simplifié. L'arabe n'est pas ajouté à la dernière minute : chaque écran se lit de droite à gauche, et l'arabe est écrit par des personnes qui le parlent, pas traduit à la va-vite.
+Zrzur parle anglais, arabe, allemand, français, espagnol, russe et chinois simplifié. L'arabe n'est pas ajouté à la dernière minute : chaque écran se lit de droite à gauche. La suite dans [une application de chat arabe](/fr/blog/arabic-chat-app).
 
 ## Et ensuite ?
 

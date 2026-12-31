@@ -70,4 +70,4 @@ Les **Statistiques** montrent les messages par salon, qui est arrivé et qui est
 
 ## Étape suivante
 
-Si tu fais venir une communauté existante depuis Discord, lis [notre guide pour faire la transition](/fr/blog/discord-alternative).
+Si tu fais venir une communauté existante depuis Discord, lis [notre guide pour faire la transition](/fr/blog/move-from-discord).

@@ -48,4 +48,4 @@ Zrzur 运行自己的语音服务器，基于开源软件 LiveKit 构建。你�
 
 ## 试一试
 
-[打开 Zrzur](https://app.zrzur.com)，创建一个服务器，再添加一个语音频道：只需一分钟。然后把邀请链接发给朋友，进来聊吧。如果你是从 Discord 搬过来的，我们关于[把社区搬过来](/blog/discord-alternative)的文章里有具体步骤。
+[打开 Zrzur](https://app.zrzur.com)，创建一个服务器，再添加一个语音频道：只需一分钟。然后把邀请链接发给朋友，进来聊吧。如果你是从 Discord 搬过来的，我们关于[把社区搬过来](/zh/blog/move-from-discord)的文章里有具体步骤。

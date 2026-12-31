@@ -5,7 +5,7 @@ date: 2026-11-29
 cover: /blog/zrzur-26-3-3/cover-fr.jpg
 tags: Zrzur 26.3.3, mises à jour, nouvelles fonctions, alternative à Discord
 ---
-Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app.zrzur.com/) et dans l'application de bureau depuis la [page de téléchargement](/download). Cette version rend Zrzur plus rapide, plus fluide et plus clair, et corrige des dizaines de problèmes que vous nous avez signalés. Voici tout ce qui a changé, puis tout ce que nous avons corrigé.
+Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app.zrzur.com/) et dans l'application de bureau depuis la [page de téléchargement](/fr/download). Cette version rend Zrzur plus rapide, plus fluide et plus clair, et corrige des dizaines de problèmes que vous nous avez signalés. Voici tout ce qui a changé, puis tout ce que nous avons corrigé.
 
 ## Profils
 
@@ -59,7 +59,7 @@ Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app
 
 - Les notifications propres à Zrzur sur Windows et un compteur de non-lus sur tous les systèmes. Cliquer sur une notification ramène la fenêtre.
 - **Nouveaux installateurs :** une image disque macOS aux couleurs de Zrzur, un `.rpm` pour Fedora, ainsi que Flatpak et AppImage pour Linux.
-- Téléchargez-la depuis la [page de téléchargement](/download) ; les nouveaux installateurs sont sur la [page de la version sur GitHub](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
+- Téléchargez-la depuis la [page de téléchargement](/fr/download) ; les nouveaux installateurs sont sur la [page de la version sur GitHub](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
 
 ## Plus rapide et plus léger
 

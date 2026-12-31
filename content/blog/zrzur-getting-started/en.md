@@ -57,7 +57,7 @@ In the call, press **Share screen** and choose a window, a tab or your whole scr
 3. Create **roles** in the server settings, such as Moderators. Give each one a colour, and decide what it may do: who reads, who writes, who manages. You can set this for the whole server or for one channel at a time.
 4. Create an **invite link** from the server menu and send it to your friends.
 
-Start small: five good channels are better than thirty empty ones. When your community grows, our guide on [setting up a community server](/blog/set-up-community-server) covers welcome questions, rules, events and Discover. Coming from Discord? Read [how to bring your community over](/blog/discord-alternative).
+Start small: five good channels are better than thirty empty ones. When your community grows, our guide on [setting up a community server](/blog/set-up-community-server) covers welcome questions, rules, events and Discover. Coming from Discord? Read [how to bring your community over](/blog/move-from-discord).
 
 ## Next steps
 

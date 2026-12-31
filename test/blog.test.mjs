@@ -66,3 +66,26 @@ test("reading time counts Chinese by characters, not by spaces", () => {
   assert.equal(parsePost(post(han)).words, 200);
   assert.equal(parsePost(post("one two three")).words, 3);
 });
+
+test("a post may carry the day it last changed, the same in every language", () => {
+  const head = (updated) => `title: T\nsummary: S\ndate: 2026-11-08\nupdated: ${updated}`;
+  assert.equal(parsePost(post("Hi", head("2026-12-31"))).updated, "2026-12-31");
+  assert.equal(parsePost(post("Hi")).updated, undefined);
+  assert.throws(() => parsePost(post("Hi", head("yesterday"))), /updated must look like/);
+  assert.throws(() => parsePost(post("Hi", head("2026-11-01"))), /before the date/);
+  const files = { "content/blog/a/en.md": post("Hello", head("2026-12-31")), "content/blog/a/ar.md": post("Hi", head("2026-12-31")), "content/blog/a/de.md": post("Hallo") };
+  assert.throws(() => collectPosts(files), /same "updated" date/);
+});
+
+test("a table keeps its header, its links and its shape", () => {
+  const [table] = parsePost(post("| App | Open |\n|---|---|\n| [Zrzur](/) | **Yes** |")).blocks;
+  assert.equal(table.kind, "table");
+  assert.equal(table.head.length, 2);
+  assert.equal(table.rows[0][0][0].href, "/");
+  assert.throws(() => parsePost(post("| a | b |\n| c | d |")), /a table needs/);
+  assert.throws(() => parsePost(post("| a | b |\n|---|---|\n| c |")), /same number of cells/);
+});
+
+test("a heading never takes the id of the page's mount point", () => {
+  assert.equal(parsePost(post("## Root")).blocks[0].id, "root-app");
+});

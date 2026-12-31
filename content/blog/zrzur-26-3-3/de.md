@@ -5,7 +5,7 @@ date: 2026-11-29
 cover: /blog/zrzur-26-3-3/cover-de.jpg
 tags: Zrzur 26.3.3, Updates, neue Funktionen, Discord-Alternative
 ---
-Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/) und in der Desktop-App auf der [Download-Seite](/download). In dieser Version ging es darum, Zrzur schneller, ruhiger und klarer zu machen und Dutzende Probleme zu beheben, die ihr uns gemeldet habt. Hier ist alles, was sich geändert hat, und danach alles, was wir behoben haben.
+Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/) und in der Desktop-App auf der [Download-Seite](/de/download). In dieser Version ging es darum, Zrzur schneller, ruhiger und klarer zu machen und Dutzende Probleme zu beheben, die ihr uns gemeldet habt. Hier ist alles, was sich geändert hat, und danach alles, was wir behoben haben.
 
 ## Profile
 
@@ -59,7 +59,7 @@ Zrzur 26.3.3 ist jetzt für alle da: auf [app.zrzur.com](https://app.zrzur.com/)
 
 - Zrzurs eigene Benachrichtigungen unter Windows und ein Ungelesen-Zähler auf jedem System. Ein Klick auf eine Benachrichtigung holt das Fenster zurück.
 - **Neue Installer:** ein gestaltetes macOS-Disk-Image, ein `.rpm` für Fedora sowie Flatpak und AppImage für Linux.
-- Hol sie dir auf der [Download-Seite](/download); die neuen Installer liegen auf der [GitHub-Release-Seite](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
+- Hol sie dir auf der [Download-Seite](/de/download); die neuen Installer liegen auf der [GitHub-Release-Seite](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
 
 ## Schneller und leichter
 

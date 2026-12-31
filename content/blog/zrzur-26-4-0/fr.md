@@ -5,7 +5,7 @@ date: 2026-12-09
 cover: /blog/zrzur-26-4-0/cover-fr.jpg
 tags: Zrzur 26.4.0, mises à jour, nouveautés, tournois, alternative à Discord
 ---
-Zrzur 26.4.0 est sorti : sur [app.zrzur.com](https://app.zrzur.com/), dans l'app de bureau depuis la [page de téléchargement](/download), et sur téléphone dans le navigateur. C'est la plus grande version à ce jour. Les serveurs peuvent maintenant organiser des tournois, les joueurs peuvent former des équipes, les communautés peuvent recevoir des candidatures, et toute l'app a un look plus calme et plus clair. Voici tout ce qui a changé et comment chaque partie fonctionne.
+Zrzur 26.4.0 est sorti : sur [app.zrzur.com](https://app.zrzur.com/), dans l'app de bureau depuis la [page de téléchargement](/fr/download), et sur téléphone dans le navigateur. C'est la plus grande version à ce jour. Les serveurs peuvent maintenant organiser des tournois, les joueurs peuvent former des équipes, les communautés peuvent recevoir des candidatures, et toute l'app a un look plus calme et plus clair. Voici tout ce qui a changé et comment chaque partie fonctionne.
 
 ## Tournois
 
@@ -86,7 +86,7 @@ L'app de bureau est reconstruite sur **Tauri** avec un cœur en Rust. L'installa
 
 - **Overlay en jeu (Windows) :** qui est dans ton appel et qui parle, dans un coin par-dessus ton jeu, et les clics passent à travers. Il reste désactivé tant que tu ne l'actives pas dans **Paramètres → Bureau**.
 - Le plein écran sur un écran partagé ou une vidéo remplit maintenant tout l'écran sous Windows.
-- Les installateurs pour Windows (`.exe` et `.msi`), macOS (Apple silicon et Intel) et Linux (`.deb`, `.rpm` et AppImage) sont sur la [page de téléchargement](/download) et sur la [release GitHub](https://github.com/zrzur/desktop/releases/tag/v26.4.0), chacun avec sa somme de contrôle SHA-256.
+- Les installateurs pour Windows (`.exe` et `.msi`), macOS (Apple silicon et Intel) et Linux (`.deb`, `.rpm` et AppImage) sont sur la [page de téléchargement](/fr/download) et sur la [release GitHub](https://github.com/zrzur/desktop/releases/tag/v26.4.0), chacun avec sa somme de contrôle SHA-256.
 
 ## Les problèmes corrigés
 

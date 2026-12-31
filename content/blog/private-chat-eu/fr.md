@@ -63,4 +63,4 @@ Zrzur est open source sous licence AGPL, donc son fonctionnement n'a rien de sec
 
 ## Essaie
 
-[Ouvre Zrzur](https://app.zrzur.com) et crée un compte. Les questions sur tes données vont à privacy@zrzur.com. Pour voir tout ce que Zrzur sait faire, lis [Zrzur comme alternative à Discord](/fr/blog/discord-alternative).
+[Ouvre Zrzur](https://app.zrzur.com) et crée un compte. Les questions sur tes données vont à privacy@zrzur.com. Pour voir tout ce que Zrzur sait faire, lis [les fonctionnalités de Zrzur en un coup d'œil](/fr/blog/zrzur-features).

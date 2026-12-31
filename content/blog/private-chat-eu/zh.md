@@ -63,4 +63,4 @@ Zrzur 以 AGPL 许可证开源，所以它如何运作并不是秘密。再加�
 
 ## 试一试
 
-[打开 Zrzur](https://app.zrzur.com) 并创建账号。关于你的数据的问题，请发送至 privacy@zrzur.com。想了解 Zrzur 能做的一切，请阅读 [Zrzur 作为 Discord 替代品](/zh/blog/discord-alternative)。
+[打开 Zrzur](https://app.zrzur.com) 并创建账号。关于你的数据的问题，请发送至 privacy@zrzur.com。想了解 Zrzur 能做的一切，请阅读 [Zrzur 功能一览](/zh/blog/zrzur-features)。

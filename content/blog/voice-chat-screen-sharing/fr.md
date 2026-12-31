@@ -48,4 +48,4 @@ Zrzur fait tourner son propre serveur vocal, construit sur le logiciel open sour
 
 ## Essayez
 
-[Ouvrez Zrzur](https://app.zrzur.com), créez un serveur et ajoutez un salon vocal : cela prend une minute. Envoyez ensuite le lien d'invitation à vos amis et passez les voir. Si vous venez de Discord, notre article sur [comment faire venir votre communauté](/blog/discord-alternative) donne les étapes.
+[Ouvrez Zrzur](https://app.zrzur.com), créez un serveur et ajoutez un salon vocal : cela prend une minute. Envoyez ensuite le lien d'invitation à vos amis et passez les voir. Si vous venez de Discord, notre article sur [comment faire venir votre communauté](/fr/blog/move-from-discord) donne les étapes.

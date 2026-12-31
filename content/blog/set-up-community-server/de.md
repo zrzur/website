@@ -70,4 +70,4 @@ Die **Einblicke** zeigen Nachrichten pro Kanal, wer beigetreten ist und wer gega
 
 ## Der nächste Schritt
 
-Wenn du eine bestehende Community von Discord mitbringst, lies [unseren Leitfaden zum Umzug](/de/blog/discord-alternative).
+Wenn du eine bestehende Community von Discord mitbringst, lies [unseren Leitfaden zum Umzug](/de/blog/move-from-discord).

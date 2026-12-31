@@ -55,4 +55,4 @@ Money is only one way. Most of what Zrzur needs is not money at all:
 
 ## Thank you
 
-Every server that opens, every friend who joins and every coffee on Ko-fi keeps Zrzur running. Thank you for being part of it. If you have not tried it yet, [open Zrzur](https://app.zrzur.com), or read [what Zrzur can do](/blog/discord-alternative) first.
+Every server that opens, every friend who joins and every coffee on Ko-fi keeps Zrzur running. Thank you for being part of it. If you have not tried it yet, [open Zrzur](https://app.zrzur.com), or read [what Zrzur can do](/blog/zrzur-features) first.

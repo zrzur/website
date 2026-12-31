@@ -48,4 +48,4 @@ Zrzur runs its own voice server, built on the open-source LiveKit software. Your
 
 ## Try it
 
-[Open Zrzur](https://app.zrzur.com), create a server, and add a voice channel: it takes a minute. Then send your friends the invite link and drop in. If you are moving from Discord, our post on [bringing your community over](/blog/discord-alternative) has the steps.
+[Open Zrzur](https://app.zrzur.com), create a server, and add a voice channel: it takes a minute. Then send your friends the invite link and drop in. If you are moving from Discord, our post on [bringing your community over](/blog/move-from-discord) has the steps.

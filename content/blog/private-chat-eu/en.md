@@ -63,4 +63,4 @@ Zrzur is open source under the AGPL licence, so how it works is not a secret. To
 
 ## Try it
 
-[Open Zrzur](https://app.zrzur.com) and create an account. Questions about your data go to privacy@zrzur.com. To see everything Zrzur can do, read [Zrzur as a Discord alternative](/blog/discord-alternative).
+[Open Zrzur](https://app.zrzur.com) and create an account. Questions about your data go to privacy@zrzur.com. To see everything Zrzur can do, read [Zrzur features at a glance](/blog/zrzur-features).

@@ -63,4 +63,4 @@ Zrzur — проект с открытым кодом под лицензией 
 
 ## Попробуйте
 
-[Откройте Zrzur](https://app.zrzur.com) и создайте аккаунт. Вопросы о ваших данных присылайте на privacy@zrzur.com. Чтобы узнать всё, что умеет Zrzur, прочитайте статью [Zrzur как альтернатива Discord](/ru/blog/discord-alternative).
+[Откройте Zrzur](https://app.zrzur.com) и создайте аккаунт. Вопросы о ваших данных присылайте на privacy@zrzur.com. Чтобы узнать всё, что умеет Zrzur, прочитайте статью [Возможности Zrzur коротко](/ru/blog/zrzur-features).

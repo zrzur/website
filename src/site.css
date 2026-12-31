@@ -3094,9 +3094,13 @@ html { scrollbar-width: none; }
 /* (headings: the root's scroll-padding-top keeps the header clear for #links) */
 .blog-post h3 { margin: 16px 0 0; font-size: 21px; }
 .blog-post ul, .blog-post ol { margin: 0; padding-inline-start: 24px; display: grid; gap: 8px; font-size: 18px; line-height: 1.8; }
+.blog-post ul { list-style: disc; }
+.blog-post ol { list-style: decimal; }
+.blog-post li::marker { color: var(--z-text-2); }
 .blog-post blockquote { margin: 8px 0; padding: 18px 24px; border-radius: 18px; background: var(--z-nav); font-size: 19px; line-height: 1.8; color: var(--z-title); }
 .blog-post pre { margin: 0; padding: 18px 22px; border-radius: 16px; background: var(--z-nav); overflow-x: auto; font-size: 14px; line-height: 1.6; }
 .blog-post code { font-family: var(--mono, ui-monospace, monospace); font-size: .92em; }
+.blog-post :not(pre) > code { overflow-wrap: anywhere; }
 .blog-post p a, .blog-post li a { color: var(--z-action-text); }
 .blog-cover, .blog-image { width: 100%; height: auto; border-radius: 20px; }
 .blog-tags { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-block-start: 24px; font-size: 14px; color: var(--z-text-2); }
@@ -5071,6 +5075,17 @@ html body .blog-contents a::before { content: counter(toc); min-width: 1.4em; fo
 html body .blog-post h2 { font-family: var(--display); scroll-margin-top: calc(var(--header) + 24px); }
 html body .blog-post pre { background: #0a0b11 !important; box-shadow: var(--tile-edge); border-radius: 16px !important; }
 html body .blog-post pre code { color: #e6e8f2; }
+/* a table in a post: scrolls sideways inside its own box; the first column stays in sight */
+.blog-table { overflow-x: auto; border-radius: 16px; background: var(--tile); box-shadow: var(--tile-edge); }
+.blog-table:focus-visible { outline: 2px solid var(--z-action-text); outline-offset: 2px; }
+.blog-table table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 15px; line-height: 1.55; color: var(--z-text); }
+.blog-table table:has(th:nth-child(5)) { min-width: 760px; }
+.blog-table :is(th, td) { padding: 12px 14px; text-align: start; vertical-align: top; }
+.blog-table thead th { font-size: 14px; color: var(--z-text-2); }
+.blog-table tbody :is(th, td) { border-block-start: 1px solid var(--z-border); }
+.blog-table tr > :first-child { position: sticky; inset-inline-start: 0; background: var(--tile); }
+.blog-table tbody th { color: var(--z-title); }
+@media (max-width: 600px) { .blog-table table { font-size: 14px; } .blog-table :is(th, td) { padding: 10px 12px; } }
 html body .blog-post .blog-tags span { background: var(--tile) !important; border: 0 !important; }
 /* how far you have read, drawn by the scroll itself (no script); browsers without it simply show nothing */
 @supports (animation-timeline: scroll()) {

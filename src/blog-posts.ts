@@ -19,6 +19,7 @@ const ALL: readonly string[] = [...POST_LANGUAGES, ...OPTIONAL_POST_LANGUAGES];
 export type Post = {
   slug: string;
   date: string;
+  updated?: string;
   cover?: string;
   minutes: { [L in PostLanguage]?: number } & Record<(typeof POST_LANGUAGES)[number], number>;
   text: { [L in PostLanguage]?: PostFile } & Record<(typeof POST_LANGUAGES)[number], PostFile>;
@@ -59,9 +60,10 @@ export function collectPosts(files: Record<string, string>): Post[] {
     const languages = Object.keys(text) as PostLanguage[];
     const dates = new Set(languages.map((lang) => text[lang]!.date));
     if (dates.size > 1) throw new Error(`content/blog/${slug}: every file must have the same date`);
+    if (new Set(languages.map((lang) => text[lang]!.updated)).size > 1) throw new Error(`content/blog/${slug}: every file must have the same "updated" date`);
     const cover = text.en.cover ?? text.ar.cover ?? text.de.cover;
     const minutes = Object.fromEntries(languages.map((lang) => [lang, readingMinutes(text[lang]!.words)])) as Post["minutes"];
-    posts.push({ slug, date: text.en.date, cover, minutes, text });
+    posts.push({ slug, date: text.en.date, updated: text.en.updated, cover, minutes, text });
   }
   return posts.sort((a, b) => (a.date === b.date ? a.slug.localeCompare(b.slug) : b.date.localeCompare(a.date)));
 }

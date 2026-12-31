@@ -2,6 +2,7 @@
 title: Une app de chat arabe dès le départ : Zrzur, de droite à gauche
 summary: Zrzur a été conçu pour l'arabe dès le premier jour : toute l'app de droite à gauche, plus de 6 000 textes en arabe standard moderne et un filtre d'insultes arabes.
 date: 2026-11-13
+updated: 2026-12-31
 cover: /blog/arabic-chat-app/cover-fr.jpg
 tags: app de discussion arabe, alternative arabe à Discord, de droite à gauche, communautés arabes, chat vocal
 ---
@@ -11,9 +12,9 @@ La plupart des apps de discussion ont d'abord été faites en anglais, et l'arab
 
 Quand tu choisis l'arabe, toute l'interface se retourne : la liste des serveurs, les salons, les messages, les paramètres, les fenêtres et les menus. Nous le testons sur ordinateur et en largeur de téléphone. Si tu trouves encore un écran qui reste de gauche à droite, dis-le-nous et nous le corrigerons.
 
-## De l'arabe standard moderne, pas une traduction automatique
+## En arabe standard moderne
 
-L'app compte plus de **six mille** textes, tous traduits en arabe standard moderne et vérifiés **ligne par ligne**. Nous écrivons «سيرفر» pour serveur, parce que c'est le mot que les gens utilisent, et nous écrivons les phrases comme une personne les écrit. Si une phrase n'est pas claire, dis-le-nous et nous la corrigerons.
+L'app compte plus de **six mille** textes, tous traduits en arabe standard moderne. Nous écrivons «سيرفر» pour serveur, parce que c'est le mot que les gens utilisent. Nous n'avons pas encore relu chaque ligne, une phrase peut donc sonner mal ici ou là : dis-le-nous et nous la corrigerons.
 
 ## Une police arabe claire
 
@@ -41,7 +42,7 @@ Zrzur fonctionne dans tout navigateur récent, sur ordinateur ou sur téléphone
 
 ## D'autres langues aussi
 
-Nous vérifions sept langues ligne par ligne : l'arabe, l'anglais, l'allemand, le français, l'espagnol, le russe et le chinois. Zrzur choisit tout seul la langue de ton appareil, et tu peux la changer à tout moment dans **Paramètres › Langue**. Notre site zrzur.com existe en sept langues, dont l'arabe.
+Zrzur est aussi traduit en anglais, allemand, français, espagnol, russe et chinois. Comme pour l'arabe, chaque ligne n'a pas encore été relue, et nous sommes contents quand tu nous en signales une. Zrzur choisit tout seul la langue de ton appareil, et tu peux la changer à tout moment dans **Paramètres › Langue**. Notre site zrzur.com existe dans les sept mêmes langues.
 
 ## Open source, hébergé dans l'UE
 

@@ -1,11 +1,12 @@
 ---
 title: Zrzur 从 A 到 Z：它是什么，以及全部功能详解
-summary: Zrzur 是什么、为什么存在，以及 Zrzur 26.5 的全部功能：从服务器、语音和锦标赛，到加密消息、机器人和自托管，每项都附有详细指南。
+summary: Zrzur 是什么、为什么存在，以及 Zrzur 27 的全部功能：从服务器、语音和锦标赛，到加密消息、机器人和自托管，每项都附有详细指南。
 date: 2026-12-12
+updated: 2026-12-31
 cover: /blog/everything-in-zrzur/cover-zh.jpg
 tags: Zrzur 功能, Zrzur 是什么, Zrzur 使用指南, Discord 替代品, 开源聊天软件
 ---
-Zrzur（زرزور，阿拉伯语意为“椋鸟”）是一款开源的群聊应用，朋友和社区可以在这里用文字、语音和共享屏幕交流。本页介绍 Zrzur 26.5 版的全部功能，每项几句话，并附上详细讲解它的指南链接。你可以从头读到尾，也可以直接跳到需要的部分。
+Zrzur（زرزور，阿拉伯语意为“椋鸟”）是一款开源的群聊应用，朋友和社区可以在这里用文字、语音和共享屏幕交流。本页介绍 Zrzur 27 版的全部功能，每项几句话，并附上详细讲解它的指南链接。你可以从头读到尾，也可以直接跳到需要的部分。
 
 ## Zrzur 是什么，为什么存在
 
@@ -14,10 +15,10 @@ Zrzur（زرزور，阿拉伯语意为“椋鸟”）是一款开源的群聊�
 我们按三条原则来做它：
 
 - **刻意保持熟悉。** 服务器在侧边，频道在旁边，对话在中间。用过 Discord 的人马上就能上手；原因我们在[为什么它看起来很熟悉](/zh/blog/why-it-looks-familiar)中解释过。
-- **阿拉伯语优先，共七种语言。** 每个界面在阿拉伯语下都从右向左显示，并逐行检查。
+- **阿拉伯语优先，共七种语言。** 每个界面在阿拉伯语下都从右向左显示。
 - **开放而独立。** 代码公开，没有广告，没有投资人，由志愿者开发。
 
-完整的故事见[为什么会有 Zrzur](/zh/blog/why-zrzur)，简短介绍见[Zrzur 是什么](/zh/blog/what-is-zrzur)。如果“服务器”“角色”这样的词对你来说很陌生，可以把[Zrzur 术语解释](/zh/blog/zrzur-words-explained)放在旁边对照阅读。
+完整的故事见[为什么会有 Zrzur](/zh/blog/why-zrzur)，简短介绍见[Zrzur 是什么](/zh/blog/what-is-zrzur)。如果“服务器”“角色”这样的词对你来说很陌生，可以把[Zrzur 术语解释](/zh/blog/zrzur-words-explained)放在旁边对照阅读。想快速查看有没有某项功能，请看[Zrzur 功能一览](/zh/blog/zrzur-features)。
 
 ## 开始使用
 
@@ -50,7 +51,7 @@ Zrzur（زرزور，阿拉伯语意为“椋鸟”）是一款开源的群聊�
 
 为了让声音清晰，有降噪和按键说话。**音效板**可以在通话中播放简短的音效，可以是你自己的，也可以来自一个有 115 个音效的音效库。**舞台**用于面向听众的讲话：少数人发言，听众可以申请发言。服务器还可以让成员一键开启属于自己的语音房间。
 
-如果你玩游戏，可以试试 **Zrzur Voice**：一个只做语音的小应用，包含你的语音房间、房间聊天和屏幕共享，只占约 15 MB 内存；[在 GitHub 下载](https://github.com/zrzur/voice/releases/latest)。完整指南见[语音聊天和屏幕共享](/zh/blog/voice-chat-screen-sharing)。
+如果你玩游戏，可以试试 **Zrzur Voice**：一个只做语音的小应用，包含你的语音房间、房间聊天和屏幕共享，只占约 15 MB 内存；[在 GitHub 下载](https://github.com/zrzur/voice/releases/latest)。完整指南见[语音聊天和屏幕共享](/zh/blog/voice-chat-screen-sharing)。从 27.0.2 起，桌面应用也有自己的语音窗口：一个小窗口，只有你的房间、通话和它的聊天。
 
 ## 活动和你的日历
 
@@ -93,7 +94,7 @@ Zrzur 的隐私功能简述：
 
 ## 所有设备
 
-Zrzur 可以在任何较新的浏览器中运行。Windows、macOS 和 Linux 的桌面应用下载体积很小，在 Windows 上还有游戏内覆盖层，显示谁在你的通话中。应用商店里暂时还没有手机应用：在手机浏览器中打开 Zrzur，把它添加到主屏幕，就能像应用一样打开。请到[下载页面](/zh/download)获取，并阅读[在所有设备上使用 Zrzur](/zh/blog/zrzur-on-every-device)。
+Zrzur 可以在任何较新的浏览器中运行。Windows、macOS 和 Linux 的桌面应用是用 Rust 编写的原生程序，不内置浏览器，在 Windows 上还有游戏内覆盖层，显示谁在你的通话中。应用商店里暂时还没有手机应用：在手机浏览器中打开 Zrzur，把它添加到主屏幕，就能像应用一样打开。请到[下载页面](/zh/download)获取，并阅读[在所有设备上使用 Zrzur](/zh/blog/zrzur-on-every-device)。
 
 ## 七种语言，阿拉伯语优先
 
@@ -115,7 +116,7 @@ Zrzur 以 AGPL-3.0 许可证开源，代码在 [GitHub](https://github.com/zrzur
 
 ## 新功能，以及从哪里开始
 
-最新版本的介绍见 [Zrzur 26.5](/zh/blog/zrzur-26-5)，[功能页面](/zh/features)则让你一眼看到全部功能。
+最新版本的介绍见 [Zrzur 27](/zh/blog/zrzur-27)，[功能页面](/zh/features)则让你一眼看到全部功能。
 
 1. [打开 Zrzur](https://app.zrzur.com)，或[下载应用](/zh/download)。
 2. 创建账号并选择语言。

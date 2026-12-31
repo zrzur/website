@@ -24,7 +24,9 @@ Key facts:
 
 ## Blog
 
-- [The best Discord alternatives compared: Zrzur, Fluxer, Stoat, Element and more](https://zrzur.com/blog/best-discord-alternatives)
+- [Voice chat for weak computers: what Zrzur really needs](https://zrzur.com/blog/voice-chat-weak-computers)
+- [Move a gaming community from Discord, step by step](https://zrzur.com/blog/move-gaming-community)
+- [The best Discord alternatives, compared](https://zrzur.com/blog/best-discord-alternatives)
 - [Zrzur 27: a new desktop app, fast and light](https://zrzur.com/blog/zrzur-27)
 - [Servers, channels, roles: the words of Zrzur explained](https://zrzur.com/blog/zrzur-words-explained)
 - [Privacy and security in Zrzur: an encrypted chat app, explained](https://zrzur.com/blog/zrzur-privacy-security)
@@ -55,7 +57,7 @@ Key facts:
 - [Keep your server safe: AutoMod, slow mode and pauses](https://zrzur.com/blog/moderate-your-server)
 - [Looking for a Discord alternative? Here is what Zrzur does](https://zrzur.com/blog/discord-alternative)
 - [An Arabic chat app from the ground up: Zrzur, right to left](https://zrzur.com/blog/arabic-chat-app)
-- [Zrzur: why we built it, and everything it can do](https://zrzur.com/blog/zrzur-features)
+- [Zrzur features at a glance](https://zrzur.com/blog/zrzur-features)
 - [Why we are building Zrzur](https://zrzur.com/blog/why-zrzur)
 
 ## Support

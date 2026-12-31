@@ -42,7 +42,7 @@ La première raison, en une phrase : les gens connaissent déjà cette dispositi
 - Zrzur est open source. Le code est public sur [GitHub](https://github.com/zrzur), donc chacun peut le lire et le vérifier.
 - Il est construit par des bénévoles, sans publicité et sans investisseurs. Nous ne montrons aucune publicité et ne vendons aucune donnée sur vous.
 - Les messages privés et les discussions de groupe peuvent être chiffrés de bout en bout, pour que seules les personnes qui y participent puissent les lire.
-- Si vous préférez ne pas dépendre de nous du tout, vous pouvez [héberger Zrzur vous-même](/selfhost) sur une machine à vous.
+- Si vous préférez ne pas dépendre de nous du tout, vous pouvez [héberger Zrzur vous-même](/fr/selfhost) sur une machine à vous.
 
 ## Alors, qu'est-ce que Zrzur ?
 
@@ -136,4 +136,4 @@ Si vous voulez découvrir le projet, entrez et essayez-le vous-même :
 
 [Ouvrir Zrzur](https://app.zrzur.com/)
 
-[Télécharger l'application de bureau](/download)
+[Télécharger l'application de bureau](/fr/download)

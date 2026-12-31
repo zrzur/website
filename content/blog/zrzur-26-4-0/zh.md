@@ -5,7 +5,7 @@ date: 2026-12-09
 cover: /blog/zrzur-26-4-0/cover-zh.jpg
 tags: Zrzur 26.4.0, 更新, 新功能, 锦标赛, Discord 替代品
 ---
-Zrzur 26.4.0 发布了：可以在 [app.zrzur.com](https://app.zrzur.com/) 使用，可以从[下载页面](/download)获取桌面应用，也可以在手机浏览器中使用。这是迄今为止最大的一次发布。服务器现在可以举办锦标赛，玩家可以组建队伍，社区可以接收申请，整个应用的外观也更沉稳、更清晰。下面是所有改动，以及每一部分如何运作。
+Zrzur 26.4.0 发布了：可以在 [app.zrzur.com](https://app.zrzur.com/) 使用，可以从[下载页面](/zh/download)获取桌面应用，也可以在手机浏览器中使用。这是迄今为止最大的一次发布。服务器现在可以举办锦标赛，玩家可以组建队伍，社区可以接收申请，整个应用的外观也更沉稳、更清晰。下面是所有改动，以及每一部分如何运作。
 
 ## 锦标赛
 
@@ -86,7 +86,7 @@ Zrzur 支持 **英语、阿拉伯语、德语、法语、西班牙语、俄语�
 
 - **游戏叠加层（Windows）：**在游戏画面的一角显示谁在你的通话中、谁在说话，鼠标点击会直接穿透它。在你于 **设置 → 桌面** 中开启之前，它是关闭的。
 - 在 Windows 上，共享屏幕或视频的全屏模式现在会铺满整个屏幕。
-- Windows（`.exe` 和 `.msi`）、macOS（Apple silicon 和 Intel）以及 Linux（`.deb`、`.rpm` 和 AppImage）的安装程序都可以在[下载页面](/download)和 [GitHub 发布页](https://github.com/zrzur/desktop/releases/tag/v26.4.0)获取，每个都附有 SHA-256 校验和。
+- Windows（`.exe` 和 `.msi`）、macOS（Apple silicon 和 Intel）以及 Linux（`.deb`、`.rpm` 和 AppImage）的安装程序都可以在[下载页面](/zh/download)和 [GitHub 发布页](https://github.com/zrzur/desktop/releases/tag/v26.4.0)获取，每个都附有 SHA-256 校验和。
 
 ## 我们修复的问题
 

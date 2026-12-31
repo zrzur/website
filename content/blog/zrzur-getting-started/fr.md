@@ -57,7 +57,7 @@ Pendant l'appel, appuie sur **Partager l'écran** et choisis une fenêtre, un on
 3. Crée des **rôles** dans les paramètres du serveur, par exemple Modérateurs. Donne à chacun une couleur, et décide ce qu'il peut faire : qui lit, qui écrit, qui gère. Tu peux le régler pour tout le serveur ou salon par salon.
 4. Crée un **lien d'invitation** depuis le menu du serveur et envoie-le à tes amis.
 
-Commence petit : cinq bons salons valent mieux que trente salons vides. Quand ta communauté grandit, notre guide pour [installer un serveur communautaire](/fr/blog/set-up-community-server) parle des questions d'accueil, des règles, des événements et de Découvrir. Tu viens de Discord ? Lis [comment amener ta communauté](/fr/blog/discord-alternative).
+Commence petit : cinq bons salons valent mieux que trente salons vides. Quand ta communauté grandit, notre guide pour [installer un serveur communautaire](/fr/blog/set-up-community-server) parle des questions d'accueil, des règles, des événements et de Découvrir. Tu viens de Discord ? Lis [comment amener ta communauté](/fr/blog/move-from-discord).
 
 ## La suite
 

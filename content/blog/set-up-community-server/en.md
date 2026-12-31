@@ -70,4 +70,4 @@ Create an **invite link** from the server menu. It looks like `zrzur.cc/your-cod
 
 ## Next step
 
-If you are bringing an existing community from Discord, read [our guide for moving over](/blog/discord-alternative).
+If you are bringing an existing community from Discord, read [our guide for moving over](/blog/move-from-discord).

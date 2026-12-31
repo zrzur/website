@@ -39,4 +39,4 @@ Sous Windows, l'installateur trouve l'ancienne application Zrzur, la retire et r
 
 ## Comment l'obtenir
 
-Télécharge la nouvelle application sur la [page de téléchargement](/download), ou ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur avec le même compte. Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/legal/contact). Chaque signalement aide.
+Télécharge la nouvelle application sur la [page de téléchargement](/fr/download), ou ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur avec le même compte. Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/fr/legal/contact). Chaque signalement aide.

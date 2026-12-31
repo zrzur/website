@@ -1,11 +1,12 @@
 ---
 title: "Zrzur de A à Z : ce que c'est et toutes ses fonctionnalités"
-summary: Ce qu'est Zrzur, pourquoi il existe, et toutes les fonctionnalités de Zrzur 26.5, des serveurs, de la voix et des tournois aux messages chiffrés, aux bots et à l'auto-hébergement.
+summary: Ce qu'est Zrzur, pourquoi il existe, et toutes les fonctionnalités de Zrzur 27, des serveurs, de la voix et des tournois aux messages chiffrés, aux bots et à l'auto-hébergement.
 date: 2026-12-12
+updated: 2026-12-31
 cover: /blog/everything-in-zrzur/cover-fr.jpg
 tags: fonctionnalités Zrzur, c'est quoi Zrzur, guide Zrzur, alternative à Discord, application de chat open source
 ---
-Zrzur (زرزور, « étourneau » en arabe) est une application de chat de groupe open source où des amis et des communautés discutent par écrit, à la voix et sur un écran partagé. Cette page explique toutes les fonctionnalités de Zrzur dans sa version 26.5, en quelques phrases chacune, avec un lien vers le guide qui la détaille. Lis-la de haut en bas, ou va directement à la partie qui t'intéresse.
+Zrzur (زرزور, « étourneau » en arabe) est une application de chat de groupe open source où des amis et des communautés discutent par écrit, à la voix et sur un écran partagé. Cette page explique toutes les fonctionnalités de Zrzur dans sa version 27, en quelques phrases chacune, avec un lien vers le guide qui la détaille. Lis-la de haut en bas, ou va directement à la partie qui t'intéresse.
 
 ## Ce qu'est Zrzur, et pourquoi il existe
 
@@ -14,10 +15,10 @@ Un étourneau ne vit jamais seul : il vole en immenses nuées et parle aux autr
 Trois principes guident notre travail :
 
 - **Familier exprès.** Les serveurs sur le côté, les salons à côté, la conversation au milieu. Si tu connais Discord, tu t'y retrouves tout de suite ; on explique pourquoi dans [pourquoi il a l'air familier](/fr/blog/why-it-looks-familiar).
-- **L'arabe d'abord, parmi sept langues.** Chaque écran se lit de droite à gauche en arabe, vérifié ligne par ligne.
+- **L'arabe d'abord, parmi sept langues.** Chaque écran se lit de droite à gauche en arabe.
 - **Ouvert et indépendant.** Le code est public, il n'y a ni publicité ni investisseurs, et ce sont des bénévoles qui le construisent.
 
-L'histoire complète est dans [pourquoi Zrzur existe](/fr/blog/why-zrzur), et une courte présentation dans [c'est quoi Zrzur](/fr/blog/what-is-zrzur). Si un mot comme « serveur » ou « rôle » est nouveau pour toi, garde [le vocabulaire de Zrzur expliqué](/fr/blog/zrzur-words-explained) ouvert à côté de cette page.
+L'histoire complète est dans [pourquoi Zrzur existe](/fr/blog/why-zrzur), et une courte présentation dans [c'est quoi Zrzur](/fr/blog/what-is-zrzur). Si un mot comme « serveur » ou « rôle » est nouveau pour toi, garde [le vocabulaire de Zrzur expliqué](/fr/blog/zrzur-words-explained) ouvert à côté de cette page. Pour vérifier vite si une fonctionnalité existe, regarde [les fonctionnalités de Zrzur en un coup d'œil](/fr/blog/zrzur-features).
 
 ## Pour commencer
 
@@ -50,7 +51,7 @@ Les **messages privés** fonctionnent avec une personne ou un petit groupe, hors
 
 Pour une voix claire, il y a la suppression du bruit et le push-to-talk. La **soundboard** joue de courts sons dans l'appel, les tiens ou ceux d'une bibliothèque de 115. Une **scène** sert aux prises de parole devant un public : quelques personnes parlent, et les auditeurs demandent la parole. Un serveur peut aussi laisser ses membres ouvrir leur propre salon vocal en un clic.
 
-Si tu joues, **Zrzur Voice** est une petite application uniquement vocale, avec tes salons vocaux, le chat du salon et le partage d'écran, dans environ 15 Mo de mémoire ; [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest). Le guide complet : [chat vocal et partage d'écran](/fr/blog/voice-chat-screen-sharing).
+Si tu joues, **Zrzur Voice** est une petite application uniquement vocale, avec tes salons vocaux, le chat du salon et le partage d'écran, dans environ 15 Mo de mémoire ; [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest). Le guide complet : [chat vocal et partage d'écran](/fr/blog/voice-chat-screen-sharing). Depuis la version 27.0.2, l'application de bureau a aussi sa fenêtre vocale : une petite fenêtre avec seulement tes salons, l'appel et son chat.
 
 ## Événements et ton calendrier
 
@@ -93,7 +94,7 @@ Choisis l'un des huit thèmes sombres ou un thème clair, une couleur d'accent, 
 
 ## Sur tous tes appareils
 
-Zrzur fonctionne dans tout navigateur récent. L'application de bureau pour Windows, macOS et Linux est un petit téléchargement, et sous Windows un overlay de jeu montre qui est dans ton appel. Il n'y a pas encore d'application mobile dans les stores : tu ouvres Zrzur dans le navigateur de ton téléphone et tu l'ajoutes à l'écran d'accueil, où il s'ouvre comme une application. Récupère-le sur la [page de téléchargement](/fr/download) et lis [Zrzur sur tous tes appareils](/fr/blog/zrzur-on-every-device).
+Zrzur fonctionne dans tout navigateur récent. L'application de bureau pour Windows, macOS et Linux est une application native écrite en Rust, sans navigateur à l'intérieur, et sous Windows un overlay de jeu montre qui est dans ton appel. Il n'y a pas encore d'application mobile dans les stores : tu ouvres Zrzur dans le navigateur de ton téléphone et tu l'ajoutes à l'écran d'accueil, où il s'ouvre comme une application. Récupère-le sur la [page de téléchargement](/fr/download) et lis [Zrzur sur tous tes appareils](/fr/blog/zrzur-on-every-device).
 
 ## Sept langues, l'arabe d'abord
 
@@ -115,7 +116,7 @@ Tu peux aider en traduisant, en signalant des bugs, en créant des bots ou en pa
 
 ## Les nouveautés, et par où commencer
 
-La dernière version est présentée dans [Zrzur 26.5](/fr/blog/zrzur-26-5), et la [page des fonctionnalités](/fr/features) montre tout d'un coup d'œil.
+La dernière version est présentée dans [Zrzur 27](/fr/blog/zrzur-27), et la [page des fonctionnalités](/fr/features) montre tout d'un coup d'œil.
 
 1. [Ouvre Zrzur](https://app.zrzur.com), ou [télécharge l'application](/fr/download).
 2. Crée ton compte et choisis ta langue.

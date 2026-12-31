@@ -2,6 +2,7 @@
 title: Pourquoi nous construisons Zrzur
 summary: Nous aimions un projet de discussion open source, mais pas son design, et il lui manquait beaucoup. Alors nous construisons une alternative à Discord.
 date: 2026-11-08
+updated: 2026-12-31
 cover: /blog/why-zrzur/cover-fr.jpg
 tags: open source, design, alternative à Discord
 ---
@@ -15,7 +16,7 @@ Nous avons donc décidé de le reprendre et de construire notre propre produit d
 
 ## Ce que cela veut dire aujourd'hui
 
-Chaque serveur peut avoir une page d'accueil avec son icône, sa bannière et sa description. Les salons vocaux sont des pièces ouvertes : tu entres en un clic et tu partages ton écran dans l'appel. Les rôles et les permissions décident qui lit, qui écrit et qui modère, et les nouveaux venus choisissent leurs centres d'intérêt dès leur première visite. Les événements aident un serveur à organiser des soirées jeux et des rencontres, et les serveurs publics se trouvent par thème. L'app existe dans de nombreuses langues, et l'arabe, l'anglais et l'allemand sont vérifiés ligne par ligne.
+Le design est nouveau, l'arabe se lit de droite à gauche sur chaque écran et, depuis la version 27, l'application de bureau est un programme natif écrit en Rust. Les tournois, les équipes, les tickets et les candidatures font partie de Zrzur : une communauté n'a pas besoin d'un bot pour chacun. Ce qu'il sait faire aujourd'hui est dans [les fonctionnalités de Zrzur en un coup d'œil](/fr/blog/zrzur-features), et [Zrzur de A à Z](/fr/blog/everything-in-zrzur) explique chaque partie.
 
 ## Ce que nous gardons
 

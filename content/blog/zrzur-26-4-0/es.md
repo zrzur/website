@@ -5,7 +5,7 @@ date: 2026-12-09
 cover: /blog/zrzur-26-4-0/cover-es.jpg
 tags: Zrzur 26.4.0, novedades, nuevas funciones, torneos, alternativa a Discord
 ---
-Zrzur 26.4.0 ya está aquí: en [app.zrzur.com](https://app.zrzur.com/), en la app de escritorio desde la [página de descarga](/download) y en el móvil desde el navegador. Es la versión más grande hasta ahora. Los servidores ya pueden organizar torneos, los jugadores pueden formar equipos, las comunidades pueden recibir solicitudes y toda la app tiene un aspecto más tranquilo y claro. Aquí tienes todo lo que ha cambiado y cómo funciona cada parte.
+Zrzur 26.4.0 ya está aquí: en [app.zrzur.com](https://app.zrzur.com/), en la app de escritorio desde la [página de descarga](/es/download) y en el móvil desde el navegador. Es la versión más grande hasta ahora. Los servidores ya pueden organizar torneos, los jugadores pueden formar equipos, las comunidades pueden recibir solicitudes y toda la app tiene un aspecto más tranquilo y claro. Aquí tienes todo lo que ha cambiado y cómo funciona cada parte.
 
 ## Torneos
 
@@ -86,7 +86,7 @@ La app de escritorio se ha reconstruido sobre **Tauri**, con un núcleo en Rust.
 
 - **Superposición en juegos (Windows):** quién está en tu llamada y quién habla, en una esquina sobre tu juego, y los clics la atraviesan directamente. Está desactivada hasta que la actives en **Ajustes → Escritorio**.
 - La pantalla completa en una pantalla compartida o en un vídeo ahora ocupa toda la pantalla en Windows.
-- Los instaladores para Windows (`.exe` y `.msi`), macOS (Apple silicon e Intel) y Linux (`.deb`, `.rpm` y AppImage) están en la [página de descarga](/download) y en la [versión de GitHub](https://github.com/zrzur/desktop/releases/tag/v26.4.0), cada uno con su suma de comprobación SHA-256.
+- Los instaladores para Windows (`.exe` y `.msi`), macOS (Apple silicon e Intel) y Linux (`.deb`, `.rpm` y AppImage) están en la [página de descarga](/es/download) y en la [versión de GitHub](https://github.com/zrzur/desktop/releases/tag/v26.4.0), cada uno con su suma de comprobación SHA-256.
 
 ## Problemas que hemos corregido
 

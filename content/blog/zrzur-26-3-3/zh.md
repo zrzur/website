@@ -5,7 +5,7 @@ date: 2026-11-29
 cover: /blog/zrzur-26-3-3/cover-zh.jpg
 tags: Zrzur 26.3.3, 更新, 新功能, Discord 替代品
 ---
-Zrzur 26.3.3 已向所有人推出：可以在 [app.zrzur.com](https://app.zrzur.com/) 使用，也可以从[下载页面](/download)获取桌面应用。这个版本让 Zrzur 更快、更流畅、更清晰，并修复了你们告诉我们的数十个问题。下面先介绍所有变化，再列出我们修复的所有问题。
+Zrzur 26.3.3 已向所有人推出：可以在 [app.zrzur.com](https://app.zrzur.com/) 使用，也可以从[下载页面](/zh/download)获取桌面应用。这个版本让 Zrzur 更快、更流畅、更清晰，并修复了你们告诉我们的数十个问题。下面先介绍所有变化，再列出我们修复的所有问题。
 
 ## 个人资料
 
@@ -59,7 +59,7 @@ Zrzur 26.3.3 已向所有人推出：可以在 [app.zrzur.com](https://app.zrzur
 
 - Windows 上有 Zrzur 自己的通知，所有系统上都有未读计数。点击通知会把窗口带回来。
 - **新的安装包：**带 Zrzur 品牌的 macOS 磁盘映像、适用于 Fedora 的 `.rpm`，以及适用于 Linux 的 Flatpak 和 AppImage。
-- 从[下载页面](/download)获取；新的安装包在 [GitHub 发布页面](https://github.com/zrzur/desktop/releases/tag/v26.3.3)上。
+- 从[下载页面](/zh/download)获取；新的安装包在 [GitHub 发布页面](https://github.com/zrzur/desktop/releases/tag/v26.3.3)上。
 
 ## 更快、更轻
 

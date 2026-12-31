@@ -43,12 +43,12 @@ Nachrichten in Serverkanälen sind nicht Ende-zu-Ende verschlüsselt: Die Modera
 
 ## Neue Seiten auf dieser Website
 
-- [Betreibe dein eigenes Zrzur](/selfhost): was du brauchst, die fünf Befehle zum Start und wie dein Server im Vergleich zu zrzur.com dasteht.
-- [Bots bauen](/developers): ein funktionierender Bot in fünfzehn Zeilen mit @zrzur/sdk, Slash-Befehle, Buttons und Formulare.
-- [Zrzur unterstützen](/support): warum wir weder Werbung noch Investoren nehmen und wie du helfen kannst, mit oder ohne Geld.
+- [Betreibe dein eigenes Zrzur](/de/selfhost): was du brauchst, die fünf Befehle zum Start und wie dein Server im Vergleich zu zrzur.com dasteht.
+- [Bots bauen](/de/developers): ein funktionierender Bot in fünfzehn Zeilen mit @zrzur/sdk, Slash-Befehle, Buttons und Formulare.
+- [Zrzur unterstützen](/de/support): warum wir weder Werbung noch Investoren nehmen und wie du helfen kannst, mit oder ohne Geld.
 
 Und wenn du spielst, probier **Zrzur Voice**, unsere kleine App nur für Sprache, die etwa 15 MB Arbeitsspeicher braucht: [auf GitHub herunterladen](https://github.com/zrzur/voice/releases/latest).
 
 ## So bekommst du es
 
-Öffne [app.zrzur.com](https://app.zrzur.com) im Browser oder hol dir die Desktop-App von der [Download-Seite](/download). Zrzur wird von Freiwilligen gebaut: Wenn etwas nicht funktioniert, wie es soll, [sag es uns](/legal/contact). Jede Meldung hilft.
+Öffne [app.zrzur.com](https://app.zrzur.com) im Browser oder hol dir die Desktop-App von der [Download-Seite](/de/download). Zrzur wird von Freiwilligen gebaut: Wenn etwas nicht funktioniert, wie es soll, [sag es uns](/de/legal/contact). Jede Meldung hilft.

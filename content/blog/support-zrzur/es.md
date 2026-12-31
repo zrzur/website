@@ -39,7 +39,7 @@ Si Zrzur te resulta útil a ti o a tu comunidad, puedes apoyarlo en [Ko-fi](http
 
 - **Es voluntario.** Una donación no desbloquea ninguna función en Zrzur y no está vinculada a tu cuenta de Zrzur.
 - **Se destina a mantener Zrzur**: los servidores, el servidor de voz, el almacenamiento, los dominios, el correo, la seguridad y las copias de seguridad.
-- **Ko-fi gestiona el pago.** Nunca vemos los datos de tu tarjeta ni de tu cuenta. Lo que Ko-fi comparte con nosotros, y cómo lo usamos, está en nuestra [política de privacidad](/legal/privacy).
+- **Ko-fi gestiona el pago.** Nunca vemos los datos de tu tarjeta ni de tu cuenta. Lo que Ko-fi comparte con nosotros, y cómo lo usamos, está en nuestra [política de privacidad](/es/legal/privacy).
 - Zrzur es un proyecto personal, no una organización benéfica registrada, así que el apoyo no es deducible de impuestos.
 
 ## Ayudar sin dinero
@@ -55,4 +55,4 @@ El dinero es solo una forma de ayudar. La mayor parte de lo que Zrzur necesita n
 
 ## Gracias
 
-Cada servidor que se abre, cada amigo que se une y cada café en Ko-fi mantiene Zrzur en marcha. Gracias por formar parte de ello. Si todavía no lo has probado, [abre Zrzur](https://app.zrzur.com), o lee primero [lo que Zrzur puede hacer](/blog/discord-alternative).
+Cada servidor que se abre, cada amigo que se une y cada café en Ko-fi mantiene Zrzur en marcha. Gracias por formar parte de ello. Si todavía no lo has probado, [abre Zrzur](https://app.zrzur.com), o lee primero [lo que Zrzur puede hacer](/es/blog/zrzur-features).

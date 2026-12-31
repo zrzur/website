@@ -43,12 +43,12 @@ Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les m
 
 ## Nouvelles pages sur ce site
 
-- [Fais tourner ton propre Zrzur](/selfhost) : ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
-- [Créer des bots](/developers) : un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
-- [Soutenir Zrzur](/support) : pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
+- [Fais tourner ton propre Zrzur](/fr/selfhost) : ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
+- [Créer des bots](/fr/developers) : un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
+- [Soutenir Zrzur](/fr/support) : pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
 
 Et si tu joues, essaie **Zrzur Voice**, notre petite application rien que pour la voix, qui utilise environ 15 Mo de mémoire : [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest).
 
 ## L'obtenir
 
-Ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur, ou prends l'application de bureau sur la [page de téléchargement](/download). Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/legal/contact). Chaque signalement aide.
+Ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur, ou prends l'application de bureau sur la [page de téléchargement](/fr/download). Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/fr/legal/contact). Chaque signalement aide.

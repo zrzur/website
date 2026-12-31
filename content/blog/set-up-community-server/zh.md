@@ -70,4 +70,4 @@ tags: 社区服务器, 如何搭建服务器, 服务器设置, 新成员引导, 
 
 ## 下一步
 
-如果你要把现有的社区从 Discord 搬过来，请阅读[我们的迁移指南](/zh/blog/discord-alternative)。
+如果你要把现有的社区从 Discord 搬过来，请阅读[我们的迁移指南](/zh/blog/move-from-discord)。
