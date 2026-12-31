@@ -9,11 +9,15 @@ import type { Labels } from "./locales/en";
 export type { Labels };
 export type Label = keyof Labels;
 export type FeatureId = "channels" | "voice" | "sharing" | "roles" | "interests" | "discover" | "appearance" | "open";
+export type Faq = { question: string; answer: string; more?: { path: string; label: Label } };
+export type FaqPage = "features" | "download" | "selfhost";
 export type Pack = {
   labels: Labels;
   features: Record<FeatureId, { title: string; body: string }>;
   /** `more`: an optional link under the answer, to a page of this site */
-  faqs: { question: string; answer: string; more?: { path: string; label: Label } }[];
+  faqs: Faq[];
+  /** the questions people ask about one page, answered in two or three sentences */
+  pageFaqs: Record<FaqPage, Faq[]>;
 };
 
 /** One dynamic import per language: Vite splits each into its own chunk */

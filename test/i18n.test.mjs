@@ -34,6 +34,15 @@ test("every listed language has every text (no half-translated language)", () =>
     for (const feature of features)
       for (const field of ["title", "body"]) assert(pack.features[feature.id]?.[field]?.trim(), `feature ${feature.id}.${field}.${code}`);
     assert.equal(pack.faqs.length, packs.en.faqs.length, `faqs ${code}`);
+    assert.deepEqual(Object.keys(pack.pageFaqs), Object.keys(packs.en.pageFaqs), `pageFaqs ${code}`);
+    for (const [page, asked] of Object.entries(pack.pageFaqs)) {
+      assert.equal(asked.length, packs.en.pageFaqs[page].length, `${page} ${code}`);
+      for (const faq of asked) {
+        assert.match(faq.question, /[?？؟]$/, `${page} ${code}: ${faq.question}`);
+        // an answer stands alone and is short enough to be quoted whole
+        assert(faq.answer.length > 40 && faq.answer.length < 420, `${page} ${code}: ${faq.answer.length}`);
+      }
+    }
     for (const faq of pack.faqs) {
       assert(faq.question.trim(), `faq question ${code}`);
       assert(faq.answer.trim(), `faq answer ${code}`);

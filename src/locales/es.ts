@@ -826,5 +826,49 @@ const pack: Pack = {
       more: { path: "/project#volunteers", label: "volunteerMore" },
     },
   ],
+  pageFaqs: {
+    features: [
+      {
+        question: "¿Qué puedo hacer en un servidor de Zrzur?",
+        answer: "Un servidor de Zrzur tiene canales de texto, de voz y de foro, roles y permisos, pantalla compartida, eventos, torneos con cuadro en directo, equipos y solicitudes. Tus amigos usan la misma app para mensajes directos y llamadas.",
+      },
+      {
+        question: "¿Zrzur está en árabe?",
+        answer: "Sí. En árabe, Zrzur está dispuesto de derecha a izquierda, no solo traducido. La app está en siete idiomas: español, inglés, árabe, alemán, francés, ruso y chino simplificado.",
+      },
+      {
+        question: "¿Los mensajes de Zrzur están cifrados?",
+        answer: "Los mensajes directos y los grupos pueden cifrarse de extremo a extremo: entonces solo los leen las personas del chat. Los canales de servidor no están cifrados de extremo a extremo, para que los moderadores puedan hacer su trabajo.",
+      },
+    ],
+    download: [
+      {
+        question: "¿En qué dispositivos funciona Zrzur?",
+        answer: "Zrzur tiene una app de escritorio para Windows, macOS y Linux, y funciona en app.zrzur.com en cualquier navegador actual, en el ordenador y en el móvil. Todavía no hay app en las tiendas; puedes añadir Zrzur a la pantalla de inicio.",
+      },
+      {
+        question: "¿Necesito la app de escritorio para las llamadas de voz?",
+        answer: "No. La voz, la cámara y la pantalla compartida también funcionan en el navegador del ordenador. La app de escritorio se abre en su propia ventana y queda a mano mientras juegas o trabajas.",
+      },
+      {
+        question: "¿Cómo compruebo que la descarga es auténtica?",
+        answer: "Toma el archivo de esta página o de la página de versiones de Zrzur en GitHub. Cada versión incluye una lista de sumas SHA-256: si la de tu archivo coincide, es el archivo que publicamos.",
+      },
+    ],
+    selfhost: [
+      {
+        question: "¿Qué necesito para alojar mi propio servidor de Zrzur?",
+        answer: "Un servidor Linux con Docker y Docker Compose, al menos 2 núcleos de CPU, 4 GB de memoria y 20 GB de disco, y un nombre de dominio. Hace falta una cuenta de Cloudflare para el captcha del registro.",
+      },
+      {
+        question: "¿Funcionan la voz y la pantalla compartida en mi propio servidor?",
+        answer: "Sí. La voz, la cámara y la pantalla compartida forman parte del mismo conjunto de Docker Compose. Abre el puerto 7881 TCP y los puertos 50000 a 50100 UDP para que lleguen las llamadas.",
+      },
+      {
+        question: "¿Quién puede ver los datos de mi propio servidor de Zrzur?",
+        answer: "Los datos están en tu máquina y tú te encargas de ellos: las cuentas, los mensajes y los archivos no se guardan en zrzur.com. Las actualizaciones, las copias de seguridad y la moderación también son cosa tuya.",
+      },
+    ],
+  },
 };
 export default pack;

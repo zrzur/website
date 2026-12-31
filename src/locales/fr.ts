@@ -826,5 +826,49 @@ const pack: Pack = {
       more: { path: "/project#volunteers", label: "volunteerMore" },
     },
   ],
+  pageFaqs: {
+    features: [
+      {
+        question: "Que peut-on faire sur un serveur Zrzur ?",
+        answer: "Un serveur Zrzur a des salons textuels, vocaux et de forum, des rôles et des permissions, le partage d'écran, des événements, des tournois avec tableau en direct, des équipes et des candidatures. Tes amis utilisent la même application pour les messages privés et les appels.",
+      },
+      {
+        question: "Zrzur existe-t-il en arabe ?",
+        answer: "Oui. En arabe, Zrzur est disposé de droite à gauche, et pas seulement traduit. L'application existe en sept langues : français, anglais, arabe, allemand, espagnol, russe et chinois simplifié.",
+      },
+      {
+        question: "Les messages sur Zrzur sont-ils chiffrés ?",
+        answer: "Les messages privés et les groupes peuvent être chiffrés de bout en bout : seules les personnes de la conversation peuvent alors les lire. Les salons de serveur ne sont pas chiffrés de bout en bout, pour que les modérateurs puissent faire leur travail.",
+      },
+    ],
+    download: [
+      {
+        question: "Sur quels appareils fonctionne Zrzur ?",
+        answer: "Zrzur a une application de bureau pour Windows, macOS et Linux, et fonctionne sur app.zrzur.com dans tout navigateur récent, sur ordinateur et sur téléphone. Il n'y a pas encore d'application dans les stores ; tu peux ajouter Zrzur à ton écran d'accueil.",
+      },
+      {
+        question: "Ai-je besoin de l'application de bureau pour les appels vocaux ?",
+        answer: "Non. La voix, la caméra et le partage d'écran fonctionnent aussi dans le navigateur d'un ordinateur. L'application de bureau s'ouvre dans sa propre fenêtre et reste à portée de main pendant que tu joues ou travailles.",
+      },
+      {
+        question: "Comment vérifier que le fichier téléchargé est authentique ?",
+        answer: "Prends le fichier sur cette page ou sur la page des versions de Zrzur sur GitHub. Chaque version est accompagnée d'une liste de sommes SHA-256 : si celle de ton fichier est identique, c'est bien le fichier que nous avons publié.",
+      },
+    ],
+    selfhost: [
+      {
+        question: "Que faut-il pour héberger son propre serveur Zrzur ?",
+        answer: "Un serveur Linux avec Docker et Docker Compose, au moins 2 cœurs de processeur, 4 Go de mémoire et 20 Go de disque, et un nom de domaine. Un compte Cloudflare est nécessaire pour le captcha d'inscription.",
+      },
+      {
+        question: "La voix et le partage d'écran fonctionnent-ils sur mon propre serveur ?",
+        answer: "Oui. La voix, la caméra et le partage d'écran font partie du même ensemble Docker Compose. Ouvre le port 7881 TCP et les ports 50000 à 50100 UDP pour que les appels passent.",
+      },
+      {
+        question: "Qui peut voir les données de mon propre serveur Zrzur ?",
+        answer: "Les données sont sur ta machine et c'est toi qui t'en occupes : comptes, messages et fichiers ne sont pas stockés sur zrzur.com. Les mises à jour, les sauvegardes et la modération te reviennent aussi.",
+      },
+    ],
+  },
 };
 export default pack;

@@ -826,5 +826,49 @@ const pack: Pack = {
       more: { path: "/project#volunteers", label: "volunteerMore" },
     },
   ],
+  pageFaqs: {
+    features: [
+      {
+        question: "Was kann ich auf einem Zrzur-Server machen?",
+        answer: "Ein Zrzur-Server hat Text-, Forum- und Sprachkanäle, Rollen und Berechtigungen, Bildschirmübertragung, Events, Turniere mit Live-Turnierbaum, Teams und Bewerbungen. Freunde nutzen dieselbe App für Direktnachrichten und Anrufe.",
+      },
+      {
+        question: "Gibt es Zrzur auf Arabisch?",
+        answer: "Ja. Auf Arabisch ist Zrzur von rechts nach links aufgebaut, nicht nur übersetzt. Die App gibt es in sieben Sprachen: Deutsch, Englisch, Arabisch, Französisch, Spanisch, Russisch und vereinfachtes Chinesisch.",
+      },
+      {
+        question: "Sind Nachrichten auf Zrzur verschlüsselt?",
+        answer: "Direktnachrichten und Gruppenchats können Ende-zu-Ende-verschlüsselt sein: Dann können nur die Menschen im Chat sie lesen. Serverkanäle sind nicht Ende-zu-Ende-verschlüsselt, damit die Moderation einer Community arbeiten kann.",
+      },
+    ],
+    download: [
+      {
+        question: "Auf welchen Geräten läuft Zrzur?",
+        answer: "Zrzur gibt es als Desktop-App für Windows, macOS und Linux, und unter app.zrzur.com läuft es in jedem aktuellen Browser auf Computer und Handy. In den App-Stores gibt es noch keine App; du kannst Zrzur auf den Startbildschirm legen.",
+      },
+      {
+        question: "Brauche ich die Desktop-App für Sprachanrufe?",
+        answer: "Nein. Sprache, Kamera und Bildschirmübertragung funktionieren am Computer auch im Browser. Die Desktop-App öffnet sich in einem eigenen Fenster und bleibt griffbereit, während du spielst oder arbeitest.",
+      },
+      {
+        question: "Wie prüfe ich, ob der Download echt ist?",
+        answer: "Nimm die Datei von dieser Seite oder von der Release-Seite von Zrzur auf GitHub. Zu jeder Version gehört eine Liste mit SHA-256-Prüfsummen: Stimmt die Prüfsumme deiner Datei überein, ist es die Datei, die wir veröffentlicht haben.",
+      },
+    ],
+    selfhost: [
+      {
+        question: "Was brauche ich für einen eigenen Zrzur-Server?",
+        answer: "Einen Linux-Server mit Docker und Docker Compose, mindestens 2 CPU-Kerne, 4 GB Arbeitsspeicher und 20 GB Speicherplatz, dazu eine Domain. Für das Captcha bei der Registrierung ist ein Cloudflare-Konto nötig.",
+      },
+      {
+        question: "Funktionieren Sprache und Bildschirmübertragung auf meinem eigenen Server?",
+        answer: "Ja. Sprache, Kamera und Bildschirmübertragung gehören zum selben Docker-Compose-Paket. Öffne Port 7881 TCP und die Ports 50000 bis 50100 UDP, damit Anrufe durchkommen.",
+      },
+      {
+        question: "Wer sieht die Daten auf meinem eigenen Zrzur-Server?",
+        answer: "Die Daten liegen auf deinem Rechner, und du kümmerst dich darum: Konten, Nachrichten und Dateien werden nicht auf zrzur.com gespeichert. Auch Updates, Backups und Moderation sind deine Aufgabe.",
+      },
+    ],
+  },
 };
 export default pack;

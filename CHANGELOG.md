@@ -9,6 +9,8 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 ### Added
 
 - `/.well-known/security.txt`: where to report a security problem.
+- The pages about features, downloads and self-hosting answer the three questions people ask most, in seven languages, and tell search engines so (`FAQPage`). Every page names its place in the site (`BreadcrumbList`).
+- `llms-full.txt`: `llms.txt`, the answers and every post in one plain text, for assistants that read a site in one go. Written at build time.
 
 ## [27.0.4] - 2026-12-31
 
