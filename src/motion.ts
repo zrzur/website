@@ -76,6 +76,8 @@ export function startMotion(root: HTMLElement): () => void {
       };
     });
     const pile = [...root.querySelectorAll<HTMLElement>("[data-cover]")];
+    // a card taller than the screen stops only once its foot has been seen
+    for (const el of pile) el.style.setProperty("--h", `${el.offsetHeight}px`);
     cards = pile.slice(0, -1).map((el, i) => {
       const next = top(pile[i + 1]);
       return { el, from: next - screen, to: next - parseFloat(getComputedStyle(pile[i + 1]).top || "0"), at: 0 };
