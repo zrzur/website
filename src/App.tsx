@@ -27,6 +27,7 @@ import {
   type Language,
 } from "./i18n";
 import { legalFooterLinks, legalSlugs } from "./legal-nav";
+import { LiveChat, LiveCommands, LiveEvent, LiveVoice } from "./home-live";
 import { Icon, Brand as SystemMark } from "./icon";
 import { hasPost, loadPosts, type Post } from "./blog";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "./seo";
@@ -118,6 +119,13 @@ export const preparePage = (page: Page, language: Language): Promise<unknown> =>
       : Promise.resolve();
 
 /** The pages where the flock flies; legal and report pages stay quiet */
+/** An own server, from nothing to running (the guide in zrzur/self-hosted) */
+const SELFHOST_LINES = [
+  "git clone https://github.com/zrzur/self-hosted.git",
+  "cd self-hosted",
+  "./generate_config.sh your.domain",
+  "docker compose up -d",
+] as const;
 const FLOCK_PAGES: readonly Page[] = ["home", "features", "project", "guide", "download", "support", "selfhost", "developers", "brand", "blog", "404"];
 
 /**
@@ -954,13 +962,16 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
 
         {/* the features, each in its own stage */}
         <div class="hp-part hp-features">
-          {/* voice: words only until the owner's own call screenshots exist */}
-          <Stage n={0} id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]} />
+          <Stage n={0} id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]}>
+            <LiveVoice t={t} />
+          </Stage>
+          <Stage n={1} id="write" tone="blue" flip title="hqWriteTitle" body={["hqWriteBody", "hqWriteNote"]}>
+            <LiveChat t={t} tag={tagOf(language())} />
+          </Stage>
           <Stage
-            n={1}
+            n={2}
             id="run"
             tone="pink"
-            flip
             title="hpEventsTitle"
             body={["hpEventsBody"]}
             extra={
@@ -970,15 +981,30 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               </div>
             }
           >
-            <div class="hp-desk-only"><Slot id="d8" /></div>
-            <div class="hp-phone-only hp-phone-fig"><Slot id="m6" /></div>
+            <LiveEvent t={t} tag={tagOf(language())} />
           </Stage>
-          <Stage n={2} id="find" tone="blue" title="hpFindTitle" body={["hpFindBody", "hpDiscoverBody"]}>
+          <Stage n={3} id="find" tone="blue" flip title="hpFindTitle" body={["hpFindBody", "hpDiscoverBody"]}>
             <div class="hp-desk-only"><Slot id="d4" /></div>
             <div class="hp-phone-only hp-phone-fig"><Slot id="m4" /></div>
           </Stage>
-          <Stage n={3} id="yours" tone="violet" flip title="hpYoursTitle" body={["hpYoursBody"]}>
+          <Stage n={4} id="yours" tone="violet" title="hpYoursTitle" body={["hpYoursBody"]}>
             <Slot id="d5" />
+          </Stage>
+          <Stage
+            n={5}
+            id="own-server"
+            tone="mint"
+            flip
+            title="hqOwnTitle"
+            body={["hqOwnBody", "hqOwnNeeds"]}
+            extra={
+              <a class="text-link" href={href("/selfhost")}>
+                {t("hqOwnGuide")}
+                <Icon name="arrow" class="directional" />
+              </a>
+            }
+          >
+            <LiveCommands t={t} lines={SELFHOST_LINES} />
           </Stage>
         </div>
 

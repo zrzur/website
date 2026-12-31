@@ -7,6 +7,7 @@
  *                       1 once it has reached 40 % of the screen's height
  *   data-scrub="out"    0 while the part stands at the top, 1 once it has left
  *   data-steps          the children get `is-on` one after another as --p grows
+ *   data-play          no --p, but a `scrub` event with the number (src/home-live.tsx)
  *   data-cover          a card of a pile: `--cover` says how far the next card
  *                       of the pile has slid over it
  *   data-run            a row that runs by itself, faster while the page is
@@ -17,7 +18,7 @@
  * simply shows everything in its place.
  */
 
-type Part = { el: HTMLElement; from: number; to: number; at: number; steps: HTMLElement[] | null };
+type Part = { el: HTMLElement; from: number; to: number; at: number; steps: HTMLElement[] | null; play: boolean };
 type Card = { el: HTMLElement; from: number; to: number; at: number };
 type Row = { el: HTMLElement; width: number; x: number; way: number };
 
@@ -71,6 +72,7 @@ export function startMotion(root: HTMLElement): () => void {
         el, from, to,
         at: old.get(el) ?? clamp((y - from) / (to - from)),
         steps: "steps" in el.dataset ? ([...el.children] as HTMLElement[]) : null,
+        play: "play" in el.dataset,
       };
     });
     const pile = [...root.querySelectorAll<HTMLElement>("[data-cover]")];
@@ -102,6 +104,10 @@ export function startMotion(root: HTMLElement): () => void {
       if (!first && part.at === goal) continue;
       part.at = Math.abs(goal - part.at) < 0.0008 ? goal : part.at + (goal - part.at) * k;
       if (part.at !== goal) moving = true;
+      if (part.play) {
+        part.el.dispatchEvent(new CustomEvent("scrub", { detail: part.at }));
+        continue;
+      }
       part.el.style.setProperty("--p", part.at.toFixed(4));
       part.steps?.forEach((step, i, all) => step.classList.toggle("is-on", part.at >= (i + 0.2) / all.length));
     }

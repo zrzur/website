@@ -47,12 +47,17 @@
 .motion :is(.zx-node.is-on, .zx-why.is-in > *, .hp-ix-grid.is-in .hp-ix-item) .zx-icon > * { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset 1100ms cubic-bezier(.5, 0, .2, 1), opacity 60ms linear; transition-delay: calc(var(--d, 0ms) + 160ms); }
 
 /* the features: a pile of cards. Each one stays, the next slides over it */
-@media (min-width: 1001px) and (min-height: 700px) {
-  .motion .hp-features { gap: 40px; }
+@media (min-width: 1001px) and (min-height: 740px) {
+  /* the way between two cards is the time a card has the screen for itself */
+  html.motion body .hp .hp-features { gap: 46svh; }
+  /* one height for all, so a card covers the one before it completely */
+  html.motion body .hp .hp-features > [data-cover] { min-height: min(752px, calc(100svh - var(--header) - 44px)) !important; }
+  /* the last card stays a while too, before the pile leaves */
+  .motion .hp-features::after { content: ""; height: 1px; }
+  .motion .hp-feature .az-window { height: min(640px, calc(100svh - var(--header) - 150px)); }
   .motion .hp-features > [data-cover] {
     position: sticky;
     top: calc(var(--header) + 8px + var(--n) * 12px);
-    min-height: min(640px, calc(100svh - var(--header) - 72px));
     transform-origin: 50% 0;
     scale: calc(1 - var(--cover, 0) * .055);
   }
@@ -106,3 +111,21 @@
   [dir="rtl"].motion .hp a:hover .directional { translate: -5px 0; }
 }
 @media print { .motion .hp * { opacity: 1 !important; transform: none !important; translate: none !important; rotate: none !important; scale: none !important; } }
+
+/* the living parts of the app inside the cards */
+.hp-live { width: 100%; }
+.hp-live-side { display: grid; justify-items: center; }
+html body .hp .hp-feature-media:has(.hp-live) { padding: 0; background: none; box-shadow: none; }
+.hp-live .az { margin-inline: auto; box-shadow: 0 24px 60px -24px rgb(0 0 0 / .7); }
+.hp-code { overflow: hidden; border: 1px solid #303348; border-radius: 16px; background: #0d0e16; color: #f0f1f8; text-align: left; box-shadow: 0 24px 60px -24px rgb(0 0 0 / .7); }
+.hp-code-head { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding-inline: 22px 10px; border-bottom: 1px solid #303348; color: #a1a5b8; font-size: 14px; }
+.hp-code pre { margin: 0; padding: 24px 22px 28px; overflow-x: auto; font: 14px/2.1 var(--mono, ui-monospace, Menlo, Consolas, monospace); scrollbar-width: thin; scrollbar-color: #4a4e6a transparent; }
+.hp-code code { display: block; font: inherit; white-space: pre; }
+.hp-code button { min-height: 38px; padding-inline: 14px; border: 1px solid #4a4e6a; border-radius: 10px; background: #262838; color: #f7f8fc; font: 600 14px/1 inherit; cursor: pointer; transition: background-color 140ms, scale 140ms; }
+.hp-code button:hover { background: #303348; }
+.hp-code button:active { scale: .97; }
+.hp-code-later { opacity: 0; }
+.hp-code-line.is-writing > span:first-child { box-shadow: 9px 0 0 -1px var(--z-action); }
+@media (max-width: 600px) { .hp-code pre { font-size: 13px; padding: 18px 16px 22px; } }
+/* the picture gets the wide side in a turned card too */
+@media (min-width: 1001px) { html body .hp .hp-feature.hp-flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
