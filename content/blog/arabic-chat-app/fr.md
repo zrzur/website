@@ -1,16 +1,16 @@
 ---
 title: Une app de chat arabe dès le départ : Zrzur, de droite à gauche
-summary: Zrzur a été conçu pour l'arabe dès le premier jour : toute l'app de droite à gauche, plus de 6 000 textes en arabe standard moderne et un filtre d'insultes arabes.
+summary: Zrzur a été conçu pour l'arabe dès le premier jour : toute l'app de droite à gauche, plus de 6 000 textes en arabe standard moderne et un filtre d'insultes arabes.
 date: 2026-11-13
 updated: 2026-12-31
 cover: /blog/arabic-chat-app/cover-fr.jpg
 tags: app de discussion arabe, alternative arabe à Discord, de droite à gauche, communautés arabes, chat vocal
 ---
-La plupart des apps de discussion ont d'abord été faites en anglais, et l'arabe est arrivé plus tard : des boutons au mauvais endroit, des traductions mot à mot, du texte qui saute de gauche à droite. Zrzur est différent. Nous l'avons construit en pensant aux arabophones dès le premier jour, et même son nom est arabe : le زرزور, l'étourneau, est un oiseau qui vole en grandes nuées, et c'est ainsi que nous voyons les communautés. Cet article explique ce que veut dire, pour une app de discussion, être arabe dès le départ.
+La plupart des apps de discussion ont d'abord été faites en anglais, et l'arabe est arrivé plus tard : des boutons au mauvais endroit, des traductions mot à mot, du texte qui saute de gauche à droite. Zrzur est différent. Nous l'avons construit en pensant aux arabophones dès le premier jour, et même son nom est arabe : le زرزور, l'étourneau, est un oiseau qui vole en grandes nuées, et c'est ainsi que nous voyons les communautés. Cet article explique ce que veut dire, pour une app de discussion, être arabe dès le départ.
 
 ## De droite à gauche, partout
 
-Quand tu choisis l'arabe, toute l'interface se retourne : la liste des serveurs, les salons, les messages, les paramètres, les fenêtres et les menus. Nous le testons sur ordinateur et en largeur de téléphone. Si tu trouves encore un écran qui reste de gauche à droite, dis-le-nous et nous le corrigerons.
+Quand tu choisis l'arabe, toute l'interface se retourne : la liste des serveurs, les salons, les messages, les paramètres, les fenêtres et les menus. Nous le testons sur ordinateur et en largeur de téléphone. Si tu trouves encore un écran qui reste de gauche à droite, dis-le-nous et nous le corrigerons.
 
 ## En arabe standard moderne
 
@@ -22,11 +22,11 @@ Dans Zrzur, le texte arabe est composé en **IBM Plex Sans Arabic**, une police 
 
 ## Une modération qui comprend l'arabe
 
-Dans beaucoup d'apps, les filtres de mots ne connaissent que l'anglais. Dans Zrzur, **AutoMod** propose une liste facultative d'**insultes arabes** courantes pour commencer : active-la et elle devient une règle que tu peux modifier. Tu peux ajouter tes propres mots, utiliser `*` pour correspondre à une partie d'un mot et garder une liste de mots toujours autorisés. Tout sur la modération se trouve dans notre guide pour [protéger ton serveur](/fr/blog/moderate-your-server).
+Dans beaucoup d'apps, les filtres de mots ne connaissent que l'anglais. Dans Zrzur, **AutoMod** propose une liste facultative d'**insultes arabes** courantes pour commencer : active-la et elle devient une règle que tu peux modifier. Tu peux ajouter tes propres mots, utiliser `*` pour correspondre à une partie d'un mot et garder une liste de mots toujours autorisés. Tout sur la modération se trouve dans notre guide pour [protéger ton serveur](/fr/blog/moderate-your-server).
 
 ## Tout ce dont une communauté a besoin
 
-L'arabe n'est pas tout. Zrzur a ce que tu attends d'une app de discussion moderne :
+L'arabe n'est pas tout. Zrzur a ce que tu attends d'une app de discussion moderne :
 
 - Des **serveurs** avec des salons textuels et vocaux, des forums et des fils.
 - Des **salons vocaux** où passer à tout moment, le **partage d'écran** avec le son, des **salons de scène** pour les conférences et les événements, et une **table de sons** avec une bibliothèque de 115 sons prêts à l'emploi.
@@ -38,7 +38,7 @@ Plus d'informations sur la voix dans [chat vocal et partage d'écran](/fr/blog/v
 
 ## Dans le navigateur, sans magasin d'applications
 
-Zrzur fonctionne dans tout navigateur récent, sur ordinateur ou sur téléphone : tu n'as besoin ni de magasin d'applications ni d'installation pour commencer. Les liens d'invitation comme `zrzur.cc/ton-code` s'ouvrent eux aussi dans n'importe quel navigateur. Pour ton ordinateur, il existe une app pour Windows, macOS et Linux sur la [page de téléchargement](/fr/download).
+Zrzur fonctionne dans tout navigateur récent, sur ordinateur ou sur téléphone : tu n'as besoin ni de magasin d'applications ni d'installation pour commencer. Les liens d'invitation comme `zrzur.cc/ton-code` s'ouvrent eux aussi dans n'importe quel navigateur. Pour ton ordinateur, il existe une app pour Windows, macOS et Linux sur la [page de téléchargement](/fr/download).
 
 ## D'autres langues aussi
 

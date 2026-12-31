@@ -1,5 +1,5 @@
 ---
-title: Une alternative à Discord ? Voici ce que fait Zrzur
+title: Une alternative à Discord ? Voici ce que fait Zrzur
 summary: "Pour celles et ceux qui sont sur Discord et pensent à changer : ce qui reste pareil dans Zrzur, ce qui est différent et ce qui n'est pas encore là."
 date: 2026-11-13
 updated: 2026-12-31

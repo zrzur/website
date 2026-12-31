@@ -1,6 +1,6 @@
 ---
-title: "Serveurs, salons, rôles : les mots de Zrzur expliqués"
-summary: "Nouveau sur Zrzur ou sur ce genre d'app ? Un petit glossaire des mots que tu vas croiser : serveur, salon, rôle, invitation, Découvrir, chiffrement de bout en bout et plus."
+title: "Serveurs, salons, rôles : les mots de Zrzur expliqués"
+summary: "Nouveau sur Zrzur ou sur ce genre d'app ? Un petit glossaire des mots que tu vas croiser : serveur, salon, rôle, invitation, Découvrir, chiffrement de bout en bout et plus."
 date: 2026-12-12
 tags: glossaire, premiers pas, serveurs, salons, rôles
 cover: /blog/zrzur-words-explained/cover-fr.jpg
@@ -41,11 +41,11 @@ Un rôle est un nom et une couleur pour un groupe de personnes dans un serveur, 
 
 ### Permission
 
-Une permission est une seule chose qu'un rôle peut faire : lire un salon, y écrire, ou gérer le serveur. Les permissions se règlent pour tout le serveur ou salon par salon, pour que les annonces, les espaces des membres et les salles de l'équipe restent séparés.
+Une permission est une seule chose qu'un rôle peut faire : lire un salon, y écrire, ou gérer le serveur. Les permissions se règlent pour tout le serveur ou salon par salon, pour que les annonces, les espaces des membres et les salles de l'équipe restent séparés.
 
 ### Invitation
 
-Une invitation est un lien qui fait entrer quelqu'un dans un serveur. Il ressemble à `zrzur.cc/` suivi d'un court code et s'ouvre dans n'importe quel navigateur : personne n'a besoin d'installer quoi que ce soit pour rejoindre. Les seules adresses officielles sont zrzur.com, zrzur.cc et github.com/zrzur.
+Une invitation est un lien qui fait entrer quelqu'un dans un serveur. Il ressemble à `zrzur.cc/` suivi d'un court code et s'ouvre dans n'importe quel navigateur : personne n'a besoin d'installer quoi que ce soit pour rejoindre. Les seules adresses officielles sont zrzur.com, zrzur.cc et github.com/zrzur.
 
 ## Trouver et se rassembler
 
@@ -55,13 +55,13 @@ Découvrir est la liste des serveurs et des bots publics. Tu la parcours par th�
 
 ### Événements
 
-Un événement est quelque chose qu'un serveur prévoit : une soirée jeux, un stream ou une réunion. Il a une heure, un lieu, par exemple un salon vocal, et une description. Les membres voient ce qui arrive et répondent Présent, Peut-être ou Absent.
+Un événement est quelque chose qu'un serveur prévoit : une soirée jeux, un stream ou une réunion. Il a une heure, un lieu, par exemple un salon vocal, et une description. Les membres voient ce qui arrive et répondent Présent, Peut-être ou Absent.
 
 ## Toi
 
 ### Profil
 
-Ton profil, c'est ce que les autres voient de toi : une photo, une bannière, une courte bio et des badges qui montrent ce que tu as fait sur Zrzur. Tu peux aussi y lier des comptes que tu utilises ailleurs.
+Ton profil, c'est ce que les autres voient de toi : une photo, une bannière, une courte bio et des badges qui montrent ce que tu as fait sur Zrzur. Tu peux aussi y lier des comptes que tu utilises ailleurs.
 
 ### Designs et effets
 
@@ -83,5 +83,5 @@ Le chiffrement de bout en bout veut dire qu'un message est verrouillé sur ton a
 
 ## À lire ensuite
 
-- [Zrzur, c'est quoi ?](/fr/blog/what-is-zrzur) : toute l'idée, depuis le début.
-- [Tes dix premières minutes dans Zrzur](/fr/blog/zrzur-getting-started) : chaque étape, de ton compte à ton propre serveur.
+- [Zrzur, c'est quoi ?](/fr/blog/what-is-zrzur) : toute l'idée, depuis le début.
+- [Tes dix premières minutes dans Zrzur](/fr/blog/zrzur-getting-started) : chaque étape, de ton compte à ton propre serveur.

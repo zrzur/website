@@ -9,17 +9,17 @@ Zrzur 26.5 est le plus grand pas fait jusqu'ici vers une application de chat à 
 
 ## Les conversations privées restent privées
 
-- **Messages privés et discussions de groupe chiffrés de bout en bout.** Active-le, et seuls les participants peuvent lire la conversation : ni nous, ni quiconque entrerait dans nos serveurs. Il repose sur MLS, une norme ouverte de chiffrement de groupe.
+- **Messages privés et discussions de groupe chiffrés de bout en bout.** Active-le, et seuls les participants peuvent lire la conversation : ni nous, ni quiconque entrerait dans nos serveurs. Il repose sur MLS, une norme ouverte de chiffrement de groupe.
 - **Appels chiffrés** dans les messages privés. Ils sont nouveaux, et nous les testons encore dans d'autres navigateurs et applications.
-- **Chiffrement au repos.** Sur nos serveurs, les adresses e-mail et les fichiers envoyés sont stockés chiffrés : une copie de la base de données ne suffit pas à les révéler.
+- **Chiffrement au repos.** Sur nos serveurs, les adresses e-mail et les fichiers envoyés sont stockés chiffrés : une copie de la base de données ne suffit pas à les révéler.
 
-Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les modérateurs d'une communauté doivent pouvoir lire leurs propres salons.
+Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les modérateurs d'une communauté doivent pouvoir lire leurs propres salons.
 
 ## Un compte plus sûr
 
-- **Passkeys :** connecte-toi avec ton empreinte, ton visage ou le code de ton appareil au lieu d'un mot de passe.
-- **« Ce n'était pas moi » :** si ton adresse e-mail ou ton mot de passe change, l'e-mail que nous envoyons contient un lien qui annule le changement.
-- **Tu as changé d'avis ?** Tu peux annuler la suppression de ton compte tant qu'elle est en attente.
+- **Passkeys :** connecte-toi avec ton empreinte, ton visage ou le code de ton appareil au lieu d'un mot de passe.
+- **« Ce n'était pas moi » :** si ton adresse e-mail ou ton mot de passe change, l'e-mail que nous envoyons contient un lien qui annule le changement.
+- **Tu as changé d'avis ?** Tu peux annuler la suppression de ton compte tant qu'elle est en attente.
 
 ## Une boîte de réception plus calme
 
@@ -29,26 +29,26 @@ Les messages des salons de serveur ne sont pas chiffrés de bout en bout : les m
 
 ## Pour s'amuser et au quotidien
 
-- **Stickers :** les serveurs peuvent ajouter leurs propres stickers, et tu peux les envoyer dans n'importe quelle discussion.
-- **Messages programmés et silencieux :** écris maintenant et envoie plus tard, ou envoie sans réveiller personne.
+- **Stickers :** les serveurs peuvent ajouter leurs propres stickers, et tu peux les envoyer dans n'importe quelle discussion.
+- **Messages programmés et silencieux :** écris maintenant et envoie plus tard, ou envoie sans réveiller personne.
 - **Messages privés et salons épinglés** en haut de ta liste.
-- **Arrière-plans de caméra :** floute ce qu'il y a derrière toi, ou mets une image à la place.
-- **Ligues** pour les serveurs qui jouent : des saisons avec un classement, en plus des tournois de 26.4.
-- **Connexions de comptes et rôles liés :** relie Spotify, Xbox, PlayStation ou Bluesky à ton profil, et les serveurs peuvent donner un rôle à ceux qui ont relié un compte.
-- **Invitations de jeu :** demande à rejoindre la partie d'un ami depuis Zrzur.
+- **Arrière-plans de caméra :** floute ce qu'il y a derrière toi, ou mets une image à la place.
+- **Ligues** pour les serveurs qui jouent : des saisons avec un classement, en plus des tournois de 26.4.
+- **Connexions de comptes et rôles liés :** relie Spotify, Xbox, PlayStation ou Bluesky à ton profil, et les serveurs peuvent donner un rôle à ceux qui ont relié un compte.
+- **Invitations de jeu :** demande à rejoindre la partie d'un ami depuis Zrzur.
 - **Pages publiques de serveur** à lire avant de rejoindre.
-- **Des serveurs plus grands :** jusqu'à 250 emoji, 250 rôles et 500 salons.
+- **Des serveurs plus grands :** jusqu'à 250 emoji, 250 rôles et 500 salons.
 - **Jusqu'à dix pièces jointes** par message, une page **d'accessibilité** dans les réglages et des **notes** qui te suivent sur tous tes appareils.
 - **Des onglets dans l'application**, si tu aimes travailler ainsi. Ils restent désactivés jusqu'à ce que tu les actives dans les réglages.
 
 ## Nouvelles pages sur ce site
 
-- [Fais tourner ton propre Zrzur](/fr/selfhost) : ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
-- [Créer des bots](/fr/developers) : un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
-- [Soutenir Zrzur](/fr/support) : pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
+- [Fais tourner ton propre Zrzur](/fr/selfhost) : ce qu'il te faut, les cinq commandes pour démarrer et la comparaison entre ton serveur et zrzur.com.
+- [Créer des bots](/fr/developers) : un bot qui marche en quinze lignes avec @zrzur/sdk, commandes slash, boutons et formulaires.
+- [Soutenir Zrzur](/fr/support) : pourquoi nous refusons la publicité et les investisseurs, et comment aider, avec ou sans argent.
 
-Et si tu joues, essaie **Zrzur Voice**, notre petite application rien que pour la voix, qui utilise environ 15 Mo de mémoire : [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest).
+Et si tu joues, essaie **Zrzur Voice**, notre petite application rien que pour la voix, qui utilise environ 15 Mo de mémoire : [télécharge-la sur GitHub](https://github.com/zrzur/voice/releases/latest).
 
 ## L'obtenir
 
-Ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur, ou prends l'application de bureau sur la [page de téléchargement](/fr/download). Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/fr/legal/contact). Chaque signalement aide.
+Ouvre [app.zrzur.com](https://app.zrzur.com) dans ton navigateur, ou prends l'application de bureau sur la [page de téléchargement](/fr/download). Zrzur est construit par des bénévoles : si quelque chose ne marche pas comme prévu, [dis-le-nous](/fr/legal/contact). Chaque signalement aide.

@@ -15,25 +15,25 @@ Chaque communauté a son serveur, et chaque sujet y trouve sa place.
 - **Les salons forum** accueillent les discussions plus longues : chaque publication a ses propres réponses, triées par tags.
 - **Les fils** sortent une conversation annexe d'un salon chargé sans la perdre.
 - **Les messages** contiennent images, fichiers, mise en forme, emojis et réactions. Chaque serveur peut ajouter ses propres emojis.
-- **Messages enregistrés** et **Me le rappeler** : garde un message pour plus tard, ou fais-le revenir à l'heure que tu choisis.
+- **Messages enregistrés** et **Me le rappeler** : garde un message pour plus tard, ou fais-le revenir à l'heure que tu choisis.
 
 ## Voix, vidéo et partage d'écran
 
-- **Les salons vocaux** sont des pièces ouvertes : tu les rejoins en un clic et tu pars quand tu veux.
-- **Le partage d'écran** directement dans l'appel ; passe la souris sur quelqu'un qui diffuse pour voir une image de son écran.
+- **Les salons vocaux** sont des pièces ouvertes : tu les rejoins en un clic et tu pars quand tu veux.
+- **Le partage d'écran** directement dans l'appel ; passe la souris sur quelqu'un qui diffuse pour voir une image de son écran.
 - **Les salons conférence** pour les présentations et les événements : les intervenants parlent, le public écoute, et chacun peut demander la parole.
-- **La table de sons** : de courts sons à jouer dans l'appel, avec une bibliothèque de 115 sons que chaque serveur peut ajouter.
+- **La table de sons** : de courts sons à jouer dans l'appel, avec une bibliothèque de 115 sons que chaque serveur peut ajouter.
 - **Appuyer pour parler et sensibilité du micro**, pour que ton micro n'envoie que ce que tu veux dire.
 
 ## Un accueil à l'image de ta communauté
 
 - Chaque serveur peut avoir une **page d'accueil** avec son icône, sa bannière et sa description.
 - Quand ils ouvrent le serveur pour la première fois, les nouveaux **choisissent leurs centres d'intérêt** en répondant à quelques questions et reçoivent aussitôt les rôles correspondants. Ils peuvent passer cette étape et changer plus tard.
-- **Les règles** : les nouveaux membres acceptent les règles de ton serveur avant d'écrire, et **les demandes d'adhésion** te permettent d'accepter les membres toi-même.
+- **Les règles** : les nouveaux membres acceptent les règles de ton serveur avant d'écrire, et **les demandes d'adhésion** te permettent d'accepter les membres toi-même.
 
 ## Événements
 
-- **Les événements** permettent à un serveur d'organiser des soirées jeux et des rencontres. Les membres répondent « J'y vais », « Peut-être » ou « Je ne peux pas », et une ligne Événements s'affiche pour tout le monde.
+- **Les événements** permettent à un serveur d'organiser des soirées jeux et des rencontres. Les membres répondent « J'y vais », « Peut-être » ou « Je ne peux pas », et une ligne Événements s'affiche pour tout le monde.
 
 ## Tournois et équipes
 
@@ -68,7 +68,7 @@ Les développeurs peuvent créer des **bots et des applications** pour Zrzur. Un
 - **Des raccourcis clavier** pour ce que tu fais le plus souvent ; appuie sur Ctrl+/ pour tous les voir.
 - **Le mode streamer** masque tes informations personnelles pendant que tu diffuses.
 - **Moins d'animations** pour celles et ceux qui préfèrent moins de mouvement.
-- **Économie de données** : sur cet appareil, les GIF et les vidéos attendent que tu les touches, et les emojis animés restent fixes.
+- **Économie de données** : sur cet appareil, les GIF et les vidéos attendent que tu les touches, et les emojis animés restent fixes.
 - **Sept langues** : l'arabe, l'anglais, l'allemand, le français, l'espagnol, le russe et le chinois, avec l'arabe de droite à gauche.
 
 ## Ton compte, tes données

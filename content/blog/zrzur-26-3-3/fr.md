@@ -1,38 +1,38 @@
 ---
-title: "Zrzur 26.3.3 : toutes les nouveautés de cette version"
+title: "Zrzur 26.3.3 : toutes les nouveautés de cette version"
 summary: Des profils aux couleurs de leur bannière, des animations fluides, des appels et notifications plus fiables, et des dizaines de problèmes corrigés. Tout ce qui change dans Zrzur 26.3.3.
 date: 2026-11-29
 cover: /blog/zrzur-26-3-3/cover-fr.jpg
 tags: Zrzur 26.3.3, mises à jour, nouvelles fonctions, alternative à Discord
 ---
-Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app.zrzur.com/) et dans l'application de bureau depuis la [page de téléchargement](/fr/download). Cette version rend Zrzur plus rapide, plus fluide et plus clair, et corrige des dizaines de problèmes que vous nous avez signalés. Voici tout ce qui a changé, puis tout ce que nous avons corrigé.
+Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app.zrzur.com/) et dans l'application de bureau depuis la [page de téléchargement](/fr/download). Cette version rend Zrzur plus rapide, plus fluide et plus clair, et corrige des dizaines de problèmes que vous nous avez signalés. Voici tout ce qui a changé, puis tout ce que nous avons corrigé.
 
 ## Profils
 
-- **Les couleurs de la bannière :** une carte de profil prend ses couleurs dans l'image de bannière, pour que chaque profil forme un tout du haut en bas. Les couleurs apparaissent dès l'ouverture, sans flash des anciennes.
-- **Chargé à l'avance :** pointez le nom de quelqu'un et Zrzur prépare sa carte avant que vous cliquiez, pour qu'elle s'ouvre aussitôt.
-- **Un ordre plus clair :** les informations du compte, comme la date d'arrivée, sont désormais à la fin de la carte. La bulle de statut est en verre sombre et reste lisible sur n'importe quelle bannière.
-- **Créations :** les designs s'affichent tels qu'ils apparaissent une fois portés, trois par ligne.
+- **Les couleurs de la bannière :** une carte de profil prend ses couleurs dans l'image de bannière, pour que chaque profil forme un tout du haut en bas. Les couleurs apparaissent dès l'ouverture, sans flash des anciennes.
+- **Chargé à l'avance :** pointez le nom de quelqu'un et Zrzur prépare sa carte avant que vous cliquiez, pour qu'elle s'ouvre aussitôt.
+- **Un ordre plus clair :** les informations du compte, comme la date d'arrivée, sont désormais à la fin de la carte. La bulle de statut est en verre sombre et reste lisible sur n'importe quelle bannière.
+- **Créations :** les designs s'affichent tels qu'ils apparaissent une fois portés, trois par ligne.
 
 ## Des animations fluides partout
 
 - Les compteurs de réactions défilent jusqu'à leur nouveau nombre, et le badge de non-lus fait un petit bond quand il change.
 - Les nouveaux messages et leurs séparateurs glissent en douceur, et les images apparaissent en fondu une fois arrivées.
-- Les animations suivent la langue : elles vont de droite à gauche en arabe.
+- Les animations suivent la langue : elles vont de droite à gauche en arabe.
 - Vous pouvez atténuer les animations ou les désactiver dans les paramètres.
 
 ## Menus et messages d'erreur
 
-- **Menus :** un design unique et calme aux couleurs de Zrzur. Les infobulles ont des coins plus doux.
-- **Erreurs :** elles disent maintenant ce qui s'est passé avec des mots simples, par exemple la taille maximale d'un fichier, au lieu de messages techniques. Toutes sont traduites.
+- **Menus :** un design unique et calme aux couleurs de Zrzur. Les infobulles ont des coins plus doux.
+- **Erreurs :** elles disent maintenant ce qui s'est passé avec des mots simples, par exemple la taille maximale d'un fichier, au lieu de messages techniques. Toutes sont traduites.
 
 ## Appels et partage d'écran
 
 - Un écran partagé s'affiche en grand dans chaque appel et peut passer en plein écran.
 - Sur un téléphone, un appel s'affiche sous forme d'une petite barre et les visages restent visibles.
-- **Appels en message privé :** ils se terminent comme ils le doivent, et la sonnerie s'arrête après un redémarrage. Ouvrez Zrzur sur un autre appareil et il poursuit le même appel au lieu de recommencer.
-- **Confidentialité :** personne ne peut vous appeler via une demande de message que vous n'avez pas acceptée, ni après que vous l'avez bloqué. Bloquer quelqu'un pendant un appel le fait sortir de l'appel.
-- **Salons vocaux pleins :** le propriétaire, les administrateurs et toute personne autorisée à déplacer des membres peuvent quand même rejoindre.
+- **Appels en message privé :** ils se terminent comme ils le doivent, et la sonnerie s'arrête après un redémarrage. Ouvrez Zrzur sur un autre appareil et il poursuit le même appel au lieu de recommencer.
+- **Confidentialité :** personne ne peut vous appeler via une demande de message que vous n'avez pas acceptée, ni après que vous l'avez bloqué. Bloquer quelqu'un pendant un appel le fait sortir de l'appel.
+- **Salons vocaux pleins :** le propriétaire, les administrateurs et toute personne autorisée à déplacer des membres peuvent quand même rejoindre.
 
 ## Notifications
 
@@ -43,23 +43,23 @@ Zrzur 26.3.3 est disponible pour tout le monde : sur [app.zrzur.com](https://app
 
 ## Liste des serveurs
 
-- Le glisser-déposer est précis : vous voyez exactement où un serveur va atterrir.
+- Le glisser-déposer est précis : vous voyez exactement où un serveur va atterrir.
 - Les dossiers s'affichent dans leur couleur, et un dossier fermé montre ses serveurs côte à côte.
 
 ## Les designs et le studio des créateurs
 
-- **Effets :** ils se jouent sur toute leur durée sur un profil, et ils sont en ligne dès que vous les publiez, comme tous les autres designs.
-- **Contrôle des clignotements :** il a lieu avant l'envoi. Le studio vous indique où votre design clignote, à quelle seconde et de combien il dépasse la limite, pour que vous puissiez le corriger avant qu'il soit refusé. La limite est la même pour tous, car elle protège les personnes atteintes d'épilepsie photosensible.
-- **Envoi de packs :** chaque effet voit sa durée vérifiée avant l'envoi, et tout refus est expliqué avec des mots simples.
-- **Pages de design :** la page d'un design le montre sur tout votre profil, et la petite fenêtre de design est désormais simple : le nom, qui l'a créé et les boutons.
-- **Plaques de nom :** elles sont inversées en arabe, pour que l'illustration soit toujours du côté opposé au nom.
-- **Effets de nom :** une lueur ou un contour est dessiné sur les lettres elles-mêmes, sans cadre autour d'un nom sur une plaque de nom.
+- **Effets :** ils se jouent sur toute leur durée sur un profil, et ils sont en ligne dès que vous les publiez, comme tous les autres designs.
+- **Contrôle des clignotements :** il a lieu avant l'envoi. Le studio vous indique où votre design clignote, à quelle seconde et de combien il dépasse la limite, pour que vous puissiez le corriger avant qu'il soit refusé. La limite est la même pour tous, car elle protège les personnes atteintes d'épilepsie photosensible.
+- **Envoi de packs :** chaque effet voit sa durée vérifiée avant l'envoi, et tout refus est expliqué avec des mots simples.
+- **Pages de design :** la page d'un design le montre sur tout votre profil, et la petite fenêtre de design est désormais simple : le nom, qui l'a créé et les boutons.
+- **Plaques de nom :** elles sont inversées en arabe, pour que l'illustration soit toujours du côté opposé au nom.
+- **Effets de nom :** une lueur ou un contour est dessiné sur les lettres elles-mêmes, sans cadre autour d'un nom sur une plaque de nom.
 
 ## L'application de bureau
 
 - Les notifications propres à Zrzur sur Windows et un compteur de non-lus sur tous les systèmes. Cliquer sur une notification ramène la fenêtre.
-- **Nouveaux installateurs :** une image disque macOS aux couleurs de Zrzur, un `.rpm` pour Fedora, ainsi que Flatpak et AppImage pour Linux.
-- Téléchargez-la depuis la [page de téléchargement](/fr/download) ; les nouveaux installateurs sont sur la [page de la version sur GitHub](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
+- **Nouveaux installateurs :** une image disque macOS aux couleurs de Zrzur, un `.rpm` pour Fedora, ainsi que Flatpak et AppImage pour Linux.
+- Téléchargez-la depuis la [page de téléchargement](/fr/download) ; les nouveaux installateurs sont sur la [page de la version sur GitHub](https://github.com/zrzur/desktop/releases/tag/v26.3.3).
 
 ## Plus rapide et plus léger
 
@@ -67,7 +67,7 @@ Le premier téléchargement de l'application est plus petit. Le lecteur de messa
 
 ## Problèmes corrigés
 
-Cette version corrige aussi une longue liste de choses que vous avez signalées ou que nous avons trouvées en testant :
+Cette version corrige aussi une longue liste de choses que vous avez signalées ou que nous avons trouvées en testant :
 
 **Profils et designs**
 - Une carte de profil montrait un instant ses anciennes couleurs avant celles de la bannière, et se chargeait lentement. Elle s'ouvre maintenant aussitôt dans les bonnes couleurs.
@@ -95,7 +95,7 @@ Cette version corrige aussi une longue liste de choses que vous avez signalées 
 **Dans toute l'application**
 - La liste des salons remontait tout en haut quand vous ouvriez un salon. Elle reste maintenant là où elle était.
 - Le glissement des serveurs était imprécis, et les dossiers fermés empilaient leurs serveurs les uns sur les autres. Le glissement est précis maintenant, et les dossiers sont bien rangés.
-- Certains noms restaient « Utilisateur inconnu » s'ils n'avaient pas pu se charger la première fois. Zrzur réessaie maintenant.
+- Certains noms restaient « Utilisateur inconnu » s'ils n'avaient pas pu se charger la première fois. Zrzur réessaie maintenant.
 - Les messages d'erreur étaient techniques et se répétaient. Ils sont maintenant écrits avec des mots simples, et traduits.
 - La page Designs restait vide un instant pendant le chargement, et la rangée des catégories flottait par-dessus. Elle s'ouvre maintenant aussitôt et reste stable.
 - Les cartes de jeux Steam avaient des tailles inégales. Elles sont égales maintenant.
@@ -103,4 +103,4 @@ Cette version corrige aussi une longue liste de choses que vous avez signalées 
 
 ## Merci
 
-Beaucoup de ces changements viennent de vos retours. Continuez à nous dire ce qui vous gêne et ce que vous aimeriez voir : chaque version se construit avec vous.
+Beaucoup de ces changements viennent de vos retours. Continuez à nous dire ce qui vous gêne et ce que vous aimeriez voir : chaque version se construit avec vous.

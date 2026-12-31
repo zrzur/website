@@ -25,6 +25,7 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 - Links inside posts in Arabic, German, French, Spanish, Russian and Chinese that led to the English pages.
 - Lists in posts show their bullets and numbers again, and a long address in a post no longer runs off a phone screen.
+- French posts use a no-break space before `: ; ? !` and inside « ».
 - README: the desktop app lives in [native](https://github.com/zrzur/native).
 
 ## [27.0.3] - 2026-12-24
