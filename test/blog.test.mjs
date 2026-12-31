@@ -33,7 +33,7 @@ test("the reader passes no HTML and no unsafe link", () => {
   const parsed = parsePost(post("<script>alert(1)</script> and [x](javascript:alert(1)) and [ok](https://zrzur.com)"));
   const parts = parsed.blocks[0].parts;
   assert.equal(parts[0].kind, "text");
-  assert.match(parts[0].text, /<script>/, "kept as plain text, never markup");
+  assert.ok(parts[0].text.includes("<script>alert(1)</script>"), "kept as plain text, never markup");
   assert.ok(!parts.some((p) => p.kind === "link" && p.href.startsWith("javascript")), "javascript: is not a link");
   assert.ok(parts.some((p) => p.kind === "link" && p.href === "https://zrzur.com"));
   assert.throws(() => parsePost(post("![x](javascript:alert(1))")), /picture address/);
