@@ -40,8 +40,8 @@
     },
     {
       "path": ".github/workflows/publish.yml",
-      "sha256": "9a923330bc8635bc5819fea0c414fd83c28eed228857faa3b1ff10ac5227929c",
-      "bytes": 4828,
+      "sha256": "c312fd5745f970e448325892ad4e35cbe21f770ba73bebe610a353d27aba2cd7",
+      "bytes": 5008,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -2188,8 +2188,8 @@
     },
     {
       "path": "test/blog.test.mjs",
-      "sha256": "21e239501878ff8c21427f2766ee22ac549f697d905042e4bffb1d58eb9e9f48",
-      "bytes": 5293,
+      "sha256": "a03e25cb90acd0e48bb2145c4adf88c575017b4eeedfc30f901b8cf3a46875d9",
+      "bytes": 5316,
       "category": "synthetic-test-source-or-fixture"
     },
     {
