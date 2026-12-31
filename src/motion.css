@@ -47,6 +47,9 @@
 .motion :is(.zx-node.is-on, .zx-why.is-in > *, .hp-ix-grid.is-in .hp-ix-item) .zx-icon > * { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset 1100ms cubic-bezier(.5, 0, .2, 1), opacity 60ms linear; transition-delay: calc(var(--d, 0ms) + 160ms); }
 
 /* the features: a pile of cards. Each one stays, the next slides over it */
+@media (min-width: 901px) {
+  html.motion body .hp .hp-features > [data-cover] { inset-block-start: min(calc(var(--header) + 16px), calc(100svh - var(--h, 0px) - 16px)); }
+}
 @media (min-width: 1001px) and (min-height: 740px) {
   /* the way between two cards is the time a card has the screen for itself */
   html.motion body .hp .hp-features { gap: 46svh; }
@@ -57,7 +60,7 @@
   .motion .hp-feature .az-window { height: min(640px, calc(100svh - var(--header) - 150px)); }
   .motion .hp-features > [data-cover] {
     position: sticky;
-    top: calc(var(--header) + 8px + var(--n) * 12px);
+    inset-block-start: min(calc(var(--header) + 8px + var(--n) * 12px), calc(100svh - var(--h, 0px) - 16px)) !important;
     transform-origin: 50% 0;
     scale: calc(1 - var(--cover, 0) * .055);
   }

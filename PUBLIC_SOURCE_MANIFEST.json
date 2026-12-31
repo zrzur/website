@@ -1978,14 +1978,14 @@
     },
     {
       "path": "src/motion.css",
-      "sha256": "df769a5e8e2c0b019501bed77ff5360bad88f50dd876518669225cfd45cf7adb",
-      "bytes": 10384,
+      "sha256": "b59282b0ac7ffa957242b1e0e9b841e1a0e6cf95be9f2975094938abc3b81b45",
+      "bytes": 10625,
       "category": "product-source-or-build-manifest"
     },
     {
       "path": "src/motion.ts",
-      "sha256": "64d9e234ef7a720a68a088bc036118c42b0778f6023b42592d96b78d33bb2ff5",
-      "bytes": 8089,
+      "sha256": "477c824bc949b7da19f5bb6e2c33f39fc436f7a6d3a2a00b2c556cba1825892d",
+      "bytes": 8245,
       "category": "product-source-or-build-manifest"
     },
     {
