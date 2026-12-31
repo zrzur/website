@@ -157,8 +157,10 @@ function structured(path, code, words) {
       // the site does not claim without the owner's word (website rule 2)
       publisher: { "@id": `${SITE}/#org` },
     });
-  if (path === "/guide")
-    graph.push({ "@type": "FAQPage", inLanguage: tagOf(code), mainEntity: packs[code].faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) });
+  // the questions and answers a visitor sees on the page, word for word
+  const asked = path === "/guide" ? packs[code].faqs : packs[code].pageFaqs[path.slice(1)];
+  if (asked)
+    graph.push({ "@type": "FAQPage", inLanguage: tagOf(code), mainEntity: asked.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) });
   // the blog list names its posts, newest first, each at its canonical address
   if (path === "/blog")
     graph.push({
@@ -194,7 +196,8 @@ function structured(path, code, words) {
     });
   // where the page sits: the policies under the legal hub, a post under the blog
   const doc = legalDocuments.find((entry) => path === `/legal/${entry.slug}`);
-  const trail = doc ? [[t.legalTitle, "/legal"], [words.title.replace(/ — [^—]+$/, ""), path]] : words.post ? [[t.blog, "/blog"], [textOf(words.post, code).title, path]] : null;
+  const here = words.title.replace(/ — [^—]+$/, "");
+  const trail = doc ? [[t.legalTitle, "/legal"], [here, path]] : words.post ? [[t.blog, "/blog"], [textOf(words.post, code).title, path]] : path === "/" || path === "/404" ? null : [[here, path]];
   if (trail)
     graph.push({
       "@type": "BreadcrumbList",
@@ -309,6 +312,21 @@ for (const { code } of LOCALES) {
   const out = fileURLToPath(new URL(feedPath(code).replace(/^\//, ""), dist));
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, rss);
+}
+// llms-full.txt: llms.txt, the answers and every post in one plain text, for
+// assistants that read a site in one go instead of page by page
+{
+  const intro = readFileSync(new URL("../public/llms.txt", import.meta.url), "utf8").trim();
+  const answers = [packs.en.faqs, ...Object.values(packs.en.pageFaqs)].flat().map((f) => `### ${f.question}\n\n${f.answer}`);
+  const texts = posts.map((post) => {
+    const body = readFileSync(new URL(`../content/blog/${post.slug}/en.md`, import.meta.url), "utf8")
+      .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "")
+      .replace(/^!\[[^\]]*\]\([^)]*\)\s*$/gm, "")
+      .replace(/\]\(\//g, `](${SITE}/`)
+      .trim();
+    return `# ${textOf(post, "en").title}\n\nSource: ${url(`/blog/${post.slug}`, "en")}\nPublished: ${post.date}${post.updated ? `, updated: ${post.updated}` : ""}\n\n${body}`;
+  });
+  writeFileSync(fileURLToPath(new URL("llms-full.txt", dist)), `${intro}\n\n## Questions and answers\n\n${answers.join("\n\n")}\n\n---\n\n${texts.join("\n\n---\n\n")}\n`);
 }
 console.log(`prerendered ${written} pages, ${posts.length} posts, ${LOCALES.length} feeds`);
 

@@ -15,7 +15,7 @@ import {
 import { Portal } from "solid-js/web";
 import type { Label, Pack } from "./content";
 import type { Flock } from "./flock";
-import { loadPack } from "./strings";
+import { loadPack, type FaqPage } from "./strings";
 import { canonicalUrl, resolveAppUrl, resolvePreviewUrl, validateSupportUrl } from "./config";
 import {
   LOCALES,
@@ -675,10 +675,10 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </div>
     );
   }
-  function FAQ() {
+  function FAQ(props: { of?: FaqPage }) {
     return (
       <div class="faq-list">
-        <For each={pack().faqs}>
+        <For each={props.of ? pack().pageFaqs[props.of] : pack().faqs}>
           {(item, index) => (
             <details open={index() === 0} data-rise>
               <summary>
@@ -1242,6 +1242,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <Icon name="arrow" class="directional" />
           </a>
         </div>
+        <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
+          <div class="hp-wrap hp-faq-grid">
+            <h2 id="faq-title" data-rise>{t("hpFaqTitle")}</h2>
+            <FAQ of="features" />
+          </div>
+        </section>
         <CTA />
       </>
     );
@@ -1486,6 +1492,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <div class="dl-phone-shot" data-rise>
               <Slot id="m3" />
             </div>
+          </div>
+        </section>
+        <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
+          <div class="hp-wrap hp-faq-grid">
+            <h2 id="faq-title" data-rise>{t("hpFaqTitle")}</h2>
+            <FAQ of="download" />
           </div>
         </section>
         <section class="container web-only">
@@ -2107,6 +2119,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <Code text={SELFHOST_UPDATE} label={t("shUpdateTitle")} />
           </div>
         </Part>
+        <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
+          <div class="hp-wrap hp-faq-grid">
+            <h2 id="faq-title" data-rise>{t("hpFaqTitle")}</h2>
+            <FAQ of="selfhost" />
+          </div>
+        </section>
         <CTA />
       </>
     );

@@ -829,5 +829,49 @@ const pack: Pack = {
       more: { path: "/project#volunteers", label: "volunteerMore" },
     },
   ],
+  pageFaqs: {
+    features: [
+      {
+        question: "What can I do on a Zrzur server?",
+        answer: "A Zrzur server has text, forum and voice channels, roles and permissions, screen sharing, events, tournaments with live brackets, teams and server applications. Friends use the same app for direct messages and calls.",
+      },
+      {
+        question: "Does Zrzur work in Arabic?",
+        answer: "Yes. Zrzur is laid out from right to left in Arabic, not only translated. The app is in seven languages: English, Arabic, German, French, Spanish, Russian and Simplified Chinese.",
+      },
+      {
+        question: "Are messages on Zrzur encrypted?",
+        answer: "Direct messages and group chats can be end-to-end encrypted: then only the people in the chat can read them. Server channels are not end-to-end encrypted, so that a community's moderators can do their work.",
+      },
+    ],
+    download: [
+      {
+        question: "Which devices does Zrzur run on?",
+        answer: "Zrzur has a desktop app for Windows, macOS and Linux, and runs at app.zrzur.com in any current browser on a computer or a phone. There is no store app for phones yet; you can add Zrzur to the home screen instead.",
+      },
+      {
+        question: "Do I need the desktop app for voice calls?",
+        answer: "No. Voice, camera and screen sharing work in the browser on a computer too. The desktop app opens in its own window and stays within reach while you play or work.",
+      },
+      {
+        question: "How do I check that the download is genuine?",
+        answer: "Take the file from this page or from the Zrzur release page on GitHub. Every release comes with a list of SHA-256 checksums: if your file has the same checksum, it is the file we published.",
+      },
+    ],
+    selfhost: [
+      {
+        question: "What do I need to host my own Zrzur server?",
+        answer: "A Linux server with Docker and Docker Compose, at least 2 CPU cores, 4 GB of memory and 20 GB of disk, and a domain name. A Cloudflare account is needed for the sign-up captcha.",
+      },
+      {
+        question: "Do voice and screen sharing work on my own server?",
+        answer: "Yes. Voice, camera and screen sharing are part of the same Docker Compose stack. Open port 7881 TCP and ports 50000 to 50100 UDP, so that calls get through.",
+      },
+      {
+        question: "Who can see the data on my own Zrzur server?",
+        answer: "The data lives on your machine, and you look after it: accounts, messages and files are not stored on zrzur.com. Updates, backups and moderation are your job as well.",
+      },
+    ],
+  },
 };
 export default pack;
