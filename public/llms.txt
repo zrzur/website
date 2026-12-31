@@ -22,6 +22,8 @@ Key facts:
 - [Developers](https://zrzur.com/developers): build bots with @zrzur/sdk (TypeScript, follows discord.js): slash commands, buttons, menus, forms, events and interactions over HTTP
 - [Support Zrzur](https://zrzur.com/support): why Zrzur has no ads and no investors, ways to help without money, and voluntary support by links
 
+Everything below in one text file: https://zrzur.com/llms-full.txt
+
 ## Blog
 
 - [Voice chat for weak computers: what Zrzur really needs](https://zrzur.com/blog/voice-chat-weak-computers)

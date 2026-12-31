@@ -827,5 +827,49 @@ const pack: Pack = {
       more: { path: "/project#volunteers", label: "volunteerMore" },
     },
   ],
+  pageFaqs: {
+    features: [
+      {
+        question: "在 Zrzur 服务器上可以做什么？",
+        answer: "Zrzur 服务器有文字、论坛和语音频道，身份组与权限，屏幕共享，活动，带实时对阵图的锦标赛，战队和入群申请。朋友之间的私信和通话也用同一个应用。",
+      },
+      {
+        question: "Zrzur 支持阿拉伯语吗？",
+        answer: "支持。阿拉伯语界面从右到左排布，而不只是翻译文字。应用提供七种语言：简体中文、英语、阿拉伯语、德语、法语、西班牙语和俄语。",
+      },
+      {
+        question: "Zrzur 上的消息加密吗？",
+        answer: "私信和群聊可以端到端加密：这时只有聊天里的人能读到内容。服务器频道没有端到端加密，这样社区的管理员才能进行管理。",
+      },
+    ],
+    download: [
+      {
+        question: "Zrzur 可以在哪些设备上使用？",
+        answer: "Zrzur 有适用于 Windows、macOS 和 Linux 的桌面应用，也可以在电脑或手机的现代浏览器中打开 app.zrzur.com 使用。应用商店里还没有手机应用，你可以把 Zrzur 添加到主屏幕。",
+      },
+      {
+        question: "语音通话需要安装桌面应用吗？",
+        answer: "不需要。在电脑浏览器里也可以使用语音、摄像头和屏幕共享。桌面应用在自己的窗口中打开，你玩游戏或工作时随手可用。",
+      },
+      {
+        question: "怎样确认下载的文件是真的？",
+        answer: "请从本页或 Zrzur 在 GitHub 上的发布页下载。每个版本都附有 SHA-256 校验值列表：如果你的文件校验值一致，它就是我们发布的文件。",
+      },
+    ],
+    selfhost: [
+      {
+        question: "自己搭建 Zrzur 服务器需要什么？",
+        answer: "一台装有 Docker 和 Docker Compose 的 Linux 服务器，至少 2 个 CPU 核心、4 GB 内存和 20 GB 磁盘，以及一个域名。注册验证码需要一个 Cloudflare 账号。",
+      },
+      {
+        question: "自己的服务器上能用语音和屏幕共享吗？",
+        answer: "可以。语音、摄像头和屏幕共享都包含在同一套 Docker Compose 中。请开放 7881 TCP 端口和 50000 到 50100 UDP 端口，通话才能连通。",
+      },
+      {
+        question: "谁能看到我自己的 Zrzur 服务器上的数据？",
+        answer: "数据在你自己的机器上，由你负责：账号、消息和文件都不会存储在 zrzur.com。更新、备份和管理也由你来做。",
+      },
+    ],
+  },
 };
 export default pack;
