@@ -2,7 +2,8 @@
 title: Warum wir Zrzur bauen
 summary: Uns gefiel ein Open-Source-Chatprojekt, aber nicht sein Design, und ihm fehlte vieles. Also bauen wir eine echte, professionelle Alternative zu Discord.
 date: 2026-11-08
-cover: /blog/why-zrzur/cover.jpg
+updated: 2026-12-31
+cover: /blog/why-zrzur/cover-de.jpg
 tags: Open Source, Design, Discord-Alternative
 ---
 Zrzur ist ein Ort, an dem sich Freunde und Communitys treffen: Server mit Text- und Sprachkanälen, Bildschirmfreigabe, Rollen und Berechtigungen, im Browser und unter Windows, macOS und Linux. Wir wollen eine professionelle Alternative zu Discord, Open Source.
@@ -15,7 +16,7 @@ Also haben wir beschlossen, darauf ein eigenes Produkt zu bauen: ein neues Desig
 
 ## Was das heute heißt
 
-Jeder Server kann eine Willkommensseite mit Symbol, Banner und Beschreibung haben. Sprachkanäle sind offene Räume: Ein Klick, und du bist drin, und den Bildschirm teilst du direkt im Gespräch. Rollen und Berechtigungen legen fest, wer liest, wer schreibt und wer moderiert, und Neue wählen beim ersten Besuch ihre Interessen. Mit Events plant ein Server Spieleabende und Treffen, und öffentliche Server findest du nach Thema. Die App gibt es in vielen Sprachen, Arabisch, Englisch und Deutsch prüfen wir Zeile für Zeile.
+Das Design ist neu, Arabisch liest sich auf jedem Bildschirm von rechts nach links, und seit Version 27 ist die Desktop-App ein natives, in Rust geschriebenes Programm. Turniere, Teams, Tickets und Bewerbungen gehören zu Zrzur, eine Community braucht also nicht für jedes davon einen Bot. Was es heute kann, steht in [Alle Zrzur-Funktionen auf einen Blick](/de/blog/zrzur-features), und [Zrzur von A bis Z](/de/blog/everything-in-zrzur) erklärt jeden Teil.
 
 ## Was wir bewahren
 
@@ -23,4 +24,4 @@ Wir bauen auf Open Source und bleiben dabei: Die AGPL-Lizenz und die Nennung der
 
 ## Wie es weitergeht
 
-Zrzur steht am Anfang. In diesem Blog erklären wir, was wir bauen und warum. Probier es aus und sag uns, was fehlt.
+Zrzur ist noch jung. In diesem Blog erklären wir, was wir bauen und warum. Probier es aus und sag uns, was fehlt.

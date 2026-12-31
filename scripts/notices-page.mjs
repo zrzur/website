@@ -26,6 +26,8 @@ export function renderNoticesPage(page, text) {
 <meta name="robots" content="noindex" />
 <title>${escape(page.title)} — ${escape(page.brand)}</title>
 <style>
+@font-face { font-family: "Alexandria"; src: url("/assets/alexandria-latin-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Alexandria"; src: url("/assets/alexandria-arabic-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
 @font-face { font-family: "IBM Plex Sans"; src: url("/assets/plex-latin-wght.woff2") format("woff2-variations"); font-weight: 100 700; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("/assets/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("/assets/plex-arabic-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
@@ -33,19 +35,22 @@ export function renderNoticesPage(page, text) {
 html { background: #0D0E16; color: #F0F1F8; }
 body { margin: 0; font: 16px/1.6 "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif; }
 :lang(ar) body { font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; line-height: 1.7; }
-main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
-nav { display: flex; flex-wrap: wrap; gap: 0 24px; margin-block-end: 24px; }
+main { max-width: 1160px; margin: 0 auto; padding: 28px 20px 96px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; margin-block-end: 56px; }
+.brand { margin-inline-end: auto; gap: 10px; color: #F7F8FC; font: 700 22px/1 "Alexandria", "IBM Plex Sans", sans-serif; text-decoration: none; }
+.brand img { width: 30px; height: 30px; }
 a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FF7AA8; }
 a:focus-visible { outline: 2px solid #E0195F; outline-offset: 2px; border-radius: 4px; }
-h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; color: #F7F8FC; }
-p { margin: 0 0 24px; color: #A1A5B8; }
-pre { margin: 0; padding: 16px; border: 1px solid #303348; border-radius: 10px; background: #171925;
+h1 { margin: 0 0 12px; font: 700 clamp(34px, 5vw, 56px)/1.15 "Alexandria", "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif; letter-spacing: -.02em; color: #F7F8FC; }
+:lang(ar) h1 { letter-spacing: 0; line-height: 1.35; }
+p { margin: 0 0 40px; max-width: 68ch; font-size: 17px; color: #A1A5B8; }
+pre { margin: 0; padding: clamp(20px, 3vw, 36px); border-radius: 20px; background: #171925; box-shadow: inset 0 1px 0 rgb(255 255 255 / .05);
   font: 13px/1.6 "IBM Plex Mono", ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; text-align: left; }
 </style>
 </head>
 <body>
 <main>
-<nav><a href="${escape(page.backHref)}">${escape(page.back)}</a><a href="/${NOTICES_TEXT}" lang="en" dir="ltr" hreflang="en">${escape(page.plain)}</a></nav>
+<nav><a class="brand" href="${escape(page.backHref)}"><img src="/brand/zrzur-logo-pink.svg" alt="" width="30" height="30" />${escape(page.brand)}</a><a href="${escape(page.backHref)}">${escape(page.back)}</a><a href="/${NOTICES_TEXT}" lang="en" dir="ltr" hreflang="en">${escape(page.plain)}</a></nav>
 <h1>${escape(page.title)}</h1>
 <p>${escape(page.intro)}</p>
 <pre lang="en" dir="ltr">${escape(text)}</pre>

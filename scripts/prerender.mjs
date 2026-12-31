@@ -17,6 +17,7 @@ import { readPosts } from "./blog-files.mjs";
 import { postText } from "../src/blog-posts.ts";
 import { LOCALES, localizedPath, tagOf } from "../src/i18n.ts";
 import { canonicalUrl } from "../src/config.ts";
+import { SEARCH_VERIFICATION } from "../src/search-engines.ts";
 import { legalDocuments } from "../src/legal.ts";
 import { localize } from "../src/content.ts";
 import { canonicalLanguage, metaDescription, metaTitle, pageLanguages } from "../src/seo.ts";
@@ -116,6 +117,11 @@ function pageWords(path, code) {
   if (path === "/project") return of(t.seoProjectTitle, t.seoProjectBody);
   if (path === "/download") return of(t.seoDownloadTitle, t.seoDownloadBody);
   if (path === "/guide") return of(t.seoGuideTitle, t.seoGuideBody);
+  if (path === "/support") return of(t.seoSupportTitle, t.seoSupportBody);
+  if (path === "/selfhost") return of(t.seoSelfhostTitle, t.seoSelfhostBody);
+  if (path === "/developers") return of(t.seoDevelopersTitle, t.seoDevelopersBody);
+  if (path === "/brand") return of(t.seoBrandTitle, t.seoBrandBody);
+  if (path === "/releases") return of(t.seoReleasesTitle, t.seoReleasesBody);
   if (path === "/blog") return of(t.seoBlogTitle, t.seoBlogBody);
   if (post) return { ...of(textOf(post, code).title, textOf(post, code).summary), post };
   if (path === "/report") return of(t.reportTitle, t.reportIntro);
@@ -128,23 +134,25 @@ function pageWords(path, code) {
 /** structured data: who we are, what the app is, and what the page holds */
 function structured(path, code, words) {
   const t = labels[code];
-  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: "زرزور", url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur"] };
-  const graph = [org, { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Zrzur", alternateName: "زرزور", url: SITE, inLanguage: LOCALES.map((l) => l.tag), publisher: { "@id": `${SITE}/#org` } }];
+  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur"] };
+  const graph = [org, { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, inLanguage: LOCALES.map((l) => l.tag), publisher: { "@id": `${SITE}/#org` } }];
   if (path === "/" || path === "/download")
     graph.push({
       "@type": "SoftwareApplication",
       name: "Zrzur",
-      alternateName: "زرزور",
+      alternateName: ["زرزور", "Zarzour", "Zarzur"],
       applicationCategory: "CommunicationApplication",
       operatingSystem: "Windows, macOS, Linux, Web",
       softwareVersion: PRODUCT_VERSION,
       url: url("/", code),
       downloadUrl: RELEASE_PAGE,
       installUrl: url("/download", code),
-      releaseNotes: url("/blog/everything-in-zrzur", canonicalLanguage("/blog/everything-in-zrzur", code)),
+      releaseNotes: url("/blog/zrzur-27", canonicalLanguage("/blog/zrzur-27", code)),
       description: t.seoHomeBody,
       inLanguage: tagOf(code),
       license: "https://www.gnu.org/licenses/agpl-3.0.html",
+      // what people search for when they look for an app like this
+      keywords: "Discord alternative, open-source chat, group chat, voice chat, screen sharing, communities, Arabic chat app, بديل ديسكورد",
       // no Offer and no price: search engines would show it as "free", which
       // the site does not claim without the owner's word (website rule 2)
       publisher: { "@id": `${SITE}/#org` },
@@ -164,8 +172,9 @@ function structured(path, code, words) {
         "@type": "BlogPosting",
         headline: textOf(entry, code).title,
         datePublished: entry.date,
+        dateModified: entry.updated ?? entry.date,
         url: url(`/blog/${entry.slug}`, canonicalLanguage(`/blog/${entry.slug}`, code)),
-        image: `${SITE}${entry.cover ?? "/brand/og-image.png"}`,
+        image: `${SITE}${textOf(entry, code).cover ?? entry.cover ?? "/brand/og-image.png"}`,
       })),
     });
   if (words.post)
@@ -174,14 +183,14 @@ function structured(path, code, words) {
       headline: textOf(words.post, code).title,
       description: textOf(words.post, code).summary,
       datePublished: words.post.date,
-      dateModified: words.post.date,
+      dateModified: words.post.updated ?? words.post.date,
       wordCount: textOf(words.post, code).words,
       keywords: textOf(words.post, code).tags.join(", "),
       inLanguage: tagOf(postText(words.post, code).language),
       mainEntityOfPage: url(path, code),
       author: { "@id": `${SITE}/#org` },
       publisher: { "@id": `${SITE}/#org` },
-      image: `${SITE}${words.post.cover ?? "/brand/og-image.png"}`,
+      image: `${SITE}${textOf(words.post, code).cover ?? words.post.cover ?? "/brand/og-image.png"}`,
     });
   // where the page sits: the policies under the legal hub, a post under the blog
   const doc = legalDocuments.find((entry) => path === `/legal/${entry.slug}`);
@@ -224,11 +233,14 @@ async function page(path, code) {
           ...languages.map((l) => `<link rel="alternate" hreflang="${l.tag}" href="${esc(url(path, l.code))}" />`),
           ...(isCanonical ? [`<link rel="alternate" hreflang="x-default" href="${esc(url(path, "en"))}" />`] : []),
         ]),
+    // the owner's codes for Google Search Console and Bing Webmaster Tools, home page only
+    ...(path === "/" && SEARCH_VERIFICATION.google ? [`<meta name="google-site-verification" content="${esc(SEARCH_VERIFICATION.google)}" />`] : []),
+    ...(path === "/" && SEARCH_VERIFICATION.bing ? [`<meta name="msvalidate.01" content="${esc(SEARCH_VERIFICATION.bing)}" />`] : []),
     `<meta property="og:locale" content="${OG_LOCALE[code]}" />`,
     ...languages.filter((l) => l.code !== code).map((l) => `<meta property="og:locale:alternate" content="${OG_LOCALE[l.code]}" />`),
     `<meta name="twitter:title" content="${esc(words.title)}" />`,
     `<link rel="alternate" type="application/rss+xml" title="${esc(`${labels[code].blog} — ${labels[code].brand}`)}" href="${esc(feedPath(code))}" />`,
-    ...(words.post ? [`<meta property="article:published_time" content="${words.post.date}" />`, ...textOf(words.post, code).tags.map((tag) => `<meta property="article:tag" content="${esc(tag)}" />`)] : []),
+    ...(words.post ? [`<meta property="article:published_time" content="${words.post.date}" />`, ...(words.post.updated ? [`<meta property="article:modified_time" content="${words.post.updated}" />`] : []), ...textOf(words.post, code).tags.map((tag) => `<meta property="article:tag" content="${esc(tag)}" />`)] : []),
     `<meta name="twitter:description" content="${esc(words.description)}" />`,
     `<script type="application/ld+json">${structured(path, code, words)}</script>`,
   ].join("\n    ");
@@ -243,7 +255,7 @@ async function page(path, code) {
     .replace(/\s*<meta\s+property="og:url"\s+content="[^"]*"\s*\/>/, (tag) => (notFound ? "" : tag.replace(/content="[^"]*"/, `content="${esc(url(path, canonicalLanguage(path, code)))}"`)))
     .replace(/(<meta\s+property="og:image:alt"\s+content=")[^"]*(")/, `$1${esc(words.post ? textOf(words.post, code).title : LOGO_ALT[code])}$2`)
     .replace(/(<meta\s+property="og:type"\s+content=")[^"]*(")/, `$1${words.post ? "article" : "website"}$2`)
-    .replace(/(<meta\s+(?:property="og:image"|name="twitter:image")\s+content=")[^"]*(")/g, `$1${SITE}${words.post?.cover ?? "/brand/og-image.png"}$2`)
+    .replace(/(<meta\s+(?:property="og:image"|name="twitter:image")\s+content=")[^"]*(")/g, `$1${SITE}${(words.post && textOf(words.post, code).cover) ?? words.post?.cover ?? "/brand/og-image.png"}$2`)
     .replace("</head>", `    ${head}\n  </head>`)
     .replace('<div id="root"></div>', () => {
       const root = `<div id="root" data-prerendered="${notFound ? "404" : esc(localizedPath(path, code))}">${app}</div>`;
@@ -258,7 +270,7 @@ async function page(path, code) {
   return html;
 }
 
-const paths = ["/", "/features", "/project", "/download", "/guide", "/blog", ...posts.map((p) => `/blog/${p.slug}`), "/report", "/legal", ...legalDocuments.map((doc) => `/legal/${doc.slug}`)];
+const paths = ["/", "/features", "/project", "/download", "/guide", "/support", "/selfhost", "/developers", "/brand", "/releases", "/blog", ...posts.map((p) => `/blog/${p.slug}`), "/report", "/legal", ...legalDocuments.map((doc) => `/legal/${doc.slug}`)];
 let written = 0;
 for (const path of paths)
   for (const { code } of LOCALES) {

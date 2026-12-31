@@ -2,7 +2,8 @@
 title: Por qué construimos Zrzur
 summary: Nos gustaba un proyecto de chat de código abierto, pero no su diseño, y le faltaba mucho. Así que construimos una alternativa profesional a Discord.
 date: 2026-11-08
-cover: /blog/why-zrzur/cover.jpg
+updated: 2026-12-31
+cover: /blog/why-zrzur/cover-es.jpg
 tags: código abierto, diseño, alternativa a Discord
 ---
 Zrzur es un lugar donde se reúnen amigos y comunidades: servidores con canales de texto y de voz, pantalla compartida, roles y permisos, en tu navegador y en Windows, macOS y Linux. Queremos que sea una alternativa profesional a Discord, de código abierto.
@@ -15,7 +16,7 @@ Así que decidimos tomarlo y construir nuestro propio producto sobre él: un dis
 
 ## Qué significa hoy
 
-Cada servidor puede tener una página de bienvenida con su icono, su banner y su descripción. Los canales de voz son salas abiertas: entras con un clic y compartes tu pantalla dentro de la llamada. Los roles y permisos deciden quién lee, quién escribe y quién modera, y quienes llegan eligen sus intereses en su primera visita. Los eventos ayudan a un servidor a planear noches de juegos y quedadas, y los servidores públicos se encuentran por tema. La app está disponible en muchos idiomas, y el árabe, el inglés y el alemán se revisan línea por línea.
+El diseño es nuevo, el árabe se lee de derecha a izquierda en cada pantalla y, desde la versión 27, la app de escritorio es un programa nativo escrito en Rust. Los torneos, los equipos, los tickets y las solicitudes son parte de Zrzur, así que una comunidad no necesita un bot para cada cosa. Lo que puede hacer hoy está en [las funciones de Zrzur de un vistazo](/es/blog/zrzur-features), y [Zrzur de la A a la Z](/es/blog/everything-in-zrzur) explica cada parte.
 
 ## Lo que conservamos
 

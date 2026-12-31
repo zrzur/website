@@ -2,7 +2,7 @@
 title: How to set up a community server on Zrzur, step by step
 summary: A step-by-step guide to a community server on Zrzur: channels, roles, a lobby, welcome questions, rules, events, invites and Discover.
 date: 2026-11-13
-cover: /blog/set-up-community-server/cover.jpg
+cover: /blog/set-up-community-server/cover-en.jpg
 tags: community server, how to set up a server, server setup, onboarding, Discord alternative
 ---
 A good community server is not just a list of channels. It is a place where a newcomer understands in ten seconds what the community is about, finds the right channels, and feels welcome. This guide takes you through setting up a server on Zrzur, step by step, from the first channel to your first members.
@@ -13,7 +13,7 @@ A good community server is not just a list of channels. It is a place where a ne
 
 ## 2. Plan your channels
 
-Start small. Five good channels are better than thirty empty ones. A server can hold up to **200 channels**, grouped in **categories**:
+Start small. Five good channels are better than thirty empty ones. A server can hold up to **500 channels**, grouped in **categories**:
 
 - **Information**: an announcements channel only your team writes in, and a channel for the rules.
 - **Community**: general chat, a channel to introduce yourself, and one or two channels for your main topics.
@@ -23,7 +23,7 @@ Use a **forum channel** for questions and longer topics: each post keeps its own
 
 ## 3. Set up roles
 
-**Roles** decide who can read, write and moderate. A server can have up to 200. Start with three:
+**Roles** decide who can read, write and moderate. A server can have up to 250. Start with three:
 
 - **Everyone**: read and write in the community channels.
 - **Moderators**: delete messages, time out and kick, see the audit log.
@@ -33,7 +33,7 @@ Then add **interest roles** that unlock topic channels, for example "Gaming", "D
 
 ## 4. Build your lobby
 
-The **lobby** is your server's welcome page. When it is on, everyone sees a Lobby row and the server **opens on it**. In **Server settings › Joining**, under Lobby design, you choose its **colours and layout**, a **welcome text**, **buttons** that lead to your most important channels, your **questions** and your **team**. Sections with nothing to show stay hidden by themselves, so you can start with just a welcome text.
+The **lobby** is your server's welcome page. When it is on, everyone sees a Lobby row and the server **opens on it**. In **Server settings › Lobby**, you choose its **colours and layout**, a **welcome text**, **buttons** that lead to your most important channels, your **questions** and your **team**. Sections with nothing to show stay hidden by themselves, so you can start with just a welcome text.
 
 ## 5. Ask welcome questions
 
@@ -62,7 +62,7 @@ Create an **invite link** from the server menu. It looks like `zrzur.cc/your-cod
 
 ## 9. Get found on Discover
 
-**Discover** lists public servers by topic, and people join in a click after reading your server's page. You ask to be listed in **Server settings › Overview**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
+**Discover** lists public servers by topic, and people join in a click after reading your server's page. As the owner, you ask to be listed in **Server settings › Discover**. Discover lists only servers whose owners asked to be there, and the Zrzur team reviews each one first.
 
 ## 10. Watch how it grows
 
@@ -70,4 +70,4 @@ Create an **invite link** from the server menu. It looks like `zrzur.cc/your-cod
 
 ## Next step
 
-If you are bringing an existing community from Discord, read [our guide for moving over](/blog/discord-alternative).
+If you are bringing an existing community from Discord, read [our guide for moving over](/blog/move-from-discord).

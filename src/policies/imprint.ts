@@ -1,4 +1,3 @@
-import { SOURCE_URL } from "../buildInfo.ts";
 import { dsaContact, officialEmails } from "./contact.ts";
 import { doc, section } from "./shared.ts";
 
@@ -46,9 +45,9 @@ export const imprint = doc({
       "source",
       { en: "Source code", ar: "الشيفرة المصدرية", de: "Quellcode" },
       {
-        en: `Zrzur is free software under the GNU Affero General Public License v3.0. The source code of this version is available at ${SOURCE_URL}.`,
-        ar: `زرزور برمجيات حرّة بموجب رخصة جنو أفيرو العمومية العامة، الإصدار الثالث. والشيفرة المصدرية لهذا الإصدار متاحة على ${SOURCE_URL}.`,
-        de: `Zrzur ist freie Software unter der GNU Affero General Public License v3.0. Der Quellcode dieser Version ist unter ${SOURCE_URL} verfügbar.`,
+        en: "Zrzur is free software under the GNU Affero General Public License v3.0. The source code of exactly this version, for every part, is on our source page: zrzur.com/source.",
+        ar: "زرزور برمجيات حرّة بموجب رخصة جنو أفيرو العمومية العامة، الإصدار الثالث (AGPL-3.0). وتجد الشيفرة المصدرية لهذا الإصدار بالضبط، لكل جزء منه، في صفحة الشيفرة المصدرية: zrzur.com/source.",
+        de: "Zrzur ist freie Software unter der GNU Affero General Public License v3.0. Den Quellcode genau dieser Version findest du für jeden Teil auf unserer Quellcode-Seite: zrzur.com/source.",
       },
     ),
   ],

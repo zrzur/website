@@ -4,6 +4,7 @@ import { loadPosts, type Post } from "./blog";
 import { detectLanguage, readSavedLanguage, splitLocale, type Language } from "./i18n";
 import { loadPack, type Pack } from "./strings";
 import "./site.css";
+import "./motion.css";
 import "./report.css";
 
 /**

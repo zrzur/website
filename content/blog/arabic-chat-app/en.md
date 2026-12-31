@@ -2,7 +2,8 @@
 title: An Arabic chat app from the ground up: Zrzur, right to left
 summary: Zrzur was built for Arabic from day one: the whole app right to left, over 6,000 strings in Modern Standard Arabic and an Arabic insult filter.
 date: 2026-11-13
-cover: /blog/arabic-chat-app/cover.jpg
+updated: 2026-12-31
+cover: /blog/arabic-chat-app/cover-en.jpg
 tags: Arabic chat app, Arabic Discord alternative, right to left, Arabic communities, voice chat
 ---
 Most chat apps were made in English first, with Arabic added later: buttons in the wrong place, word-for-word translations, text that jumps between left and right. Zrzur is different. We built it with Arabic speakers in mind from the first day, and even its name is Arabic: the زرزور, the starling, is a bird that flies in large flocks, which is how we see communities. This post explains what it means for a chat app to be Arabic from the ground up.
@@ -11,9 +12,9 @@ Most chat apps were made in English first, with Arabic added later: buttons in t
 
 When you choose Arabic, the whole interface turns around: the server list, channels, messages, settings, dialogs and menus. We test this on a computer and at phone width. If you still find a screen that stays left to right, tell us and we will fix it.
 
-## Modern Standard Arabic, not machine translation
+## Modern Standard Arabic
 
-The app has more than **six thousand** strings, all translated into Modern Standard Arabic and checked **line by line**. We write «سيرفر» for server, because that is the word people use, and we write sentences the way a person writes them. If a sentence is unclear, tell us and we will fix it.
+The app has more than **six thousand** strings, and all of them are translated into Modern Standard Arabic. We write «سيرفر» for server, because that is the word people use. We have not proofread every line yet, so a sentence here or there may still read badly: tell us and we will fix it.
 
 ## A clear Arabic typeface
 
@@ -41,7 +42,7 @@ Zrzur runs in any current browser on a computer or a phone, so you need no app s
 
 ## Other languages too
 
-Arabic, English and German are the languages we check line by line, and the app offers many other languages, some of them still being translated. Zrzur picks your device's language on its own, and you can change it at any time in **Settings › Language**. Our website zrzur.com is in seven languages, Arabic among them.
+Zrzur is also translated into English, German, French, Spanish, Russian and Chinese. As with Arabic, not every line has been proofread, and we are glad when you point one out. Zrzur picks your device's language on its own, and you can change it at any time in **Settings › Language**. Our website zrzur.com is in the same seven languages.
 
 ## Open source, hosted in the EU
 

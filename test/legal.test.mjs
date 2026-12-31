@@ -9,7 +9,7 @@ import {
   policyVersions,
 } from "../src/legal.ts";
 import { CREATOR_TERMS_VERSION } from "../src/policies/creator-terms.ts";
-import { bindingLanguages, bindingNotice, hasLanguage, shownLanguage } from "../src/legal-binding.ts";
+import { bindingLanguages, hasLanguage, shownLanguage } from "../src/legal-binding.ts";
 import { LOCALES } from "../src/i18n.ts";
 import en from "../src/locales/en.ts";
 
@@ -54,6 +54,17 @@ test("every policy has Arabic and English title, intro and sections", () => {
 // privacy was revised again on 21 November (Zrzur Team applications and volunteers)
 // 28 November: mature content by stated age (terms, privacy, community
 // guidelines) and badge applications (privacy)
+// 30 November 2026: brought in line with the app after 26.3.3; the Creator Terms show the
+// new date but keep the version people accepted (CREATOR_TERMS_VERSION)
+// 6 December 2026: Zrzur Plus and Feathers, Zrzur Shield, activity status,
+// accounts of one person, the one-year plan, Zrzur Voice, two players
+// 7 December 2026 (26.4.0): the privacy policy (voice room chat, polls, events, screen-share
+// still, Zrzur Voice sign-in, staff admin panel) and the paid services (acknowledged loss of the
+// withdrawal right). Terms, guidelines and enforcement stay at 6 December: the backend records them.
+const REVISED_07 = ["privacy", "paid-services"];
+const REVISED_06 = ["privacy", "terms", "community-guidelines", "enforcement-appeals", "paid-services", "server-owner-rules", "discover-guidelines"];
+const REVISED_30 = ["privacy", "terms", "community-guidelines", "enforcement-appeals", "server-owner-rules", "discover-guidelines", "developer-terms"];
+const DATED_30 = [...REVISED_30, "creator-terms"];
 const REVISED_28 = ["privacy", "terms", "community-guidelines"];
 const REVISED_21 = ["privacy"];
 const REVISED_15 = ["privacy", "terms", "paid-services", "enforcement-appeals", "creator-terms", "community-guidelines"];
@@ -65,17 +76,29 @@ test("no policy shows a draft banner, a lawyer note or a placeholder (owner, 202
     // paid services, enforcement and appeals, creator terms (legal audit),
     // community guidelines (plugins withdrawn); the rest on 12 November
     const revised13 = REVISED_15.includes(doc.slug);
-    if (REVISED_28.includes(doc.slug)) {
+    if (REVISED_07.includes(doc.slug)) {
+      assert.equal(doc.lastUpdated.en, "Last updated: 7 December 2026", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 7 ديسمبر 2026", doc.slug);
+      assert.equal(doc.lastUpdated.de, "Stand: 7. Dezember 2026", doc.slug);
+    } else if (REVISED_06.includes(doc.slug)) {
+      assert.equal(doc.lastUpdated.en, "Last updated: 6 December 2026", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 6 ديسمبر 2026", doc.slug);
+      assert.equal(doc.lastUpdated.de, "Stand: 6. Dezember 2026", doc.slug);
+    } else if (DATED_30.includes(doc.slug)) {
+      assert.equal(doc.lastUpdated.en, "Last updated: 30 November 2026", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 30 نوفمبر 2026", doc.slug);
+      assert.equal(doc.lastUpdated.de, "Stand: 30. November 2026", doc.slug);
+    } else if (REVISED_28.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 28 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٢٨ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 28 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 28. November 2026", doc.slug);
     } else if (REVISED_21.includes(doc.slug)) {
       assert.equal(doc.lastUpdated.en, "Last updated: 21 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, "آخر تحديث: ٢١ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, "آخر تحديث: 21 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, "Stand: 21. November 2026", doc.slug);
     } else {
       assert.equal(doc.lastUpdated.en, revised13 ? "Last updated: 15 November 2026" : "Last updated: 12 November 2026", doc.slug);
-      assert.equal(doc.lastUpdated.ar, revised13 ? "آخر تحديث: ١٥ نوفمبر ٢٠٢٦" : "آخر تحديث: ١٢ نوفمبر ٢٠٢٦", doc.slug);
+      assert.equal(doc.lastUpdated.ar, revised13 ? "آخر تحديث: 15 نوفمبر 2026" : "آخر تحديث: 12 نوفمبر 2026", doc.slug);
       assert.equal(doc.lastUpdated.de, revised13 ? "Stand: 15. November 2026" : "Stand: 12. November 2026", doc.slug);
     }
     assert.deepEqual(doc.sources, []);
@@ -114,20 +137,31 @@ test("product names are used exactly", () => {
   const text = JSON.stringify(legalDocuments);
   for (const wrong of ["Zarzur", "Zarzoor", "ZARZOUR", "Zarzour", "Zarzour Plus", "Starling", "Toast"])
     assert(!text.includes(wrong), wrong);
-  for (const name of ["Feather", "Wings", "Promoted", "Spotlight", "Headline", "Top row"])
+  // 6 December 2026: the subscription is Zrzur Plus and server boosts are
+  // Feathers, as in the app (en "Zrzur Plus" / "Feathers", de "Zrzur Plus" /
+  // "Federn", ar "زرزور بلس" / "ريش")
+  for (const name of ["Zrzur Plus", "Feathers", "Federn", "Promoted", "Spotlight", "Headline", "Top row"])
     assert(text.includes(name), name);
-  for (const name of ["ريشة", "أجنحة", "سيرفر", "زرزور"])
+  for (const name of ["زرزور بلس", "«الريش»", "سيرفر", "زرزور"])
     assert(text.includes(name), name);
+  // the old names stay only in change logs, and in the Creator Terms, whose
+  // version is pinned with the backend and the web app
+  for (const doc of legalDocuments.filter((d) => d.slug !== "creator-terms"))
+    for (const lang of ["en", "ar", "de"]) {
+      const current = [doc.intro[lang], ...doc.sections.filter((s) => s.id !== "changes").flatMap((s) => [s.title[lang], s.body[lang]])].join("\n");
+      for (const old of ["Wings", "Flügel", "أجنحة", "«ريشة»", "Feather member", "Feather-", "Feather and", "Feather und"])
+        assert(!current.includes(old), `${doc.slug} ${lang}: ${old}`);
+    }
 });
 
 test("policyVersions covers every slug with the policy date", () => {
   assert.deepEqual(Object.keys(policyVersions).sort(), [...EXPECTED_SLUGS].sort());
   assert.equal(CREATOR_TERMS_VERSION, "2026-11-15");
   for (const slug of EXPECTED_SLUGS)
-    assert.equal(policyVersions[slug], REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
+    assert.equal(policyVersions[slug], REVISED_07.includes(slug) ? "2026-12-07" : REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : REVISED_21.includes(slug) ? "2026-11-21" : REVISED_15.includes(slug) ? "2026-11-15" : "2026-11-12", slug);
   // the date shown matches the version
   const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
-  assert.match(privacy.lastUpdated.en, /28 November 2026/);
+  assert.match(privacy.lastUpdated.en, /7 December 2026/);
   assert.match(JSON.stringify(privacy), /team-volunteers/);
   assert.match(JSON.stringify(privacy), /linked-accounts/);
   assert.match(JSON.stringify(privacy), /ko-fi\.com\/zrzur/);
@@ -150,7 +184,7 @@ test("the Creator Terms say what the code does", () => {
   // the backend and the web app pin the same version (CREATOR_TERMS_VERSION)
   assert.equal(CREATOR_TERMS_VERSION, "2026-11-15");
   for (const lang of ["en", "ar"]) {
-    assert(!all("creator-terms", lang).includes(lang === "en" ? "aged 13" : "١٣"), lang);
+    assert(!all("creator-terms", lang).includes(lang === "en" ? "aged 13" : "13"), lang);
     assert(!all("creator-terms", lang).includes("[7]"), lang);
     for (const id of ["animated", "repeat", "public"])
       assert(body("creator-terms", id, lang)?.trim(), `${id} ${lang}`);
@@ -158,9 +192,14 @@ test("the Creator Terms say what the code does", () => {
   }
   assert(!all("creator-terms", "en").includes("Every item is reviewed before it is published"));
   assert(body("creator-terms", "content", "en").includes("aged 16 and 17"));
-  assert(body("creator-terms", "content", "ar").includes("١٦"));
+  assert(body("creator-terms", "content", "ar").includes("16"));
   assert(body("creator-terms", "review", "en").includes("automatic checks"));
-  assert(body("creator-terms", "review", "en").includes("a reviewer must approve"));
+  // 26.3.3: effects go live without a review; their length depends on the creator's rank
+  // (backend DesignTier::limits: Creator 8 s, Super Creator 15 s), never one fixed "4 seconds"
+  assert(!all("creator-terms", "en").includes("a reviewer must approve"));
+  assert(body("creator-terms", "review", "en").includes("go live as soon as you publish them"));
+  for (const lang of ["en", "ar", "de"]) assert(!/\b4 (seconds|Sekunden)|4 ثوان/.test(all("creator-terms", lang)), lang);
+  assert.match(body("creator-terms", "animated", "en"), /8 seconds as a Creator and up to 15 seconds as a Super Creator/);
   assert(body("creator-terms", "public", "en").includes("Show my name on the public Designs site"));
 });
 
@@ -181,7 +220,7 @@ test("the Creator Terms are complete in German and match the English", () => {
 });
 
 test("the Creator Terms state the age of a creator and what erasure does", () => {
-  const scope = { en: "18", ar: "١٨", de: "18" };
+  const scope = { en: "18", ar: "18", de: "18" };
   const erased = { en: "account is erased", ar: "محو حسابك", de: "Konto gelöscht wird" };
   for (const lang of ["en", "ar", "de"]) {
     assert(body("creator-terms", "scope", lang).includes(scope[lang]), lang);
@@ -222,7 +261,7 @@ test("Enforcement and Appeals names profile effects where items are removed and 
   }
 });
 
-test("Paid Services names only what Feather gives", () => {
+test("Paid Services names only what Zrzur Plus gives", () => {
   assert(!all("paid-services", "en").includes("profile customisation"));
   assert(!all("paid-services", "ar").includes("تخصيص الملف الشخصي"));
   assert(body("paid-services", "what", "en").includes("longer messages"));
@@ -264,8 +303,9 @@ test("privacy names the services that run and none that were removed", () => {
     assert(processors.includes("Datalix"), `${lang} Datalix`);
     for (const left of ["[country]", "owner to confirm", "Transfer safeguard", "[Hosting provider]", "[region]"])
       assert(!text.includes(left), `${lang} ${left}`);
+    // "Shield" was Authifier Shield, an outside service; Zrzur Shield is our own link check
     for (const gone of ["Sentry", "Shield", "easypwned", "Tenor", "Lightspeed", "Zrzur@proton.me"])
-      assert(!text.includes(gone), `${lang} ${gone}`);
+      assert(!text.replaceAll("Zrzur Shield", "").includes(gone), `${lang} ${gone}`);
   }
   assert(privacy.sections.some((s) => s.id === "players"));
 });
@@ -303,41 +343,14 @@ test("the German text is the binding one", () => {
   assert.deepEqual(bindingLanguages(noGerman), ["en"]);
 });
 
-test("every page that is not a binding version says so and names the binding versions", () => {
-  for (const doc of legalDocuments)
-    for (const { code } of LOCALES) {
-      const notice = bindingNotice(doc, code);
-      if (bindingLanguages(doc).includes(code)) {
-        assert.equal(notice, null, `${doc.slug} ${code}`);
-        continue;
-      }
-      assert(notice, `${doc.slug} ${code} needs a notice`);
-      assert.deepEqual(notice.binding, bindingLanguages(doc));
-      // a page in its own language is a translation; otherwise the English text is shown
-      assert.equal(notice.kind, hasLanguage(doc, code) ? "translation" : "english", `${doc.slug} ${code}`);
-      assert.equal(shownLanguage(doc, code), hasLanguage(doc, code) ? code : "en");
-    }
-  // the Arabic and English privacy policies are translations; the French one shows the English text
-  const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
-  assert.deepEqual(bindingNotice(privacy, "ar"), { kind: "translation", binding: ["de"] });
-  assert.deepEqual(bindingNotice(privacy, "en"), { kind: "translation", binding: ["de"] });
-  assert.deepEqual(bindingNotice(privacy, "fr"), { kind: "english", binding: ["de"] });
-  // the German terms page is the binding text itself
-  const terms = legalDocuments.find((doc) => doc.slug === "terms");
-  assert.equal(bindingNotice(terms, "de"), null);
-  assert.deepEqual(bindingNotice(terms, "fr"), { kind: "english", binding: ["de"] });
-});
-
-test("the binding notice has its words in every language", async () => {
-  const keys = ["legalTranslationNote", "legalEnglishNote", "legalBindingEn", "legalBindingDe", "legalReadEnglish", "legalReadGerman", "legalHubNote"];
-  for (const { code } of LOCALES) {
-    const { labels } = (await import(`../src/locales/${code}.ts`)).default;
-    for (const key of keys) assert(labels[key]?.trim(), `${code} ${key}`);
-  }
+// Owner 2026-11-30: no notice about translations or the binding version on
+// the pages; a page without its own text shows the English one and says so
+test("a policy page carries no translation notice, and shows English where its language is missing", async () => {
   const page = await readFile(new URL("../src/legal-page.tsx", import.meta.url), "utf8");
-  // the notice links to each binding version, in its own language
-  assert(page.includes("localizedPath(props.path, code)"));
-  assert(page.includes("hreflang={tagOf(code)}"));
+  for (const word of ["legalTranslationNote", "legalBindingDe", "legalHubNote", "id=\"legal-binding\""]) assert(!page.includes(word), word);
+  assert(page.includes("legalShownInEnglish"));
+  for (const doc of legalDocuments)
+    for (const { code } of LOCALES) assert.equal(shownLanguage(doc, code), hasLanguage(doc, code) ? code : "en", `${doc.slug} ${code}`);
 });
 
 // Review 2026-11-10: a policy page that shows the English text under another
@@ -405,7 +418,7 @@ test("plugins are not offered: no Plugin Policy and no plugin text in any policy
 
 test("each policy changed for the withdrawal says so in en, ar and de, with the 15 November version or a later one", () => {
   for (const slug of ["terms", "privacy", "community-guidelines", "enforcement-appeals"]) {
-    assert.equal(policyVersions[slug], REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
+    assert.equal(policyVersions[slug], REVISED_07.includes(slug) ? "2026-12-07" : REVISED_06.includes(slug) ? "2026-12-06" : REVISED_30.includes(slug) ? "2026-11-30" : REVISED_28.includes(slug) ? "2026-11-28" : "2026-11-15", slug);
     const changes = policy(slug).sections.find((s) => s.id === "changes");
     assert(changes, `${slug} has a changes section`);
     for (const lang of ["en", "ar", "de"]) assert.match(changes.body[lang], new RegExp(WITHDRAWN[lang].source), `${slug} ${lang}`);
@@ -440,12 +453,22 @@ test("the fixes from the outside legal audit stay in every policy language", asy
   assert.match(JSON.stringify(report), /protect reporting from misuse/);
 });
 
-test("mature content opens by stated age 18+, and badge applications are in the privacy policy, in en, ar and de", () => {
+// owner 2026-11-30: production keeps mature content blocked (Revolt.toml
+// [features.age_safety] mature_content = "blocked"), so every policy says it
+// is closed for now, and that it opens by stated age 18+ once it does
+test("mature channels are closed for now and will open by stated age 18+, and badge applications are in the privacy policy, in en, ar and de", () => {
+  for (const slug of ["terms", "privacy", "community-guidelines", "server-owner-rules"]) {
+    const text = JSON.stringify(policy(slug));
+    assert.match(text, /closed to everyone/, slug);
+    assert.match(text, /مغلقة أمام الجميع/, slug);
+    assert.match(text, /vorerst für alle geschlossen/, slug);
+    // only channels can be marked as mature by owners, not whole Servers
+    assert.doesNotMatch(text, /channels or Servers (you )?mark/, slug);
+  }
   for (const slug of ["terms", "privacy", "community-guidelines"]) {
     const text = JSON.stringify(policy(slug));
-    assert.doesNotMatch(text, /closed to everyone|مغلقة أمام الجميع|تُغلق القنوات|vorerst für alle geschlossen/, slug);
     assert.match(text, /18 or over/, slug);
-    assert.match(text, /١٨ عامًا فأكثر/, slug);
+    assert.match(text, /18 عامًا فأكثر/, slug);
     assert.match(text, /18 Jahre/, slug);
   }
   const badges = policy("privacy").sections.find((s) => s.id === "badge-applications");
@@ -453,4 +476,38 @@ test("mature content opens by stated age 18+, and badge applications are in the 
   for (const lang of ["en", "ar", "de"]) assert(badges.body[lang].length > 800, lang);
   assert.match(badges.body.en, /never the code itself/);
   assert.match(badges.body.en, /do not send is deleted after 30 days/);
+});
+
+test("26.4.0: the privacy policy covers voice room chat, polls, events, screen-share stills, Zrzur Voice sign-in and staff access in en, ar and de", () => {
+  const privacy = legalDocuments.find((doc) => doc.slug === "privacy");
+  const staff = privacy.sections.find((s) => s.id === "staff-access");
+  assert(staff, "staff-access section");
+  const retention = privacy.sections.find((s) => s.id === "retention").body;
+  const data = privacy.sections.find((s) => s.id === "data").body;
+  const stays = privacy.sections.find((s) => s.id === "retention").body;
+  for (const lang of ["en", "ar", "de"]) {
+    assert(staff.title[lang] && staff.body[lang], lang);
+    const latin = (text) => text.replace(/[0-9]/g, (d) => "0123456789".indexOf(d));
+    assert.match(latin(retention[lang]), /75/, `${lang} still kept 75 seconds`);
+    assert.match(latin(retention[lang]), /5 (minutes|دقائق|Minuten)/, `${lang} handoff 5 minutes`);
+    assert.match(data[lang], /Zrzur Voice/, lang);
+    assert.match(latin(data[lang]), /25/, `${lang} still every 25 seconds`);
+    assert.match(latin(stays[lang]), /12/, lang);
+  }
+  assert.match(staff.body.en, /It never shows your password/);
+});
+
+test("Arabic uses Western digits on every page, legal texts included (Maher, 2026-12-12)", async () => {
+  const { readdirSync } = await import("node:fs");
+  const files = [
+    ...readdirSync(new URL("../src/policies/", import.meta.url)).map((f) => `../src/policies/${f}`),
+    "../src/legal-page.tsx",
+    "../src/locales/ar.ts",
+    ...readdirSync(new URL("../content/blog/", import.meta.url)).map((d) => `../content/blog/${d}/ar.md`),
+  ];
+  for (const file of files) {
+    const text = await readFile(new URL(file, import.meta.url), "utf8").catch(() => "");
+    assert(!/[٠-٩]/.test(text), file);
+  }
+  assert(!(await readFile(new URL("../src/legal-page.tsx", import.meta.url), "utf8")).includes("ar-EG"));
 });

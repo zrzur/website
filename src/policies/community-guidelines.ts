@@ -1,7 +1,7 @@
-import { doc, list, para, REVISION_2026_11_28, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn
-export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
+export const communityGuidelines = revisedOn(REVISION_2026_12_06, doc({
   slug: "community-guidelines",
   group: "everyone",
   title: { en: "Community Guidelines", ar: "إرشادات المجتمع",
@@ -42,7 +42,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
         ),
         ar: list(
           "لا تهدّد أحدًا، ولا تكرّر إهانته، ولا تستهدفه لإزعاجه أو إخافته.",
-          "لا تنظّم هجمات جماعية على الأشخاص أو السيرفرات ولا تشارك فيها.",
+          "لا تنظّم الهجمات الجماعية أو الغارات (raids) أو الحشد المنظّم للإساءة (brigading) ضد الأشخاص أو السيرفرات، ولا تشارك فيها.",
           "لا تواصل التواصل مع شخص حظرك أو طلب منك التوقف، ولو عبر حسابات جديدة.",
           "لا ترسل رسائل أو صورًا جنسية لأشخاص لم يطلبوها.",
         ),
@@ -58,9 +58,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       "hate",
       { en: "No hate", ar: "لا لخطاب الكراهية", de: "Kein Hass" },
       {
-        en: "Do not attack, dehumanise or call for exclusion of people because of their race, ethnicity, nationality, religion, sex, gender identity, sexual orientation, disability, age or serious illness. Do not share hateful symbols or content that praises hate groups. Discussing these topics in good faith, for example in news or education, is allowed.",
-        ar: "لا تهاجم الناس أو تجرّدهم من إنسانيتهم أو تدعُ إلى إقصائهم بسبب العرق أو الأصل أو الجنسية أو الدين أو الجنس أو الهوية الجندرية أو التوجّه الجنسي أو الإعاقة أو العمر أو المرض الخطير. ولا تنشر رموز الكراهية أو المحتوى الذي يمجّد جماعات الكراهية. ويُسمح بمناقشة هذه الموضوعات بحسن نية، كما في الأخبار أو التعليم.",
-        de: "Greife Menschen nicht wegen ihrer Herkunft, ethnischen Zugehörigkeit, Staatsangehörigkeit, Religion, ihres Geschlechts, ihrer Geschlechtsidentität, sexuellen Orientierung, Behinderung, ihres Alters oder einer schweren Krankheit an, sprich ihnen nicht ihre Menschlichkeit ab und rufe nicht zu ihrem Ausschluss auf. Teile keine Hasssymbole und keine Inhalte, die Hassgruppen verherrlichen. Die Auseinandersetzung mit diesen Themen in gutem Glauben, etwa in Nachrichten oder in der Bildung, ist erlaubt.",
+        en: "Do not attack, dehumanise or call for exclusion of people because of their race, ethnicity, nationality, religion, sex, disability, age or serious illness. Do not share hateful symbols or content that praises hate groups. Discussing these topics in good faith, for example in news or education, is allowed.",
+        ar: "لا تهاجم الناس أو تجرّدهم من إنسانيتهم أو تدعُ إلى إقصائهم بسبب العرق أو الأصل أو الجنسية أو الدين أو الجنس أو الإعاقة أو العمر أو المرض الخطير. ولا تنشر رموز الكراهية أو المحتوى الذي يمجّد جماعات الكراهية. ويُسمح بمناقشة هذه الموضوعات بحسن نية، كما في الأخبار أو التعليم.",
+        de: "Greife Menschen nicht wegen ihrer Herkunft, ethnischen Zugehörigkeit, Staatsangehörigkeit, Religion, ihres Geschlechts, einer Behinderung, ihres Alters oder einer schweren Krankheit an, sprich ihnen nicht ihre Menschlichkeit ab und rufe nicht zu ihrem Ausschluss auf. Teile keine Hasssymbole und keine Inhalte, die Hassgruppen verherrlichen. Die Auseinandersetzung mit diesen Themen in gutem Glauben, etwa in Nachrichten oder in der Bildung, ist erlaubt.",
       },
     ),
     section(
@@ -111,21 +111,21 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       {
         en: list(
           "Pornography and other sexually explicit images or videos are not allowed anywhere on Zrzur, not even in mature channels. Zrzur cannot verify ages (people state their own), so we do not host content that needs a real age check.",
-          "Other content for adults only — for example very graphic news, art or discussion — is allowed only in channels or Servers marked as mature. These open only to accounts whose stated age is 18 or over. Mark a channel or Server as mature whenever its content is for adults; content for adults in an unmarked place breaks these guidelines.",
+          "Other content for adults only — for example very graphic news, art or discussion — is allowed only in channels marked as mature. For now these are closed to everyone; when we open them, only accounts whose stated age is 18 or over will be able to enter. Mark a channel as mature whenever its content is for adults; content for adults in an unmarked place breaks these guidelines.",
           "It must never appear in avatars, banners, usernames, Server icons, Discover listings or public areas.",
           "Never share intimate images of someone without their consent, or threaten to do so.",
           "Content involving non-consent, bestiality or real-world sexual violence is not allowed anywhere.",
         ),
         ar: list(
           "لا يُسمح بالمواد الإباحية ولا بغيرها من الصور أو الفيديوهات الجنسية الصريحة في أي مكان على زرزور، ولا حتى في القنوات المخصّصة للبالغين. فزرزور لا يستطيع التحقق من الأعمار (إذ يصرّح كل شخص بعمره بنفسه)، لذلك لا نستضيف محتوى يحتاج إلى تحقق فعلي من العمر.",
-          "أما المحتوى الآخر المخصّص للبالغين فقط — مثل الأخبار أو الأعمال الفنية أو النقاشات الصادمة جدًا — فيُسمح به فقط في القنوات أو السيرفرات المحددة كمحتوى للبالغين، ولا تُفتح إلا للحسابات التي صرّح أصحابها بأن عمرهم ١٨ عامًا فأكثر. حدِّد القناة أو السيرفر كمحتوى للبالغين متى كان محتواه للبالغين؛ ونشر محتوى للبالغين في مكان غير محدد كذلك مخالفٌ لهذه الإرشادات.",
+          "أما المحتوى الآخر المخصّص للبالغين فقط — مثل الأخبار أو الأعمال الفنية أو النقاشات الصادمة جدًا — فيُسمح به فقط في القنوات المحددة كمحتوى للبالغين. وهذه القنوات مغلقة أمام الجميع حاليًا، وحين نفتحها لن يدخلها إلا الحسابات التي صرّح أصحابها بأن عمرهم 18 عامًا فأكثر. حدِّد القناة كمحتوى للبالغين متى كان محتواه للبالغين؛ ونشر محتوى للبالغين في مكان غير محدد كذلك مخالفٌ لهذه الإرشادات.",
           "ولا يجوز أن يظهر أبدًا في الصور الرمزية أو الأغلفة أو أسماء المستخدمين أو أيقونات السيرفرات أو قوائم «اكتشف» أو الأماكن العامة.",
           "لا تشارك أبدًا صورًا حميمة لأي شخص دون موافقته، ولا تهدّد بذلك.",
           "لا يُسمح في أي مكان بالمحتوى الذي يتضمّن انعدام الموافقة أو البهيمية أو العنف الجنسي الحقيقي.",
         ),
         de: list(
           "Pornografie und andere sexuell explizite Bilder oder Videos sind nirgends auf Zrzur erlaubt, auch nicht in Kanälen für Erwachsene. Zrzur kann das Alter nicht überprüfen (jede Person gibt ihr Alter selbst an), daher hosten wir keine Inhalte, die eine echte Altersprüfung erfordern.",
-          "Andere Inhalte nur für Erwachsene – zum Beispiel sehr drastische Nachrichten, Kunst oder Diskussionen – sind nur in Kanälen oder Servern erlaubt, die als nur für Erwachsene markiert sind. Diese öffnen sich nur für Konten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Markiere einen Kanal oder Server als nur für Erwachsene, sobald seine Inhalte für Erwachsene sind; Inhalte für Erwachsene an einem nicht markierten Ort verstoßen gegen diese Richtlinien.",
+          "Andere Inhalte nur für Erwachsene – zum Beispiel sehr drastische Nachrichten, Kunst oder Diskussionen – sind nur in Kanälen erlaubt, die als nur für Erwachsene markiert sind. Diese sind vorerst für alle geschlossen; wenn wir sie öffnen, können nur Konten sie betreten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Markiere einen Kanal als nur für Erwachsene, sobald seine Inhalte für Erwachsene sind; Inhalte für Erwachsene an einem nicht markierten Ort verstoßen gegen diese Richtlinien.",
           "Solche Inhalte dürfen niemals in Avataren, Bannern, Benutzernamen, Serversymbolen, Einträgen in Entdecken oder öffentlichen Bereichen erscheinen.",
           "Teile niemals intime Bilder einer Person ohne deren Einwilligung und drohe nicht damit.",
           "Inhalte mit nicht einvernehmlichen Handlungen, sexuellen Handlungen mit Tieren oder realer sexueller Gewalt sind nirgends erlaubt.",
@@ -165,34 +165,49 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       {
         en: list(
           "Do not send unwanted bulk messages, mass friend requests or mass invites.",
-          "Do not run scams, phishing links, fake giveaways or fake \"free Feather\" offers.",
-          "Do not buy, sell or trade accounts, Servers, invites or Wings.",
+          "Do not run scams, phishing links, fake giveaways or fake \"free Zrzur Plus\" offers.",
+          "Do not buy, sell or trade accounts, Servers, invites or Feathers.",
           "Do not use automation to fake members, reactions, views or activity.",
+          "Do not fake an activity status to mislead people.",
           "Do not create new accounts to get around a ban or block.",
+          "Do not claim custom invite links in bulk, or take well-known names, brands or other communities' names to hold, resell or mislead people.",
         ),
         ar: list(
           "لا ترسل رسائل جماعية غير مرغوب فيها، ولا طلبات صداقة أو دعوات بالجملة.",
-          "لا تمارس الاحتيال، ولا تنشر روابط التصيّد، ولا السحوبات الوهمية، ولا عروض «ريشة مجانية» الكاذبة.",
-          "لا تشترِ الحسابات أو السيرفرات أو الدعوات أو «الأجنحة» ولا تبعها ولا تتاجر بها.",
+          "لا تمارس الاحتيال، ولا تنشر روابط التصيّد، ولا السحوبات الوهمية، ولا عروض «زرزور بلس مجانًا» الكاذبة.",
+          "لا تشترِ الحسابات أو السيرفرات أو الدعوات أو «الريش» ولا تبعها ولا تتاجر بها.",
           "لا تستخدم الأتمتة لتزييف الأعضاء أو التفاعلات أو المشاهدات أو النشاط.",
+          "لا تزيّف حالة نشاطك لتضليل الناس.",
           "لا تنشئ حسابات جديدة للتحايل على حظر أو حجب.",
+          "لا تحجز روابط الدعوة المخصّصة بالجملة، ولا تأخذ أسماء مشهورة أو علامات تجارية أو أسماء مجتمعات أخرى لتحجزها أو تبيعها أو تضلّل بها الناس.",
         ),
         de: list(
           "Sende keine unerwünschten Massennachrichten, massenhaften Freundschaftsanfragen oder Masseneinladungen.",
-          "Betreibe keinen Betrug, kein Phishing, keine gefälschten Gewinnspiele und keine gefälschten Angebote für „kostenloses Feather“.",
-          "Kaufe, verkaufe oder tausche keine Konten, Server, Einladungen oder Flügel.",
+          "Betreibe keinen Betrug, kein Phishing, keine gefälschten Gewinnspiele und keine gefälschten Angebote für „kostenloses Zrzur Plus“.",
+          "Kaufe, verkaufe oder tausche keine Konten, Server, Einladungen oder Federn.",
           "Nutze keine Automatisierung, um Mitglieder, Reaktionen, Aufrufe oder Aktivität vorzutäuschen.",
+          "Täusche keinen Aktivitätsstatus vor, um andere in die Irre zu führen.",
           "Erstelle keine neuen Konten, um eine Sperre oder Blockierung zu umgehen.",
+          "Sichere dir keine eigenen Einladungslinks in großer Zahl und belege keine bekannten Namen, Marken oder Namen anderer Communitys, um sie zu horten, weiterzuverkaufen oder andere zu täuschen.",
         ),
+      },
+    ),
+    section(
+      "trading",
+      { en: "No selling tokens, credits or currencies", ar: "لا لبيع التوكنات أو الكريديت أو العملات", de: "Kein Handel mit Tokens, Credits oder Währungen" },
+      {
+        en: "Do not sell, buy or trade bot tokens, account tokens, \"credits\", boosts or any made-up currency, and do not run Servers or bots for it. Zrzur has no credits. Anyone who sells them or uses Zrzur to make money off the Service or its people this way is banned permanently, without a warning first.",
+        ar: "لا تبع أو تشترِ أو تتاجر بتوكنات البوتات أو الحسابات أو «الكريديت» أو البوستات أو أي عملة مخترعة، ولا تشغّل سيرفرات أو بوتات لذلك. لا يوجد في زرزور كريديت. ومن يبيعها أو يستغل زرزور أو الناس فيها للربح بهذه الطريقة يُحظر حظرًا دائمًا، دون إنذار مسبق.",
+        de: "Verkaufe, kaufe oder tausche keine Bot-Tokens, Konto-Tokens, „Credits“, Boosts oder erfundenen Währungen und betreibe dafür keine Server oder Bots. Zrzur hat keine Credits. Wer sie verkauft oder Zrzur oder die Menschen hier auf diese Weise ausnutzt, um Geld zu verdienen, wird ohne vorherige Verwarnung dauerhaft gesperrt.",
       },
     ),
     section(
       "impersonation",
       { en: "No impersonation", ar: "لا لانتحال الشخصية", de: "Kein Identitätsmissbrauch" },
       {
-        en: "Do not pretend to be another person, a brand, an organisation, a Server's staff, or Zrzur staff. Zrzur staff will never ask for your password or login codes. Parody and fan accounts are allowed only if they clearly say so.",
-        ar: "لا تنتحل صفة شخص آخر أو علامة تجارية أو جهة أو فريق إدارة سيرفر أو فريق زرزور. ولن يطلب منك فريق زرزور أبدًا كلمة مرورك أو رموز دخولك. ويُسمح بحسابات المحاكاة الساخرة والمعجبين فقط إذا أوضحت ذلك بجلاء.",
-        de: "Gib dich nicht als eine andere Person, eine Marke, eine Organisation, das Team eines Servers oder Mitarbeitende von Zrzur aus. Mitarbeitende von Zrzur werden dich niemals nach deinem Passwort oder deinen Anmeldecodes fragen. Parodie- und Fan-Konten sind nur erlaubt, wenn sie sich deutlich als solche kennzeichnen.",
+        en: "Do not pretend to be another person, a brand, an organisation, a Server's staff, or Zrzur staff. Zrzur staff will never ask for your password or login codes. Parody and fan accounts are allowed only if they clearly say so. Do not use the names of Zrzur, its official bots (such as Haris and Sanad), or well-known bots and services (such as ProBot) for your account, Server, bot or invite link.",
+        ar: "لا تنتحل صفة شخص آخر أو علامة تجارية أو جهة أو فريق إدارة سيرفر أو فريق زرزور. ولن يطلب منك فريق زرزور أبدًا كلمة مرورك أو رموز دخولك. ويُسمح بحسابات المحاكاة الساخرة والمعجبين فقط إذا أوضحت ذلك بجلاء. ولا تستخدم اسم زرزور أو أسماء بوتاتها الرسمية (مثل حارس وسند) أو أسماء البوتات والخدمات المشهورة (مثل ProBot) لحسابك أو سيرفرك أو بوتك أو رابط دعوتك.",
+        de: "Gib dich nicht als eine andere Person, eine Marke, eine Organisation, das Team eines Servers oder Mitarbeitende von Zrzur aus. Mitarbeitende von Zrzur werden dich niemals nach deinem Passwort oder deinen Anmeldecodes fragen. Parodie- und Fan-Konten sind nur erlaubt, wenn sie sich deutlich als solche kennzeichnen. Verwende für dein Konto, deinen Server, deinen Bot oder deinen Einladungslink nicht die Namen von Zrzur, seiner offiziellen Bots (etwa Haris und Sanad) oder bekannter Bots und Dienste (etwa ProBot).",
       },
     ),
     section(
@@ -217,9 +232,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       "platform",
       { en: "Keep Zrzur working", ar: "حافظ على سلامة زرزور", de: "Zrzur funktionsfähig halten" },
       {
-        en: "Do not spread malware, try to break into accounts or systems, abuse bugs, or overload the Service. If you find a security problem, report it privately to security@zrzur.com.",
-        ar: "لا تنشر البرمجيات الضارّة، ولا تحاول اختراق الحسابات أو الأنظمة، ولا تستغل الأخطاء البرمجية، ولا تُثقل الخدمة. وإذا وجدت مشكلة أمنية، فأبلغ عنها بسرية إلى security@zrzur.com.",
-        de: "Verbreite keine Schadsoftware, versuche nicht, in Konten oder Systeme einzudringen, nutze keine Fehler aus und überlaste den Dienst nicht. Wenn du ein Sicherheitsproblem findest, melde es vertraulich an security@zrzur.com.",
+        en: "Do not spread malware, try to break into accounts or systems, abuse bugs, or overload the Service. Any use of Zrzur to exploit the Service or its people leads to a permanent ban. If you find a security problem, report it privately to security@zrzur.com.",
+        ar: "لا تنشر البرمجيات الضارّة، ولا تحاول اختراق الحسابات أو الأنظمة، ولا تستغل الأخطاء البرمجية، ولا تُثقل الخدمة. وأي استخدام لزرزور لاستغلال الخدمة أو الناس فيها يؤدي إلى حظر دائم. وإذا وجدت مشكلة أمنية، فأبلغ عنها بسرية إلى security@zrzur.com.",
+        de: "Verbreite keine Schadsoftware, versuche nicht, in Konten oder Systeme einzudringen, nutze keine Fehler aus und überlaste den Dienst nicht. Wer Zrzur nutzt, um den Dienst oder die Menschen hier auszunutzen, wird dauerhaft gesperrt. Wenn du ein Sicherheitsproblem findest, melde es vertraulich an security@zrzur.com.",
       },
     ),
     section(
@@ -234,6 +249,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "a temporary suspension of the account or Server;",
             "a permanent ban.",
           ),
+          "Two warnings are the last chance: a third violation bans every account we know belongs to the same person, automatically and permanently. New accounts made to get around the ban are banned when we find them.",
           "Serious harm — such as child sexual abuse material, credible threats, terrorism or large-scale scams — can lead straight to a permanent ban and a report to the authorities. Every action comes with a statement of reasons, and you can appeal. See the Enforcement and Appeals policy for details.",
         ),
         ar: para(
@@ -244,6 +260,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "إيقاف مؤقت للحساب أو السيرفر؛",
             "حظر دائم.",
           ),
+          "التحذيران هما الفرصة الأخيرة: المخالفة الثالثة تحظر تلقائيًا وحظرًا دائمًا كل حساب نعرف أنه للشخص نفسه. والحسابات الجديدة التي تُنشأ للتحايل على الحظر تُحظر حين نكتشفها.",
           "الأذى الجسيم — مثل مواد الاعتداء الجنسي على الأطفال، أو التهديدات الجدية، أو الإرهاب، أو الاحتيال الواسع — قد يؤدي مباشرةً إلى حظر دائم وإبلاغ السلطات. ويرافق كل إجراء بيانٌ بالأسباب، ويحق لك الاعتراض. راجع سياسة الإنفاذ والاعتراض لمزيد من التفاصيل.",
         ),
         de: para(
@@ -254,6 +271,7 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
             "eine vorübergehende Sperrung des Kontos oder Servers;",
             "eine dauerhafte Sperre.",
           ),
+          "Zwei Verwarnungen sind die letzte Chance: Ein dritter Verstoß sperrt alle Konten, von denen wir wissen, dass sie derselben Person gehören, automatisch und dauerhaft. Neue Konten, die die Sperre umgehen sollen, werden gesperrt, sobald wir sie finden.",
           "Schwerer Schaden – etwa Darstellungen sexuellen Kindesmissbrauchs, ernsthafte Drohungen, Terrorismus oder Betrug in großem Umfang – kann unmittelbar zu einer dauerhaften Sperre und einer Meldung an die Behörden führen. Jede Maßnahme wird begründet, und du kannst Einspruch einlegen. Einzelheiten findest du in der Richtlinie zu Durchsetzung und Einspruch.",
         ),
       },
@@ -292,9 +310,9 @@ export const communityGuidelines = revisedOn(REVISION_2026_11_28, doc({
       "changes",
       { en: "Changes to these guidelines", ar: "التغييرات على هذه الإرشادات", de: "Änderungen dieser Richtlinien" },
       {
-        en: "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
-        ar: "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
-        de: "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+        en: "Change on 6 December 2026: Zrzur Plus and Feathers replace the names Feather and Wings; faking an activity status to mislead people is not allowed. Change on 30 November 2026: mature channels are closed to everyone for now, and only channels, not whole Servers, can be marked as mature; the automatic ban covers the accounts we know belong to the same person. Change on 28 November 2026: the names of Zrzur, its bots and well-known bots may not be used; selling tokens or credits and hoarding invite links are banned; a third violation after two warnings bans all of a person's accounts automatically. Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+        ar: "تغيير بتاريخ 6 ديسمبر 2026: حلّ اسما «زرزور بلس» و«الريش» محلّ «ريشة» و«أجنحة»؛ ولا يجوز تزييف حالة النشاط لتضليل الناس. تغيير بتاريخ 30 نوفمبر 2026: القنوات المخصصة للبالغين مغلقة أمام الجميع حاليًا، ويُحدَّد كمحتوى للبالغين القنوات فقط لا السيرفرات كاملة؛ والحظر التلقائي يشمل الحسابات التي نعرف أنها للشخص نفسه. تغيير بتاريخ 28 نوفمبر 2026: يُمنع استخدام اسم زرزور وأسماء بوتاتها والبوتات المشهورة، ويُحظر بيع التوكنات أو الكريديت وحجز روابط الدعوة، والمخالفة الثالثة بعد تحذيرين تحظر كل حسابات الشخص تلقائيًا. تغيير بتاريخ 15 نوفمبر 2026: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+        de: "Änderung vom 6. Dezember 2026: Zrzur Plus und Federn ersetzen die Namen Feather und Flügel; einen Aktivitätsstatus vorzutäuschen, um andere in die Irre zu führen, ist nicht erlaubt. Änderung vom 30. November 2026: Kanäle nur für Erwachsene sind vorerst für alle geschlossen, und nur Kanäle, nicht ganze Server, können als nur für Erwachsene markiert werden; die automatische Sperre umfasst die Konten, von denen wir wissen, dass sie derselben Person gehören. Änderung vom 28. November 2026: Die Namen von Zrzur, seinen Bots und bekannten Bots dürfen nicht verwendet werden; der Verkauf von Tokens oder Credits und das Horten von Einladungslinks sind verboten; ein dritter Verstoß nach zwei Verwarnungen sperrt alle Konten einer Person automatisch. Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
       },
     ),
   ],

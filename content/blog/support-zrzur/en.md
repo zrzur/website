@@ -2,7 +2,7 @@
 title: Who keeps Zrzur running, and how you can help
 summary: Zrzur has no investors: it is an independent project, paid for out of our own pocket. What it costs, where its limits are, and how you can help.
 date: 2026-11-13
-cover: /blog/support-zrzur/cover.jpg
+cover: /blog/support-zrzur/cover-en.jpg
 tags: support Zrzur, Ko-fi, open source, independent project, community
 ---
 Running a chat platform costs money, every day. This post is honest about who pays for Zrzur, what it costs, where our limits are today, and how you can help, with or without money.
@@ -35,7 +35,7 @@ Support helps us carry more.
 
 ## Support Zrzur on Ko-fi
 
-If Zrzur is useful to you or your community, you can support it on **[Ko-fi](https://ko-fi.com/zrzur)**, once or every month.
+If Zrzur is useful to you or your community, you can support it on [Ko-fi](https://ko-fi.com/zrzur), once or every month.
 
 - **It is voluntary.** A donation unlocks no features in Zrzur and is not linked to your Zrzur account.
 - **It goes to running Zrzur**: the servers, the voice server, storage, domains, email, security and backups.
@@ -55,4 +55,4 @@ Money is only one way. Most of what Zrzur needs is not money at all:
 
 ## Thank you
 
-Every server that opens, every friend who joins and every coffee on Ko-fi keeps Zrzur running. Thank you for being part of it. If you have not tried it yet, [open Zrzur](https://app.zrzur.com), or read [what Zrzur can do](/blog/discord-alternative) first.
+Every server that opens, every friend who joins and every coffee on Ko-fi keeps Zrzur running. Thank you for being part of it. If you have not tried it yet, [open Zrzur](https://app.zrzur.com), or read [what Zrzur can do](/blog/zrzur-features) first.

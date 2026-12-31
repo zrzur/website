@@ -17,8 +17,11 @@ test("every part names a version and a full commit", () => {
 
 test("every desktop file is on the GitHub release of the desktop version", () => {
   const files = Object.values(DESKTOP_DOWNLOADS).flat();
-  assert.equal(files.length, 6);
-  const release = `https://github.com/zrzur/desktop/releases/download/v${RELEASES.desktop.version}/`;
+  // native (K51): one Windows installer, two macOS disk images, .deb and .tar.gz (src/releases.ts)
+  assert.equal(files.length, 5);
+  // the native app's own public repository (K50/K51), the one /source names
+  assert.equal(RELEASES.desktop.repo, "native");
+  const release = `https://github.com/zrzur/native/releases/download/v${RELEASES.desktop.version}/`;
   for (const file of files) {
     assert.ok(file.url.startsWith(release), file.url);
     assert.ok(file.url.includes(`-${RELEASES.desktop.version}`) || file.url.includes(`_${RELEASES.desktop.version}_`), `${file.url} is not ${RELEASES.desktop.version}`);
@@ -102,5 +105,18 @@ test("the download check reports a wrong checksum, a wrong size and a missing fi
     assert.match(problems[2], /status 404/);
   } finally {
     console.log = quiet;
+  }
+});
+
+test("the page texts name the release the site points at, in every language", async () => {
+  const { readFileSync, readdirSync } = await import("node:fs");
+  const { PRODUCT_VERSION } = await import("../src/releases.ts");
+  const dir = new URL("../src/locales/", import.meta.url);
+  for (const name of readdirSync(dir).filter((file) => file.endsWith(".ts"))) {
+    const text = readFileSync(new URL(name, dir), "utf8");
+    // product versions are YY.M.N (26.5.0); other numbers (WebKitGTK 4.1) are not
+    for (const [, version] of text.matchAll(/(?<![\d.])(2\d\.\d{1,2}\.\d+)(?![\d.])/g)) {
+      assert.equal(version, PRODUCT_VERSION, `${name} names ${version}`);
+    }
   }
 });
