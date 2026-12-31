@@ -6,13 +6,14 @@
  *   title: Why we are building Zrzur
  *   summary: One or two sentences for the list, search results and link previews.
  *   date: 2026-11-08
+ *   updated: 2026-12-31                    (optional: the day the text last changed)
  *   tags: open source, design
  *   cover: /blog/why-zrzur/cover.jpg      (optional, 1200 x 630)
  *   ---
  *
  * The body knows a small, safe part of Markdown: ## and ### headings,
- * paragraphs, - and 1. lists, > quotes, ``` code blocks, ![alt](src) pictures
- * on their own line, and inline **bold**, *italic*, `code` and [links](https://…).
+ * paragraphs, - and 1. lists, > quotes, ``` code blocks, | tables | (a header
+ * row, then |---|), ![alt](src) pictures on their own line, and inline **bold**, *italic*, `code` and [links](https://…).
  * No HTML passes through: everything is text, so a post cannot break the page.
  * Shared by the site (Vite) and the build scripts (Node), so it imports nothing.
  */
@@ -27,11 +28,14 @@ export type Block =
   | { kind: "p" | "quote"; parts: Inline[] }
   | { kind: "ul" | "ol"; items: Inline[][] }
   | { kind: "code"; text: string }
+  | { kind: "table"; head: Inline[][]; rows: Inline[][][] }
   | { kind: "image"; alt: string; src: string };
 export type PostFile = {
   title: string;
   summary: string;
   date: string;
+  /** The day the text last changed, when that is after `date` */
+  updated?: string;
   tags: string[];
   cover?: string;
   blocks: Block[];
@@ -49,6 +53,9 @@ export const anchor = (text: string) =>
     .toLowerCase()
     .replace(/[^\p{L}\p{N}]+/gu, "-")
     .replace(/^-+|-+$/g, "") || "section";
+
+/** `root` is the page's own mount point: a heading "Root" must not share its id */
+const headingId = (text: string) => (anchor(text) === "root" ? "root-app" : anchor(text));
 
 export function inline(text: string): Inline[] {
   const parts: Inline[] = [];
@@ -75,10 +82,12 @@ export function parsePost(source: string, where = "post"): PostFile {
   const meta: Record<string, string> = {};
   for (const line of head[1].split("\n")) {
     const at = line.indexOf(":");
-    if (at > 0) meta[line.slice(0, at).trim()] = line.slice(at + 1).trim();
+    if (at > 0) meta[line.slice(0, at).trim()] = line.slice(at + 1).trim().replace(/^"(.*)"$/, "$1");
   }
   for (const field of FIELDS) if (!meta[field]) throw new Error(`${where}: "${field}" is missing in the header`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${where}: date must look like 2026-11-08`);
+  if (meta.updated && !/^\d{4}-\d{2}-\d{2}$/.test(meta.updated)) throw new Error(`${where}: updated must look like 2026-12-31`);
+  if (meta.updated && meta.updated < meta.date) throw new Error(`${where}: updated is before the date of the post`);
   if (meta.cover && !safeUrl(meta.cover)) throw new Error(`${where}: cover must be a /path or an https address`);
 
   const blocks: Block[] = [];
@@ -107,7 +116,7 @@ export function parsePost(source: string, where = "post"): PostFile {
     if (heading) {
       const value = heading[2].trim();
       count(value);
-      blocks.push({ kind: heading[1].length === 2 ? "h2" : "h3", id: anchor(value), text: value });
+      blocks.push({ kind: heading[1].length === 2 ? "h2" : "h3", id: headingId(value), text: value });
       i++;
       continue;
     }
@@ -132,9 +141,26 @@ export function parsePost(source: string, where = "post"): PostFile {
       blocks.push({ kind: ordered ? "ol" : "ul", items });
       continue;
     }
+    if (line.startsWith("|")) {
+      const rows: Inline[][][] = [];
+      let ruled = false;
+      for (; i < lines.length && lines[i].startsWith("|"); i++) {
+        const cells = lines[i].trim().replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
+        if (rows.length === 1 && !ruled && cells.every((cell) => /^:?-+:?$/.test(cell))) {
+          ruled = true;
+          continue;
+        }
+        cells.forEach(count);
+        rows.push(cells.map(inline));
+      }
+      if (!ruled || rows.length < 2) throw new Error(`${where}: a table needs a header row, a |---| row and at least one more row`);
+      if (rows.some((row) => row.length !== rows[0].length)) throw new Error(`${where}: every table row needs the same number of cells`);
+      blocks.push({ kind: "table", head: rows[0], rows: rows.slice(1) });
+      continue;
+    }
     const quote = line.startsWith(">");
     const paragraph: string[] = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{2,3}\s|```|(-|\d+\.)\s|!\[)/.test(lines[i]) && lines[i].startsWith(">") === quote) {
+    while (i < lines.length && lines[i].trim() && !/^(#{2,3}\s|```|\||(-|\d+\.)\s|!\[)/.test(lines[i]) && lines[i].startsWith(">") === quote) {
       paragraph.push(lines[i].replace(/^>\s?/, "").trim());
       i++;
     }
@@ -147,6 +173,7 @@ export function parsePost(source: string, where = "post"): PostFile {
     title: meta.title,
     summary: meta.summary,
     date: meta.date,
+    updated: meta.updated || undefined,
     // the Latin comma or the Arabic one «،» (an Arabic writer types the latter)
     tags: (meta.tags ?? "").split(/[,،]/).map((tag) => tag.trim()).filter(Boolean),
     cover: meta.cover || undefined,

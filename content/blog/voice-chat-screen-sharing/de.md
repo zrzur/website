@@ -2,7 +2,7 @@
 title: Sprachchat und Bildschirm teilen für deine Community
 summary: Sprachkanäle zum Reinspringen, Bildschirm teilen mit Ton, Bühnenkanäle, ein Soundboard mit 115 Sounds und klare Mikrofon-Einstellungen.
 date: 2026-11-13
-cover: /blog/voice-chat-screen-sharing/cover.jpg
+cover: /blog/voice-chat-screen-sharing/cover-de.jpg
 tags: Sprachchat, Bildschirm teilen, Soundboard, Community
 ---
 Text ist gut, um Dinge festzuhalten. Mit Sprache wird eine Community lebendig: ein später Spieleabend, eine Lerngruppe, ein Freund, der dir etwas auf seinem Bildschirm zeigen will. In Zrzur steht das alles allen offen. Dieser Beitrag erklärt, wie Sprache funktioniert, was du einrichten kannst und was jede Einstellung macht.
@@ -48,4 +48,4 @@ Zrzur betreibt einen eigenen Sprachserver auf Basis der Open-Source-Software Liv
 
 ## Probier es aus
 
-[Öffne Zrzur](https://app.zrzur.com), lege einen Server an und füge einen Sprachkanal hinzu: Das dauert eine Minute. Dann schick deinen Freunden den Einladungslink und springt rein. Wenn du von Discord kommst, findest du die Schritte in unserem Beitrag zum [Umzug deiner Community](/de/blog/discord-alternative).
+[Öffne Zrzur](https://app.zrzur.com), lege einen Server an und füge einen Sprachkanal hinzu: Das dauert eine Minute. Dann schick deinen Freunden den Einladungslink und springt rein. Wenn du von Discord kommst, findest du die Schritte in unserem Beitrag zum [Umzug deiner Community](/de/blog/move-from-discord).

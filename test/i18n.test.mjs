@@ -43,11 +43,21 @@ test("every listed language has every text (no half-translated language)", () =>
 
 test("a new language is translated, not English left in place", () => {
   // words that stay the same in every language: names, units, codes
-  const same = new Set(["brand", "flockName", "copyright", "demoPeople1", "demoPeople3", "dlSize", "blog", "menu", "documents", "questions", "rolesP2", "why2", "rolesP1", "legalLinkContact", "demoChat", "demoChatCategory", "demoInfo", "demoLobby", "help", "rolesP3", "dlVersion", "footerLegal", "sourceVersion", "sourceCommit"]);
+  const same = new Set(["brand", "flockName", "copyright", "demoPeople1", "demoPeople3", "dlSize", "blog", "menu", "documents", "questions", "rolesP2", "why2", "rolesP1", "legalLinkContact", "demoChat", "demoChatCategory", "demoInfo", "demoLobby", "help", "rolesP3", "dlVersion", "footerLegal", "sourceVersion", "sourceCommit", "hpFig", "legalVersion", "hpIx1T", "hpTrust1", "hpPlatWeb", "dlPhoneAndroidTitle", "ab2T", "ab4T", "hpDayZrzur", "brTile", "blogShelfGuides", "scGeneral", "scClips", "apMessage", "scMira", "scSami", "scJonas"]);
   for (const code of ["fr", "es", "ru", "zh"]) {
     const copied = Object.entries(packs[code].labels).filter(([key, value]) => !same.has(key) && value === packs.en.labels[key]);
     assert.deepEqual(copied.map(([key]) => key), [], `${code}: still in English`);
   }
+});
+
+test("no text of any language holds a control character or a broken character", () => {
+  // a lost punctuation mark once left U+0001 in 19 French texts
+  const stray = /[\u0000-\u0008\u000b\u000c\u000e-\u001f�]/;
+  const check = (where, value) => {
+    if (typeof value === "string") assert(!stray.test(value), `${where} holds a control character`);
+    else if (value && typeof value === "object") for (const [key, inner] of Object.entries(value)) check(`${where}.${key}`, inner);
+  };
+  for (const code of codes) check(code, packs[code]);
 });
 
 test("placeholders survive translation", () => {

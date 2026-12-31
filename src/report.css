@@ -76,13 +76,13 @@
 }
 .report-hint {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
   color: var(--z-text-2);
 }
 .report-error {
   margin: 8px 0 0;
-  font-size: 14px;
+  font-size: 15px;
   color: var(--z-danger);
 }
 .report-failure {

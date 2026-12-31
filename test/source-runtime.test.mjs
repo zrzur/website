@@ -51,7 +51,7 @@ test("every /source page reads the services and says where its values come from"
     const status = html.match(/<p class="status" id="source-status"[^>]*>([^<]*)<\/p>/);
     assert(status, code);
     assert.equal(status[1].replace(/&#39;|&quot;|&amp;/g, (m) => ({ "&#39;": "'", "&quot;": '"', "&amp;": "&" })[m]), labels.sourceFallback, code);
-    assert(!/data-live="[^"]*" data-version-key="[^"]*" data-repo="desktop"/.test(html), `${code}: desktop row is not live`);
+    assert(!/data-live="[^"]*" data-version-key="[^"]*" data-repo="native"/.test(html), `${code}: desktop row is not live`);
   }
 });
 
@@ -63,7 +63,7 @@ test("the live check fails when a running part disagrees with /source's rules", 
     [{ ...ok, status: 404, json: null }, /status 404/],
     [{ ...ok, allowOrigin: null }, /may not read it/],
     [{ ...ok, json: { zrzur: PRODUCT_VERSION } }, /no full commit/],
-    [{ ...ok, json: { zrzur: "26.1.0-beta.1", commit: A } }, /runs 26\.1\.0-beta\.1, the product version is/],
+    [{ ...ok, json: { zrzur: "26.1.0-beta.1", commit: A } }, /runs 26\.1\.0-beta\.1, the site says/],
     [{ ...ok, public: false }, /not public/],
   ];
   for (const [answer, expected] of cases) {
@@ -72,4 +72,6 @@ test("the live check fails when a running part disagrees with /source's rules", 
   }
   // GitHub not reachable is not a failure of the site
   assert.deepEqual(runningProblems(part, { ...ok, public: null }, PRODUCT_VERSION, readLive), []);
+  // each running part is held to its own row: a desktop-only patch (27.0.1) leaves web and server on 27.0.0
+  assert.deepEqual(runningProblems(part, { ...ok, json: { zrzur: "27.0.0", commit: A } }, "27.0.0", readLive), []);
 });

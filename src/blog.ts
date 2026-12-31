@@ -15,6 +15,7 @@ const files = import.meta.glob("../content/blog/*/*.md", { query: "?raw", import
 export type Post = {
   slug: string;
   date: string;
+  updated?: string;
   cover?: string;
   minutes: number;
   text: PostFile;
@@ -33,7 +34,7 @@ export function loadPosts(language: Language): Promise<Post[]> {
         const own = files[`../content/blog/${slug}/${language}.md`];
         const used: Language = own ? language : "en";
         const text = parsePost(await (own ?? files[`../content/blog/${slug}/en.md`]!)(), `${slug}/${used}.md`);
-        return { slug, date: text.date, cover: text.cover, minutes: readingMinutes(text.words), text, language: used };
+        return { slug, date: text.date, updated: text.updated, cover: text.cover, minutes: readingMinutes(text.words), text, language: used };
       }),
     ).then((list) => list.sort((a, b) => (a.date === b.date ? a.slug.localeCompare(b.slug) : b.date.localeCompare(a.date)))),
   );

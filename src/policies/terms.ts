@@ -1,8 +1,8 @@
-import { doc, list, para, REVISION_2026_11_28, revisedOn, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
 // 15 November 2026: no native apps, licence after deletion, liability cap (legal audit);
 // plugins are not offered, the Plugin Policy was withdrawn
-export const terms = revisedOn(REVISION_2026_11_28, doc({
+export const terms = revisedOn(REVISION_2026_12_06, doc({
   slug: "terms",
   group: "everyone",
   title: { en: "Terms of Service", ar: "شروط الخدمة",
@@ -18,17 +18,17 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       { en: "Who we are and what these terms cover", ar: "من نحن وما الذي تشمله هذه الشروط", de: "Wer wir sind und wofür diese Bedingungen gelten" },
       {
         en: para(
-          "Zrzur is a chat service for communities, friends and teams. It is an experimental project in its beta phase, run from Austria by the Zrzur team (\"Zrzur\", \"we\", \"us\"). You can reach us at the addresses on the Contact page. These terms apply when you use the Zrzur web app (also in a phone's browser), desktop app, website and APIs that we run at zrzur.com and its subdomains (together, the \"Service\").",
+          "Zrzur is a chat service for communities, friends and teams. It is an experimental project in its beta phase, run from Austria by the Zrzur team (\"Zrzur\", \"we\", \"us\"). You can reach us at the addresses on the Contact page. These terms apply when you use the Zrzur web app (also in a phone's browser), desktop app, Zrzur Voice (our desktop voice app), website and APIs that we run at zrzur.com and its subdomains (together, the \"Service\").",
           "By creating an account or using the Service, you agree to these terms and to the policies they mention: the Privacy Policy, the Community Guidelines, the Enforcement and Appeals policy and, when you use them, the Paid Services terms, the Server Owner Rules, the Discover Guidelines, the Developer Terms and the Creator Terms. If you do not agree, please do not use the Service.",
           "Zrzur's software is open source under the GNU Affero General Public License v3.0. These terms do not limit any right that licence gives you over the code. If someone else runs their own copy of the software, that operator — not us — is responsible for their service and their rules.",
         ),
         ar: para(
-          "زرزور خدمة محادثة للمجتمعات والأصدقاء وفرق العمل، وهي مشروع تجريبي في مرحلة البيتا يديره فريق زرزور من النمسا (ويُشار إليه بـ«زرزور» أو «نحن»). ويمكنك مراسلتنا على العناوين المذكورة في صفحة التواصل. تسري هذه الشروط عند استخدامك تطبيق زرزور على الويب (ومنه متصفح الهاتف) أو على سطح المكتب، أو الموقع، أو الواجهات البرمجية التي نشغّلها على zrzur.com ونطاقاته الفرعية (ويُشار إليها مجتمعةً بـ«الخدمة»).",
+          "زرزور خدمة محادثة للمجتمعات والأصدقاء وفرق العمل، وهي مشروع تجريبي في مرحلة البيتا يديره فريق زرزور من النمسا (ويُشار إليه بـ«زرزور» أو «نحن»). ويمكنك مراسلتنا على العناوين المذكورة في صفحة التواصل. تسري هذه الشروط عند استخدامك تطبيق زرزور على الويب (ومنه متصفح الهاتف) أو على سطح المكتب، أو Zrzur Voice (تطبيق الصوت لسطح المكتب)، أو الموقع، أو الواجهات البرمجية التي نشغّلها على zrzur.com ونطاقاته الفرعية (ويُشار إليها مجتمعةً بـ«الخدمة»).",
           "بإنشائك حسابًا أو استخدامك الخدمة، فإنك توافق على هذه الشروط وعلى السياسات المذكورة فيها: سياسة الخصوصية، وإرشادات المجتمع، وسياسة الإنفاذ والاعتراض، وعند الاستخدام: شروط الخدمات المدفوعة، وقواعد مالكي السيرفرات، وإرشادات «اكتشف»، وشروط المطوّرين، وشروط المبدعين. إن لم توافق، فالرجاء عدم استخدام الخدمة.",
           "برمجيات زرزور مفتوحة المصدر بموجب رخصة جنو أفيرو العمومية العامة، الإصدار الثالث (AGPL-3.0). ولا تُقيّد هذه الشروط أي حق تمنحك إياه تلك الرخصة على الشيفرة. وإذا شغّل طرف آخر نسخته الخاصة من البرمجيات، فهو المسؤول عن خدمته وقواعده، لا نحن.",
         ),
         de: para(
-          "Zrzur ist ein Chatdienst für Communities, Freundeskreise und Teams. Es ist ein experimentelles Projekt in der Beta-Phase, betrieben vom Zrzur-Team aus Österreich („Zrzur“, „wir“, „uns“). Du erreichst uns unter den Adressen auf der Kontaktseite. Diese Bedingungen gelten, wenn du die Web-App (auch im Browser eines Telefons), die Desktop-App, die Website und die APIs von Zrzur nutzt, die wir unter zrzur.com und seinen Subdomains betreiben (zusammen der „Dienst“).",
+          "Zrzur ist ein Chatdienst für Communities, Freundeskreise und Teams. Es ist ein experimentelles Projekt in der Beta-Phase, betrieben vom Zrzur-Team aus Österreich („Zrzur“, „wir“, „uns“). Du erreichst uns unter den Adressen auf der Kontaktseite. Diese Bedingungen gelten, wenn du die Web-App (auch im Browser eines Telefons), die Desktop-App, Zrzur Voice (unsere Desktop-App für Sprache), die Website und die APIs von Zrzur nutzt, die wir unter zrzur.com und seinen Subdomains betreiben (zusammen der „Dienst“).",
           "Indem du ein Konto erstellst oder den Dienst nutzt, stimmst du diesen Bedingungen und den darin genannten Richtlinien zu: der Datenschutzerklärung, den Community-Richtlinien, der Richtlinie zu Durchsetzung und Einspruch und, soweit du sie nutzt, den Bedingungen für kostenpflichtige Dienste, den Regeln für Serverinhaber, den Richtlinien für „Entdecken“, den Entwicklerbedingungen und den Bedingungen für Creator. Wenn du nicht zustimmst, nutze den Dienst bitte nicht.",
           "Die Software von Zrzur ist Open Source unter der GNU Affero General Public License v3.0. Diese Bedingungen schränken keine Rechte ein, die dir diese Lizenz am Code einräumt. Betreibt jemand anderes eine eigene Kopie der Software, ist dieser Betreiber – nicht wir – für seinen Dienst und seine Regeln verantwortlich.",
         ),
@@ -39,7 +39,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       { en: "Your account and minimum age", ar: "حسابك والحد الأدنى للعمر", de: "Dein Konto und Mindestalter" },
       {
         en: para(
-          "You must be at least 16 years old to use Zrzur, wherever you live. When you sign up you give your month and year of birth, and it must be true. This is your own statement: Zrzur does not verify ages. Channels and Servers marked as mature open only to accounts whose stated age is 18 or over. Because a stated age is not proof of age, pornography is not allowed anywhere, not even there. The Privacy Policy explains how we use your age and how you can correct it.",
+          "You must be at least 16 years old to use Zrzur, wherever you live. When you sign up you give your month and year of birth, and it must be true. This is your own statement: Zrzur does not verify ages. Channels marked as mature are closed to everyone for now. When we open them, only accounts whose stated age is 18 or over will be able to enter. Because a stated age is not proof of age, pornography is not allowed anywhere, not even there. The Privacy Policy explains how we use your age and how you can correct it.",
           "When you create an account:",
           list(
             "give accurate information, including a working email address;",
@@ -50,7 +50,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "You are responsible for what happens through your account, unless it was used without your fault after you told us it was compromised.",
         ),
         ar: para(
-          "يجب ألا يقلّ عمرك عن ١٦ عامًا لاستخدام زرزور أينما كنت تقيم. وعند التسجيل تذكر شهر ميلادك وسنته، ويجب أن يكونا صحيحين. وهذا تصريح منك، ولا يتحقق زرزور من الأعمار. ولا تُفتح القنوات والسيرفرات المحددة كمحتوى للبالغين إلا للحسابات التي صرّح أصحابها بأن عمرهم ١٨ عامًا فأكثر. ولأن العمر المصرَّح به ليس إثباتًا للعمر، لا يُسمح بالمواد الإباحية في أي مكان، ولا حتى فيها. وتشرح سياسة الخصوصية كيف نستخدم عمرك وكيف يمكنك تصحيحه.",
+          "يجب ألا يقلّ عمرك عن 16 عامًا لاستخدام زرزور أينما كنت تقيم. وعند التسجيل تذكر شهر ميلادك وسنته، ويجب أن يكونا صحيحين. وهذا تصريح منك، ولا يتحقق زرزور من الأعمار. والقنوات المحددة كمحتوى للبالغين مغلقة أمام الجميع حاليًا، وحين نفتحها لن يدخلها إلا الحسابات التي صرّح أصحابها بأن عمرهم 18 عامًا فأكثر. ولأن العمر المصرَّح به ليس إثباتًا للعمر، لا يُسمح بالمواد الإباحية في أي مكان، ولا حتى فيها. وتشرح سياسة الخصوصية كيف نستخدم عمرك وكيف يمكنك تصحيحه.",
           "عند إنشاء حسابك:",
           list(
             "قدّم معلومات صحيحة، ومنها بريد إلكتروني فعّال؛",
@@ -61,7 +61,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "أنت مسؤول عمّا يحدث عبر حسابك، إلا إذا استُخدم دون تقصير منك بعد أن أبلغتنا باختراقه.",
         ),
         de: para(
-          "Du musst mindestens 16 Jahre alt sein, um Zrzur zu nutzen, unabhängig davon, wo du lebst. Bei der Registrierung gibst du Monat und Jahr deiner Geburt an, und diese Angabe muss wahr sein. Es handelt sich um deine eigene Erklärung: Zrzur überprüft das Alter nicht. Als nur für Erwachsene markierte Kanäle und Server öffnen sich nur für Konten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Weil eine Altersangabe kein Altersnachweis ist, ist Pornografie nirgends erlaubt, auch dort nicht. Die Datenschutzerklärung erläutert, wie wir dein Alter verwenden und wie du es berichtigen kannst.",
+          "Du musst mindestens 16 Jahre alt sein, um Zrzur zu nutzen, unabhängig davon, wo du lebst. Bei der Registrierung gibst du Monat und Jahr deiner Geburt an, und diese Angabe muss wahr sein. Es handelt sich um deine eigene Erklärung: Zrzur überprüft das Alter nicht. Als nur für Erwachsene markierte Kanäle sind vorerst für alle geschlossen. Wenn wir sie öffnen, können nur Konten sie betreten, deren angegebenes Alter 18 Jahre oder mehr beträgt. Weil eine Altersangabe kein Altersnachweis ist, ist Pornografie nirgends erlaubt, auch dort nicht. Die Datenschutzerklärung erläutert, wie wir dein Alter verwenden und wie du es berichtigen kannst.",
           "Wenn du ein Konto erstellst:",
           list(
             "mache zutreffende Angaben, einschließlich einer funktionierenden E-Mail-Adresse;",
@@ -86,7 +86,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
         ar: para(
           "رسائلك وملفاتك وصورك وصوتك وسائر محتواك تبقى ملكًا لك، ولا ندّعي ملكيتها.",
           "لتشغيل الخدمة، تمنحنا ترخيصًا عالميًا وغير حصري ودون مقابل لتخزين محتواك ونسخه ونقله وعرضه وتكييفه تقنيًا (مثل إنشاء صور مصغّرة، أو ضغط الصور، أو تحويل صيغ الملفات). ولا نستخدم هذا الترخيص إلا لتقديم الخدمة وحمايتها ودعمها — كإيصال رسالتك إلى من أرسلتها إليهم — ولتطبيق قواعدنا. ولا نبيع محتواك.",
-          "ينتهي هذا الترخيص عند حذفك المحتوى أو حسابك، ولا يستمر إلا في: النص الذي أعاد آخرون توجيهه أو اقتبسوه أو نسخوه في رسائلهم، والنسخ الموجودة في النسخ الاحتياطية لمدة أقصاها ٣٠ يومًا، والنسخ التي يلزمنا القانون بحفظها أو نحتاجها لمعالجة بلاغ أو مطالبة قانونية.",
+          "ينتهي هذا الترخيص عند حذفك المحتوى أو حسابك، ولا يستمر إلا في: النص الذي أعاد آخرون توجيهه أو اقتبسوه أو نسخوه في رسائلهم، والنسخ الموجودة في النسخ الاحتياطية لمدة أقصاها 30 يومًا، والنسخ التي يلزمنا القانون بحفظها أو نحتاجها لمعالجة بلاغ أو مطالبة قانونية.",
           "وتتعهّد بأنك تملك الحقوق اللازمة لمشاركة ما تنشره، وأنه لا يخالف هذه الشروط ولا القانون.",
         ),
         de: para(
@@ -112,7 +112,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
             "pretend to be Zrzur, our staff, or another person or organisation;",
             "use the Service to send unwanted advertising.",
           ),
-          "Security researchers acting in good faith may test the Service under our security policy and should report findings to security@zrzur.com.",
+          "Security researchers acting in good faith may test the Service in line with the security section of our Contact page and should report findings to security@zrzur.com.",
         ),
         ar: para(
           "التزم بإرشادات المجتمع في كل مكان على زرزور، ومنه الرسائل الخاصة. ويُحظر عليك كذلك:",
@@ -125,7 +125,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
             "انتحال صفة زرزور أو فريقه أو أي شخص أو جهة أخرى؛",
             "استخدام الخدمة لإرسال إعلانات غير مرغوب فيها.",
           ),
-          "يجوز للباحثين الأمنيين الذين يعملون بحسن نية اختبار الخدمة وفق سياسة الأمان لدينا، وعليهم إبلاغ ما يجدونه إلى security@zrzur.com.",
+          "يجوز للباحثين الأمنيين الذين يعملون بحسن نية اختبار الخدمة وفق قسم الأمان في صفحة التواصل لدينا، وينبغي لهم إبلاغ ما يجدونه إلى security@zrzur.com.",
         ),
         de: para(
           "Befolge die Community-Richtlinien überall auf Zrzur, auch in privaten Nachrichten. Außerdem darfst du nicht:",
@@ -138,7 +138,7 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
             "dich als Zrzur, unsere Mitarbeitenden oder eine andere Person oder Organisation ausgeben;",
             "den Dienst zum Versand unerwünschter Werbung nutzen.",
           ),
-          "Sicherheitsforschende, die in gutem Glauben handeln, dürfen den Dienst nach unserer Sicherheitsrichtlinie testen und sollten ihre Ergebnisse an security@zrzur.com melden.",
+          "Sicherheitsforschende, die in gutem Glauben handeln, dürfen den Dienst gemäß dem Abschnitt zur Sicherheit auf unserer Kontaktseite testen und sollten ihre Ergebnisse an security@zrzur.com melden.",
         ),
       },
     ),
@@ -148,17 +148,17 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       {
         en: para(
           "Anyone can create a Server on Zrzur. Server owners set their own server rules, but those rules can never allow what our policies forbid. Owners and moderators must also follow the Server Owner Rules.",
-          "Content on Zrzur comes from its users, bots and creators, not from us. We do not check messages before they are sent. Some things are checked first: a reviewer approves each profile effect before it is published, avatar decorations and nameplates pass automatic file checks, and public profile text is checked against a list of blocked words that the Zrzur team keeps. Server owners can also use automatic moderation (AutoMod) in their own Server. We act on reports and on illegal content we become aware of, as described in the Enforcement and Appeals policy.",
+          "Content on Zrzur comes from its users, bots and creators, not from us. We do not review messages before they are sent, apart from Zrzur Shield: an automatic check, on by default, that refuses a message or an edit with a link to a known scam or phishing site. It checks links only, not the rest of the text. Some other things are checked automatically: profile effects, avatar decorations and nameplates pass file checks, including a check for flashing, before they go live, and reviewers can take any of them down later; public profile text is checked against a list of blocked words that the Zrzur team keeps. Server owners can also use automatic moderation (AutoMod) in their own Server. Requests that look like mass spam go to a Spam folder, and a picture we removed cannot be uploaded again; the Enforcement and Appeals policy lists every automatic check. We act on reports and on illegal content we become aware of, as described in the Enforcement and Appeals policy.",
           "Bots and apps are made by third parties. Their makers are responsible for them under the Developer Terms. Check what a bot asks for before you add it.",
         ),
         ar: para(
           "يمكن لأي شخص إنشاء سيرفر على زرزور. ويضع مالكو السيرفرات قواعدهم الخاصة، لكن هذه القواعد لا يجوز أن تسمح أبدًا بما تحظره سياساتنا. وعلى المالكين والمشرفين الالتزام كذلك بقواعد مالكي السيرفرات.",
-          "المحتوى على زرزور يأتي من المستخدمين والبوتات والمبدعين، لا منّا. ولا نراجع الرسائل قبل إرسالها. لكن بعض الأشياء تُفحص أولًا: يوافق مراجع على كل مؤثر للملف الشخصي قبل نشره، وتمرّ زينة الصورة ولوحات الأسماء بفحوص آلية للملف، ويُفحص نص الملف الشخصي العام مقابل قائمة كلمات محظورة يديرها فريق زرزور. ويمكن لمالكي السيرفرات أيضًا استخدام الإشراف الآلي (AutoMod) في سيرفراتهم. ونتعامل مع البلاغات ومع المحتوى غير القانوني الذي نعلم به، كما توضّح سياسة الإنفاذ والاعتراض.",
+          "المحتوى على زرزور يأتي من المستخدمين والبوتات والمبدعين، لا منّا. ولا نراجع الرسائل قبل إرسالها، باستثناء «درع زرزور» (Zrzur Shield): فحص آلي مفعّل افتراضيًا يرفض الرسالة أو التعديل إذا احتوى رابطًا إلى موقع احتيال أو تصيّد معروف، ويفحص الروابط وحدها لا بقية النص. وتُفحص أشياء أخرى آليًا: تمرّ مؤثرات الملف الشخصي وزينة الصورة ولوحات الأسماء بفحوص آلية للملف، منها فحص للوميض، قبل نشرها، ويمكن للمراجعين إزالة أيٍّ منها لاحقًا؛ ويُفحص نص الملف الشخصي العام مقابل قائمة كلمات محظورة يديرها فريق زرزور. ويمكن لمالكي السيرفرات أيضًا استخدام الإشراف الآلي (AutoMod) في سيرفراتهم. وتذهب الطلبات التي تبدو كرسائل مزعجة جماعية إلى مجلد «المزعجة»، والصورة التي حذفناها لا يمكن رفعها مرة أخرى؛ وتسرد سياسة التطبيق والطعون كل الفحوص الآلية. ونتعامل مع البلاغات ومع المحتوى غير القانوني الذي نعلم به، كما توضّح سياسة الإنفاذ والاعتراض.",
           "البوتات والتطبيقات يصنعها أطراف آخرون، وهم مسؤولون عنها بموجب شروط المطوّرين. تحقّق ممّا يطلبه البوت قبل إضافته.",
         ),
         de: para(
           "Jeder kann auf Zrzur einen Server erstellen. Serverinhaber legen eigene Serverregeln fest, aber diese Regeln dürfen niemals erlauben, was unsere Richtlinien verbieten. Inhaber und Moderatoren müssen außerdem die Regeln für Serverinhaber einhalten.",
-          "Inhalte auf Zrzur stammen von seinen Nutzern, Bots und Creatorn, nicht von uns. Nachrichten prüfen wir nicht, bevor sie gesendet werden. Manches wird vorher geprüft: Jeder Profileffekt wird vor der Veröffentlichung von einer prüfenden Person freigegeben, Avatar-Dekorationen und Namensschilder durchlaufen automatische Dateiprüfungen, und öffentlicher Profiltext wird mit einer Liste gesperrter Wörter abgeglichen, die das Zrzur-Team pflegt. Serverinhaber können in ihrem eigenen Server außerdem automatische Moderation (AutoMod) nutzen. Wir gehen Meldungen und rechtswidrigen Inhalten nach, von denen wir Kenntnis erlangen, wie in der Richtlinie zu Durchsetzung und Einspruch beschrieben.",
+          "Inhalte auf Zrzur stammen von seinen Nutzern, Bots und Creatorn, nicht von uns. Nachrichten prüfen wir nicht, bevor sie gesendet werden, abgesehen von Zrzur Shield: einer automatischen Prüfung, standardmäßig eingeschaltet, die eine Nachricht oder Bearbeitung mit einem Link zu einer bekannten Betrugs- oder Phishing-Seite ablehnt. Sie prüft nur Links, nicht den übrigen Text. Manches andere wird automatisch geprüft: Profileffekte, Avatar-Dekorationen und Namensschilder durchlaufen vor der Veröffentlichung Dateiprüfungen, auch auf Blitzen, und prüfende Personen können jedes davon später entfernen; öffentlicher Profiltext wird mit einer Liste gesperrter Wörter abgeglichen, die das Zrzur-Team pflegt. Serverinhaber können in ihrem eigenen Server außerdem automatische Moderation (AutoMod) nutzen. Anfragen, die nach Massen-Spam aussehen, landen in einem Spam-Ordner, und ein Bild, das wir entfernt haben, kann nicht erneut hochgeladen werden; die Richtlinie zu Durchsetzung und Einsprüchen nennt alle automatischen Prüfungen. Wir gehen Meldungen und rechtswidrigen Inhalten nach, von denen wir Kenntnis erlangen, wie in der Richtlinie zu Durchsetzung und Einspruch beschrieben.",
           "Bots und Apps werden von Dritten erstellt. Ihre Ersteller sind nach den Entwicklerbedingungen für sie verantwortlich. Prüfe, welche Berechtigungen ein Bot verlangt, bevor du ihn hinzufügst.",
         ),
       },
@@ -167,9 +167,9 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
       "paid",
       { en: "Paid services", ar: "الخدمات المدفوعة", de: "Kostenpflichtige Dienste" },
       {
-        en: "Zrzur is free to use. Optional paid features — the Feather member subscription, Wings server boosts and Discover promotion (Promoted, Spotlight, Headline and Top row) — are covered by the Paid Services terms, which form part of these terms. Payments are not open yet; prices will always be shown before you pay.",
-        ar: "استخدام زرزور مجاني. أما الميزات المدفوعة الاختيارية — اشتراك الأعضاء «ريشة»، وتعزيزات السيرفرات «أجنحة»، والترويج في «اكتشف» (مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول) — فتخضع لشروط الخدمات المدفوعة، وهي جزء من هذه الشروط. والدفع غير مفتوح بعد؛ وستُعرض الأسعار دائمًا قبل الدفع.",
-        de: "Die Nutzung von Zrzur ist kostenlos. Optionale kostenpflichtige Funktionen – das Mitgliedsabo Feather, Server-Boosts mit Flügeln und Werbung in Entdecken (Beworben, Im Rampenlicht, Schlagzeile und Oberste Reihe) – unterliegen den Bedingungen für kostenpflichtige Dienste, die Bestandteil dieser Bedingungen sind. Zahlungen sind noch nicht freigeschaltet; Preise werden immer angezeigt, bevor du bezahlst.",
+        en: "Zrzur is free to use. Optional paid features — the Zrzur Plus member subscription, Feathers server boosts and Discover promotion (Promoted, Spotlight, Headline and Top row) — are covered by the Paid Services terms, which form part of these terms. Payments are not open yet; prices will always be shown before you pay.",
+        ar: "استخدام زرزور مجاني. أما الميزات المدفوعة الاختيارية — اشتراك الأعضاء «زرزور بلس»، وتعزيزات السيرفرات «ريش»، والترويج في «اكتشف» (مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول) — فتخضع لشروط الخدمات المدفوعة، وهي جزء من هذه الشروط. والدفع غير مفتوح بعد؛ وستُعرض الأسعار دائمًا قبل الدفع.",
+        de: "Die Nutzung von Zrzur ist kostenlos. Optionale kostenpflichtige Funktionen – das Mitgliedsabo Zrzur Plus, Server-Boosts mit Federn und Werbung in Entdecken (Beworben, Im Rampenlicht, Schlagzeile und Oberste Reihe) – unterliegen den Bedingungen für kostenpflichtige Dienste, die Bestandteil dieser Bedingungen sind. Zahlungen sind noch nicht freigeschaltet; Preise werden immer angezeigt, bevor du bezahlst.",
       },
     ),
     section(
@@ -258,16 +258,25 @@ export const terms = revisedOn(REVISION_2026_11_28, doc({
           "We may update these terms when the Service or the law changes. For important changes we will tell you in the app or by email at least 30 days before they take effect, and the app will ask you to read and accept the new version. Small changes that do not affect your rights (such as fixing typos) may take effect right away.",
           "If you do not agree with a change, you can stop using the Service and delete your account before the change takes effect. The date at the top of this page shows the current version.",
           "Change on 15 November 2026: plugins are not offered; the Plugin Policy was withdrawn.",
+          "Change on 28 November 2026: channels and Servers marked as mature were to open to accounts with a stated age of 18 or over.",
+          "Change on 30 November 2026: mature channels are closed to everyone for now; links in messages are checked against known scam and phishing sites; profile effects go live after automatic checks, without waiting for a reviewer.",
+          "Change on 6 December 2026: the subscription is now called Zrzur Plus and server boosts Feathers; the link check is named Zrzur Shield, and it refuses a message or an edit with a known scam or phishing link; these terms also cover Zrzur Voice.",
         ),
         ar: para(
           "قد نحدّث هذه الشروط عند تغيّر الخدمة أو القانون. وفي التغييرات المهمة سنخبرك داخل التطبيق أو بالبريد الإلكتروني قبل 30 يومًا على الأقل من نفاذها، وسيطلب منك التطبيق قراءة النسخة الجديدة وقبولها. أما التغييرات الصغيرة التي لا تمسّ حقوقك (كتصحيح الأخطاء الإملائية) فقد تسري فورًا.",
           "وإن لم توافق على تغيير ما، فيمكنك التوقف عن استخدام الخدمة وحذف حسابك قبل نفاذه. ويبيّن التاريخ في أعلى هذه الصفحة النسخة الحالية.",
-          "تغيير بتاريخ ١٥ نوفمبر ٢٠٢٦: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+          "تغيير بتاريخ 15 نوفمبر 2026: لا تُقدَّم الإضافات، وسُحبت سياسة الإضافات.",
+          "تغيير بتاريخ 28 نوفمبر 2026: كان من المقرر أن تُفتح القنوات والسيرفرات المحددة كمحتوى للبالغين للحسابات التي صرّح أصحابها بأن عمرهم 18 عامًا فأكثر.",
+          "تغيير بتاريخ 30 نوفمبر 2026: القنوات المحددة كمحتوى للبالغين مغلقة أمام الجميع حاليًا؛ وتُفحص الروابط في الرسائل مقابل مواقع الاحتيال والتصيّد المعروفة؛ وتُنشر مؤثرات الملف الشخصي بعد الفحوص الآلية دون انتظار مراجع.",
+          "تغيير بتاريخ 6 ديسمبر 2026: صار اسم الاشتراك «زرزور بلس» واسم تعزيزات السيرفرات «الريش»؛ وسُمّي فحص الروابط «درع زرزور»، وهو يرفض الرسالة أو التعديل الذي يحتوي رابط احتيال أو تصيّد معروفًا؛ وتشمل هذه الشروط أيضًا Zrzur Voice.",
         ),
         de: para(
           "Wir können diese Bedingungen aktualisieren, wenn sich der Dienst oder die Rechtslage ändert. Über wichtige Änderungen informieren wir dich mindestens 30 Tage vor ihrem Inkrafttreten in der App oder per E-Mail, und die App bittet dich, die neue Fassung zu lesen und zu akzeptieren. Kleine Änderungen, die deine Rechte nicht berühren (etwa die Korrektur von Tippfehlern), können sofort wirksam werden.",
           "Wenn du mit einer Änderung nicht einverstanden bist, kannst du die Nutzung des Dienstes beenden und dein Konto löschen, bevor die Änderung wirksam wird. Das Datum oben auf dieser Seite zeigt die aktuelle Fassung.",
           "Änderung vom 15. November 2026: Plugins werden nicht angeboten; die Richtlinie für Erweiterungen wurde zurückgezogen.",
+          "Änderung vom 28. November 2026: Als nur für Erwachsene markierte Kanäle und Server sollten sich für Konten mit einem angegebenen Alter ab 18 Jahren öffnen.",
+          "Änderung vom 30. November 2026: Als nur für Erwachsene markierte Kanäle sind vorerst für alle geschlossen; Links in Nachrichten werden mit bekannten Betrugs- und Phishing-Seiten abgeglichen; Profileffekte werden nach den automatischen Prüfungen veröffentlicht, ohne auf eine prüfende Person zu warten.",
+          "Änderung vom 6. Dezember 2026: Das Abo heißt jetzt Zrzur Plus und Server-Boosts heißen Federn; die Link-Prüfung heißt Zrzur Shield und lehnt eine Nachricht oder Bearbeitung mit einem bekannten Betrugs- oder Phishing-Link ab; diese Bedingungen gelten auch für Zrzur Voice.",
         ),
       },
     ),

@@ -65,6 +65,8 @@ export function renderSourcePage(page, rows) {
 <title>${escape(l.source)} — ${escape(l.brand)}</title>
 <script type="module" src="/source.js"></script>
 <style>
+@font-face { font-family: "Alexandria"; src: url("/assets/alexandria-latin-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Alexandria"; src: url("/assets/alexandria-arabic-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC; }
 @font-face { font-family: "IBM Plex Sans"; src: url("/assets/plex-latin-wght.woff2") format("woff2-variations"); font-weight: 100 700; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("/assets/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("/assets/plex-arabic-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
@@ -72,15 +74,21 @@ export function renderSourcePage(page, rows) {
 html { background: #0D0E16; color: #F0F1F8; }
 body { margin: 0; font: 16px/1.6 "IBM Plex Sans", "IBM Plex Sans Arabic", system-ui, sans-serif; }
 :lang(ar) body { font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; line-height: 1.7; }
-main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
-nav { display: flex; flex-wrap: wrap; gap: 0 24px; margin-block-end: 24px; }
+main { max-width: 1160px; margin: 0 auto; padding: 28px 20px 96px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; margin-block-end: 56px; }
+.brand { margin-inline-end: auto; gap: 10px; color: #F7F8FC; font: 700 22px/1 "Alexandria", "IBM Plex Sans", sans-serif; text-decoration: none; }
+.brand img { width: 30px; height: 30px; }
 a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: #FF7AA8; }
 a:focus-visible { outline: 2px solid #E0195F; outline-offset: 2px; border-radius: 4px; }
-h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; color: #F7F8FC; }
-p { margin: 0 0 24px; color: #A1A5B8; }
-.table { overflow-x: auto; border: 1px solid #303348; border-radius: 10px; background: #171925; }
+h1 { margin: 0 0 12px; font: 700 clamp(34px, 5vw, 56px)/1.15 "Alexandria", "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif; letter-spacing: -.02em; color: #F7F8FC; }
+:lang(ar) h1 { letter-spacing: 0; line-height: 1.35; }
+p { margin: 0 0 40px; max-width: 68ch; font-size: 17px; color: #A1A5B8; }
+.table { overflow-x: auto; border-radius: 20px; background: #171925; box-shadow: inset 0 1px 0 rgb(255 255 255 / .05); padding: 8px; }
 table { width: 100%; border-collapse: collapse; }
-th, td { padding: 8px 16px; text-align: start; vertical-align: middle; border-block-end: 1px solid #303348; }
+th, td { padding: 14px 18px; text-align: start; vertical-align: middle; }
+tbody tr:nth-child(odd) td, tbody tr:nth-child(odd) th { background: #1F2130; }
+tbody tr td:first-child, tbody tr th:first-child { border-start-start-radius: 12px; border-end-start-radius: 12px; }
+tbody tr td:last-child { border-start-end-radius: 12px; border-end-end-radius: 12px; }
 tr:last-child th, tr:last-child td { border-block-end: 0; }
 thead th { font-size: 14px; font-weight: 600; color: #A1A5B8; }
 td a + a { margin-inline-start: 16px; }
@@ -90,7 +98,7 @@ code { font: 14px/1.6 "IBM Plex Mono", ui-monospace, monospace; }
 </head>
 <body>
 <main>
-<nav><a href="${escape(page.backHref)}">${escape(l.home)}</a><a href="${ORG}" rel="noopener">${escape(l.sourceAll)}</a></nav>
+<nav><a class="brand" href="${escape(page.backHref)}"><img src="/brand/zrzur-logo-pink.svg" alt="" width="30" height="30" />${escape(l.brand)}</a><a href="${escape(page.backHref)}">${escape(l.home)}</a><a href="${ORG}" rel="noopener">${escape(l.sourceAll)}</a></nav>
 <h1>${escape(l.source)}</h1>
 <p>${escape(l.sourceIntro)}</p>
 <div class="table">

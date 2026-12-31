@@ -11,6 +11,13 @@ updates:
     groups:
       npm:
         patterns: ["*"]
+    # Solid 2 needs vite-plugin-solid with Solid 2 support: moved together,
+    # by hand (twice the grouped bump broke npm ci)
+    ignore:
+      - dependency-name: "solid-js"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@solidjs/*"
+        update-types: ["version-update:semver-major"]
     open-pull-requests-limit: 2
   - package-ecosystem: github-actions
     directory: /

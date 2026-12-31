@@ -16,14 +16,14 @@
 export type ComponentId = "web" | "backend" | "desktop";
 
 export interface DesktopFile {
-  /** the file on GitHub Releases (github.com/zrzur/desktop/releases/tag/v<version>) */
+  /** the file on GitHub Releases (github.com/zrzur/native/releases/tag/v<version>) */
   url: string;
   /** null until the release files are built; a CI build refuses that (scripts/check-release-ready.mjs) */
   sha256: string | null;
   /** size in MiB, as shown on the page; null until the files are built */
   size: number | null;
   /** the label key in the language packs */
-  label: "dlWindowsSetup" | "dlWindowsZip" | "dlMacArm" | "dlMacIntel" | "dlLinuxDeb" | "dlLinuxZip";
+  label: "dlWindowsSetup" | "dlMacArm" | "dlMacIntel" | "dlLinuxDeb" | "dlLinuxTar";
 }
 
 export interface Component {
@@ -42,62 +42,104 @@ export interface Component {
 }
 
 /**
- * The one product version (owner rule ZR-002): the desktop app, the web app
- * and the server name the same version. The live check fails when a running
- * part says otherwise.
+ * The one product version (owner rule ZR-002): the version the site offers,
+ * the desktop app's. The web app and the server may run an earlier patch of
+ * it (Maher, 2026-12-21: 27.0.1 is a desktop-only release); each row below
+ * says what runs, and the live check holds every running part to its row.
  */
-export const PRODUCT_VERSION = "26.3.0";
+export const PRODUCT_VERSION = "27.0.4";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
   // page cannot read the running service (no JavaScript, service down)
   web: {
     repo: "web",
-    version: "26.3.0",
-    commit: "351ce138ccbd83eb2022d926ca1f89f0bce0cd9f",
+    version: "27.0.3",
+    commit: "b7bc66931ed77065bf48a5f956bb4453f7771c5d",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
-    version: "26.3.0",
-    commit: "e4759ebe5b08d619d5ffd4ab7cb6c490f60a0320",
+    version: "27.0.2",
+    commit: "7839548605cfa6eaa931d7ef527ca8c29a29f482",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
+  // the native app (K51: the only desktop app): the zrzur/native commit the
+  // 27.0.4 installers were built from
   desktop: {
-    repo: "desktop",
-    version: "26.3.0",
-    commit: "63dd69e6fad4e79544572874b59c2a778a6791fd",
+    repo: "native",
+    version: "27.0.4",
+    commit: "5f79e49858b03107f9fce7aed544122e76c24db3",
   },
 } as const satisfies Record<ComponentId, Component>;
 
 /**
+ * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.0.4 are patches of it). The release post
+ * content/blog/zrzur-27/*.md carries the same date (test/desktop-feed.test.mjs checks it).
+ */
+export const RELEASE_DATE = "2026-12-19";
+export const RELEASE_DATE_CONFIRMED: boolean = true;
+
+/**
  * Still to fill in at the release (coordinator): the desktop commit above and
  * the SHA-256 and size of each file below, from SHA256SUMS-<version>.txt on
- * the release; then set this to false. While it is true, or a checksum is
+ * the release (see CHECKSUMS_FILE); then set this to false. While it is true, or a checksum is
  * null, a CI build stops (scripts/check-release-ready.mjs): the page cannot
  * be published without them.
  */
 export const DESKTOP_RELEASE_PENDING: boolean = false;
 
+/**
+ * Where the desktop files are published (Maher, K50/K51): the native app is the only desktop
+ * app, and its installers for Windows, macOS and Linux are assets of the GitHub release
+ * v<version> of the public repository zrzur/native. zrzur/desktop (Tauri) has no 27 release.
+ */
+export const DESKTOP_RELEASE_REPO = "native";
 /** The desktop release on GitHub */
-export const RELEASE_PAGE = `https://github.com/zrzur/desktop/releases/tag/v${PRODUCT_VERSION}`;
-/** The checksum list beside the files on the release */
+export const RELEASE_PAGE = `https://github.com/zrzur/${DESKTOP_RELEASE_REPO}/releases/tag/v${PRODUCT_VERSION}`;
+/**
+ * The checksum list beside the files on the release. The native build writes one
+ * SHA256SUMS.txt per platform (Windows, Linux, each Mac), which cannot share one name on
+ * a GitHub release: the coordinator joins them into this one file
+ * (`cat <each platform>/SHA256SUMS.txt > SHA256SUMS-<version>.txt`, one "<sha256>  <file>" line each)
+ * and uploads only it.
+ */
 export const CHECKSUMS_FILE = `SHA256SUMS-${PRODUCT_VERSION}.txt`;
-const asset = (name: string) => `https://github.com/zrzur/desktop/releases/download/v${PRODUCT_VERSION}/${name}`;
+const asset = (name: string) => `https://github.com/zrzur/${DESKTOP_RELEASE_REPO}/releases/download/v${PRODUCT_VERSION}/${name}`;
 
+/**
+ * The native app's file names, exactly as its build scripts write them
+ * (zrzur-native: packaging/build-windows.ps1, scripts/build.sh, docs/BUILDING.md "Where the outputs land").
+ * Windows: one per-user NSIS installer that also moves an existing 26.5 install over.
+ * macOS: one disk image per processor, `Zrzur-<version>-macos-<arch>` with arch from `uname -m`
+ * on the build Mac (arm64 for Apple silicon, x86_64 for Intel); ad-hoc signed, not notarised.
+ * Linux: the .deb (Debian 13, Ubuntu 24.04 and later) and the .tar.gz for other systems. No
+ * AppImage: the native-build workflow has no appimagetool, so it makes none (and Linux has no
+ * self-update in 27: the feed carries Windows only).
+ */
+export const NATIVE_FILES = {
+  windowsSetup: `Zrzur-${PRODUCT_VERSION}-native-windows-x64-setup.exe`,
+  macArm: `Zrzur-${PRODUCT_VERSION}-macos-arm64.dmg`,
+  macIntel: `Zrzur-${PRODUCT_VERSION}-macos-x86_64.dmg`,
+  linuxDeb: `zrzur_${PRODUCT_VERSION}_amd64.deb`,
+  linuxTar: `zrzur-${PRODUCT_VERSION}-linux-x86_64.tar.gz`,
+} as const;
+
+/** macOS gets the native app too (K51); nothing comes from the Tauri app any more */
+export const MAC_FROM_TAURI = false;
+
+// At the release (coordinator, proposal 0051 B10): fill in the desktop commit above, the SHA-256
+// and size of each file from the release's checksum list, then set DESKTOP_RELEASE_PENDING false.
 /** The desktop files on GitHub Releases, per system, named as the release names them */
 export const DESKTOP_DOWNLOADS = {
-  windows: [
-    { url: asset("Zrzur-Setup-26.3.0-x64.exe"), sha256: "d9a541de099c2252aea7ce0c439ba769b62c8ae777e3152b1635e4e9b29444f0", size: 147, label: "dlWindowsSetup" },
-    { url: asset("Zrzur-win32-x64-26.3.0.zip"), sha256: "91141e4361d1cd4a935fb2759576f904b7d0479862a05fa308d90126271f3c2f", size: 151, label: "dlWindowsZip" },
-  ],
+  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "3e7eca56f8cb693cfe12962d0ca4d6b813b82c75ff916087da9902e6a83e02c3", size: 47, label: "dlWindowsSetup" }],
   mac: [
-    { url: asset("Zrzur-darwin-arm64-26.3.0.zip"), sha256: "7f8048d733c0b581308cdda032b9abf3f26fbba232fb7183bba8f1cb893c94ec", size: 122, label: "dlMacArm" },
-    { url: asset("Zrzur-darwin-x64-26.3.0.zip"), sha256: "f80859252d8089f377cb35b18929f5dde43d6022f437a37ce91777c6aaf4f42b", size: 128, label: "dlMacIntel" },
+    { url: asset(NATIVE_FILES.macArm), sha256: "12aa8b8738bbad15677c5c3d7261af2c1fe1ca1e91c1018cb3a38d607f967ee3", size: 63, label: "dlMacArm" },
+    { url: asset(NATIVE_FILES.macIntel), sha256: "1e85061b28001237d358c3a7024c9aface24c0eb51e8576698e959f2faedb64a", size: 70, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset("zrzur-desktop_26.3.0_amd64.deb"), sha256: "dc44439c197fd14f03b2dccb1e4f053e06f859d92785f8888d2f4179d607597d", size: 92, label: "dlLinuxDeb" },
-    { url: asset("Zrzur-linux-x64-26.3.0.zip"), sha256: "f0477a8cf530bf75ee45d4fb81b6b53468fe921c7525c75d371ef3eea29d7a13", size: 118, label: "dlLinuxZip" },
+    { url: asset(NATIVE_FILES.linuxDeb), sha256: "87b6c3a76974d906c1506b9a75e6752b13727ada76969c64e76c66b98e4a295a", size: 56, label: "dlLinuxDeb" },
+    { url: asset(NATIVE_FILES.linuxTar), sha256: "c89c79e8592dec82dc26627a951ab78105f3e32a25b9197f80e7289324760cd0", size: 71, label: "dlLinuxTar" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 

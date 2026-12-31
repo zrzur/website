@@ -37,7 +37,7 @@ export const POLICY_DATE = "2026-11-12";
 
 export const lastUpdated: Localized = {
   en: "Last updated: 12 November 2026",
-  ar: "آخر تحديث: ١٢ نوفمبر ٢٠٢٦",
+  ar: "آخر تحديث: 12 نوفمبر 2026",
   de: "Stand: 12. November 2026",
 };
 
@@ -59,7 +59,7 @@ export const REVISION_2026_11_13: Revision = {
   version: "2026-11-13",
   lastUpdated: {
     en: "Last updated: 13 November 2026",
-    ar: "آخر تحديث: ١٣ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 13 نوفمبر 2026",
     de: "Stand: 13. November 2026",
   },
 };
@@ -73,7 +73,7 @@ export const REVISION_2026_11_15: Revision = {
   version: "2026-11-15",
   lastUpdated: {
     en: "Last updated: 15 November 2026",
-    ar: "آخر تحديث: ١٥ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 15 نوفمبر 2026",
     de: "Stand: 15. November 2026",
   },
 };
@@ -83,7 +83,7 @@ export const REVISION_2026_11_21: Revision = {
   version: "2026-11-21",
   lastUpdated: {
     en: "Last updated: 21 November 2026",
-    ar: "آخر تحديث: ٢١ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 21 نوفمبر 2026",
     de: "Stand: 21. November 2026",
   },
 };
@@ -97,8 +97,60 @@ export const REVISION_2026_11_28: Revision = {
   version: "2026-11-28",
   lastUpdated: {
     en: "Last updated: 28 November 2026",
-    ar: "آخر تحديث: ٢٨ نوفمبر ٢٠٢٦",
+    ar: "آخر تحديث: 28 نوفمبر 2026",
     de: "Stand: 28. November 2026",
+  },
+};
+
+/**
+ * 30 November 2026: the texts brought in line with the app after 26.3.3:
+ * mature channels are closed to everyone for now; the automatic link check;
+ * effects go live without a review; report and suspension records as the
+ * code keeps them (terms, privacy, community guidelines, enforcement and
+ * appeals, server owner rules, Discover guidelines, developer terms)
+ */
+export const REVISION_2026_11_30: Revision = {
+  version: "2026-11-30",
+  lastUpdated: {
+    en: "Last updated: 30 November 2026",
+    ar: "آخر تحديث: 30 نوفمبر 2026",
+    de: "Stand: 30. November 2026",
+  },
+};
+
+/**
+ * 6 December 2026: Zrzur Plus and Feathers replace the names Feather and
+ * Wings; the link check is named Zrzur Shield; activity status, accounts
+ * staff link to one person, the one-year Plus plan, Zrzur Voice, and the
+ * Streamable and Apple Music players (terms, privacy, community guidelines,
+ * enforcement and appeals, paid services, server owner rules, Discover
+ * guidelines)
+ */
+export const REVISION_2026_12_06: Revision = {
+  version: "2026-12-06",
+  lastUpdated: {
+    en: "Last updated: 6 December 2026",
+    ar: "آخر تحديث: 6 ديسمبر 2026",
+    de: "Stand: 6. Dezember 2026",
+  },
+};
+
+/**
+ * 7 December 2026 (release 26.4.0): the privacy policy adds the chat of voice
+ * rooms, polls, Server events, the still preview of screen shares, signing in
+ * to Zrzur Voice from a signed-in app, and the use of the admin panel; the
+ * paid services terms say that the buyer also acknowledges losing the right
+ * of withdrawal once the service has been fully provided. The terms, the
+ * community guidelines and the enforcement and appeals policy stay at their
+ * version of 6 December: the backend records those versions (TERMS_VERSION,
+ * SAFETY_POLICY_VERSION), so changing them would need a backend change.
+ */
+export const REVISION_2026_12_07: Revision = {
+  version: "2026-12-07",
+  lastUpdated: {
+    en: "Last updated: 7 December 2026",
+    ar: "آخر تحديث: 7 ديسمبر 2026",
+    de: "Stand: 7. Dezember 2026",
   },
 };
 

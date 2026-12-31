@@ -2,14 +2,14 @@
 title: Schütze deinen Server: AutoMod, Slowmode und Notfall-Pausen
 summary: Rollen, AutoMod-Filter, Slowmode, Timeouts, Sperren, das Protokoll und Pausen bei Raids. Ein praktischer Leitfaden für die Moderation auf Zrzur.
 date: 2026-11-13
-cover: /blog/moderate-your-server/cover.jpg
+cover: /blog/moderate-your-server/cover-de.jpg
 tags: Moderation, AutoMod, Community-Sicherheit, Server-Moderation, Anti-Spam
 ---
 Eine Community wächst am besten, wenn sich die Leute darin sicher fühlen. Dafür braucht es kein großes Moderationsteam, sondern gute Werkzeuge, die du einmal einrichtest und die dir den langweiligen Teil abnehmen. Dieser Leitfaden geht die Moderationswerkzeuge in Zrzur durch, von Rollen bis zu Notfall-Pausen, und zeigt, wie du jedes einrichtest.
 
 ## Fang mit Rollen und Berechtigungen an
 
-Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **200 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
+Jeder sichere Server beginnt mit **Rollen**. Eine Rolle ist eine Gruppe von Berechtigungen: wer einen Kanal lesen darf, wer schreiben, wer Nachrichten löschen, wer Timeouts geben oder sperren darf. Ein Server kann bis zu **250 Rollen** haben, und Berechtigungen lassen sich für den ganzen Server festlegen oder für **jeden Kanal** einzeln ändern.
 
 Eine einfache Aufteilung, die für die meisten Communitys passt:
 
@@ -21,7 +21,7 @@ Lass in Ankündigungskanälen nur dein Team schreiben, und gib neuen Mitgliedern
 
 ## AutoMod: Filter, die arbeiten, während du schläfst
 
-**AutoMod** prüft Nachrichten, bevor sie erscheinen. Du findest ihn unter **Servereinstellungen › Sicherheit**, bei den Filtern. Jede Regel sucht nach einer Sache:
+**AutoMod** prüft Nachrichten, bevor sie erscheinen. Du findest ihn unter **Servereinstellungen › Schutz**, bei den Filtern. Jede Regel sucht nach einer Sache:
 
 - **Gesperrte Wörter**: Wörter und Sätze, eins pro Zeile. Setz `*` an den Anfang oder das Ende, um einen Teil eines Wortes zu treffen, und führe eine Liste von Wörtern, die **immer erlaubt** sind. Eine optionale Liste häufiger **arabischer Beleidigungen** steht zum Start bereit: Schalte sie ein, und sie wird zu einer Regel, die du bearbeiten kannst.
 - **Erwähnungsspam**: die meisten Erwähnungen, die in einer Nachricht erlaubt sind.
@@ -46,7 +46,7 @@ Wenn du gegen ein Mitglied vorgehst, kannst du einen **Grund** angeben. Er wird 
 
 ## Wer beitreten kann
 
-Unter **Servereinstellungen › Beitritt** legst du fest, wie Leute hereinkommen:
+Unter **Servereinstellungen › Zugang** legst du fest, wie Leute hereinkommen:
 
 - **Verifizierung**: Bevor jemand schreiben kann, verlangst du eine bestätigte E-Mail-Adresse; oder eine bestätigte E-Mail und ein Konto, das älter als 5 Minuten ist; oder all das und 10 Minuten in deinem Server.
 - **Zu akzeptierende Regeln**: Neue Mitglieder lesen und akzeptieren deine Regeln, bevor sie schreiben.
@@ -54,7 +54,7 @@ Unter **Servereinstellungen › Beitritt** legst du fest, wie Leute hereinkommen
 
 ## Notfall: pausieren mit einem Klick
 
-Manchmal wird ein Server angegriffen: Viele neue Konten treten auf einmal bei und fangen an zu posten. Dafür gibt es **Servereinstellungen › Sicherheit**, beim Notfall. Mit einem Klick kannst du:
+Manchmal wird ein Server angegriffen: Viele neue Konten treten auf einmal bei und fangen an zu posten. Dafür gibt es **Servereinstellungen › Schutz**, beim Notfall. Mit einem Klick kannst du:
 
 - **Einladungen pausieren**: Niemand Neues kann beitreten, auch nicht mit einem Link.
 - **Direktnachrichten pausieren** zwischen den Mitgliedern deines Servers.

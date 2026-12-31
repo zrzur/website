@@ -30,6 +30,26 @@ export function validatePublicUrl(value: string | undefined): string | null {
   }
 }
 
+/**
+ * A page where people can give money (VITE_SUPPORT_URL and friends): any
+ * https address on a public host the owner set, never one with credentials,
+ * an IP address, a local name or an upstream host. Nothing when unset, so
+ * the button stays hidden (owner decision K20, 2026-12-12: links only).
+ */
+export function validateSupportUrl(value: string | undefined): string | null {
+  if (!value?.trim()) return null;
+  try {
+    const url = new URL(value.trim());
+    const host = url.hostname.replace(/\.$/, "").toLowerCase();
+    if (url.protocol !== "https:" || url.username || url.password) return null;
+    if (!host.includes(".") || /^[\d.]+$/.test(host) || host.startsWith("[") || /(^|\.)localhost$/.test(host)) return null;
+    if (/(^|\.)(stoat\.chat|revolt\.chat)$/.test(host)) return null;
+    return url.href;
+  } catch {
+    return null;
+  }
+}
+
 /** Explicit loopback destinations are allowed only in a local preview. */
 export function resolvePreviewUrl(host: string, configured: string | undefined): string | null {
   const publicUrl = validatePublicUrl(configured);

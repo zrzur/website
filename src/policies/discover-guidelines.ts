@@ -1,6 +1,7 @@
-import { doc, list, para, section } from "./shared.ts";
+import { doc, list, para, REVISION_2026_12_06, revisedOn, section } from "./shared.ts";
 
-export const discoverGuidelines = doc({
+// 30 November 2026: the listing rules are what a reviewer checks by hand
+export const discoverGuidelines = revisedOn(REVISION_2026_12_06, doc({
   slug: "discover-guidelines",
   group: "servers",
   title: { en: "Discover Guidelines", ar: "إرشادات «اكتشف»",
@@ -24,26 +25,35 @@ export const discoverGuidelines = doc({
       "eligibility",
       { en: "Who can be listed", ar: "من يمكن إدراجه", de: "Wer gelistet werden kann" },
       {
-        en: list(
+        en: para(
+          "Before a listing appears in Discover, a person reviews it against these rules:",
+          list(
           "The Server or bot follows the Terms of Service, the Community Guidelines and, for bots, the Developer Terms.",
           "The Server has clear server rules and membership screening turned on.",
           "The owner's account is in good standing and has two-factor authentication turned on.",
           "The Server has active moderation — someone responds to reports and keeps channels clean.",
           "A bot is online and works as described, and its privacy information is filled in.",
+          ),
         ),
-        ar: list(
+        ar: para(
+          "قبل أن يظهر أي إدراج في «اكتشف»، يراجعه شخصٌ ويتحقق مما يلي:",
+          list(
           "يلتزم السيرفر أو البوت بشروط الخدمة وإرشادات المجتمع، وبشروط المطوّرين في حالة البوتات.",
           "لدى السيرفر قواعد واضحة، وفحص العضوية مفعّل فيه.",
           "حساب المالك في وضع سليم، والتحقق بخطوتين مفعّل فيه.",
           "في السيرفر إشراف نشط — أي من يستجيب للبلاغات ويحافظ على نظافة القنوات.",
           "البوت متصل ويعمل كما هو موصوف، ومعلومات الخصوصية الخاصة به مكتملة.",
+          ),
         ),
-        de: list(
+        de: para(
+          "Bevor ein Eintrag in Entdecken erscheint, prüft eine Person ihn anhand dieser Punkte:",
+          list(
           "Der Server oder Bot hält die Nutzungsbedingungen, die Community-Richtlinien und, bei Bots, die Entwicklerbedingungen ein.",
           "Der Server hat klare Serverregeln und eine eingeschaltete Mitgliederprüfung.",
           "Das Konto des Inhabers ist in gutem Zustand und hat die Zwei-Faktor-Authentifizierung aktiviert.",
           "Der Server wird aktiv moderiert – jemand reagiert auf Meldungen und hält die Kanäle sauber.",
           "Ein Bot ist online und funktioniert wie beschrieben, und seine Datenschutzangaben sind ausgefüllt.",
+          ),
         ),
       },
     ),
@@ -76,7 +86,7 @@ export const discoverGuidelines = doc({
       { en: "No adult listings", ar: "لا قوائم لمحتوى البالغين", de: "Keine Einträge für Erwachsene" },
       {
         en: "Servers marked as mature, or whose main purpose is sexual or very graphic content, cannot be listed in Discover. Listings, icons, banners and descriptions must be suitable for everyone aged 16 and over (the minimum age for Zrzur). A listed Server may have a few mature channels only if they are clearly marked and are not the focus of the Server.",
-        ar: "لا يجوز إدراج السيرفرات المحددة كمحتوى للبالغين، أو التي يكون غرضها الرئيسي محتوى جنسيًا أو صادمًا جدًا، في «اكتشف». ويجب أن تكون القوائم والأيقونات والأغلفة والأوصاف مناسبة لكل من بلغ ١٦ عامًا فأكثر (الحد الأدنى للعمر في زرزور). ويجوز أن يحتوي السيرفر المُدرج على قنوات قليلة للبالغين فقط إذا كانت محددة بوضوح ولم تكن محور السيرفر.",
+        ar: "لا يجوز إدراج السيرفرات المحددة كمحتوى للبالغين، أو التي يكون غرضها الرئيسي محتوى جنسيًا أو صادمًا جدًا، في «اكتشف». ويجب أن تكون القوائم والأيقونات والأغلفة والأوصاف مناسبة لكل من بلغ 16 عامًا فأكثر (الحد الأدنى للعمر في زرزور). ويجوز أن يحتوي السيرفر المُدرج على قنوات قليلة للبالغين فقط إذا كانت محددة بوضوح ولم تكن محور السيرفر.",
         de: "Server, die als nur für Erwachsene markiert sind oder deren Hauptzweck sexuelle oder sehr drastische Inhalte sind, können nicht in Entdecken gelistet werden. Einträge, Symbole, Banner und Beschreibungen müssen für alle ab 16 Jahren geeignet sein (das Mindestalter für Zrzur). Ein gelisteter Server darf nur dann einige Kanäle für Erwachsene haben, wenn diese deutlich gekennzeichnet sind und nicht im Mittelpunkt des Servers stehen.",
       },
     ),
@@ -117,7 +127,7 @@ export const discoverGuidelines = doc({
           "Prices, duration and refunds are covered by the Paid Services terms.",
         ),
         ar: para(
-          "مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول، أماكن ظهور مدفوعة. وهي إعلانات، ويَسِمها زرزور دائمًا بوضوح بكلمة «إعلان» ليميّزها الناس من النتائج غير المدفوعة. والترويج المدفوع غير متاح بعد.",
+          "مُروَّج، وتحت الأضواء، وفي الصدارة، والصف الأول، أماكن ظهور مدفوعة. وهي إعلانات، ويَسِمها زرزور دائمًا بوضوح بكلمة «إعلان» ليميّزها الناس من النتائج غير المدفوعة («Ad» / «إعلان» / «Anzeige» بالإنجليزية والعربية والألمانية). والترويج المدفوع غير متاح بعد.",
           list(
             "الدفع لا يُعفي من المراجعة: يجب أن تلتزم القوائم المروَّج لها بكل قاعدة في هذه الصفحة.",
             "الدفع لا يغيّر أبدًا نتيجة المراجعة ولا أي شارة؛ ونشرح أدناه كيف تؤثر الأماكن المدفوعة في الترتيب.",
@@ -162,10 +172,10 @@ export const discoverGuidelines = doc({
       "ranking",
       { en: "How unpaid results are ordered", ar: "كيف تُرتَّب النتائج غير المدفوعة", de: "Wie unbezahlte Ergebnisse sortiert werden" },
       {
-        en: "Unpaid results are filtered by your search words, tags, category and language, and by the Hand-picked mark if you choose it. They are then ordered by number of members (or newest first, if you choose that). Paid places in the list (Promoted, Spotlight, Headline) keep a listing at or above a set position (within the first 100, 50 or 20); unpaid listings below move down by one place for each of them. The Top row is a separate row above the list. Feather members' listing requests are reviewed first, but paying never changes the outcome of a review.",
-        ar: "تُرشَّح النتائج غير المدفوعة بحسب كلمات بحثك والوسوم والفئة واللغة، وبحسب علامة «مختار بعناية» إن اخترتها. ثم تُرتَّب بحسب عدد الأعضاء (أو الأحدث أولًا إن اخترت ذلك). وتُبقي الأماكن المدفوعة داخل القائمة (مُروَّج، وتحت الأضواء، وفي الصدارة) العنصرَ في مرتبة محددة أو أعلى منها (ضمن أول ١٠٠ أو ٥٠ أو ٢٠)، فتنزل القوائم غير المدفوعة التي تحتها مرتبة واحدة مقابل كل منها. أما «الصف الأول» فصفّ منفصل فوق القائمة. وتُراجع طلبات الإدراج من مشتركي «ريشة» أولًا، لكن الدفع لا يغيّر أبدًا نتيجة المراجعة.",
-        de: "Unbezahlte Ergebnisse werden nach deinen Suchwörtern, Schlagwörtern, Kategorie und Sprache gefiltert, und nach der Markierung „Handverlesen“, wenn du sie wählst. Dann werden sie nach Mitgliederzahl sortiert (oder nach den neuesten, wenn du das wählst). Bezahlte Plätze in der Liste (Beworben, Im Rampenlicht, Schlagzeile) halten einen Eintrag auf oder über einer festen Position (unter den ersten 100, 50 oder 20); unbezahlte Einträge darunter rutschen für jeden davon um einen Platz nach unten. Die Oberste Reihe ist eine eigene Reihe über der Liste. Anträge von Feather-Mitgliedern werden zuerst geprüft, aber Bezahlen ändert nie das Ergebnis einer Prüfung.",
+        en: "Unpaid results are filtered by your search words, tags, category and language, and by the Hand-picked mark if you choose it. They are then ordered by number of members (or newest first, if you choose that). Paid places in the list (Promoted, Spotlight, Headline) keep a listing at or above a set position (within the first 100, 50 or 20); unpaid listings below move down by one place for each of them. The Top row is a separate row above the list. Zrzur Plus members' listing requests are reviewed first, but paying never changes the outcome of a review.",
+        ar: "تُرشَّح النتائج غير المدفوعة بحسب كلمات بحثك والوسوم والفئة واللغة، وبحسب علامة «مختار بعناية» إن اخترتها. ثم تُرتَّب بحسب عدد الأعضاء (أو الأحدث أولًا إن اخترت ذلك). وتُبقي الأماكن المدفوعة داخل القائمة (مُروَّج، وتحت الأضواء، وفي الصدارة) العنصرَ في مرتبة محددة أو أعلى منها (ضمن أول 100 أو 50 أو 20)، فتنزل القوائم غير المدفوعة التي تحتها مرتبة واحدة مقابل كل منها. أما «الصف الأول» فصفّ منفصل فوق القائمة. وتُراجع طلبات الإدراج من مشتركي «زرزور بلس» أولًا، لكن الدفع لا يغيّر أبدًا نتيجة المراجعة.",
+        de: "Unbezahlte Ergebnisse werden nach deinen Suchwörtern, Schlagwörtern, Kategorie und Sprache gefiltert, und nach der Markierung „Handverlesen“, wenn du sie wählst. Dann werden sie nach Mitgliederzahl sortiert (oder nach den neuesten, wenn du das wählst). Bezahlte Plätze in der Liste (Beworben, Im Rampenlicht, Schlagzeile) halten einen Eintrag auf oder über einer festen Position (unter den ersten 100, 50 oder 20); unbezahlte Einträge darunter rutschen für jeden davon um einen Platz nach unten. Die Oberste Reihe ist eine eigene Reihe über der Liste. Anträge von Zrzur-Plus-Mitgliedern werden zuerst geprüft, aber Bezahlen ändert nie das Ergebnis einer Prüfung.",
       },
     ),
   ],
-});
+}));
