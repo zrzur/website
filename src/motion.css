@@ -1,0 +1,108 @@
+/* The movement of the home page: src/motion.ts gives the numbers (--p, --cover,
+   --rx, --ry), this file says what they do. Only transform, translate, scale,
+   rotate, opacity and clip-path move, so nothing is laid out again. Everything
+   here needs html.motion (script, and no wish for reduced motion), except the
+   first heading, which moves with plain CSS from the first paint. */
+
+/* a heading comes up word by word from behind its own line */
+.mw { display: inline-block; overflow: clip; overflow-clip-margin: 0; padding-block: .32em; margin-block: -.32em; vertical-align: top; }
+.mw > span { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .hp-hero h1 .mw > span { animation: mw-up 900ms cubic-bezier(.2, .9, .2, 1) both; animation-delay: calc(var(--i) * 75ms); }
+  .hp-hero .hp-lede { animation: soft-up 800ms 380ms cubic-bezier(.2, .8, .2, 1) both; }
+  .hp-hero .hp-actions { animation: soft-up 800ms 500ms cubic-bezier(.2, .8, .2, 1) both; }
+}
+@keyframes mw-up { from { transform: translateY(118%) rotate(4deg); } }
+@keyframes soft-up { from { opacity: 0; transform: translateY(26px); } }
+.motion [data-words-in] .mw > span { transform: translateY(118%) rotate(4deg); transition: transform 850ms cubic-bezier(.2, .9, .2, 1); transition-delay: calc(var(--i) * 65ms); }
+.motion [data-words-in].is-in .mw > span { transform: none; }
+/* these headings move by their words, not as one block */
+.motion.rise-ready [data-words-in][data-rise] { opacity: 1; transform: none; }
+
+/* the first screen: the words leave upwards, the app stands up out of the page */
+.motion .hp-hero-top[data-scrub] > :not(.hp-flock) { opacity: calc(1 - var(--p, 0) * 1.25); translate: 0 calc(var(--p, 0) * 90px); }
+.motion .hp-window { perspective: 1500px; perspective-origin: 50% 0; }
+.motion .hp-window-shot {
+  transform-origin: 50% 0;
+  transform: rotateX(calc((1 - var(--p, 0)) * 26deg + var(--rx, 0deg))) rotateY(var(--ry, 0deg)) scale(calc(.9 + var(--p, 0) * .1));
+  transition: transform 220ms ease-out;
+}
+
+.motion .hp-phone-hero { perspective: 1100px; }
+.motion .hp-phone-hero > * { transform-origin: 50% 0; transform: rotateX(calc((1 - var(--p, 0)) * 20deg)) scale(calc(.92 + var(--p, 0) * .08)); }
+/* the name at the foot of the page grows out of its lower edge */
+.motion .footer-word[data-scrub] { transform-origin: 50% 100%; transform: translateY(calc((1 - var(--p, 0)) * 46%)) scale(calc(.8 + var(--p, 0) * .2)); }
+
+/* the running rows are moved by the script */
+.motion [data-run] { animation: none !important; will-change: transform; }
+
+/* three steps: the line is drawn by scrolling, each step wakes as it is reached */
+.motion .zx-track[data-scrub]::after { transform: scaleX(var(--p, 0)) !important; transition: none !important; }
+@media (max-width: 720px) { .motion .zx-track[data-scrub]::after { transform: scaleY(var(--p, 0)) !important; } }
+.motion .zx-track[data-steps] > .zx-node { opacity: .28 !important; translate: 0 18px !important; transition: opacity 420ms ease, translate 620ms cubic-bezier(.2, .9, .2, 1) !important; transition-delay: 0ms !important; }
+.motion .zx-track[data-steps] > .zx-node.is-on { opacity: 1 !important; translate: 0 0 !important; }
+
+/* icons are drawn, line by line */
+.motion :is(.zx-node, .zx-why > *, .hp-ix-item) .zx-icon > * { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+.motion :is(.zx-node.is-on, .zx-why.is-in > *, .hp-ix-grid.is-in .hp-ix-item) .zx-icon > * { stroke-dashoffset: 0; opacity: 1; transition: stroke-dashoffset 1100ms cubic-bezier(.5, 0, .2, 1), opacity 60ms linear; transition-delay: calc(var(--d, 0ms) + 160ms); }
+
+/* the features: a pile of cards. Each one stays, the next slides over it */
+@media (min-width: 1001px) and (min-height: 700px) {
+  .motion .hp-features { gap: 40px; }
+  .motion .hp-features > [data-cover] {
+    position: sticky;
+    top: calc(var(--header) + 8px + var(--n) * 12px);
+    min-height: min(640px, calc(100svh - var(--header) - 72px));
+    transform-origin: 50% 0;
+    scale: calc(1 - var(--cover, 0) * .055);
+  }
+  .motion .hp-features > [data-cover]::after { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; background: var(--z-frame); opacity: calc(var(--cover, 0) * .72); pointer-events: none; }
+  .motion-measure .hp-features > [data-cover] { position: relative !important; }
+}
+/* what a card shows comes in from its own side and settles */
+.motion .hp-feature-media[data-scrub] { perspective: 1300px; }
+.motion .hp-feature-media[data-scrub] > * {
+  transform: translateX(calc((1 - var(--p, 0)) * var(--side, 90px))) rotateY(calc((1 - var(--p, 0)) * var(--turn, -16deg) + var(--ry, 0deg))) rotateX(var(--rx, 0deg)) scale(calc(.92 + var(--p, 0) * .08));
+  transition: transform 220ms ease-out;
+}
+.motion .hp-flip .hp-feature-media, [dir="rtl"].motion .hp-feature:not(.hp-flip) .hp-feature-media { --side: -90px; --turn: 16deg; }
+[dir="rtl"].motion .hp-flip .hp-feature-media { --side: 90px; --turn: -16deg; }
+
+/* why: the cards are dealt */
+.motion.rise-ready .zx-why > * { opacity: 0; translate: 0 90px; rotate: 5deg; scale: .94; }
+[dir="rtl"].motion.rise-ready .zx-why > * { rotate: -5deg; }
+.motion.rise-ready .zx-why.is-in > * { opacity: 1; translate: 0 0; rotate: 0deg; scale: 1; transition: opacity 420ms ease, translate 850ms cubic-bezier(.2, .9, .2, 1), rotate 850ms cubic-bezier(.2, .9, .2, 1), scale 850ms cubic-bezier(.2, .9, .2, 1), transform 220ms ease-out; }
+.zx-why > :nth-child(2) { --d: 90ms; } .zx-why > :nth-child(3) { --d: 160ms; } .zx-why > :nth-child(4) { --d: 230ms; } .zx-why > :nth-child(5) { --d: 300ms; } .zx-why > :nth-child(6) { --d: 370ms; }
+.motion .zx-why > [data-tilt] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+
+/* every part of the app, one after another */
+.motion .hp-ix-grid .hp-ix-item { opacity: 0; translate: 0 44px; }
+.motion .hp-ix-grid.is-in .hp-ix-item { opacity: 1; translate: 0 0; transition: opacity 500ms ease, translate 800ms cubic-bezier(.2, .9, .2, 1); transition-delay: var(--d, 0ms); }
+.hp-ix-item:nth-child(2) { --d: 80ms; } .hp-ix-item:nth-child(3) { --d: 160ms; } .hp-ix-item:nth-child(4) { --d: 240ms; } .hp-ix-item:nth-child(5) { --d: 320ms; } .hp-ix-item:nth-child(6) { --d: 400ms; }
+
+/* three languages: one phone, out of which the other two are drawn */
+.motion .hp-lang-phones[data-scrub] .product-shot { transition: none; }
+.motion .hp-lang-phones[data-scrub] .product-shot:nth-child(2) { position: relative; z-index: 2; scale: calc(1.12 - var(--p, 0) * .12); }
+.motion .hp-lang-phones[data-scrub] .product-shot:nth-child(1) { translate: calc((1 - var(--p, 0)) * 104% * var(--way, 1)) calc((1 - var(--p, 0)) * 36px); rotate: calc(var(--p, 0) * -5deg * var(--way, 1)); }
+.motion .hp-lang-phones[data-scrub] .product-shot:nth-child(3) { translate: calc((1 - var(--p, 0)) * -104% * var(--way, 1)) calc((1 - var(--p, 0)) * 36px); rotate: calc(var(--p, 0) * 5deg * var(--way, 1)); }
+[dir="rtl"] .hp-lang-phones { --way: -1; }
+
+/* the story is read as it is scrolled: each word lights up in its turn */
+.motion .hp-read[data-scrub] .rw { opacity: clamp(.22, calc((var(--p, 0) * (var(--of) + 6) - var(--i)) / 5), 1); }
+
+/* questions open and close softly */
+@supports (interpolate-size: allow-keywords) {
+  .motion { interpolate-size: allow-keywords; }
+  .motion .faq-list details::details-content { block-size: 0; overflow: clip; opacity: 0; transition: block-size 380ms cubic-bezier(.2, .9, .2, 1), opacity 260ms ease, content-visibility 380ms allow-discrete; }
+  .motion .faq-list details[open]::details-content { block-size: auto; opacity: 1; }
+}
+
+/* buttons answer the hand at once; the arrow leads the way */
+.motion .hp :is(.button, .hp-quiet):active { scale: .97; }
+.motion .hp .button { transition: scale 140ms ease-out, background-color 160ms ease, border-color 160ms ease; }
+@media (hover: hover) {
+  .motion .hp a .directional { transition: translate 260ms cubic-bezier(.2, .9, .2, 1); }
+  .motion .hp a:hover .directional { translate: 5px 0; }
+  [dir="rtl"].motion .hp a:hover .directional { translate: -5px 0; }
+}
+@media print { .motion .hp * { opacity: 1 !important; transform: none !important; translate: none !important; rotate: none !important; scale: none !important; } }

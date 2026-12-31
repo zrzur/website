@@ -846,32 +846,57 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
       </figcaption>
     );
   }
+  /** The words of a heading, each behind its own line, so they can come up one by one */
+  const Words = (p: { text: string }) => (
+    <For each={p.text.split(" ")}>{(word, i) => <>{i() ? " " : ""}<span class="mw"><span style={{ "--i": i() }}>{word}</span></span></>}</For>
+  );
+  /** A paragraph that lights up word by word while it is read */
+  const Read = (p: { text: string }) => {
+    const words = () => p.text.split(" ");
+    return (
+      <p class="hp-read" data-scrub=".88 .5" style={{ "--of": words().length }}>
+        <For each={words()}>{(word, i) => <>{i() ? " " : ""}<span class="rw" style={{ "--i": i() }}>{word}</span></>}</For>
+      </p>
+    );
+  };
   function Home() {
+    let home!: HTMLDivElement;
+    onMount(() => {
+      let stop: (() => void) | undefined;
+      let gone = false;
+      void import("./motion").then(({ startMotion }) => {
+        if (!gone) stop = startMotion(home);
+      });
+      onCleanup(() => {
+        gone = true;
+        stop?.();
+      });
+    });
     /** One feature in its own large rounded stage, in that part of the app's colour */
-    const Stage = (p: { id: string; tone: "mint" | "pink" | "blue" | "violet"; flip?: boolean; title: Label; body: Label[]; extra?: JSX.Element; children?: JSX.Element }) => (
-      <section class={`hp-wrap hp-stage hp-feature hp-tone-${p.tone}`} classList={{ "hp-flip": !!p.flip, "hp-feature-words-only": !p.children }} id={p.id} aria-labelledby={`${p.id}-title`} data-rise>
+    const Stage = (p: { id: string; tone: "mint" | "pink" | "blue" | "violet"; flip?: boolean; title: Label; body: Label[]; extra?: JSX.Element; children?: JSX.Element; n: number }) => (
+      <section class={`hp-wrap hp-stage hp-feature hp-tone-${p.tone}`} classList={{ "hp-flip": !!p.flip, "hp-feature-words-only": !p.children }} id={p.id} aria-labelledby={`${p.id}-title`} data-cover style={{ "--n": p.n }}>
         <div class="hp-feature-words">
-          <h2 id={`${p.id}-title`}>{t(p.title)}</h2>
+          <h2 id={`${p.id}-title`} data-rise data-words-in><Words text={t(p.title)} /></h2>
           <For each={p.body}>{(key) => <p>{t(key)}</p>}</For>
           {p.extra}
         </div>
         <Show when={p.children}>
-          <div class="hp-feature-media">{p.children}</div>
+          <div class="hp-feature-media" data-scrub="1 .3" data-tilt="3">{p.children}</div>
         </Show>
       </section>
     );
     return (
-      <div class="hp">
+      <div class="hp" ref={home}>
         {/* the first screen: one large stage in the Discover colours, the words
             centred, the app rising out of its lower edge */}
         <section class="hp-hero" aria-labelledby="hero-title">
           <div class="hp-wrap hp-stage hp-hero-stage">
-            <div class="hp-hero-top">
+            <div class="hp-hero-top" data-scrub="out">
               {/* on a computer the flock writes the name on the end side; on a phone it stays home */}
               <div class="flock-stage hero-stage hp-flock" data-flock="word" data-words={t("flockName")} aria-hidden="true" />
               {/* the name opens the main heading, so search engines read "Zrzur" (and "زرزور") in it */}
               <h1 id="hero-title">
-                {t("hpTitle")}
+                <Words text={t("hpTitle")} />
               </h1>
               <p class="hp-lede">{t("hpBody")}</p>
               <div class="hp-actions">
@@ -883,12 +908,12 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               </div>
             </div>
             <div class="hp-window" id="tour">
-              <div class="hp-window-shot">
+              <div class="hp-window-shot" data-scrub="1 .16" data-tilt="2">
                 <Slot id="d1" hero />
               </div>
             </div>
             {/* on a phone, the app as it looks on a phone */}
-            <div class="hp-phone-only hp-phone-hero">
+            <div class="hp-phone-only hp-phone-hero" data-scrub="1 .2">
               <Slot id="m2" />
             </div>
           </div>
@@ -896,7 +921,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
 
         {/* the four things you do, as a moving raspberry band */}
         <div class="hp-band" aria-hidden="true">
-          <div class="hp-band-row">
+          <div class="hp-band-row" data-run="1">
             <For each={[0, 1, 2, 3]}>
               {() => (
                 <div class="hp-band-run">
@@ -912,8 +937,8 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* how it works, in three steps; the line under each fills in turn as the part comes in */}
         <section class="hp-part zx-how" id="how" aria-labelledby="how-title">
           <div class="hp-wrap">
-            <h2 id="how-title" class="hp-center-title">{t("hpHowTitle")}</h2>
-            <ol class="zx-track" data-rise>
+            <h2 id="how-title" class="hp-center-title" data-rise data-words-in><Words text={t("hpHowTitle")} /></h2>
+            <ol class="zx-track" data-rise data-scrub=".8 .3" data-steps>
               <For each={[[1, "globe"], [2, "users"], [3, "headphones"]] as const}>
                 {([n, icon]) => (
                   <li class="zx-node">
@@ -930,8 +955,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* the features, each in its own stage */}
         <div class="hp-part hp-features">
           {/* voice: words only until the owner's own call screenshots exist */}
-          <Stage id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]} />
+          <Stage n={0} id="talk" tone="mint" title="hpVoiceTitle" body={["hpVoiceBody"]} />
           <Stage
+            n={1}
             id="run"
             tone="pink"
             flip
@@ -947,11 +973,11 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             <div class="hp-desk-only"><Slot id="d8" /></div>
             <div class="hp-phone-only hp-phone-fig"><Slot id="m6" /></div>
           </Stage>
-          <Stage id="find" tone="blue" title="hpFindTitle" body={["hpFindBody", "hpDiscoverBody"]}>
+          <Stage n={2} id="find" tone="blue" title="hpFindTitle" body={["hpFindBody", "hpDiscoverBody"]}>
             <div class="hp-desk-only"><Slot id="d4" /></div>
             <div class="hp-phone-only hp-phone-fig"><Slot id="m4" /></div>
           </Stage>
-          <Stage id="yours" tone="violet" flip title="hpYoursTitle" body={["hpYoursBody"]}>
+          <Stage n={3} id="yours" tone="violet" flip title="hpYoursTitle" body={["hpYoursBody"]}>
             <Slot id="d5" />
           </Stage>
         </div>
@@ -959,15 +985,15 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* why people move: six short promises */}
         <section class="hp-part hp-why" id="why" aria-labelledby="why-title">
           <div class="hp-wrap">
-            <h2 id="why-title" class="hp-center-title">{t("hpWhyTitle")}</h2>
+            <h2 id="why-title" class="hp-center-title" data-rise data-words-in><Words text={t("hpWhyTitle")} /></h2>
             <div class="zx-why" data-rise>
-              <article class="zx-why-lead">
+              <article class="zx-why-lead" data-tilt="4">
                 <h3>{t("hpWhy1T")}</h3>
                 <p>{t("hpWhy1B")}</p>
               </article>
               <For each={[[2, "languages"], [3, "shield"], [4, "code"], [5, "users"], [6, "monitor"]] as const}>
                 {([n, icon]) => (
-                  <article class="zx-why-item">
+                  <article class="zx-why-item" data-tilt="5">
                     <Icon name={icon} class="zx-icon" />
                     <h3>{t(`hpWhy${n}T` as Label)}</h3>
                     <p>{t(`hpWhy${n}B` as Label)}</p>
@@ -1005,7 +1031,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <div class="hp-marquee" aria-hidden="true">
           <For each={[0, 1]}>
             {(row) => (
-              <div classList={{ "hp-marquee-row": true, "hp-marquee-back": row === 1 }}>
+              <div classList={{ "hp-marquee-row": true, "hp-marquee-back": row === 1 }} data-run={row === 1 ? "-1" : "1"}>
                 <For each={[0, 1]}>
                   {() => (
                     <div class="hp-marquee-run">
@@ -1024,7 +1050,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         <section class="hp-part hp-ix" id="everything" aria-labelledby="everything-title">
           <div class="hp-wrap">
             <div class="hp-head">
-              <h2 id="everything-title">{t("hpIxTitle")}</h2>
+              <h2 id="everything-title" data-rise data-words-in><Words text={t("hpIxTitle")} /></h2>
               <p>{t("hpIxBody")}</p>
             </div>
             {/* six parts of the app, one short line each, quick to read */}
@@ -1056,9 +1082,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 <strong dir="ltr" data-count="7">7</strong>
                 <span>{t("hpStat2")}</span>
               </p>
-              <h2 id="languages-title">{t("hpLangTitle")}</h2>
+              <h2 id="languages-title" data-rise data-words-in><Words text={t("hpLangTitle")} /></h2>
               <p>{t("hpLangBody")}</p>
-              <div class="flock-stage hp-greet" data-flock="word" data-words="أهلًا|Hello|Hallo" aria-hidden="true" />
+              <div class="flock-stage hp-greet" data-flock="word" data-words="أهلًا|Hello|Hallo|Bonjour|Hola|Привет|你好" aria-hidden="true" />
               {/* on a phone, where the flock stays home, the greeting changes by itself */}
               <div class="hp-hello" aria-hidden="true">
                 <span>أهلًا</span>
@@ -1066,7 +1092,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                 <span lang="de">Hallo</span>
               </div>
             </div>
-            <div class="hp-lang-phones" data-rise tabindex="0" role="group" aria-labelledby="languages-title">
+            <div class="hp-lang-phones" data-scrub="1 .3" tabindex="0" role="group" aria-labelledby="languages-title">
               <For each={(["ar", "en", "de"] as const).slice().sort((a, b) => Number(b === language()) - Number(a === language()))}>
                 {(code) => <Slot id="m2" in={code} />}
               </For>
@@ -1077,7 +1103,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
         {/* who makes it, in a few honest lines */}
         <section class="hp-part hp-who" id="open-source" aria-labelledby="open-title">
           <div class="hp-wrap hp-who-inner">
-            <h2 id="open-title">{t("hpWhoTitle")}</h2>
+            <h2 id="open-title" data-rise data-words-in><Words text={t("hpWhoTitle")} /></h2>
             {/* his day on one line: work, school, and what is left is Zrzur's */}
             <figure class="zx-day" data-rise aria-label={t("hpDayLabel")}>
               <figcaption>{t("hpDayLabel")}</figcaption>
@@ -1096,9 +1122,9 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               {/* one story, one paragraph, like a page of a book */}
               {/* one idea a paragraph, so the story reads easily; the licence and the
                   upstream credit live on the project and source pages */}
-              <p>{t("hpWhoLead")}</p>
-              <p>{t("hpWhoCost")}</p>
-              <p>{t("hpWhoPromise")}</p>
+              <Read text={t("hpWhoLead")} />
+              <Read text={t("hpWhoCost")} />
+              <Read text={t("hpWhoPromise")} />
               <p class="hp-links">
                 <a class="text-link" href={href("/support")}>
                   {t("hpKofi")}
@@ -1123,7 +1149,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
 
         <section class="hp-part hp-faq" id="faq" aria-labelledby="faq-title">
           <div class="hp-wrap hp-faq-grid">
-            <h2 id="faq-title">{t("hpFaqTitle")}</h2>
+            <h2 id="faq-title" data-rise data-words-in><Words text={t("hpFaqTitle")} /></h2>
             <FAQ />
           </div>
         </section>
@@ -2279,7 +2305,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
           </div>
         </div>
         {/* the name, very large, cut by the bottom of the page */}
-        <div class="footer-word" aria-hidden="true">{t("brand")}</div>
+        <div class="footer-word" aria-hidden="true" data-scrub="1 .62">{t("brand")}</div>
       </footer>
     );
   }
