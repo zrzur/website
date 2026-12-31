@@ -27,6 +27,7 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 - Lists in posts show their bullets and numbers again, and a long address in a post no longer runs off a phone screen.
 - French posts use a no-break space before `: ; ? !` and inside « ».
 - README: the desktop app lives in [native](https://github.com/zrzur/native).
+- The repository's front page is shorter and its README says what is where: documents are in `docs/`, how to contribute and the security policy in `.github/`. Four HTML files that the build never read are gone; the pages themselves are unchanged.
 
 ## [27.0.3] - 2026-12-24
 
