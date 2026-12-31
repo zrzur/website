@@ -74,15 +74,20 @@ jobs:
         id: publish
         env:
           KEY: ${{ secrets.ZRZUR_SITE_DEPLOY_KEY }}
+          # user@host, and the line of known_hosts for that host
+          SITE_TARGET: ${{ secrets.ZRZUR_SITE_TARGET }}
+          SITE_KNOWN_HOSTS: ${{ secrets.ZRZUR_SITE_KNOWN_HOSTS }}
         run: |
           set -euo pipefail
-          if [ -z "$KEY" ]; then echo "The secret ZRZUR_SITE_DEPLOY_KEY is not set; nothing published."; exit 1; fi
+          for name in KEY SITE_TARGET SITE_KNOWN_HOSTS; do
+            if [ -z "${!name}" ]; then echo "The secret for $name is not set; nothing published."; exit 1; fi
+          done
           install -d -m 700 ~/.ssh
           printf '%s\n' "$KEY" > ~/.ssh/site_key
           chmod 600 ~/.ssh/site_key
           # the server's own public host key: anything else is refused
-          echo "176.100.37.233 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINnZnQdBZ3grSj+o7J1K9FFDm+eRbohpnDTeBvpoyf+e" > ~/.ssh/known_hosts
-          tar -C dist -czf - . | ssh -i ~/.ssh/site_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes zrzur@176.100.37.233 publish
+          printf '%s\n' "$SITE_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          tar -C dist -czf - . | ssh -i ~/.ssh/site_key -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes "$SITE_TARGET" publish
       # the live checks below run repository scripts: the key is gone by then
       - name: Remove the deploy key from the runner
         if: always()
