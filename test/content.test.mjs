@@ -208,6 +208,7 @@ test("all bundled fonts and approved marks exist", async () => {
     "logo.svg",
     "loader-glide.svg",
     "plex-arabic-400.woff2",
+    "plex-arabic-500.woff2",
     "plex-arabic-600.woff2",
     "plex-arabic-700.woff2",
     "plex-latin-wght.woff2",

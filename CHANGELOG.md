@@ -9,6 +9,9 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 ### Added
 
 - A page with every release in plain words, `/releases`, in seven languages, linked in the footer. Its rows are in `src/release-history.ts`.
+- The home page moves with the scroll: the app stands up out of the page, headings come word by word, the feature cards slide over one another, the lines of the three steps and the icons are drawn. Nothing moves with reduced motion, and without script the page shows everything.
+- Living parts of the app on the home page, drawn as the app draws them: a voice room friends come into, a channel to write in, an event to answer. They run in the page only and send nothing.
+- The home page shows how to run an own server.
 - Two posts in seven languages: moving a gaming community from Discord in four weeks, and voice chat for weak computers with our own measurements.
 - Posts can carry `updated:`, the day their text last changed. It is shown on the page, and used for `dateModified` and the sitemap's `lastmod`.
 - Posts can hold tables. On a phone they scroll sideways inside the page.
