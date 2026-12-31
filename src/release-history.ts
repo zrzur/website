@@ -16,6 +16,7 @@ export interface ReleaseEntry {
 }
 
 export const RELEASE_HISTORY = [
+  { version: "27.0.4", date: "2026-12-31", words: "rel2704", notes: ["native"] },
   { version: "27.0.3", date: "2026-12-24", words: "rel2703", notes: ["native", "web"] },
   { version: "27.0.2", date: "2026-12-24", words: "rel2702", notes: ["native", "backend"] },
   { version: "27.0.1", date: "2026-12-21", words: "rel2701", notes: ["native"] },

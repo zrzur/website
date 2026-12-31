@@ -6,6 +6,10 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ## [Unreleased]
 
+## [27.0.4] - 2026-12-31
+
+Downloads and the release manifest point at the desktop app 27.0.4. What follows went out with it.
+
 ### Added
 
 - A page with every release in plain words, `/releases`, in seven languages, linked in the footer. Its rows are in `src/release-history.ts`.
