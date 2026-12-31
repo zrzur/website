@@ -2188,8 +2188,8 @@
     },
     {
       "path": "test/blog.test.mjs",
-      "sha256": "21e239501878ff8c21427f2766ee22ac549f697d905042e4bffb1d58eb9e9f48",
-      "bytes": 5293,
+      "sha256": "a03e25cb90acd0e48bb2145c4adf88c575017b4eeedfc30f901b8cf3a46875d9",
+      "bytes": 5316,
       "category": "synthetic-test-source-or-fixture"
     },
     {
