@@ -4,6 +4,7 @@ summary: "Every feature of Zrzur in a line or two: channels, voice, events, tour
 date: 2026-11-12
 updated: 2026-12-31
 tags: Discord alternative, open source, servers, voice chat
+cover: /blog/zrzur-features/cover-en.jpg
 ---
 This is the short list: what Zrzur can do today, a line or two for each feature, so you can quickly check whether it has what your group needs. How each part works is in the long guide, [Zrzur from A to Z](/blog/everything-in-zrzur). Why we build it is in [why we are building Zrzur](/blog/why-zrzur).
 

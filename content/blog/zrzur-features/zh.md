@@ -4,6 +4,7 @@ summary: "用一两行介绍 Zrzur 的每项功能：频道、语音、活动、
 date: 2026-11-12
 updated: 2026-12-31
 tags: Discord 替代品, 开源, 服务器, 语音聊天
+cover: /blog/zrzur-features/cover-zh.jpg
 ---
 这是一份简短清单：Zrzur 今天能做什么，每项功能一两行，让你很快看出它有没有你们需要的东西。每个部分怎么用，请看详细指南[Zrzur 从 A 到 Z](/zh/blog/everything-in-zrzur)；我们为什么做它，请看[我们为什么做 Zrzur](/zh/blog/why-zrzur)。
 

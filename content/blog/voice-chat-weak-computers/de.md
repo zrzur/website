@@ -3,6 +3,7 @@ title: "Sprachchat für schwache Computer: was Zrzur wirklich braucht"
 summary: "Wie viel Speicher Zrzur beim Sprachchat braucht, von uns gemessen: rund 15 MB in der kleinen Sprach-App, rund 230 MB im Gespräch in der Desktop-App. Und was hilft."
 date: 2026-12-31
 tags: Sprachchat für schwache Computer, leichter Voice-Chat, schwacher PC, Gaming-Voice-Chat, Discord-Alternative
+cover: /blog/voice-chat-weak-computers/cover-de.jpg
 ---
 Auf einem alten oder günstigen Computer braucht das Spiel alles, was es bekommen kann. Eine Sprach-App, die daneben Hunderte Megabyte belegt, kann den Unterschied zwischen flüssig und ruckelig machen. Dieser Beitrag zeigt mit unseren eigenen Zahlen, wie viel Speicher Zrzur belegt und was du abschalten kannst.
 

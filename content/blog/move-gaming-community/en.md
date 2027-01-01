@@ -3,6 +3,7 @@ title: "Move a gaming community from Discord, step by step"
 summary: "A calm plan for moving a gaming community from Discord to Zrzur in four weeks: what comes over, what stays behind, and how to bring the people along."
 date: 2026-12-31
 tags: move from Discord, gaming community, Discord alternative, Discord server template, clan
+cover: /blog/move-gaming-community/cover-en.jpg
 ---
 Copying a server takes minutes. Bringing the people along takes weeks. This plan is about the second part: how a clan, a guild or a game's community moves from Discord to Zrzur without losing half its members on the way. The buttons to press are in [Move from Discord to Zrzur](/blog/move-from-discord).
 

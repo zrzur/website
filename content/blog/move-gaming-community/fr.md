@@ -3,6 +3,7 @@ title: "Déménager une communauté de joueurs de Discord, étape par étape"
 summary: "Un plan tranquille pour passer une communauté de joueurs de Discord à Zrzur en quatre semaines : ce qui suit, ce qui reste, et comment emmener les gens."
 date: 2026-12-31
 tags: quitter Discord, communauté de joueurs, alternative à Discord, modèle de serveur Discord, clan
+cover: /blog/move-gaming-community/cover-fr.jpg
 ---
 Copier un serveur prend quelques minutes. Emmener les gens prend des semaines. Ce plan parle de la seconde partie : comment un clan, une guilde ou la communauté d'un jeu passe de Discord à Zrzur sans perdre la moitié de ses membres en route. Les boutons à utiliser sont dans [Quitter Discord pour Zrzur](/fr/blog/move-from-discord).
 

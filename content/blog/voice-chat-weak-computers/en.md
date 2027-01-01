@@ -3,6 +3,7 @@ title: "Voice chat for weak computers: what Zrzur really needs"
 summary: "How much memory Zrzur needs for voice chat, as we measured it: about 15 MB in the small voice app, about 230 MB in a call in the desktop app. Plus what helps."
 date: 2026-12-31
 tags: voice chat for weak computers, light voice chat, low-end PC, gaming voice chat, Discord alternative
+cover: /blog/voice-chat-weak-computers/cover-en.jpg
 ---
 On an old or cheap computer, the game needs everything it can get. A voice app that takes hundreds of megabytes beside it can be the difference between smooth and stuttering. This post shows how much memory Zrzur takes, with our own numbers, and what you can turn off.
 

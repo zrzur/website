@@ -4,6 +4,7 @@ summary: "Zrzur, Fluxer, Stoat, Element, TeamSpeak, Mumble, Root and Discord in 
 date: 2026-12-30
 updated: 2026-12-31
 tags: Discord alternative, best Discord alternatives, open source, voice chat, gaming communities
+cover: /blog/best-discord-alternatives/cover-en.jpg
 ---
 There is no single best Discord alternative, only the one that fits your group. Some people want the same layout without the subscription, some want encryption, some only want to talk while they play. This guide compares seven apps and says plainly what each one lacks.
 

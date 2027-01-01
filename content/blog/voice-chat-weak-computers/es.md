@@ -3,6 +3,7 @@ title: "Chat de voz para ordenadores modestos: lo que Zrzur necesita"
 summary: "Cuánta memoria usa Zrzur en el chat de voz, medido por nosotros: unos 15 MB en la pequeña app de voz y unos 230 MB en una llamada con la app de escritorio."
 date: 2026-12-31
 tags: chat de voz para PC modesto, chat de voz ligero, ordenador con pocos recursos, chat de voz para juegos, alternativa a Discord
+cover: /blog/voice-chat-weak-computers/cover-es.jpg
 ---
 En un ordenador antiguo o barato, el juego necesita todo lo que pueda conseguir. Una aplicación de voz que ocupa cientos de megabytes a su lado puede marcar la diferencia entre jugar fluido y a tirones. Este artículo muestra, con nuestros propios números, cuánta memoria ocupa Zrzur y qué puedes desactivar.
 

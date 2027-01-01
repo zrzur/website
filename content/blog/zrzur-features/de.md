@@ -4,6 +4,7 @@ summary: "Jede Funktion von Zrzur in ein, zwei Zeilen: Kanäle, Sprache, Events,
 date: 2026-11-12
 updated: 2026-12-31
 tags: Discord-Alternative, Open Source, Server, Sprachchat
+cover: /blog/zrzur-features/cover-de.jpg
 ---
 Das ist die kurze Liste: was Zrzur heute kann, ein, zwei Zeilen pro Funktion, damit du schnell siehst, ob deine Gruppe hier findet, was sie braucht. Wie die einzelnen Teile funktionieren, steht in der langen Anleitung [Zrzur von A bis Z](/de/blog/everything-in-zrzur). Warum wir es bauen, steht in [Warum wir Zrzur bauen](/de/blog/why-zrzur).
 
