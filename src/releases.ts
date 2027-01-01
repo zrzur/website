@@ -54,14 +54,14 @@ export const RELEASES = {
   // page cannot read the running service (no JavaScript, service down)
   web: {
     repo: "web",
-    version: "27.0.3",
-    commit: "b7bc66931ed77065bf48a5f956bb4453f7771c5d",
+    version: "27.1.0",
+    commit: "5cacf3c33c91ba82069ee39e9db236b5dc8a9fbe",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
-    version: "27.0.2",
-    commit: "7839548605cfa6eaa931d7ef527ca8c29a29f482",
+    version: "27.1.0",
+    commit: "2afbcbdcfede0d5c1e239d9911d5dcc60b7159aa",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   // the native app (K51: the only desktop app): the zrzur/native commit the
@@ -87,7 +87,7 @@ export const RELEASE_DATE_CONFIRMED: boolean = true;
  * null, a CI build stops (scripts/check-release-ready.mjs): the page cannot
  * be published without them.
  */
-export const DESKTOP_RELEASE_PENDING: boolean = true;
+export const DESKTOP_RELEASE_PENDING: boolean = false;
 
 /**
  * Where the desktop files are published (Maher, K50/K51): the native app is the only desktop
