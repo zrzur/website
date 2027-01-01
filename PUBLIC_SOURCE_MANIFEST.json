@@ -2194,8 +2194,8 @@
     },
     {
       "path": "test/blog.test.mjs",
-      "sha256": "a03e25cb90acd0e48bb2145c4adf88c575017b4eeedfc30f901b8cf3a46875d9",
-      "bytes": 5316,
+      "sha256": "0943da67c8934b6e646e70c461e404edb9a54dc3c8e4ea372c19d5056a85378d",
+      "bytes": 5921,
       "category": "synthetic-test-source-or-fixture"
     },
     {
