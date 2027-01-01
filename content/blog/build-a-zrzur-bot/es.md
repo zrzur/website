@@ -2,10 +2,10 @@
 title: "Crea tu primer bot de Zrzur con @zrzur/sdk"
 summary: Comandos de barra, botones, menús y formularios para tu servidor. Crea un bot en el portal de desarrolladores, instala @zrzur/sdk y responde a tu primer /ping, paso a paso.
 date: 2026-12-12
-tags: bot de Zrzur, bot de chat, comandos de barra, alternativa a discord.js, desarrolladores
+tags: bot de Zrzur, bot de chat, comandos de barra, desarrolladores
 cover: /blog/build-a-zrzur-bot/cover-es.jpg
 ---
-Los bots dan vida a un servidor: dan la bienvenida a los nuevos miembros, hacen encuestas, reparten roles, abren tickets y mantienen el orden. En Zrzur los creas con **@zrzur/sdk**, y su API de bots sigue a discord.js, así que si ya has escrito un bot de Discord, casi todo lo que sabes te sirve.
+Los bots dan vida a un servidor: dan la bienvenida a los nuevos miembros, hacen encuestas, reparten roles, abren tickets y mantienen el orden. En Zrzur los creas con **@zrzur/sdk**, nuestra propia biblioteca. Si ya has escrito un bot, te orientarás enseguida.
 
 ## Qué necesitas
 

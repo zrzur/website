@@ -2,10 +2,10 @@
 title: "用 @zrzur/sdk 打造你的第一个 Zrzur 机器人"
 summary: 为你的服务器加上斜杠命令、按钮、菜单和表单。在开发者门户创建机器人，安装 @zrzur/sdk，一步步回应你的第一个 /ping。
 date: 2026-12-12
-tags: Zrzur 机器人, 聊天机器人, 斜杠命令, discord.js 替代品, 开发者
+tags: Zrzur 机器人, 聊天机器人, 斜杠命令, 开发者
 cover: /blog/build-a-zrzur-bot/cover-zh.jpg
 ---
-机器人让服务器充满活力：欢迎新成员、发起投票、分发角色、开工单，还能维持秩序。在 Zrzur 上，你用 **@zrzur/sdk** 来构建机器人，它的机器人 API 沿用 discord.js 的写法，所以如果你以前写过 Discord 机器人，大部分经验都能直接用上。
+机器人让服务器充满活力：欢迎新成员、发起投票、分发角色、开工单，还能维持秩序。在 Zrzur 上，你用 **@zrzur/sdk** 来构建机器人，这是我们自己的库。如果你写过机器人，很快就能上手。
 
 ## 需要准备什么
 

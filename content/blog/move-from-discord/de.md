@@ -73,7 +73,7 @@ Deine Discord-Bots bleiben dort, denn sie sind für Discord gebaut. In Zrzur has
 
 - **Einen Bot finden** unter **Entdecken**, wo öffentliche Server und Bots stehen. Ein verifizierter Bot trägt ein deutliches Kennzeichen.
 - **Webhooks nutzen**, damit ein anderer Dienst in einen Kanal posten kann.
-- **Einen eigenen bauen** mit **@zrzur/sdk**. Die Bot-API folgt discord.js, wenn du also schon einen Discord-Bot geschrieben hast, nimmst du das meiste mit: Slash-Befehle, Buttons, Menüs und Formulare. Starte mit [Bau deinen ersten Zrzur-Bot](/de/blog/build-a-zrzur-bot) oder der [Entwicklerseite](/de/developers).
+- **Einen eigenen bauen** mit **@zrzur/sdk**. Darin sind Slash-Befehle, Buttons, Menüs und Formulare. Starte mit [Bau deinen ersten Zrzur-Bot](/de/blog/build-a-zrzur-bot) oder der [Entwicklerseite](/de/developers).
 
 ## Was in Zrzur anders ist
 

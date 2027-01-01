@@ -73,7 +73,7 @@ Tus bots de Discord se quedan atrás, porque están hechos para Discord. En Zrzu
 
 - **Encontrar un bot** en **Descubrir**, que reúne servidores y bots públicos. Un bot verificado lleva una etiqueta clara.
 - **Usar webhooks** para que otro servicio publique en un canal.
-- **Crear el tuyo** con **@zrzur/sdk**. Su API de bots sigue a discord.js, así que si ya escribiste un bot para Discord, casi todo lo que sabes te sirve: comandos de barra, botones, menús y formularios. Empieza por [crea tu primer bot de Zrzur](/es/blog/build-a-zrzur-bot) o la [página para desarrolladores](/es/developers).
+- **Crear el tuyo** con **@zrzur/sdk**. Tiene comandos de barra, botones, menús y formularios. Empieza por [crea tu primer bot de Zrzur](/es/blog/build-a-zrzur-bot) o la [página para desarrolladores](/es/developers).
 
 ## Qué cambia en Zrzur
 

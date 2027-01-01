@@ -19,7 +19,7 @@ Key facts:
 - [About the project](https://zrzur.com/project): where Zrzur comes from and how it is built
 - [Every release, explained](https://zrzur.com/releases): what each Zrzur version brought, in plain words
 - [Self-hosting](https://zrzur.com/selfhost): run your own Zrzur server with Docker Compose on Linux: requirements, ports, quick start, updates and backups, and how it compares with zrzur.com
-- [Developers](https://zrzur.com/developers): build bots with @zrzur/sdk (TypeScript, follows discord.js): slash commands, buttons, menus, forms, events and interactions over HTTP
+- [Developers](https://zrzur.com/developers): build bots with @zrzur/sdk (TypeScript): slash commands, buttons, menus, forms, events and interactions over HTTP
 - [Support Zrzur](https://zrzur.com/support): why Zrzur has no ads and no investors, ways to help without money, and voluntary support by links
 
 Everything below in one text file: https://zrzur.com/llms-full.txt

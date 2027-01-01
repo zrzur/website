@@ -6,6 +6,10 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ## [Unreleased]
 
+## [27.1.0] - 2027-01-01
+
+Downloads and the release manifest point at the desktop app 27.1.0. What follows goes out with it.
+
 ### Added
 
 - `/.well-known/security.txt`: where to report a security problem.

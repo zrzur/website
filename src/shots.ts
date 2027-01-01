@@ -22,7 +22,7 @@ export type Slot = {
 
 /** Every place on the site that shows an app screen */
 export const SLOTS: Record<SlotId, Slot> = {
-  d1: { phone: false, alt: "shotD1Alt", note: { ar: "Zrzur Lounge ← قناة announcements", en: "Zrzur Lounge → announcements" } },
+  d1: { phone: false, alt: "shotD1Alt", note: { ar: "سيرفر مخترع ← قناة عام", en: "A made-up server → general" } },
   d2: { phone: false, alt: "shotD2Alt", note: { ar: "Zrzur Lounge ← الردهة", en: "Zrzur Lounge → Lobby" } },
   d4: { phone: false, alt: "shotD4Alt", note: { ar: "Zrzur Discover", en: "Zrzur Discover" } },
   d5: { phone: false, alt: "shotD5Alt", note: { ar: "Zrzur Designs", en: "Zrzur Designs" } },

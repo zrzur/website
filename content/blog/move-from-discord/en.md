@@ -73,7 +73,7 @@ Your Discord bots stay behind, because they are built for Discord. In Zrzur you 
 
 - **Find a bot** in **Discover**, which lists public servers and bots. A verified bot carries a clear tag.
 - **Use webhooks** to let another service post into a channel.
-- **Build your own** with **@zrzur/sdk**. Its bot API follows discord.js, so if you have written a Discord bot, most of what you know carries over: slash commands, buttons, menus and forms. Start with [build your first Zrzur bot](/blog/build-a-zrzur-bot) or the [developers page](/developers).
+- **Build your own** with **@zrzur/sdk**. It has slash commands, buttons, menus and forms. Start with [build your first Zrzur bot](/blog/build-a-zrzur-bot) or the [developers page](/developers).
 
 ## What is different in Zrzur
 

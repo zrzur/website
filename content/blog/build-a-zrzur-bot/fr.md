@@ -2,10 +2,10 @@
 title: "Crée ton premier bot Zrzur avec @zrzur/sdk"
 summary: Commandes slash, boutons, menus et formulaires pour ton serveur. Crée un bot dans le portail développeurs, installe @zrzur/sdk et réponds à ton premier /ping, étape par étape.
 date: 2026-12-12
-tags: bot Zrzur, bot de chat, commandes slash, alternative à discord.js, développeurs
+tags: bot Zrzur, bot de chat, commandes slash, développeurs
 cover: /blog/build-a-zrzur-bot/cover-fr.jpg
 ---
-Les bots donnent vie à un serveur : ils accueillent les nouveaux membres, lancent des sondages, distribuent des rôles, ouvrent des tickets et maintiennent l'ordre. Sur Zrzur, tu les crées avec **@zrzur/sdk**, et son API de bots suit discord.js : si tu as déjà écrit un bot Discord, l'essentiel de ce que tu sais reste valable.
+Les bots donnent vie à un serveur : ils accueillent les nouveaux membres, lancent des sondages, distribuent des rôles, ouvrent des tickets et maintiennent l'ordre. Sur Zrzur, tu les crées avec **@zrzur/sdk**, notre propre bibliothèque. Si tu as déjà écrit un bot, tu t'y retrouveras vite.
 
 ## Ce qu'il te faut
 

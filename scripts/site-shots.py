@@ -36,7 +36,9 @@ def main(folder: pathlib.Path) -> int:
         print(f"no folder {folder}", file=sys.stderr)
         return 2
     OUT.mkdir(parents=True, exist_ok=True)
-    shots = {}
+    # shots that are not in the folder keep their place in the manifest
+    known = MANIFEST.read_text(encoding="utf-8") if MANIFEST.exists() else ""
+    shots = {key: json.loads(value) for key, value in re.findall(r'^  "([a-z]+-[dm][1-8])": (\{.*?\}),?$', known, re.MULTILINE)}
     for path in sorted(folder.iterdir()):
         match = NAME.match(path.name)
         if not match:

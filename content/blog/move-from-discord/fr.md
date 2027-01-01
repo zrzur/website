@@ -73,7 +73,7 @@ Tes bots Discord restent là-bas, parce qu'ils sont faits pour Discord. Dans Zrz
 
 - **Trouver un bot** dans **Découvrir**, qui liste les serveurs et bots publics. Un bot vérifié porte une étiquette claire.
 - **Utiliser des webhooks** pour qu'un autre service publie dans un salon.
-- **Créer le tien** avec **@zrzur/sdk**. Son API de bots suit discord.js : si tu as déjà écrit un bot Discord, l'essentiel de ce que tu sais reste valable, des commandes slash aux boutons, menus et formulaires. Commence par [crée ton premier bot Zrzur](/fr/blog/build-a-zrzur-bot) ou la [page développeurs](/fr/developers).
+- **Créer le tien** avec **@zrzur/sdk**. Elle a des commandes slash, des boutons, des menus et des formulaires. Commence par [crée ton premier bot Zrzur](/fr/blog/build-a-zrzur-bot) ou la [page développeurs](/fr/developers).
 
 ## Ce qui change dans Zrzur
 
