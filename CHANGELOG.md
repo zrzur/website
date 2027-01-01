@@ -6,6 +6,10 @@ zrzur.com is published from `beta`, so entries under Unreleased may already be l
 
 ## [Unreleased]
 
+## [27.1.0] - 2027-01-01
+
+Downloads and the release manifest point at the desktop app 27.1.0. What follows goes out with it.
+
 ### Added
 
 - The pages about features, downloads and self-hosting answer the three questions people ask most, in seven languages, and tell search engines so (`FAQPage`). Every page names its place in the site (`BreadcrumbList`).

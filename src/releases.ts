@@ -47,7 +47,7 @@ export interface Component {
  * it (Maher, 2026-12-21: 27.0.1 is a desktop-only release); each row below
  * says what runs, and the live check holds every running part to its row.
  */
-export const PRODUCT_VERSION = "27.0.4";
+export const PRODUCT_VERSION = "27.1.0";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
@@ -65,16 +65,16 @@ export const RELEASES = {
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   // the native app (K51: the only desktop app): the zrzur/native commit the
-  // 27.0.4 installers were built from
+  // 27.1.0 installers were built from
   desktop: {
     repo: "native",
-    version: "27.0.4",
+    version: "27.1.0",
     commit: "5f79e49858b03107f9fce7aed544122e76c24db3",
   },
 } as const satisfies Record<ComponentId, Component>;
 
 /**
- * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.0.4 are patches of it). The release post
+ * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.1.0 follow it). The release post
  * content/blog/zrzur-27/*.md carries the same date (test/desktop-feed.test.mjs checks it).
  */
 export const RELEASE_DATE = "2026-12-19";
@@ -87,7 +87,7 @@ export const RELEASE_DATE_CONFIRMED: boolean = true;
  * null, a CI build stops (scripts/check-release-ready.mjs): the page cannot
  * be published without them.
  */
-export const DESKTOP_RELEASE_PENDING: boolean = false;
+export const DESKTOP_RELEASE_PENDING: boolean = true;
 
 /**
  * Where the desktop files are published (Maher, K50/K51): the native app is the only desktop
