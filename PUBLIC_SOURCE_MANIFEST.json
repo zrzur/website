@@ -52,8 +52,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "6bb1410bd2a771a7a38f3e292f87dfbda82bf6852ed214b955fc1e4f43ad85b3",
-      "bytes": 9703,
+      "sha256": "f9a088c2680ffd9c94c2d0227d8ee41be157e1dfa15a89f60d5dcfb12d0704ab",
+      "bytes": 9770,
       "category": "public-documentation"
     },
     {
@@ -115,6 +115,12 @@
       "sha256": "dc5716a94d3df167c294f82e2e49df157ba23383d8d1a682380619a67ec21086",
       "bytes": 1317,
       "category": "product-source-or-build-manifest"
+    },
+    {
+      "path": "public/.well-known/security.txt",
+      "sha256": "9e71161f8ee077d33eff2efb51ff13098956e2d1fbf7c0b6c084736d780d7e9f",
+      "bytes": 284,
+      "category": "reviewed-product-asset"
     },
     {
       "path": "public/0ea1fc7885f907a1c9afb97eb78fee55.txt",
