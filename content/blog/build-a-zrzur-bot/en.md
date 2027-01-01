@@ -2,10 +2,10 @@
 title: "Build your first Zrzur bot with @zrzur/sdk"
 summary: Slash commands, buttons, menus and forms for your server. Create a bot in the Developer Portal, install @zrzur/sdk and answer your first /ping, step by step.
 date: 2026-12-12
-tags: Zrzur bot, chat bot, slash commands, discord.js alternative, developers
+tags: Zrzur bot, chat bot, slash commands, developers
 cover: /blog/build-a-zrzur-bot/cover-en.jpg
 ---
-Bots make a server feel alive: they welcome new members, run polls, hand out roles, open tickets and keep order. On Zrzur you build them with **@zrzur/sdk**, and its bot API follows discord.js, so if you have written a Discord bot before, most of what you know carries over.
+Bots make a server feel alive: they welcome new members, run polls, hand out roles, open tickets and keep order. On Zrzur you build them with **@zrzur/sdk**, our own library. If you have written a bot before, you will find your way quickly.
 
 ## What you need
 

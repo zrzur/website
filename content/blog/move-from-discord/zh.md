@@ -73,7 +73,7 @@ Zrzur 会尽可能准确地匹配权限。邀请大家之前请先检查。有�
 
 - 在**发现**中**找一个机器人**，那里列出了公开的服务器和机器人。经过验证的机器人带有清晰的标识。
 - **使用 Webhook**，让其他服务向频道发送消息。
-- 用 **@zrzur/sdk** **自己开发**。它的机器人 API 沿用 discord.js 的设计，所以如果你写过 Discord 机器人，大部分经验都能直接用上：斜杠命令、按钮、菜单和表单。可以从[用 @zrzur/sdk 打造你的第一个 Zrzur 机器人](/zh/blog/build-a-zrzur-bot)或[开发者页面](/zh/developers)开始。
+- 用 **@zrzur/sdk** **自己开发**。它支持斜杠命令、按钮、菜单和表单。可以从[用 @zrzur/sdk 打造你的第一个 Zrzur 机器人](/zh/blog/build-a-zrzur-bot)或[开发者页面](/zh/developers)开始。
 
 ## Zrzur 的不同之处
 
