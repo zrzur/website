@@ -4,6 +4,7 @@ summary: "用一张表比较 Zrzur、Fluxer、Stoat、Element、TeamSpeak、Mumb
 date: 2026-12-30
 updated: 2026-12-31
 tags: Discord 替代品, 最好的 Discord 替代品, 开源, 语音聊天, 游戏社区
+cover: /blog/best-discord-alternatives/cover-zh.jpg
 ---
 没有一款对所有人都最好的 Discord 替代品，只有适合你们这群人的那一款。有人想要同样的布局但不想订阅，有人看重加密，有人只想边玩边聊。本文比较七款应用，并直接说明每一款缺少什么。
 

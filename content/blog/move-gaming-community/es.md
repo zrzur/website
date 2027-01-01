@@ -3,6 +3,7 @@ title: "Mudar una comunidad de juego desde Discord, paso a paso"
 summary: "Un plan tranquilo para pasar una comunidad de juego de Discord a Zrzur en cuatro semanas: qué se viene, qué se queda y cómo traer a la gente."
 date: 2026-12-31
 tags: pasar de Discord, comunidad de juego, alternativa a Discord, plantilla de servidor de Discord, clan
+cover: /blog/move-gaming-community/cover-es.jpg
 ---
 Copiar un servidor lleva minutos. Traer a la gente lleva semanas. Este plan trata de lo segundo: cómo un clan, una hermandad o la comunidad de un juego pasa de Discord a Zrzur sin perder a la mitad por el camino. Los botones que hay que pulsar están en [Pasar de Discord a Zrzur](/es/blog/move-from-discord).
 

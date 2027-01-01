@@ -3,6 +3,7 @@ title: "把游戏社区从 Discord 搬过来：一步一步来"
 summary: "用四周时间把游戏社区从 Discord 平稳搬到 Zrzur：哪些会跟过来，哪些会留下，以及怎样把大家一起带过来。"
 date: 2026-12-31
 tags: 从 Discord 迁移, 游戏社区, Discord 替代品, Discord 服务器模板, 战队
+cover: /blog/move-gaming-community/cover-zh.jpg
 ---
 复制一个服务器只要几分钟，把人带过来却要几个星期。这份计划讲的是后者：战队、公会或某个游戏的社区，怎样从 Discord 搬到 Zrzur，而不在路上丢掉一半成员。具体要点哪些按钮，请看[从 Discord 迁移到 Zrzur](/zh/blog/move-from-discord)。
 

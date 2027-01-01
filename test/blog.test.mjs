@@ -2,6 +2,7 @@
 // and the Markdown reader lets no HTML or unsafe link through.
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 import { readPosts } from "../scripts/blog-files.mjs";
 import { parsePost, inline, anchor } from "../src/blog-md.ts";
@@ -88,4 +89,13 @@ test("a table keeps its header, its links and its shape", () => {
 
 test("a heading never takes the id of the page's mount point", () => {
   assert.equal(parsePost(post("## Root")).blocks[0].id, "root-app");
+});
+
+test("every post has its picture in every language", () => {
+  const posts = new URL("../content/blog/", import.meta.url);
+  for (const dir of readdirSync(posts, { withFileTypes: true }).filter((entry) => entry.isDirectory()))
+    for (const file of readdirSync(new URL(`${dir.name}/`, posts))) {
+      const cover = readFileSync(new URL(`${dir.name}/${file}`, posts), "utf8").match(/^cover:\s*(\S+)/m)?.[1];
+      assert.ok(cover && existsSync(new URL(`../public${cover}`, import.meta.url)), `${dir.name}/${file}: no picture`);
+    }
 });

@@ -4,6 +4,7 @@ summary: "Chaque fonctionnalité de Zrzur en une ou deux lignes : salons, voix,
 date: 2026-11-12
 updated: 2026-12-31
 tags: alternative à Discord, open source, serveurs, chat vocal
+cover: /blog/zrzur-features/cover-fr.jpg
 ---
 Voici la liste courte : ce que Zrzur sait faire aujourd'hui, une ou deux lignes par fonctionnalité, pour voir vite si ton groupe y trouve ce qu'il lui faut. Le fonctionnement de chaque partie est dans le guide complet, [Zrzur de A à Z](/fr/blog/everything-in-zrzur). Et si tu veux savoir pourquoi nous le créons, lis [pourquoi nous créons Zrzur](/fr/blog/why-zrzur).
 

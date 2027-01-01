@@ -4,6 +4,7 @@ summary: "Cada función de Zrzur en una o dos líneas: canales, voz, eventos, to
 date: 2026-11-12
 updated: 2026-12-31
 tags: alternativa a Discord, código abierto, servidores, chat de voz
+cover: /blog/zrzur-features/cover-es.jpg
 ---
 Esta es la lista corta: lo que Zrzur puede hacer hoy, una o dos líneas por función, para que veas rápido si tiene lo que tu grupo necesita. Cómo funciona cada parte está en la guía larga, [Zrzur de la A a la Z](/es/blog/everything-in-zrzur). Por qué lo creamos está en [por qué creamos Zrzur](/es/blog/why-zrzur).
 

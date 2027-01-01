@@ -3,6 +3,7 @@ title: "Chat vocal pour petits ordinateurs : ce dont Zrzur a besoin"
 summary: "La mémoire que prend Zrzur pour le chat vocal, mesurée par nous : environ 15 Mo dans la petite appli vocale, environ 230 Mo en appel dans l'app de bureau."
 date: 2026-12-31
 tags: chat vocal pour petit PC, chat vocal léger, PC peu puissant, chat vocal pour joueurs, alternative à Discord
+cover: /blog/voice-chat-weak-computers/cover-fr.jpg
 ---
 Sur un ordinateur ancien ou bon marché, le jeu a besoin de tout ce qu'il peut prendre. Une application vocale qui occupe des centaines de mégaoctets à côté peut faire la différence entre un jeu fluide et un jeu qui saccade. Cet article montre, avec nos propres chiffres, combien de mémoire prend Zrzur et ce que tu peux désactiver.
 
