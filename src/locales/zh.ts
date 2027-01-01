@@ -575,7 +575,7 @@ const labels: Labels = {
   profileBody: "资料页上的横幅、徽章和你关联的账号；设置中的主题和颜色。",
   phoneTitle: "手机上也能用。",
   phoneBody: "在手机浏览器中打开 app.zrzur.com：同样的服务器和消息，为小屏幕排好。",
-  shotD1Alt: "Zrzur Lounge 服务器的公告频道",
+  shotD1Alt: "Zrzur 中的服务器：带投票的对话、频道和成员",
   shotD2Alt: "Zrzur Lounge 服务器的大厅，带横幅和主要频道",
   shotD4Alt: "Zrzur 的发现页面，展示公开服务器",
   shotD5Alt: "Zrzur Designs，展示资料设计和头像框",

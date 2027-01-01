@@ -3,7 +3,7 @@
 export type ShotEntry = { w: number; h: number; widths: number[]; v: string };
 /** "<language>-<slot>" → the shot, for every shot that exists */
 export const SHOTS: Record<string, ShotEntry> = {
-  "ar-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "cb7f7cec4f"},
+  "ar-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "97d0de1a5e"},
   "ar-d2": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "4d38d255f6"},
   "ar-d4": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "3bc838c367"},
   "ar-d5": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "4b3ba61efb"},
@@ -16,7 +16,7 @@ export const SHOTS: Record<string, ShotEntry> = {
   "ar-m4": {"w": 780, "h": 1691, "widths": [390, 780], "v": "164a7f8d87"},
   "ar-m5": {"w": 780, "h": 1691, "widths": [390, 780], "v": "4887c32266"},
   "ar-m6": {"w": 780, "h": 1691, "widths": [390, 780], "v": "af16973ffb"},
-  "de-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "3a02f925c7"},
+  "de-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "cf78afe213"},
   "de-d2": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "092677acfa"},
   "de-d4": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "79d348d32e"},
   "de-d5": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "56b0ece769"},
@@ -29,7 +29,7 @@ export const SHOTS: Record<string, ShotEntry> = {
   "de-m4": {"w": 780, "h": 1691, "widths": [390, 780], "v": "d75387247f"},
   "de-m5": {"w": 780, "h": 1691, "widths": [390, 780], "v": "0edf836f5b"},
   "de-m6": {"w": 780, "h": 1691, "widths": [390, 780], "v": "f0476f9132"},
-  "en-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "ea9228a0c3"},
+  "en-d1": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "3e1dc1c505"},
   "en-d2": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "eb19958836"},
   "en-d4": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "56097ce851"},
   "en-d5": {"w": 2400, "h": 1500, "widths": [800, 1400, 2400], "v": "2d6f9f7ea3"},

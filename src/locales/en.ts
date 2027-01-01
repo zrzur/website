@@ -575,7 +575,7 @@ const labels = {
   profileBody: "A banner, your badges and the accounts you link on your profile; themes and colours in the settings.",
   phoneTitle: "On your phone, too.",
   phoneBody: "Open app.zrzur.com in your phone's browser: the same servers and messages, laid out for a small screen.",
-  shotD1Alt: "The announcements channel of the Zrzur Lounge server",
+  shotD1Alt: "A server in Zrzur: a conversation with a poll, the channels and the members",
   shotD2Alt: "The lobby of the Zrzur Lounge server, with its banner and main channels",
   shotD4Alt: "The Discover page in Zrzur, with public servers",
   shotD5Alt: "Zrzur Designs, with profile designs and frames",

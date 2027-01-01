@@ -574,7 +574,7 @@ const labels: Labels = {
   profileBody: "Ein Banner, deine Abzeichen und verknüpfte Konten im Profil; Themes und Farben in den Einstellungen.",
   phoneTitle: "Auch auf dem Handy.",
   phoneBody: "Öffne app.zrzur.com im Browser deines Handys: dieselben Server und Nachrichten, für einen kleinen Bildschirm angeordnet.",
-  shotD1Alt: "Der Ankündigungskanal des Servers Zrzur Lounge",
+  shotD1Alt: "Ein Server in Zrzur: eine Unterhaltung mit einer Umfrage, die Kanäle und die Mitglieder",
   shotD2Alt: "Die Lobby des Servers Zrzur Lounge mit Banner und wichtigsten Kanälen",
   shotD4Alt: "Die Seite „Entdecken“ in Zrzur mit öffentlichen Servern",
   shotD5Alt: "Zrzur Designs mit Profildesigns und Rahmen",

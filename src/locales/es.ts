@@ -574,7 +574,7 @@ const labels: Labels = {
   profileBody: "Un banner, tus insignias y las cuentas que vinculas en tu perfil; temas y colores en los ajustes.",
   phoneTitle: "También en tu móvil.",
   phoneBody: "Abre app.zrzur.com en el navegador de tu móvil: los mismos servidores y mensajes, ordenados para una pantalla pequeña.",
-  shotD1Alt: "El canal de anuncios del servidor Zrzur Lounge",
+  shotD1Alt: "Un servidor en Zrzur: una conversación con una encuesta, los canales y los miembros",
   shotD2Alt: "El vestíbulo del servidor Zrzur Lounge, con su banner y sus canales principales",
   shotD4Alt: "La página Descubrir de Zrzur, con servidores públicos",
   shotD5Alt: "Zrzur Designs, con diseños de perfil y marcos",
