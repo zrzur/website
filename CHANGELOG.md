@@ -12,6 +12,7 @@ Downloads and the release manifest point at the desktop app 27.1.0. What follows
 
 ### Added
 
+- `/.well-known/security.txt`: where to report a security problem.
 - The pages about features, downloads and self-hosting answer the three questions people ask most, in seven languages, and tell search engines so (`FAQPage`). Every page names its place in the site (`BreadcrumbList`).
 - `llms-full.txt`: `llms.txt`, the answers and every post in one plain text, for assistants that read a site in one go. Written at build time.
 
