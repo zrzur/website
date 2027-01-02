@@ -1,0 +1,10 @@
+{
+  "version": "27.2.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/zrzur/native/releases/download/v27.2.0/Zrzur-27.2.0-native-windows-x64-setup.exe",
+      "sha256": "c1c7887924452c0cd5e54aa174583c5d82e7421a85aba14b87bf672103073685",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIFpyenVyIHVwZGF0ZSBrZXkgODg2MTdCRkY2QzBCRjQ4MApSVVNBOUF0cy8zdGhpR3lnKy9tbTFIQ01meDQ3RFFPeG5sTzdrdW1sQXFyOUl2VkE3MkRlM1M3RWJGMFU3bTJFb2ZZblkvQTBqQXN6dGY2Y2dDdjlLSDRtNXpzOWZQV0wxQTg9CnRydXN0ZWQgY29tbWVudDogenJ6dXItdXBkYXRlIHZlcnNpb249MjcuMi4wIHBsYXRmb3JtPXdpbmRvd3MteDg2XzY0IGZpbGU9WnJ6dXItMjcuMi4wLW5hdGl2ZS13aW5kb3dzLXg2NC1zZXR1cC5leGUKYnB4aHExSWxUejlObVhnMWRHanZQNG1CRHBvWU01M3FGS0RPWlpESEFiTjNOQWVGQlVFdHFvSUJ3OEdrYXNhUVpCbjRncWpZK2pVUkRFT01QUFl2QVE9PQo="
+    }
+  }
+}
