@@ -70,8 +70,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "3096bf44f73a732e091e52845b9e7d00c814c499cb08644958657d3cc1ec76e3",
-      "bytes": 6124,
+      "sha256": "e679fe1fb412b175db9ff487f830bf13101d15e2dd0f1bfa712b4a50cfff0f04",
+      "bytes": 6133,
       "category": "public-documentation"
     },
     {
@@ -1714,8 +1714,8 @@
     },
     {
       "path": "scripts/prerender.mjs",
-      "sha256": "ad9d2982a1cc056deb92b9777f1ed50dbacc8492c9c1bccb3ed702cb3b838e60",
-      "bytes": 22364,
+      "sha256": "d94780d64a1882df6845c2358f2c4ff052fee81b599540d46e24ef1b877dc38a",
+      "bytes": 22398,
       "category": "reviewed-build-and-ci"
     },
     {
@@ -1804,8 +1804,8 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "f39ab5e929fed560e1cd5cbd71fb6c027f78ee1fc1120563d2e0d2c8a343391a",
-      "bytes": 105768,
+      "sha256": "62a9ecee36be1ce93ad0642276cf4484b3173521ce855a636e491b7cd83bed04",
+      "bytes": 105897,
       "category": "product-source-or-build-manifest"
     },
     {
