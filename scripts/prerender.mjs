@@ -134,7 +134,7 @@ function pageWords(path, code) {
 /** structured data: who we are, what the app is, and what the page holds */
 function structured(path, code, words) {
   const t = labels[code];
-  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur"] };
+  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, logo: `${SITE}/brand/icon-512.png`, sameAs: ["https://github.com/zrzur", "https://github.com/zrzur/zrzur"] };
   const graph = [org, { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Zrzur", alternateName: ["زرزور", "Zarzour", "Zarzur"], url: SITE, inLanguage: LOCALES.map((l) => l.tag), publisher: { "@id": `${SITE}/#org` } }];
   if (path === "/" || path === "/download")
     graph.push({

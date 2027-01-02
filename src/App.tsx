@@ -162,6 +162,8 @@ export function arabicMinutes(n: number, shown = String(n)): string {
 const FEATURES_POST = "/blog/everything-in-zrzur";
 const FAMILIAR_POST = "/blog/why-it-looks-familiar";
 const GITHUB = "https://github.com/zrzur";
+/** The project's front page: what it is, pictures, and the one command */
+const GITHUB_HOME = `${GITHUB}/zrzur`;
 /** The public repositories of the GitHub organization (its README, 2026-11-30) */
 const REPOS = [
   { name: "backend", what: "hpRepoBackend", lang: "Rust" },
@@ -1160,7 +1162,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
                   {t("homeOpenSource")}
                   <Icon name="arrow" class="directional" />
                 </a>
-                <a class="text-link" href={GITHUB} target="_blank" rel="noopener noreferrer">
+                <a class="text-link" href={GITHUB_HOME} target="_blank" rel="noopener noreferrer">
                   {t("openGithub")}
                   <Icon name="arrowDiagonal" class="directional" />
                 </a>
@@ -1338,7 +1340,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
             </ul>
             <p>{t("volunteerHelp")}</p>
             <p>
-              <a class="text-link" href={GITHUB} target="_blank" rel="noopener noreferrer">
+              <a class="text-link" href={GITHUB_HOME} target="_blank" rel="noopener noreferrer">
                 {t("openGithub")}
                 <Icon name="arrowDiagonal" class="directional" />
               </a>
@@ -1967,7 +1969,7 @@ export default function App(props: { language: Language; pack: Pack; posts: Post
               { title: "spHelp3T", body: "spHelp3B", link: { href: "/selfhost", label: "navSelfhost" } },
               { title: "spHelp4T", body: "spHelp4B" },
               { title: "spHelp5T", body: "spHelp5B", link: { href: "/developers", label: "navDevelopers" } },
-              { title: "spHelp6T", body: "spHelp6B", link: { href: GITHUB, label: "openGithub", external: true } },
+              { title: "spHelp6T", body: "spHelp6B", link: { href: GITHUB_HOME, label: "openGithub", external: true } },
             ]}
           />
         </Part>
