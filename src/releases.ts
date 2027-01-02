@@ -47,34 +47,34 @@ export interface Component {
  * it (Maher, 2026-12-21: 27.0.1 is a desktop-only release); each row below
  * says what runs, and the live check holds every running part to its row.
  */
-export const PRODUCT_VERSION = "27.1.0";
+export const PRODUCT_VERSION = "27.2.0";
 
 export const RELEASES = {
   // web and backend: the values of the last deploy, shown only when the
   // page cannot read the running service (no JavaScript, service down)
   web: {
     repo: "web",
-    version: "27.1.0",
-    commit: "5cacf3c33c91ba82069ee39e9db236b5dc8a9fbe",
+    version: "27.2.0",
+    commit: "d2f7f3145a4ebdb10a05c8e5df82c2cb30a3203c",
     live: { url: "https://app.zrzur.com/build.json", versionKey: "version" },
   },
   backend: {
     repo: "backend",
-    version: "27.1.0",
-    commit: "2afbcbdcfede0d5c1e239d9911d5dcc60b7159aa",
+    version: "27.2.0",
+    commit: "1e8e746c57e2d74aa9a75b386f81cb7d15546d05",
     live: { url: "https://api.zrzur.com/", versionKey: "zrzur" },
   },
   // the native app (K51: the only desktop app): the zrzur/native commit the
-  // 27.1.0 installers were built from
+  // 27.2.0 installers were built from
   desktop: {
     repo: "native",
-    version: "27.1.0",
-    commit: "250fa5a7ea6878f8066a55bb84cd8426d36141d2",
+    version: "27.2.0",
+    commit: "b7190b696400229bb19e508ce2317fa7fc4a450f",
   },
 } as const satisfies Record<ComponentId, Component>;
 
 /**
- * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.1.0 follow it). The release post
+ * The release day of Zrzur 27 (Maher, K51: 2026-12-19; 27.0.1 to 27.2.0 follow it). The release post
  * content/blog/zrzur-27/*.md carries the same date (test/desktop-feed.test.mjs checks it).
  */
 export const RELEASE_DATE = "2026-12-19";
@@ -132,14 +132,14 @@ export const MAC_FROM_TAURI = false;
 // and size of each file from the release's checksum list, then set DESKTOP_RELEASE_PENDING false.
 /** The desktop files on GitHub Releases, per system, named as the release names them */
 export const DESKTOP_DOWNLOADS = {
-  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "e26c9d2beea247bbbb5099eadc085d17186619c86607c92146e84e49537e9343", size: 49, label: "dlWindowsSetup" }],
+  windows: [{ url: asset(NATIVE_FILES.windowsSetup), sha256: "c1c7887924452c0cd5e54aa174583c5d82e7421a85aba14b87bf672103073685", size: 49, label: "dlWindowsSetup" }],
   mac: [
-    { url: asset(NATIVE_FILES.macArm), sha256: "c22e8c2980e8841417d75b8fdac83d03a803847960940398f44d3972190eb61f", size: 64, label: "dlMacArm" },
-    { url: asset(NATIVE_FILES.macIntel), sha256: "56c885bdd929c901bd631e223725991b6d17ad54c021dffea5b16b9b76bfbf20", size: 72, label: "dlMacIntel" },
+    { url: asset(NATIVE_FILES.macArm), sha256: "bf104c2f111c88c105be321e0654058effad548eed32713e559691db1c3772ca", size: 65, label: "dlMacArm" },
+    { url: asset(NATIVE_FILES.macIntel), sha256: "9d0e7ac5938baf36725a1bd4a3db233052fec8144bd67de4b5b84ede40a31594", size: 72, label: "dlMacIntel" },
   ],
   linux: [
-    { url: asset(NATIVE_FILES.linuxDeb), sha256: "4c876f2460d04f6a1c3742978933af8145e7e8d98fff903a5130b96b3e85a595", size: 57, label: "dlLinuxDeb" },
-    { url: asset(NATIVE_FILES.linuxTar), sha256: "b168e1df8c839e55b2bf2fdbc7be1cc698d4599447202ba2874f1fde0d821034", size: 72, label: "dlLinuxTar" },
+    { url: asset(NATIVE_FILES.linuxDeb), sha256: "21a7deaa8c1a144dc0d568778d60f835c167d2b25ae822ea92b3b41c3af15108", size: 57, label: "dlLinuxDeb" },
+    { url: asset(NATIVE_FILES.linuxTar), sha256: "7823ce1674a6a7a6ff74223123292e545a4baac1cf74d0b5f488af2413c5a065", size: 73, label: "dlLinuxTar" },
   ],
 } as const satisfies Record<string, readonly DesktopFile[]>;
 
